@@ -382,3 +382,57 @@ The first tuned **main-branch** ecosystem link-audit run completed successfully:
 This is evidence that the cross-repository audit pipeline now executes on main with the pinned lychee configuration. It is **not** a certification that every external link is valid: the workflow intentionally remains report-only, and the job summary must be reviewed for 404s, timeouts, rate limits and bot-blocked hosts. No external failures are silently promoted to verified sources.
 
 The next step is to review the generated report, correct confirmed broken references, document hosts that block automated checks, and only then consider making internal-link checks blocking.
+
+
+## 16. Delivery update — 29 November 2026 · GPL governance and live-page verification
+
+### Ten-repository GPL governance tranche merged
+
+The coordinated GPL and regulatory governance tranche has now merged across all ten repositories:
+
+| Repository | Pull request | Result |
+|---|---:|---|
+| `feloh-corpus` | [#124](https://github.com/donfelohke/feloh-corpus/pull/124) | Binding GPL decision, preliminary root-licence inventory, conflict-register reconciliation and read-only security/branch-governance audit |
+| `WARENA` | [#64](https://github.com/donfelohke/WARENA/pull/64) | GPL policy integration and current CA ULF / Kenyan telecommunications licensing research |
+| `NAKEBUSEN` | [#41](https://github.com/donfelohke/NAKEBUSEN/pull/41) | Links to binding software-freedom governance; brand, customer content and third-party rights remain separate |
+| `Ikai` | [#50](https://github.com/donfelohke/Ikai/pull/50) | Links to binding policy; research text, participant data and media rights remain separate |
+| `Genje` | [#51](https://github.com/donfelohke/Genje/pull/51) | Links to binding policy; music, performance, notation and media rights remain separate |
+| `donfelohke.github.io` | [#227](https://github.com/donfelohke/donfelohke.github.io/pull/227) | Maintainer-facing GPL governance reference; no public page or deployment change in this PR |
+| `Gallery` | [#32](https://github.com/donfelohke/Gallery/pull/32) | Code licence distinguished from asset-level rights, consent and approval |
+| `donfelohke` | [#30](https://github.com/donfelohke/donfelohke/pull/30) | Governance reference; no blanket licence applied to profile text or brand materials |
+| `dwl-guile` | [#16](https://github.com/donfelohke/dwl-guile/pull/16) | GPL policy reference while preserving GPLv3-or-later and upstream licence files |
+| `home-service-dwl-guile` | [#16](https://github.com/donfelohke/home-service-dwl-guile/pull/16) | Governance reference while preserving root GPLv3 and component provenance |
+
+All ten PRs are confirmed merged. Repository validation workflows passed for Corpus, WARENA, NAKEBUSEN, IKAI, GENJE, the website and Gallery. The Corpus knowledge-base validation and report-only ecosystem link-integrity workflow both completed successfully on the Corpus governance commit. No workflow runs were returned for the profile README or the two Guile documentation-only PRs; those changes require manual diff review and do not claim runtime validation.
+
+The binding policy applies to original software controlled by the ecosystem while preserving exact upstream and mixed-licence notices. It does not automatically license documentation, media, data, trademarks, hardware or participant contributions. See Corpus PR #124 and WARENA PR #64 for the specialist records.
+
+### Website source and public-page verification
+
+- Website PR [#217](https://github.com/donfelohke/donfelohke.github.io/pull/217) is confirmed merged. It delivers the full ecosystem homepage hierarchy, the current public-facts reconciliation and static-delivery regression checks.
+- Website PR [#229](https://github.com/donfelohke/donfelohke.github.io/pull/229) is confirmed merged as `fa51fa30c697e3f65591906e74ef23efc1f3622b`. Its bilingual possibility-led innovation section is now visible in a fresh public-page extraction at [donfelohke.github.io](https://donfelohke.github.io/).
+- The live extraction now contains the current **PRACTICAL ENGAGEMENTS** label and no longer returns the superseded **CAPABILITY AREAS** label. The new section includes both English and Kiswahili copy, the Mars navigation example, a nuanced AI research-history explanation and the Question → Explore → Prototype → Steward discipline.
+- This fresh public-page observation resolves the earlier crawler mismatch recorded in website issue [#187](https://github.com/donfelohke/donfelohke.github.io/issues/187) for the content currently checked. It does not substitute for physical-device, keyboard, screen-reader or full visual QA.
+
+### Publication fact authority — current prices verified
+
+The current NAKEBUSEN source catalogue at [`docs/service-catalogue.md`](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/service-catalogue.md) and the website [Public Facts Register](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/PUBLIC-FACTS-REGISTER.md) agree on the current approved public pricing:
+
+- Retouch & Styling — **KES 700+**, approved starting price.
+- Sisterlocs Retie — **KES 1,500+**, approved starting price.
+- Artificial Locs Installation — **KES 3,500**, approved fixed price; no plus sign.
+
+A fresh public-page extraction matches those values and the starting-price/fixed-price disclosures. Older dated notes that describe all three amounts as fixed are superseded by the 27 November 2026 service-catalogue clarification and the current Public Facts Register. No price change is required. Preserve the source-of-record hierarchy: the NAKEBUSEN catalogue controls service names, scope and prices; the Public Facts Register controls the public fact claims; the website must match both.
+
+### Current remaining acceptance gates
+
+1. **GitHub account:** manually apply and signed-out verify the profile display name/bio, website/social fields, six pinned repositories, repository descriptions and accurate topics. The integration still does not expose these account-level writes.
+2. **Repository security:** obtain an authorized administrative session to inspect legacy branch protection and stage a least-privilege ruleset baseline. The read-only audit found active rulesets only on the website and Corpus; both currently block deletion and non-fast-forward updates only and include a repository-role bypass. Legacy branch-protection reads returned HTTP 403, so their absence is not established.
+3. **Guile engineering:** pin the correct Guix channel provenance; evaluate and build packages reproducibly; validate Home service activation, rollback and compositor-session behaviour. Documentation changes are not build/runtime evidence.
+4. **Cross-repository links:** inspect the latest report-only link-integrity output. A successful workflow run proves execution, not that every external URL is valid; classify confirmed dead links separately from bot blocks and rate limits before considering a blocking gate.
+5. **Website QA:** complete physical-device mobile/desktop review, keyboard navigation, screen-reader/TalkBack, contrast, zoom/reflow, reduced-motion/transparency and human Kiswahili editorial review. Record device, browser, viewport, date and results.
+6. **Price source of truth:** resolve the specific KES 700 / KES 1,500 fixed-versus-starting-price discrepancy before any public price edits.
+
+No repository was created, renamed, deleted or archived; no history was rewritten. No account metadata, repository rulesets, legacy branch protection, customer transaction flow or network infrastructure was changed by this tranche.
+
+**Programme status: ACTIVE — governance tranche merged; account, security, Guile runtime, price-source and manual publication gates remain open.**
