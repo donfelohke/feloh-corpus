@@ -141,6 +141,8 @@ IKAI Reflective Compute; observation, reflection and digital memory; human-centr
 
 ### 21 — GENJE, GENJE-NESS, Genge and embodied expression
 
+- [GENJE TidalCycles, SuperCollider and live audiovisual research (2026-11-27)](https://github.com/donfelohke/Genje/blob/main/docs/TIDALCYCLES-SUPERCOLLIDER-LIVECODING-RESEARCH-2026-11-27.md) — proposed topology, editor roles, timing and reproducibility gates; no integrated rig is claimed.
+
 GENJE / GENJE-NESS architecture; Genge and Kenyan music culture; livecoding and algorave; music, code, rhythm and improvisation; dance and choreography; Laban and Bartenieff; embodied knowledge; performance and participatory art; expression through sound, movement and technology; creative practice as research; documentation of works; FELOH authorship and GENJE expression.
 
 ### 22 — Visual identity, photography and design research

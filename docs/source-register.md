@@ -430,3 +430,16 @@ These entries were checked for source identity, scope and the specific propositi
 | SRC-NAKEBUSEN-KNBS-2026 | Kenya National Bureau of Statistics, [2026 Economic Survey](https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf) | National informal-sector estimates and broad economic context | Not a count of beauty workers, loc practitioners, salon customers or NAKEBUSEN market size. |
 
 These sources support bounded risk-awareness and market-context statements in the addendum. They do not establish local Eldoret demand, a medical protocol or an addressable market estimate.
+
+
+## GENJE livecoding, audiovisual and movement research — 27 November 2026
+
+| Source ID | Source | Supports | Limits / use |
+|---|---|---|---|
+| SRC-GENJE-TIDAL-DOCS | TidalCycles, [Documentation Reference](https://tidalcycles.org/docs/) and [Start Tidal](https://tidalcycles.org/docs/getting-started/tidal_start/) | Pattern language, Haskell embedding, editor/interpreter/audio-engine separation, SuperDirt and OSC/MIDI control | Upstream documentation; record exact installed version and tested integration before implementation claims. |
+| SRC-GENJE-SUPERCOLLIDER | SuperCollider, [upstream repository](https://github.com/supercollider/supercollider) and [online documentation](https://doc.sccode.org/) | Audio server, language and IDE component roles; scsynth, supernova, sclang and scide | Upstream project description; validate version, build dependencies, platform support and actual audio-device behaviour. |
+| SRC-GENJE-LMA | Laban/Bartenieff and Somatic Studies International, [Movement Analysis](https://labaninternational.org/scope-of-practice/movement-analysis/) | LMA/LBMS description and Body, Effort, Shape and Space framing | Institutional overview, not a substitute for primary Laban/Bartenieff texts or practitioner training; preserve context and observer subjectivity. |
+| SRC-IKAI-RTABMAP | RTAB-Map / IntRoLab, [project overview](https://introlab.github.io/rtabmap/) and [C++ API](https://introlab.github.io/rtabmap/api/latest/) | RGB-D, stereo and lidar graph-based SLAM, loop closure and map processing | Project documentation; benchmark on target sensors and hardware; does not validate IKAI distributed-map reconciliation. |
+| SRC-IKAI-ORBSLAM3 | UZ-SLAMLab, [ORB-SLAM3 upstream repository](https://github.com/UZ-SLAMLab/ORB_SLAM3) | Visual, visual-inertial and multi-map SLAM across monocular, stereo and RGB-D inputs | Upstream project and GPLv3 licence require review; not evidence of suitability for a specific IKAI device. |
+
+These sources support the bounded statements in the GENJE livecoding research and the IKAI technical comparison. They do not establish a tested GENJE performance rig, validated IKAI integration, measured performance or completed field research.

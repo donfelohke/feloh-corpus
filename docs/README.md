@@ -31,6 +31,8 @@ These are research briefs, not implementation or product announcements. WARENA o
 
 ## 4. Specialist workstreams
 
+- [GENJE TidalCycles, SuperCollider and live audiovisual research (2026-11-27)](https://github.com/donfelohke/Genje/blob/main/docs/TIDALCYCLES-SUPERCOLLIDER-LIVECODING-RESEARCH-2026-11-27.md) — proposed topology, editor roles, timing and reproducibility gates; no integrated rig is claimed.
+
 | Workstream | Canonical destination |
 |---|---|
 | **NAKEBUSEN · ROOT** | [Service catalogue](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/service-catalogue.md) · [Operating knowledge](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/locs-operating-knowledge.md) |
