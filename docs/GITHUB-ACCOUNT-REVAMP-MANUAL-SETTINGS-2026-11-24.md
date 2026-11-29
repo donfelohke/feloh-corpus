@@ -1,6 +1,6 @@
 # GitHub Account Revamp — Manual Settings and Copy
 
-**Updated:** 27 November 2026 · original guide 24 November 2026  
+**Updated:** 29 November 2026 · original guide 24 November 2026  
 **Programme:** [Coordinated revamp issue #78](https://github.com/donfelohke/feloh-corpus/issues/78)  
 **Status:** Copy and order proposal for manual GitHub account settings  
 **Authority:** Founder-approved identity and repository architecture
@@ -176,3 +176,67 @@ This file update does not change account-level profile fields, repository About 
 The account-wide documentation and page-source tranche is recorded in [Repository Documentation Revamp](REPOSITORY-DOCUMENTATION-REVAMP-2026-11-27.md). It covers all ten public repositories, exact files changed, the new Corpus canonical synthesis, WARENA research briefs, website pricing/copy reconciliation, broken-link corrections and CI evidence.
 
 The profile README and repository documentation are committed. Account-level About fields, topics, homepage metadata and the six pinned-repository order remain separate GitHub settings actions; repository file commits do not change those settings.
+
+
+## 12. Current account direction and verified state — 29 November 2026
+
+This section supersedes the earlier display-name proposal and records the latest live API and workflow checks. Historical entries above are retained as provenance.
+
+### Public identity direction
+
+- **Preferred public display name:** `F3L0H 🇰🇪`.
+- **Profile identifier:** `@donfelohke`.
+- **Identity marker:** `#HisGenjeness`.
+- **Creative identity:** `GENJE ZA WARENA`; this is preferred over GENJE WORKS as the lead public identity.
+- **Profile README heading:** `F3L0H 🇰🇪`.
+- **Role line:** `Founder · CTO · Loctician · Creative Technologist`.
+- **Bio proposal:** `Founder · CTO · Loctician · Creative Technologist · #HisGenjeness`.
+- Keep Felix Lwova for formal attribution and legitimacy where needed; do not make the full legal name the dominant public heading.
+- Do not reuse the superseded verb-sequence “FELOH generates. NAKEBUSEN grounds. IKAI reflects. WARENA enables. GENJE embodies.”
+
+### Current repository metadata recheck
+
+Authenticated GitHub API recheck on 29 November 2026 confirms:
+
+- All ten repositories remain public, unarchived and on `main`.
+- **7/10 descriptions are empty**; the other three are the profile repository and the two Guile support repositories.
+- **10/10 topics are empty.**
+- **10/10 homepage fields are null or empty.**
+- All ten repositories have zero open pull requests returned by the current per-repository open-PR checks.
+- The ten-repository documentation/governance tranche recorded in Corpus issue #78 was merged on 29 November. The current main-branch validation snapshot is recorded below.
+
+### Current main-branch validation snapshot
+
+| Repository | Latest observed main commit | Latest observed workflow result |
+|---|---|---|
+| `donfelohke.github.io` | `f158c759120874877fb415b52b1596efcf1f1ebf` | Static site validation PASS; GitHub Pages workflow PASS |
+| `feloh-corpus` | `aeed76bc2cb6d7633cd7af49faf188531f7e0035` | Knowledge-base documentation validation PASS |
+| `NAKEBUSEN` | `5715a8206bbebfbfd955b80639f34896523cccc3` | Repository baseline validation PASS |
+| `WARENA` | `d127d6e5773f4e154fe45b43e80ab9f177b6dec9` | Repository baseline validation PASS |
+| `Ikai` | `7c286fa822d00680c8a21f8759335d548f3ab8f3` | Validation and portal build PASS |
+| `Genje` | `161e02cdf5c0ee63df1d0a53d3cee2bab8f6c9a7` | Repository baseline validation PASS |
+| `Gallery` | `e748d317c11338f02e58476c5327074e3798a16d` | Gallery governance baseline PASS |
+| `donfelohke` | — | No workflow runs returned |
+| `dwl-guile` | — | No workflow runs returned |
+| `home-service-dwl-guile` | — | No workflow runs returned |
+
+These results establish the reported workflow outcomes for the listed revisions; they do not replace manual browser/accessibility review, Guix evaluation/build/activation, compositor runtime tests or signed-out profile verification.
+
+### Security and branch governance boundary
+
+The 29 November security audit confirms repository rulesets on the public website and FELOH Corpus only. Both currently prevent deletion and non-fast-forward updates, but do not provide a complete required-review/status-check gate. No rulesets were returned for the other eight repositories. Legacy branch-protection reads returned HTTP 403 for all ten repositories, so their absence cannot be asserted.
+
+No branch-protection or ruleset settings were changed. Do not weaken the two existing rulesets. A complete protection baseline requires an authorized administrative session, inspection of legacy protection, and staged verification against actual workflow checks.
+
+### Manual account actions still outstanding
+
+The connected GitHub integration cannot write profile fields, pinned-repository order, repository descriptions, topics or homepage metadata. Apply and verify these manually:
+
+1. Set the profile display name and bio using the current direction above.
+2. Set the public website URL and the supplied X profile link.
+3. Pin the six repositories in the exact order in section 2.
+4. Apply the copy-ready descriptions and relevant topics in sections 3 and 4.
+5. Set a repository homepage only where that repository has a maintained, relevant public destination; do not populate every homepage field with the umbrella website.
+6. Verify the public profile and repository About panels in a signed-out/private browser session.
+
+Do not mark the GitHub account overhaul complete until those settings are applied and independently verified.
