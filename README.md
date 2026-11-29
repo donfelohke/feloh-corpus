@@ -11,6 +11,8 @@ The FELOH Corpus governs shared identity, terminology, domain relationships, evi
 
 ## Start here
 
+- [Kenya 50-claim evidence review (2026-11-27)](docs/KENYA-50-CLAIMS-EVIDENCE-REVIEW-2026-11-27.md) — initial claim-level evidence assessment, source limitations and unresolved primary-source requests.
+
 - [Sovereign Master Corpus](docs/FELOH-SOVEREIGN-MASTER-CORPUS-2026-11-20.md) — constitutional architecture and repository ownership.
 - [FELOH Canonical Research Synthesis · 27 November 2026](docs/FELOH-CANONICAL-RESEARCH-SYNTHESIS-2026-11-27.md) — current shared identity, practice architecture, public boundaries and evidence vocabulary.
 - [Current identity clarification · 26 November 2026](docs/IDENTITY-CANONICAL-CLARIFICATION-2026-11-26.md) — current GRACE / GRIT / GLORY mapping and public lockup hierarchy.
