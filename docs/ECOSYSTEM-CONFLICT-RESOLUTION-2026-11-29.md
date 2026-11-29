@@ -1,10 +1,10 @@
 # Ecosystem Conflict Resolution & Best-Case Direction
 
 **Record date:** 2026-11-29  
-**Status:** ACTIVE RESOLUTION REGISTER · REVIEW REQUIRED  
+**Status:** ACTIVE RESOLUTION REGISTER · ADOPTED DECISIONS WITH IMPLEMENTATION FOLLOW-UP OPEN  
 **Scope:** FELOH Corpus and the ten-repository ecosystem  
 **Execution rule:** Resolve established decisions; preserve provenance; escalate new strategic, cultural, scientific, legal, commercial or safety decisions.  
-**Change boundary:** This record is a proposed governance baseline on a review branch. It does not merge itself, alter production, certify research, or authorize publication of unverified assets.
+**Change boundary:** This record preserves adopted shared decisions and scoped research dispositions. It does not alter production, certify research, grant regulatory exemptions, or authorize publication of unverified assets.
 
 ## 1. Resolution standard
 
@@ -75,6 +75,22 @@ Use the founder-provided naming context: IKAI is a Turkana female name associate
 Use the current owner-confirmed expansion recorded in the canonical alignment proposal: **Warena Architecture Re Network/ed Artefact**. Preserve the recursive slash form as authored. Earlier expansions are historical/superseded, not silently overwritten.
 
 The technical policy is libre-first, local/offline-first, inspectable, reproducible, interoperable and human-controlled; GNU is foundational but not an exclusive boundary. Reuse mature standards and projects before inventing. Avoid telemetry, tracking, DRM, tivoization, opaque control and default cloud dependence where they undermine sovereignty.
+
+### 2.7 Software freedom and GPL governance — ADOPTED 2026-11-29
+
+GPL is the binding software-freedom baseline for original software authored and controlled within the ecosystem, subject to each work's exact licence version, copyright ownership and upstream notices. New original software defaults to GPL-3.0-only unless a dated decision explicitly approves another compatible free-software licence or a later-version grant.
+
+This does not relicense third-party work, override mixed upstream licences, or automatically apply GPL to all documentation, data, photographs, music, video, trademarks, hardware, participant contributions or personal information. Preserve component boundaries and corresponding-source obligations. Do not claim compliance based only on a repository-level LICENSE file.
+
+The controlling decision and preliminary ten-repository root-licence inventory are recorded in [Software Freedom and GPL Governance Decision](decisions/DEC-2026-11-29-002-GPL-SOFTWARE-FREEDOM-GOVERNANCE.md). FSF guidance distinguishes software licensing from other copyrightable works and recommends the GFDL for manuals and textbooks; documentation licensing therefore remains a separate explicit decision.
+
+### 2.8 Kenyan telecommunications regulation — CURRENT RESEARCH BASELINE
+
+The CA's current April 2026 ULF market structure is the reference for WARENA planning, not the older 2023/2024 register. The CA identifies five broad groups and 19 categories, including NFP Tiers 1–3, MNSP, CNSP, ASP and CSP. The May 2026 CA market-structure PDF specifically describes county and community-network boundaries and states that commercial data centres are within NFP Tier 1/Tier 2 scope, with CNSP excluding commercial data centres.
+
+Section 24 of Cap. 411A remains the statutory starting point in the accessible Revised Edition 2015 text. Its application must be checked against amendments in force and the actual activity. A Ministry-hosted 2026 General Licensing Regulations PDF reviewed on 29 November has a blank Legal Notice number; it is treated as draft/proposed text, not enacted law, unless a numbered Gazette notice and commencement are verified.
+
+The specialist WARENA assessment is [Kenya Telecommunications Licensing and Community Network Research (2026-11-29)](https://github.com/donfelohke/WARENA/pull/64). No WARENA licence exemption, licence category, application, network operation or commercial data-centre launch is approved by the research note.
 
 ## 3. Open pull-request dispositions
 

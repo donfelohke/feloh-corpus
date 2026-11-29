@@ -12,7 +12,15 @@
 - [Cross-domain map](domain-map.md) · [Glossary](glossary.md) · [Four-domain decision](decisions/DEC-2026-11-20-001-four-domain-constitution.md).
 - [Technology Constitution](technology-policy-2026-11-17.md) — WARENA/IKAI native-first, libre-first, local-first and human-control policy.
 
-## 2. Programme status and audit
+## 2. Software freedom and licensing
+
+- [Software Freedom and GPL Governance Decision · 29 November 2026](decisions/DEC-2026-11-29-002-GPL-SOFTWARE-FREEDOM-GOVERNANCE.md) — binding software-freedom baseline for controlled original software, with explicit upstream, mixed-licence, documentation, media and trademark boundaries.
+
+## 3. GitHub security and branch governance
+
+- [GitHub Repository Security and Branch Governance Audit · 29 November 2026](GITHUB-REPOSITORY-SECURITY-AND-BRANCH-GOVERNANCE-AUDIT-2026-11-29.md) — verified active rulesets, inaccessible legacy branch-protection endpoints, branch cleanup safeguards and recommended baseline. Read-only audit; no settings changed.
+
+## 4. Programme status and audit
 
 - [Repository Documentation Revamp · 27 November 2026](REPOSITORY-DOCUMENTATION-REVAMP-2026-11-27.md) — exact changed-file register across all ten repositories, price/canonical updates and workflow evidence.
 - [FELOH GitHub Ecosystem Master Audit · 27 November 2026](FELOH-GITHUB-ECOSYSTEM-MASTER-AUDIT-2026-11-27.md) — ten-repository inventory, alignment tranche, held PRs, website QA, technical validation and account-setting limits.
@@ -22,14 +30,14 @@
 - [Repository-wide baseline audit](REPOSITORY-WIDE-BASELINE-AUDIT-2026-11-21.md) · [Documentation reconciliation](ECOSYSTEM-DOCUMENTATION-RECONCILIATION-2026-11-18.md).
 - [Research programme: standards, evidence, benchmarks and local solutions](RESEARCH-PROGRAMME-STANDARDS-EVIDENCE-BENCHMARKS-LOCAL-SOLUTIONS-2026-11-24.md).
 
-## 3. Current cross-domain research additions · 27 November 2026
+## 5. Current cross-domain research additions · 27 November 2026
 
 - [WARENA — Freedom in machine-learning applications](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-FREEDOM-IN-MACHINE-LEARNING-RESEARCH-2026-11-27.md) — user freedom across code, models, weights, data, training, inference, hardware and governance.
 - [WARENA — Utility Shell, Kernel Boundaries and Composable Systems](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-UTILITY-SHELL-KERNEL-AND-COMPOSABLE-SYSTEMS-RESEARCH-2026-11-27.md) — separates shell, kernel, service, IPC and I/O responsibilities; reuse-first feasibility agenda.
 
 These are research briefs, not implementation or product announcements. WARENA owns the technical records; the Corpus provides cross-project navigation and governance.
 
-## 4. Specialist workstreams
+## 6. Specialist workstreams
 
 - [GENJE TidalCycles, SuperCollider and live audiovisual research (2026-11-27)](https://github.com/donfelohke/Genje/blob/main/docs/TIDALCYCLES-SUPERCOLLIDER-LIVECODING-RESEARCH-2026-11-27.md) — proposed topology, editor roles, timing and reproducibility gates; no integrated rig is claimed.
 
@@ -45,14 +53,14 @@ These are research briefs, not implementation or product announcements. WARENA o
 
 The four practice domains are distinct. **FELOH is the human author.** GENJE is not a WARENA subsidiary or product. “GENJE ZA WARENA” expresses creative/technical collaboration. **ONLY NAKEBUSEN TRANSACTS.**
 
-## 5. Governance, evidence and provenance
+## 7. Governance, evidence and provenance
 
 - [Repository governance](../GOVERNANCE.md) · [Contributing](../CONTRIBUTING.md) · [Security](../SECURITY.md).
 - [Evidence and editorial standards](../EVIDENCE-AND-EDITORIAL-STANDARDS.md) · [Evidence and provenance method](../EVIDENCE-AND-PROVENANCE-METHOD.md).
 - [Source register](source-register.md) · [Decision provenance](decision-provenance.md) · [Succession and stewardship](succession.md).
 - [Knowledge-entry template](../templates/knowledge-entry.md) · [Creative-work record template](templates/creative-work.md).
 
-## 6. Research archives and full inventory
+## 8. Research archives and full inventory
 
 - [#NotYetUhuru — The Unfinished Independence](not-yet-uhuru/README.md) — research dossier, source register and editorial/visual system; baseline research, not a completed audit.
 
