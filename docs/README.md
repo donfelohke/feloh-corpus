@@ -52,6 +52,8 @@ The four practice domains are distinct. **FELOH is the human author.** GENJE is 
 
 ## 6. Research archives and full inventory
 
+- [#NotYetUhuru — The Unfinished Independence](not-yet-uhuru/README.md) — research dossier, source register and editorial/visual system; baseline research, not a completed audit.
+
 - [Kenya 50-claim evidence review (2026-11-27)](KENYA-50-CLAIMS-EVIDENCE-REVIEW-2026-11-27.md) — initial review; empirical claims, metaphysical propositions and serious allegations are kept distinct.
 
 - [Comprehensive reference index](REFERENCE-INDEX.md) — all research programmes, topic archives, bibliographies and historical records.
