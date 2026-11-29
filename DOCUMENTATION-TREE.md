@@ -69,6 +69,14 @@ Native-first, libre-first, local-first. JavaScript and web technologies are proh
 
 ## 6. Research programmes are not practice domains
 
+### #NotYetUhuru research programme
+
+- Index: [docs/not-yet-uhuru/README.md](docs/not-yet-uhuru/README.md)
+- Dossier: [RESEARCH-DOSSIER-2026-11-24.md](docs/not-yet-uhuru/RESEARCH-DOSSIER-2026-11-24.md)
+- Source register: [SOURCE-REGISTER.md](docs/not-yet-uhuru/SOURCE-REGISTER.md)
+- Editorial and visual system: [EDITORIAL-AND-VISUAL-SYSTEM-2026-11-24.md](docs/not-yet-uhuru/EDITORIAL-AND-VISUAL-SYSTEM-2026-11-24.md)
+- Status: RESEARCH; not a political party, campaign or endorsement.
+
 The [Twelve Research Areas programme](research/PROGRAMME-12-RESEARCH-AREAS-2026-10-30.md) is a source-discovery and work-planning taxonomy. It is not an organizational hierarchy and does not alter the four practice domains.
 
 Research programmes are not domains
