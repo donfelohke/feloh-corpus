@@ -168,3 +168,5 @@ The linked documents are proposed research/validation work. They do not claim th
 ## Cooperative, federated computing and embodied interaction — 2026-11-27
 
 - [Cooperative, Federated Computing and Embodied Interaction — Cross-Domain Synthesis](research/COOPERATIVE-FEDERATED-COMPUTING-AND-EMBODIED-INTERACTION-SYNTHESIS-2026-11-27.md) — integrated research map for operating-system service composition, GNU/Hurd, Guix, agentic permissions, real-time I/O, IKAI reflective interfaces, GENJE livecoding, federation and worker-owned cooperative infrastructure. Specialist repositories retain detailed technical authority.
+
+- [NAKEBUSEN loc-care health and salon technology addendum (2026-11-27)](../research/nakebusen-beauty/LOC-CARE-HEALTH-AND-TECHNOLOGY-ADDENDUM-2026-11-27.md) — care safeguards, salon workflow and Kenya market-statistics limits.
