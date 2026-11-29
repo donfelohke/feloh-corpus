@@ -52,6 +52,8 @@ The four practice domains are distinct. **FELOH is the human author.** GENJE is 
 
 ## 6. Research archives and full inventory
 
+- [#NotYetUhuru — The Unfinished Independence](not-yet-uhuru/README.md) — research dossier, source register and editorial/visual system; baseline research, not a completed audit.
+
 - [Comprehensive reference index](REFERENCE-INDEX.md) — all research programmes, topic archives, bibliographies and historical records.
 - [Documentation and repository map](../DOCUMENTATION-TREE.md) — ownership, authority and repository-level structure.
 
