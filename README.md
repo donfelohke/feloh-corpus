@@ -109,6 +109,8 @@ A file on `main` proves its presence on that branch only. A research note is not
 
 ## Research programmes
 
+- [#NotYetUhuru — The Unfinished Independence](docs/not-yet-uhuru/README.md) — independent research on Kenya, continental institutions and diaspora sovereignty; initial dossier and source register, not a completed audit or political endorsement.
+
 BLACK HINTERLAND — BEFORE AFRICA, BLACKS: THE DOCS & DATA, Sages & Knowledge Traditions, Peoples, Lands & Civilisations and related classifications are research programmes, not additional practice domains. Their records and source routing are maintained in the [documentation index](docs/README.md) and [Master Topic Register](docs/MASTER-TOPIC-REGISTER.md).
 
 ---
