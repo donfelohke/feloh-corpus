@@ -191,3 +191,68 @@ A conflict is closed only when:
 **Immediate best-case sequence:** (1) land the canonical governance record after review; (2) reconcile Corpus README and indexes; (3) correct website README/changelog and exact service copy in a separate website PR; (4) split and repair Corpus PR #115; (5) independently validate PR #93 and #85; (6) repair IKAI PR #42 against a stable source; (7) complete engineering and public-facing QA; (8) close the register with evidence links.
 
 **No PR in this register is approved for automatic merge.**
+
+
+## 7. Resolution and closure update — 29 November 2026
+
+This section supersedes the initial dispositions above where later clean rebuilds, evidence checks or merges changed the status. The original audit and hold decisions remain intact as dated provenance.
+
+### 7.1 Merged governance, research and specialist records
+
+| Area | Final record | Result and remaining boundary |
+|---|---|---|
+| Canonical governance and identity | Corpus PR [#116](https://github.com/donfelohke/feloh-corpus/pull/116) · `b5a7fd5` | Merged. Noun-based responsibility map and conflict register are now in Corpus main. |
+| Kenya 50-claim evidence review | Corpus PR [#117](https://github.com/donfelohke/feloh-corpus/pull/117) · `878ec83` | Merged. All 50 entries retained and ordered; source register numbering normalised. The dossier remains an initial, non-exhaustive review, not completed scholarly verification. Primary-source requests and claim-by-claim research remain a research backlog. |
+| #NotYetUhuru dossier | Corpus PR [#120](https://github.com/donfelohke/feloh-corpus/pull/120) · `4a52d69` | Merged. Dossier, source register and editorial/visual system indexed. No unverified protest photograph or image asset was included. Future publication of imagery still requires provenance, rights, consent and attribution review. |
+| NAKEBUSEN loc-care research | Corpus PR [#121](https://github.com/donfelohke/feloh-corpus/pull/121) · `87bb075` | Merged. Clinical guidance, Black hair politics scholarship and KNBS market context are bounded; no diagnosis, clinical protocol, Eldoret demand estimate or market-size claim is established. |
+| GENJE livecoding research | Genje PR [#50](https://github.com/donfelohke/Genje/pull/50) · `fcb2624` | Merged. TidalCycles/SuperCollider component topology and seven validation work packages are recorded. No integrated rig, latency result or synchronised audiovisual system is claimed. |
+| GENJE / IKAI specialist source register | Corpus PR [#122](https://github.com/donfelohke/feloh-corpus/pull/122) · `c1f098a` | Merged. TidalCycles, SuperCollider, Laban Movement Analysis, RTAB-Map and ORB-SLAM3 references and limitations are indexed. |
+| IKAI consciousness / embodied experience boundaries | IKAI PR [#48](https://github.com/donfelohke/Ikai/pull/48) · `df1143f` | Merged. Empirical findings, participant testimony, cultural knowledge, philosophical interpretation and theological belief remain distinct. No consciousness measurement, diagnosis or hidden-state inference is claimed. |
+| IKAI canonical source link | IKAI PR [#49](https://github.com/donfelohke/Ikai/pull/49) · `048c234` | Merged. IKAI now links directly to the merged Corpus evidence-review document. |
+
+### 7.2 Website implementation and publication
+
+| Change | Result |
+|---|---|
+| Website PR [#222](https://github.com/donfelohke/donfelohke.github.io/pull/222) | NAKEBUSEN-first commercial homepage was already merged before this audit. |
+| Website PR [#223](https://github.com/donfelohke/donfelohke.github.io/pull/223) | Dependency update merged: `cdb8724`. |
+| Website PR [#224](https://github.com/donfelohke/donfelohke.github.io/pull/224) | README and release-history reconciliation merged: `a8ab5cc`. |
+| Website PR [#225](https://github.com/donfelohke/donfelohke.github.io/pull/225) | NAKEBUSEN-first hero implemented and merged: `f36015c`. The H1 is “Loc care in Eldoret.” WhatsApp is primary; services/prices are secondary; location is visible; the exact published price panel is retained. The wider practice explanation remains in its dedicated sections. |
+| Website PR [#226](https://github.com/donfelohke/donfelohke.github.io/pull/226) | Current-facing documentation now uses “founder and author” rather than “human author”: `19ef954`. |
+
+For website PR #225, GitHub Pages deployment workflow `46274450756` completed successfully, including its deploy job; static-site validation workflow `46274450690` completed successfully. This establishes a successful publication workflow. It does not substitute for manual browser, device, keyboard, screen-reader or language QA.
+
+### 7.3 Superseded pull requests — CLOSED, HISTORY PRESERVED
+
+- Corpus #93 is superseded by merged Corpus #117.
+- Corpus #85 is superseded by merged Corpus #120.
+- Corpus #115 is superseded by the separated, merged work in Corpus #116, #121 and #122, Genje #50 and IKAI #48. The broad intellectual atlas taxonomy was deliberately excluded under the founder's standing editorial direction; duplicate canonical material was not reintroduced.
+- IKAI #42 is superseded by merged IKAI #48 and #49.
+
+The original branches and pull-request discussions remain available for provenance. No force-merge was used.
+
+### 7.4 Repository and governance status
+
+As of this update, a fresh open-pull-request search across all ten audited repositories returned **zero open pull requests**. This is a point-in-time inventory, not a claim that all future work is complete.
+
+Still-open evidence and governance tasks are not merge conflicts:
+- Manual website mobile/device, keyboard-only, screen-reader, contrast and zoom/reflow review.
+- Fluent Kiswahili editorial review before describing the copy as verified.
+- Full primary-source follow-up for the 50-claim review and rights/provenance review for any future #NotYetUhuru imagery.
+- Runtime and reproducibility validation for dwl-guile, home-service-dwl-guile, WARENA workloads, IKAI optics/integration and GENJE performance workflows.
+- Gallery asset-level provenance, rights and consent review.
+- Branch-protection, required-check, backup-maintainer/recovery and account-level profile/pinned-repository verification.
+
+### 7.5 Current implementation copy
+
+The public hero now follows the commercial-first hierarchy:
+
+> **Loc care in Eldoret.**  
+> Thoughtful loc care, reties and styling — shaped around your hair, your preferences and your way.
+
+Primary action: **Enquire on WhatsApp**.  
+Secondary action: **Explore services & prices**.
+
+The English copy is implemented. The Kiswahili hero remains a founder-directed draft pending fluent human review. Published prices remain Retouch & Styling KES 700+; Sisterlocs Retie KES 1,500+; Artificial Locs Installation KES 3,500 fixed.
+
+**Closure statement:** The identified merge conflicts and derivative-document conflicts in this register have been resolved through clean, reviewable merges. Research uncertainty, engineering validation, rights clearance and manual accessibility/language review remain explicitly open; they are not represented as complete.
