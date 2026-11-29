@@ -4,7 +4,7 @@
 **Status:** ACTIVE RESOLUTION REGISTER · ADOPTED DECISIONS WITH IMPLEMENTATION FOLLOW-UP OPEN  
 **Scope:** FELOH Corpus and the ten-repository ecosystem  
 **Execution rule:** Resolve established decisions; preserve provenance; escalate new strategic, cultural, scientific, legal, commercial or safety decisions.  
-**Change boundary:** This record is a proposed governance baseline on a review branch. It does not merge itself, alter production, certify research, or authorize publication of unverified assets.
+**Change boundary:** This record preserves adopted shared decisions and scoped research dispositions. It does not alter production, certify research, grant regulatory exemptions, or authorize publication of unverified assets.
 
 ## 1. Resolution standard
 
@@ -90,7 +90,7 @@ The CA's current April 2026 ULF market structure is the reference for WARENA pla
 
 Section 24 of Cap. 411A remains the statutory starting point in the accessible Revised Edition 2015 text. Its application must be checked against amendments in force and the actual activity. A Ministry-hosted 2026 General Licensing Regulations PDF reviewed on 29 November has a blank Legal Notice number; it is treated as draft/proposed text, not enacted law, unless a numbered Gazette notice and commencement are verified.
 
-The specialist WARENA assessment is [Kenya Telecommunications Licensing and Community Network Research (2026-11-29)](https://github.com/donfelohke/WARENA/blob/main/docs/KENYA-TELECOMMUNICATIONS-LICENSING-AND-COMMUNITY-NETWORK-RESEARCH-2026-11-29.md). No WARENA licence exemption, licence category, application, network operation or commercial data-centre launch is approved by the research note.
+The specialist WARENA assessment is [Kenya Telecommunications Licensing and Community Network Research (2026-11-29)](https://github.com/donfelohke/WARENA/pull/64). No WARENA licence exemption, licence category, application, network operation or commercial data-centre launch is approved by the research note.
 
 ## 3. Open pull-request dispositions
 
