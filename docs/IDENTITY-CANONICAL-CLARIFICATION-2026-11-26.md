@@ -42,9 +42,9 @@ This is the current founder-directed mapping for new and revised public-facing m
 
 ## 4. Governing relationship
 
-**FELOH generates. NAKEBUSEN grounds. IKAI reflects. WARENA enables. GENJE embodies.**
+**FELOH is the author. NAKEBUSEN is ROOT. WARENA is CAPABILITY. GENJE is EXPRESSION. IKAI is MIRROR.**
 
-This sentence describes the relationship among human authorship, enterprise, reflection, infrastructure and creative expression. It does not assert that every domain is a deployed technical system.
+This is the current founder-directed relationship model. It describes distinct responsibilities and does not assert that every domain is a deployed technical system. The earlier verb-based sentence is superseded; its historical use remains traceable through Git history.
 
 ## 5. Public lockup
 
