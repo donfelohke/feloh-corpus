@@ -42,9 +42,11 @@ Two further distinct domains complete the working architecture:
 - **IKAI · MIRROR:** reflective computing, mirror systems, perception, memory and embodied interaction research. IKAI is a Turkana female name meaning “home”; this is the founder-provided naming context.
 - **FELOH Corpus:** shared constitution, governance, evidence, provenance and cross-project indexes; not a commercial practice or fifth brand domain.
 
-The governing relationship is:
+The current-facing relationship is:
 
-**FELOH generates. NAKEBUSEN grounds. IKAI reflects. WARENA enables. GENJE embodies.**
+**FELOH is the author. NAKEBUSEN is ROOT. WARENA is CAPABILITY. GENJE is EXPRESSION. IKAI is MIRROR.**
+
+Earlier verb-based relationship wording is superseded. Preserve it only in historical records with its date and provenance; do not reuse it as current copy.
 
 The public-facing lockup is:
 

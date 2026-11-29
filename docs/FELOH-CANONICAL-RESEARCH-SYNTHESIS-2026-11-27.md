@@ -25,9 +25,11 @@ Two further domains complete the working architecture:
 - **FELOH Corpus:** shared constitution, governance, evidence, provenance and cross-project navigation. It is not a fifth practice or commercial brand.
 - **Gallery:** supporting asset-governance repository for rights, consent, attribution, integrity and publication approvals. It is not a public image CDN or practice pillar.
 
-The relationship is expressed as:
+The current-facing relationship is:
 
-**FELOH generates. NAKEBUSEN grounds. IKAI reflects. WARENA enables. GENJE embodies.**
+**FELOH is the author. NAKEBUSEN is ROOT. WARENA is CAPABILITY. GENJE is EXPRESSION. IKAI is MIRROR.**
+
+Earlier verb-based relationship wording is superseded. Its appearance in this dated synthesis is retained here as historical provenance; this replacement clarifies the current direction.
 
 ## 2. Canonical public lockup
 
