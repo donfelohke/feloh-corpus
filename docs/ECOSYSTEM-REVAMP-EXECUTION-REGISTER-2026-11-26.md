@@ -414,11 +414,15 @@ The binding policy applies to original software controlled by the ecosystem whil
 - The live extraction now contains the current **PRACTICAL ENGAGEMENTS** label and no longer returns the superseded **CAPABILITY AREAS** label. The new section includes both English and Kiswahili copy, the Mars navigation example, a nuanced AI research-history explanation and the Question → Explore → Prototype → Steward discipline.
 - This fresh public-page observation resolves the earlier crawler mismatch recorded in website issue [#187](https://github.com/donfelohke/donfelohke.github.io/issues/187) for the content currently checked. It does not substitute for physical-device, keyboard, screen-reader or full visual QA.
 
-### Publication fact conflict — price notation requires reconciliation
+### Publication fact authority — current prices verified
 
-A fresh public-page extraction shows Retouch & Styling at **KES 700+**, Sisterlocs Retie at **KES 1,500+**, and Artificial Locs Installation at **KES 3,500 fixed**. The current service copy explicitly describes the first two as starting prices and the third as fixed. Earlier dated audit notes and the governance register contain a conflicting fixed-price/no-plus interpretation for the first two.
+The current NAKEBUSEN source catalogue at [`docs/service-catalogue.md`](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/service-catalogue.md) and the website [Public Facts Register](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/PUBLIC-FACTS-REGISTER.md) agree on the current approved public pricing:
 
-Do not silently normalize this discrepancy. The NAKEBUSEN service catalogue and Public Facts Register must be compared against the founder-approved current commercial offer, then the website, Corpus and dated audit records should be reconciled in a focused reviewed change. Until that source-of-truth check is complete, the public live values above are recorded as observed, not newly re-approved by this register update.
+- Retouch & Styling — **KES 700+**, approved starting price.
+- Sisterlocs Retie — **KES 1,500+**, approved starting price.
+- Artificial Locs Installation — **KES 3,500**, approved fixed price; no plus sign.
+
+A fresh public-page extraction matches those values and the starting-price/fixed-price disclosures. Older dated notes that describe all three amounts as fixed are superseded by the 27 November 2026 service-catalogue clarification and the current Public Facts Register. No price change is required. Preserve the source-of-record hierarchy: the NAKEBUSEN catalogue controls service names, scope and prices; the Public Facts Register controls the public fact claims; the website must match both.
 
 ### Current remaining acceptance gates
 
