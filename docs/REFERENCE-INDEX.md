@@ -68,6 +68,8 @@ These are research programmes and topic classifications, not additional practice
 
 ## Specialist research and cross-domain records
 
+- [GENJE TidalCycles, SuperCollider and live audiovisual research (2026-11-27)](https://github.com/donfelohke/Genje/blob/main/docs/TIDALCYCLES-SUPERCOLLIDER-LIVECODING-RESEARCH-2026-11-27.md) — proposed topology, editor roles, timing and reproducibility gates; no integrated rig is claimed.
+
 - [Labanotation and Reflective Computing research brief](research/labanotation-and-reflective-computing-2026-11.md) — source-first review of reflective-computing HCI and movement notation, with cultural, methodological and rights boundaries.
 - [UNESCO General History of Africa source note](research-briefs/unesco-general-history-of-africa-2026-11.md) — institutional collection map and methodological pathway for BEFORE AFRICA, including East African/Turkana scope limits.
 
