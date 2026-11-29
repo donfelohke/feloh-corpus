@@ -233,7 +233,7 @@ The original branches and pull-request discussions remain available for provenan
 
 ### 7.4 Repository and governance status
 
-As of this update, a fresh open-pull-request search across all ten audited repositories returned **zero open pull requests**. This is a point-in-time inventory, not a claim that all future work is complete.
+Immediately before this closure-record PR was opened, a fresh open-pull-request search across all ten audited repositories returned **zero open pull requests**. This is a point-in-time inventory, not a claim that all future work is complete.
 
 Still-open evidence and governance tasks are not merge conflicts:
 - Manual website mobile/device, keyboard-only, screen-reader, contrast and zoom/reflow review.
