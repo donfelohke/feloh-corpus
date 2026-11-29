@@ -52,6 +52,8 @@ The four practice domains are distinct. **FELOH is the human author.** GENJE is 
 
 ## 6. Research archives and full inventory
 
+- [Kenya 50-claim evidence review (2026-11-27)](KENYA-50-CLAIMS-EVIDENCE-REVIEW-2026-11-27.md) — initial review; empirical claims, metaphysical propositions and serious allegations are kept distinct.
+
 - [Comprehensive reference index](REFERENCE-INDEX.md) — all research programmes, topic archives, bibliographies and historical records.
 - [Documentation and repository map](../DOCUMENTATION-TREE.md) — ownership, authority and repository-level structure.
 
