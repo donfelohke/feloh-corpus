@@ -202,7 +202,7 @@ Authenticated GitHub API recheck on 29 November 2026 confirms:
 - **7/10 descriptions are empty**; the other three are the profile repository and the two Guile support repositories.
 - **10/10 topics are empty.**
 - **10/10 homepage fields are null or empty.**
-- All ten repositories have zero open pull requests returned by the current per-repository open-PR checks.
+- Immediately before this follow-up tranche, the per-repository checks returned zero open PRs across all ten repositories; this update now has Corpus PR #125 and profile PR #31 open for review.
 - The ten-repository documentation/governance tranche recorded in Corpus issue #78 was merged on 29 November. The current main-branch validation snapshot is recorded below.
 
 ### Current main-branch validation snapshot
