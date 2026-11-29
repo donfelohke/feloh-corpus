@@ -335,3 +335,7 @@ Priority tasks before treating this dossier as a verified business or public-his
 7. Check Kenyan data protection, business, consumer, and county licensing requirements with authoritative local sources before giving compliance advice.
 
 **Current assessment:** this is a structured research and copy foundation. It is not a completed market-size study, clinical care standard, legal opinion, or independently verified audit of NAKEBUSEN operations.
+
+## Current addendum — 27 November 2026
+
+- [Loc-care health, craft and salon technology addendum](LOC-CARE-HEALTH-AND-TECHNOLOGY-ADDENDUM-2026-11-27.md) — traction-risk awareness, Black hair politics, human-confirmed salon workflows and KNBS market-context limitations.
