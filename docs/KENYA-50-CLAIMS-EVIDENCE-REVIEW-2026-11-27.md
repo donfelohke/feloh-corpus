@@ -129,28 +129,29 @@ The strongest next steps are not to combine all 50 claims into one hidden-system
 1. Lynch, B. M. & Robbins, L. H. (1978). “Namoratunga: The First Archeoastronomical Evidence in Sub-Saharan Africa.” *Science*, 200(4343), 766–768. DOI: https://doi.org/10.1126/science.200.4343.766 — PubMed record: https://pubmed.ncbi.nlm.nih.gov/17743241/
 2. Lynch, B. M. & Robbins, L. H. (1979). “Cushitic and Nilotic Prehistory: New Archaeological Evidence from North-West Kenya.” *The Journal of African History*, 20(3), 319–328. DOI: https://doi.org/10.1017/S0021853700017333
 3. Skinner, N. J., Bhatt, N. V. & Hastenrath, S. (1974). “Negative magnetic anomaly associated with Mount Kenya.” *Nature*, 250, 561–562. DOI: https://doi.org/10.1038/250561a0
-4. British Army, British Army Training Unit Kenya (BATUK): https://www.army.mod.uk/learn-and-explore/global-operations/africa/batuk/ — official description of its training-support mission and Nanyuki base. This documents the military presence only; it does not substantiate the NHI-office claim.  \n5. National Museums of Kenya: https://www.museums.or.ke/ — institutional starting point for archaeological collections and site information; verify individual site records.
+4. British Army, British Army Training Unit Kenya (BATUK): https://www.army.mod.uk/learn-and-explore/global-operations/africa/batuk/ — official description of its training-support mission and Nanyuki base. This documents the military presence only; it does not substantiate the NHI-office claim.  
+5. National Museums of Kenya: https://www.museums.or.ke/ — institutional starting point for archaeological collections and site information; verify individual site records.
 6. UNESCO World Heritage Centre, Fort Jesus: https://whc.unesco.org/en/list/1295/ — Mombasa's historic fort and Swahili coastal context.
 
 ### Colonial land and railway
 
-6. Constitution of Kenya (2010), Chapter Five, especially Articles 60–68. Official parliamentary PDF: https://www.parliament.go.ke/sites/default/files/2025-04/The_Constitution_of_Kenya_2010.pdf
-7. Kenya National Archives and Documentation Service: https://www.archives.go.ke/ — primary archival research entry point for colonial administration and railway records.
-8. University of Nairobi repository, *The Sikhs in Kenya: A Study of their Political, Economic and Social Impact, 1890 to the Present*: https://erepository.uonbi.ac.ke/server/api/core/bitstreams/28cfda8c-f934-4676-b9e4-8b4a8bb441e2/content
-9. Kenya Law: https://new.kenyalaw.org/ — court decisions and legislation relevant to historical land claims.
+7. Constitution of Kenya (2010), Chapter Five, especially Articles 60–68. Official parliamentary PDF: https://www.parliament.go.ke/sites/default/files/2025-04/The_Constitution_of_Kenya_2010.pdf
+8. Kenya National Archives and Documentation Service: https://www.archives.go.ke/ — primary archival research entry point for colonial administration and railway records.
+9. University of Nairobi repository, *The Sikhs in Kenya: A Study of their Political, Economic and Social Impact, 1890 to the Present*: https://erepository.uonbi.ac.ke/server/api/core/bitstreams/28cfda8c-f934-4676-b9e4-8b4a8bb441e2/content
+10. Kenya Law: https://new.kenyalaw.org/ — court decisions and legislation relevant to historical land claims.
 
 ### Geology, physiology and health
 
-10. Smithsonian Institution, Global Volcanism Program, Kilimanjaro: https://volcano.si.edu/volcano.cfm?vn=222150
-11. Geological Society, Mount Kilimanjaro and plate tectonics: https://www.geolsoc.org.uk/science-and-policy/plate-tectonic-stories/mount-kilimanjaro/
-12. *The evolution of human skin pigmentation involved the interactions of genetic, environmental, and cultural variables* (2021), PubMed: https://pubmed.ncbi.nlm.nih.gov/33825328/
-13. US National Center for Complementary and Integrative Health, Homeopathy: https://www.nccih.nih.gov/health/homeopathy
-14. Cochrane, *Intermittent fasting for adults with overweight or obesity* (2026). DOI: https://doi.org/10.1002/14651858.CD015610.pub2
-15. Cochrane review landing page: https://www.cochrane.org/evidence/CD015610_intermittent-fasting-traditional-dietary-advice-or-no-treatment-which-works-better-help-adults
+11. Smithsonian Institution, Global Volcanism Program, Kilimanjaro: https://volcano.si.edu/volcano.cfm?vn=222150
+12. Geological Society, Mount Kilimanjaro and plate tectonics: https://www.geolsoc.org.uk/science-and-policy/plate-tectonic-stories/mount-kilimanjaro/
+13. *The evolution of human skin pigmentation involved the interactions of genetic, environmental, and cultural variables* (2021), PubMed: https://pubmed.ncbi.nlm.nih.gov/33825328/
+14. US National Center for Complementary and Integrative Health, Homeopathy: https://www.nccih.nih.gov/health/homeopathy
+15. Cochrane, *Intermittent fasting for adults with overweight or obesity* (2026). DOI: https://doi.org/10.1002/14651858.CD015610.pub2
+16. Cochrane review landing page: https://www.cochrane.org/evidence/CD015610_intermittent-fasting-traditional-dietary-advice-or-no-treatment-which-works-better-help-adults
 
 ### Collective action and political influence
 
-16. Chenoweth, Erica. “Questions, Answers, and Some Cautionary Updates Regarding the 3.5% Rule.” Harvard Kennedy School, 2020/updated research note: https://www.hks.harvard.edu/index.php/centers/carr/publications/questions-answers-and-some-cautionary-updates-regarding-35-rule
+17. Chenoweth, Erica. “Questions, Answers, and Some Cautionary Updates Regarding the 3.5% Rule.” Harvard Kennedy School, 2020/updated research note: https://www.hks.harvard.edu/index.php/centers/carr/publications/questions-answers-and-some-cautionary-updates-regarding-35-rule
 
 ## Unresolved source requests
 
