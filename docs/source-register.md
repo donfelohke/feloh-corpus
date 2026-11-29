@@ -419,3 +419,14 @@ The following sources were inspected for a first specialist extraction pass. The
 - [NAKEBUSEN — Eldoret Loc-Care Operations and Regulatory Verification](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/ELDORET-LOC-CARE-OPERATIONS-AND-REGULATORY-VERIFICATION-2026-11-24.md) — county permit verification, hygiene controls and legal-status caveats.
 
 These entries were checked for source identity, scope and the specific propositions summarised above on 2026-11-24. They do not imply complete reading of every full standard or law, independent field verification, completed testing or legal advice.
+
+
+## NAKEBUSEN loc-care addendum — 27 November 2026
+
+| Source ID | Source | Supports | Limits / use |
+|---|---|---|---|
+| SRC-NAKEBUSEN-AAD-2026 | American Academy of Dermatology Association, [Hairstyles that pull can lead to hair loss](https://www.aad.org/public/diseases/hair-loss/causes/hairstyles) | Public clinical guidance on traction alopecia and tight hairstyles, including locs | Risk awareness only; not diagnosis, treatment or a service protocol. |
+| SRC-NAKEBUSEN-BHP-2022 | “Historicizing black hair politics: A framework for contextualizing race politics,” *Sociology Compass*, [DOI](https://doi.org/10.1111/soc4.13015) | Scholarly framework for Black hair, power, racialisation and resistance | Review focused on Black women's hair politics in the Americas; do not generalise wholesale to Kenya. |
+| SRC-NAKEBUSEN-KNBS-2026 | Kenya National Bureau of Statistics, [2026 Economic Survey](https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf) | National informal-sector estimates and broad economic context | Not a count of beauty workers, loc practitioners, salon customers or NAKEBUSEN market size. |
+
+These sources support bounded risk-awareness and market-context statements in the addendum. They do not establish local Eldoret demand, a medical protocol or an addressable market estimate.
