@@ -272,3 +272,8 @@ Secondary action: **Explore services & prices**.
 The English copy is implemented. The Kiswahili hero remains a founder-directed draft pending fluent human review. Published prices remain Retouch & Styling KES 700+; Sisterlocs Retie KES 1,500+; Artificial Locs Installation KES 3,500 fixed.
 
 **Closure statement:** The identified merge conflicts and derivative-document conflicts in this register have been resolved through clean, reviewable merges. Research uncertainty, engineering validation, rights clearance and manual accessibility/language review remain explicitly open; they are not represented as complete.
+
+
+## 2026-11-30 addendum — NAKEBUSEN public focus and private beauty extras
+
+See [DEC-2026-11-30-001](decisions/DEC-2026-11-30-001-NAKEBUSEN-PUBLIC-LOCS-AND-PRIVATE-EXTRAS.md). This owner-approved decision supersedes the older categorical “do not advertise braiding” interpretation: braiding and nail care are available on demand by private enquiry but are not publicly advertised. Facials and general hair care remain private enquiry categories subject to readiness checks. The public loc catalogue and existing starting/fixed price distinctions remain unchanged. BLACK PEARL is historical evidence, not the current public menu.
