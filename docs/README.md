@@ -53,7 +53,14 @@ These are research briefs, not implementation or product announcements. WARENA o
 
 The four practice domains are distinct. **FELOH is the human author.** GENJE is not a WARENA subsidiary or product. “GENJE ZA WARENA” expresses creative/technical collaboration. **ONLY NAKEBUSEN TRANSACTS.**
 
-## 7. Governance, evidence and provenance
+## 6A. Santuri East Africa case study — 30 November 2026
+
+- [Santuri East Africa — Case Study and GENJE Implementation Roadmap](research/SANTURI-EAST-AFRICA-CASE-STUDY-AND-GENJE-IMPLEMENTATION-2026-11-30.md) — institutional model, regional comparators, financing and due-diligence boundaries, cultural rights, programme portfolio and phased implementation.
+- Specialist implementation records: [GENJE programme framework](https://github.com/donfelohke/Genje/blob/main/docs/SANTURI-INSPIRED-GENJE-PROGRAMME-FRAMEWORK-2026-11-30.md) · [WARENA creative-technology reference architecture](https://github.com/donfelohke/WARENA/blob/main/docs/GENJE-CREATIVE-TECHNOLOGY-REFERENCE-ARCHITECTURE-2026-11-30.md).
+
+These are research and proposals only; they do not imply programme launch, integration, partnership or deployment.
+
+
 
 - [Repository governance](../GOVERNANCE.md) · [Contributing](../CONTRIBUTING.md) · [Security](../SECURITY.md).
 - [Evidence and editorial standards](../EVIDENCE-AND-EDITORIAL-STANDARDS.md) · [Evidence and provenance method](../EVIDENCE-AND-PROVENANCE-METHOD.md).
