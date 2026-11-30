@@ -6,7 +6,7 @@ host_concurrency = 1
 host_request_interval = "500ms"
 timeout = 20
 max_retries = 3
-include_fragments = true
+include_fragments = "full"
 method = "get"
 
 exclude_path = [
