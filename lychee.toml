@@ -2,8 +2,10 @@
 # Exclude raw Jekyll/Liquid sources and Markdown files copied into the
 # generated IKAI site; the rendered HTML pages remain in the audit.
 max_concurrency = 4
-timeout = 10
-max_retries = 1
+host_concurrency = 1
+host_request_interval = "500ms"
+timeout = 20
+max_retries = 3
 include_fragments = true
 method = "get"
 
