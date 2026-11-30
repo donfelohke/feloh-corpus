@@ -442,7 +442,7 @@ No repository was created, renamed, deleted or archived; no history was rewritte
 
 ### Cross-repository link-integrity audit modernized
 
-Corpus PR [#127](https://github.com/donfelohke/feloh-corpus/pull/127) merged as `bc2dc9f7e52adc48503a9013b97a02e4c68500e0`. The audit now pins lychee-action v2.9.0 / lychee 0.24.2 instead of the old v2.0.0 / lychee 0.16.1, uses the current `include_fragments = "full"` configuration syntax, retains the Jekyll/Liquid source exclusions and reduces per-host request bursts.
+Corpus PR [#127](https://github.com/donfelohke/feloh-corpus/pull/127) merged as `bc2dc9f7e52adc48503a9013b97a02e4c68500e0`. The audit now pins lychee-action v2.9.0 / lychee 0.24.2 instead of the old v2.0.0 / lychee 0.16.1, uses the current `include_fragments = "anchor-only"` syntax, preserving the prior anchor-checking scope without expanding to text-fragment checks, retains the Jekyll/Liquid source exclusions and reduces per-host request bursts.
 
 The policy remains report-only. The first upgraded run (#67) exposed a configuration-schema mismatch and was corrected before merge. Upgraded audit run #68 (PR event) and run #69 (main push) were still running at the time of this register update. Do not claim that all links are valid, do not classify unresolved 403/429/5xx responses as dead links, and do not promote the workflow to a required gate until the completed report has been reviewed and false positives separated from genuine missing targets.
 
