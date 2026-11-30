@@ -75,3 +75,10 @@ Use the reference index for historical or specialist topic discovery. Use the cu
 
 - [Cross-domain research synthesis](research/COOPERATIVE-FEDERATED-COMPUTING-AND-EMBODIED-INTERACTION-SYNTHESIS-2026-11-27.md) — Cathedral/Bazaar/Cooperative framework; GNU/Linux and GNU/Hurd service architecture; Guix; human-governed agents; spatial XR and real-time I/O; livecoding; Fediverse/federation; independent workers and cooperative infrastructure.
 - Specialist source records remain authoritative in [WARENA](https://github.com/donfelohke/WARENA), [IKAI](https://github.com/donfelohke/Ikai) and [GENJE](https://github.com/donfelohke/Genje). This synthesis does not create a new product, legal structure or implementation claim.
+
+
+## 2026-11-30 service and publication decision
+
+- [DEC-2026-11-30-001 — NAKEBUSEN public LOCS focus and private beauty extras](decisions/DEC-2026-11-30-001-NAKEBUSEN-PUBLIC-LOCS-AND-PRIVATE-EXTRAS.md)
+
+This decision governs the current public/private service boundary and records the historical BLACK PEARL distinction. The NAKEBUSEN repository remains the specialist operational authority.
