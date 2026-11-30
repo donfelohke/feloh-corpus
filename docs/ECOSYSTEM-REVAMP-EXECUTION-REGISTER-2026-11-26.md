@@ -436,3 +436,48 @@ A fresh public-page extraction matches those values and the starting-price/fixed
 No repository was created, renamed, deleted or archived; no history was rewritten. No account metadata, repository rulesets, legacy branch protection, customer transaction flow or network infrastructure was changed by this tranche.
 
 **Programme status: ACTIVE — governance tranche merged; account, security, Guile runtime, price-source and manual publication gates remain open.**
+
+
+## 17. Delivery update — 30 November 2026 · audit tooling, Guile source boundary and website QA
+
+### Cross-repository link-integrity audit modernized
+
+Corpus PR [#127](https://github.com/donfelohke/feloh-corpus/pull/127) merged as `bc2dc9f7e52adc48503a9013b97a02e4c68500e0`. The audit now pins lychee-action v2.9.0 / lychee 0.24.2 instead of the old v2.0.0 / lychee 0.16.1, uses the current `include_fragments = "full"` configuration syntax, retains the Jekyll/Liquid source exclusions and reduces per-host request bursts.
+
+The policy remains report-only. The first upgraded run (#67) exposed a configuration-schema mismatch and was corrected before merge. Upgraded audit run #68 (PR event) and run #69 (main push) were still running at the time of this register update. Do not claim that all links are valid, do not classify unresolved 403/429/5xx responses as dead links, and do not promote the workflow to a required gate until the completed report has been reviewed and false positives separated from genuine missing targets.
+
+### Guile / WARENA package-source boundary recorded
+
+Home service PR [#17](https://github.com/donfelohke/home-service-dwl-guile/pull/17) merged as `e084c0bf649d88d21976754cd1e86807ed8554a8`. The source-level audit confirms:
+
+- `home-service-dwl-guile/dwl-guile/packages.scm` defaults to upstream `engstrand-config/dwl-guile` v2.0.2, resolved to signed commit `c671e3d17996040447765976f7be58819e9181ec`.
+- It does not currently package the separate WARENA-maintained `donfelohke/dwl-guile` fork.
+- The WARENA fork head audited was `8a99db82d027b535fb20f94c4157c1934cd2481e`, 26 commits ahead and zero behind upstream main, with merge base `3b9eb86637777a8f82211114a9c38d1c1ede03f7`.
+- The fork's root `guix.scm` is a separate local-source package expression, versioned 2.0.3. The Home service's `package` field permits an operator-supplied package override.
+
+The upstream default is preserved until a fork commit, Guix source hash, package evaluation/build, Home configuration generation/activation, isolated session test and rollback are evidenced. The fork's `.guix-channel` and `.guix-authorizations` mirror upstream; no new channel fingerprint or key was invented. No Scheme package expression or runtime behavior changed. Neither Guile repository currently has build/runtime CI; no package build, Home activation, compositor session, REPL or rollback test is claimed.
+
+### Website source-level QA
+
+Website issue [#187](https://github.com/donfelohke/donfelohke.github.io/issues/187) now records source checks on `index.html` commit `921ba39a47c16e0d97255e227885403c5f512579` and `assets/css/site.css`:
+
+- 29 unique IDs; 11 in-page fragment links all resolve.
+- No script tags, forms or image elements in the HTML source.
+- Semantic landmarks, skip link, English/Kiswahili language attributes, native language radio controls and focus-visible styling are present.
+- Adaptive light/dark styling, reduced-motion and reduced-transparency rules are present.
+- A potential assistive-technology grouping risk is recorded: language radio inputs are outside their visible fieldset. Verify with NVDA and TalkBack before changing the no-JavaScript control structure.
+
+These checks are source-level only. Rendered contrast, zoom/reflow, physical mobile/desktop, focus traversal, actual screen-reader order and visual consistency remain unverified. No production website source was changed.
+
+### Remaining acceptance gates
+
+1. Manual GitHub profile/bio/social/pins and repository descriptions/topics/homepage metadata, followed by signed-out verification.
+2. Authorized review of legacy branch protection and staged least-privilege rulesets; legacy protection reads previously returned HTTP 403, so their absence is not established.
+3. Pinned Guix environment and reproducible package evaluation/build, Home generation/activation/rollback and compositor-session tests.
+4. Complete and classify the upgraded link audit report before considering any blocking CI gate.
+5. Physical-device responsive, keyboard, screen-reader/TalkBack, contrast, reduced-motion/transparency and human Kiswahili review.
+6. Confirm account and security settings only through an authorized administrative session; no account metadata or branch protections were changed by this tranche.
+
+No repositories were created, renamed, deleted or archived; no history was rewritten. No production prices, transaction flows, website content, account settings, repository rulesets, legacy branch protections, hardware or network infrastructure were changed.
+
+**Programme status: ACTIVE — documentation and audit-tooling tranche merged; account, security, Guix runtime, link-report and manual browser/assistive-technology acceptance gates remain open.**
