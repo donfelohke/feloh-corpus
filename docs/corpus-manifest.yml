@@ -111,14 +111,19 @@ upgrade_stages:
     name: "Release manifest, checksums, export, and restoration test"
     status: "PROPOSED"
 open_questions:
-  - "Complete full file-tree and workflow inventory for all ten repositories."
+  - "Complete content-level quality review of the 493 documentation/research files identified in the current tree snapshot."
   - "Inspect branch protection and ruleset configuration before recommending settings changes."
-  - "Reconcile existing canonical documents, topic registers and current open pull requests."
+  - "Reconcile existing canonical documents, topic registers and current open pull requests; track Corpus #141/#142 and WARENA #77/#78."
   - "Determine whether restricted research requires a separate private repository."
   - "Confirm licensing and attribution rules for each content class."
   - "Choose any static-site or search implementation only after inspecting existing Pages configuration and offline requirements."
   - "Verify runtime, deployment, accessibility, asset rights and consent separately from documentation or merge status."
 pull_requests_as_of_2026_12_03:
+  - repository: "donfelohke/feloh-corpus"
+    number: 141
+    title: "Establish FELOH documentation register and audit baseline"
+    state: "OPEN_DRAFT"
+    handling: "Master documentation register and existing manifest extension"
   - repository: "donfelohke/feloh-corpus"
     number: 136
     title: "Brand ecosystem research, identity standards and implementation registers"
