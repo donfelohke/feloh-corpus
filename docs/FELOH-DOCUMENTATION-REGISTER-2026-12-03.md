@@ -31,7 +31,7 @@ Repository metadata and recursive Git trees were queried on 2026-12-03. All ten 
 
 | Repository | Documentation authority / role | Baseline evidence | Next audit gate |
 |---|---|---|---|
-| `donfelohke/feloh-corpus` | Shared constitution, canon, terminology, evidence, provenance and cross-repository index | Repository metadata, README, docs index, existing corpus manifest and wiki-system proposal inspected | Full document-tree reconciliation; source/claim/decision links; workflow and link checks; reconcile current draft PR #136 |
+| `donfelohke/feloh-corpus` | Shared constitution, canon, terminology, evidence, provenance and cross-repository index | Repository metadata, README, docs index, existing corpus manifest and wiki-system proposal inspected | Full document-tree reconciliation; source/claim/decision links; workflow and link checks; reconcile current draft PR #142 |
 | `donfelohke/NAKEBUSEN` | Loc-care enterprise, service catalogue, customer terms and operations | Repository metadata and README inspected | Full service/operations docs audit; reconcile source-of-truth prices and package scope; verify customer-safety and privacy controls |
 | `donfelohke/WARENA` | Systems R&D, computing, infrastructure, engineering and technical governance | Repository metadata and README inspected | Full architecture/specification inventory; inspect CI/build/recovery evidence; review open PRs #77 and #78 independently |
 | `donfelohke/Ikai` | Reflective-computing research, protocols, privacy and prototype evidence | Repository metadata and README inspected | Full research/experiment index; Pages remains a separate deployment gate; inspect validation evidence |
@@ -82,10 +82,10 @@ Pull-request states and checks were refreshed on 2026-12-03.
 | Repository | PR | Current state | Handling |
 |---|---|---|---|
 | FELOH Corpus | [#136](https://github.com/donfelohke/feloh-corpus/pull/136) | Closed, not merged; diverged from `main` | Superseded by replacement PR #142; five-file programme carried forward. |
-| WARENA | [#77 — NeXT, GNUstep, DEVA3, MAVERIK and spatial alternatives research](https://github.com/donfelohke/WARENA/pull/77) | Open | Review on its own technical merits and evidence boundaries. |
-| WARENA | [#77 — NeXT/GNUstep/DEVA3/MAVERIK research](https://github.com/donfelohke/WARENA/pull/77) | Open; documentation-baseline check passed; review comments submitted | Improve full bibliographic metadata, source types, commit pins and claim-to-source mapping. |
-
-| WARENA | [#78 — Gate B GNUstep/Gershwin qualification](https://github.com/donfelohke/WARENA/pull/78) | Open; documentation-baseline check passed; review comments submitted | Gate B correctly remains NOT PASSED until package, build, runtime and recovery evidence exists. |
+| FELOH Corpus | [#141](https://github.com/donfelohke/feloh-corpus/pull/141) | Open, draft; clean and mergeable; two Actions checks passed at inspected head | Documentation register and existing corpus-manifest update. |
+| FELOH Corpus | [#142](https://github.com/donfelohke/feloh-corpus/pull/142) | Open, draft; clean and mergeable at inspected head; workflow rerun after CI correction pending | Reconciled documentation programme; also corrects PR-time all-repository local-link coverage. |
+| WARENA | [#77 — NeXT/GNUstep/DEVA3/MAVERIK research](https://github.com/donfelohke/WARENA/pull/77) | Open; documentation-baseline check passed; review comments submitted | Improve bibliographic metadata, source types, commit pins and claim-to-source mapping. |
+| WARENA | [#78 — Gate B GNUstep/Gershwin qualification](https://github.com/donfelohke/WARENA/pull/78) | Open; documentation-baseline check passed; review comments submitted | Gate B remains NOT PASSED until package, build, runtime and recovery evidence exists. |
 
 NAKEBUSEN PR #51 and public website PR #241 both merged on 2026-12-02. Their source merges do not establish live deployment or post-merge manual QA.
 
