@@ -121,3 +121,7 @@ This is a bounded historical terminology study, not a universal identity taxonom
 ## Beauty × Movement ecosystem architecture · 2 December 2026
 
 - [Beauty × Movement — Ecosystem Architecture](BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md) — canonical Beauty/Movement matrix, specialist responsibilities, content and events, commercial boundaries, evidence states and research roadmap.
+
+## Portfolio-wide quality standard
+
+- [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared expectations for navigation, copy, design, accessibility, working interactions, engagement, security, verification and release evidence.
