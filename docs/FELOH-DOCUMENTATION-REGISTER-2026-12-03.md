@@ -86,6 +86,7 @@ Pull-request states and checks were refreshed on 2026-12-03.
 | FELOH Corpus | [#142](https://github.com/donfelohke/feloh-corpus/pull/142) | Open, draft; clean and mergeable at inspected head; workflow rerun after CI correction pending | Reconciled documentation programme; also corrects PR-time all-repository local-link coverage. |
 | WARENA | [#77 — NeXT/GNUstep/DEVA3/MAVERIK research](https://github.com/donfelohke/WARENA/pull/77) | Open; documentation-baseline check passed; review comments submitted | Improve bibliographic metadata, source types, commit pins and claim-to-source mapping. |
 | WARENA | [#78 — Gate B GNUstep/Gershwin qualification](https://github.com/donfelohke/WARENA/pull/78) | Open; documentation-baseline check passed; review comments submitted | Gate B remains NOT PASSED until package, build, runtime and recovery evidence exists. |
+| Public website | [#247 — Superseded Eldoret directions](https://github.com/donfelohke/donfelohke.github.io/pull/247) | Open, draft; documentation-only correction | Removes obsolete Plus Code from roadmap/research records; no public HTML change. |
 
 NAKEBUSEN PR #51 and public website PR #241 both merged on 2026-12-02. Their source merges do not establish live deployment or post-merge manual QA.
 
