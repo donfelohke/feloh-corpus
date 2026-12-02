@@ -143,3 +143,10 @@ This is a bounded historical terminology study, not a universal identity taxonom
 ## GitHub account settings
 
 - [Canonical account and repository metadata settings](GITHUB-ACCOUNT-SETTINGS-CANONICAL-2026-12-03.md) — current profile copy, pinned order, repository descriptions, topics and manual verification checklist. This supersedes conflicting historical settings proposals.
+
+
+## 8. Brand, practice and protection programme · 2 December 2026
+
+- [Brand Architecture, Research & Identity Standards](BRAND-ECOSYSTEM-ARCHITECTURE-AND-IDENTITY-STANDARDS-2026-12-02.md) — practice relationships, identity rules, design foundations and release gates; proposed extensions remain subject to approval.
+- [WARENA · GENJE · IKAI Practice Strategy](WARENA-GENJE-IKAI-PRACTICE-STRATEGY-2026-12-02.md) — specialist responsibilities, research programmes and maturity gates.
+- [Legal, IP & International Protection Register](LEGAL-IP-AND-INTERNATIONAL-PROTECTION-REGISTER-2026-12-02.md) — preliminary Kenya-first rights and protection register; not legal clearance or registration evidence.
