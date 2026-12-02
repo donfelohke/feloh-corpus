@@ -67,6 +67,13 @@ These are research and proposals only; they do not imply programme launch, integ
 - [Source register](source-register.md) · [Decision provenance](decision-provenance.md) · [Succession and stewardship](succession.md).
 - [Knowledge-entry template](../templates/knowledge-entry.md) · [Creative-work record template](templates/creative-work.md).
 
+## 7A. African civilisations, knowledge and historical representation — 2 December 2026
+
+- [African Civilizations — Knowledge, Science, Technology and Historical Representation](AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) — source-led research synthesis covering Amenemope and Proverbs, Buganda caesarean evidence, Mungo Park's West African medical observations, metallurgy, Great Zimbabwe, manuscript cultures, ecological knowledge, cartographic representation and Kenya/Eastern Africa priorities.
+- [BLACK HINTERLAND — BEFORE AFRICA master dossier](BLACK-HINTERLAND-BEFORE-AFRICA-MASTER-DOSSIER-2026-11-22.md) — canonical deep-time, regional geography, populations, historical terminology and African futures framework.
+
+The new dossier expands the master programme; it does not replace it. Historical accounts are bounded by their sources and contexts. No clinical comparison, fieldwork, new archaeological survey or community consultation is claimed.
+
 ## 8. Research archives and full inventory
 
 - [#NotYetUhuru — The Unfinished Independence](not-yet-uhuru/README.md) — research dossier, source register and editorial/visual system; baseline research, not a completed audit.
