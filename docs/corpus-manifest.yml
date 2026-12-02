@@ -8,7 +8,7 @@ repository:
   name: "donfelohke/feloh-corpus"
   default_branch: "main"
   role: "Canonical governance, shared terminology, architecture, and decision provenance"
-  inventory_status: "TEN-REPOSITORY METADATA, README AND RECURSIVE TREE INVENTORY COMPLETED 2026-12-03 (735 TREE ENTRIES; NO TRUNCATED RESPONSES); workflow content, branch rules, security and runtime evidence remain unaudited"
+  inventory_status: "TEN-REPOSITORY METADATA, README AND RECURSIVE TREE INVENTORY COMPLETED 2026-12-03 (735 TREE ENTRIES; NO TRUNCATED RESPONSES); ten workflow files inspected at source level; latest run results, required-check enforcement, branch rules, security and runtime evidence remain unaudited"
   documentation_register: "docs/FELOH-DOCUMENTATION-REGISTER-2026-12-03.md"
   last_audited: "2026-12-03"
 canonical_rules:
