@@ -97,7 +97,7 @@ The three repositories without reported workflow runs received documentation/nav
 
 ### Cross-repository link audit
 
-The ten-repository Lychee workflow is explicitly configured as a **non-blocking baseline** (`continue-on-error: true`, `fail: false`, 20-minute job timeout). Run 94 was still in progress when this release record was prepared. Its report must be reviewed and genuine broken links separated from network false positives before the workflow is promoted to a required gate. This does not invalidate the successful repository validation runs above.
+The ten-repository Lychee workflow is explicitly configured as a **non-blocking baseline** (`continue-on-error: true`, `fail: false`, 20-minute job timeout). Run 94 was still in progress when this release record was prepared. Its report must be reviewed and genuine broken links separated from network false positives before the workflow is promoted to a required gate. This does not invalidate the successful repository validation runs above. A direct main-branch file check also confirmed the shared standard link in **10/10 root READMEs** and **9/9 documentation indexes**.
 
 ## 5. GitHub account settings — manual work remains
 
