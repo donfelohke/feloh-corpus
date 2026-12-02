@@ -19,7 +19,7 @@ Authenticated GitHub API recheck on 27 November 2026 confirmed the following acr
 
 The connected GitHub integration can update repository files but does not expose repository description, homepage URL, topic, profile or pin writes. The copy-ready descriptions and topics below therefore remain manual account actions; no metadata change is claimed as applied. Set a repository homepage URL only when that repository has a real, maintained public destination; do not fill the field with the umbrella website merely to remove an empty value.
 
-**Current pillar mapping:** GRACE → NAKEBUSEN; GRIT → WARENA; GLORY → GENJE / GENJENESS. GENJE's authored English interpretation is GREATNESS; WARENA's authored English interpretation is THE POWERFUL. These are distinct authored brand interpretations, not interchangeable synonyms or literal dictionary translations. FELOH remains the human author and decision-maker. IKAI integrates NAKEBUSEN + WARENA through reflective-computing R&D / WIP; it is not a separate practice or transaction domain. **ONLY NAKEBUSEN TRANSACTS.**
+**Current pillar mapping:** GRACE → NAKEBUSEN; GRIT → WARENA; GLORY → GENJE / GENJENESS. GENJE's authored English interpretation is GREATNESS; WARENA's authored English interpretation is THE POWERFUL. These are distinct authored brand interpretations, not interchangeable synonyms or literal dictionary translations. FELOH remains the founder and author, with decision authority. IKAI integrates NAKEBUSEN + WARENA through reflective-computing R&D / WIP; it is not a separate practice or transaction domain. **ONLY NAKEBUSEN TRANSACTS.**
 
 See the [current identity clarification](IDENTITY-CANONICAL-CLARIFICATION-2026-11-26.md) for the shared source of record.
 
@@ -102,7 +102,7 @@ Topics are discovery metadata, not proof of implementation or release. Add only 
 
 ## 6. Copy and governance rules
 
-- The profile is the human-author landing page; the website is the primary public home.
+- The profile is the founder-and-author landing page; the website is the primary public home.
 - NAKEBUSEN leads commercially. **ONLY NAKEBUSEN TRANSACTS.**
 - WARENA is capability, IKAI is research, GENJE is creative practice and FELOH Corpus is governance/provenance.
 - Do not call IKAI a released product, GENJE a WARENA subsidiary or Gallery a live public gallery.
