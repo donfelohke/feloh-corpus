@@ -19,7 +19,7 @@ Authenticated GitHub API recheck on 27 November 2026 confirmed the following acr
 
 The connected GitHub integration can update repository files but does not expose repository description, homepage URL, topic, profile or pin writes. The copy-ready descriptions and topics below therefore remain manual account actions; no metadata change is claimed as applied. Set a repository homepage URL only when that repository has a real, maintained public destination; do not fill the field with the umbrella website merely to remove an empty value.
 
-**Current pillar mapping:** GRACE → NAKEBUSEN; GRIT → WARENA; GLORY → GENJE / GENJENESS. GENJE's authored English interpretation is GREATNESS; WARENA's authored English interpretation is THE POWERFUL. These are distinct authored brand interpretations, not interchangeable synonyms or literal dictionary translations. FELOH remains the human author and decision-maker. IKAI remains MIRROR / reflective-computing research. **ONLY NAKEBUSEN TRANSACTS.**
+**Current pillar mapping:** GRACE → NAKEBUSEN; GRIT → WARENA; GLORY → GENJE / GENJENESS. GENJE's authored English interpretation is GREATNESS; WARENA's authored English interpretation is THE POWERFUL. These are distinct authored brand interpretations, not interchangeable synonyms or literal dictionary translations. FELOH remains the human author and decision-maker. IKAI integrates NAKEBUSEN + WARENA through reflective-computing R&D / WIP; it is not a separate practice or transaction domain. **ONLY NAKEBUSEN TRANSACTS.**
 
 See the [current identity clarification](IDENTITY-CANONICAL-CLARIFICATION-2026-11-26.md) for the shared source of record.
 
@@ -127,7 +127,7 @@ The authenticated GitHub connector confirmed the account login as `donfelohke`, 
 
 Treat the following carefully:
 
-- **Display name:** current connected value is `F3L0H #HisGenjeness`; proposed public display name remains `Felix Lwova · Don Feloh` as specified above.
+- **Display name:** current connected value is `F3L0H #HisGenjeness`; preferred public display name is `F3L0H 🇰🇪` as recorded in the 29 November direction below. Apply manually only if the owner still wants that exact change.
 - **Bio, company, location, website, social links, pronouns and status:** not independently read back from the public profile in this pass. Apply only the approved copy in this guide; do not report completion before a signed-out verification.
 - **Company:** no new company value is prescribed here. Do not imply WARENA is the parent company of NAKEBUSEN or the other practices.
 - **Pronouns:** no value was supplied for this audit. Leave unchanged rather than infer.
@@ -244,7 +244,7 @@ Do not mark the GitHub account overhaul complete until those settings are applie
 
 ## 6. Recheck · 2 December 2026
 
-The authenticated GitHub account is @donfelohke. The GitHub profile API currently returns the display name **F3L0H #HisGenjeness**. The profile README repository is the detailed public introduction and has been aligned with the current practice architecture.
+The authenticated GitHub account is @donfelohke. The GitHub profile API currently returns the display name **F3L0H #HisGenjeness**. The profile README repository is the detailed public introduction. Its current architecture update is proposed in [profile PR #34](https://github.com/donfelohke/donfelohke/pull/34) and is not yet merged.
 
 The connected GitHub actions available in this workflow can read profile data and repository content, create branches/commits and update files. They do **not** expose writes for the account display name, bio, location, social links, pinned-repository order, repository descriptions, repository topics or repository homepage metadata. Those settings remain manual GitHub web actions. No account metadata or pin changes are claimed as completed here.
 
@@ -256,7 +256,7 @@ The connected GitHub actions available in this workflow can read profile data an
 | NAKEBUSEN | Loc care, beauty craft and customer operations in Eldoret, Kenya |
 | WARENA | Libre-first systems engineering, computing infrastructure and technology R&D |
 | feloh-corpus | Shared identity, governance, research evidence, provenance and cross-project architecture |
-| Ikai | Research into local-first reflective computing, human experience and modular mirror interfaces |
+| Ikai | R&D into the NAKEBUSEN + WARENA integration through local-first reflective computing and modular interfaces |
 | Genje | Genge-rooted sound, livecoding, music, movement and creative technology |
 | Gallery | Asset provenance, rights, consent, curation and publication approval |
 | donfelohke | Founder profile and public overview of the FELOH practice |
