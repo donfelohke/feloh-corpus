@@ -23,6 +23,11 @@ on:
 permissions:
   contents: read
 
+# Keep repeated edits to the same PR from spawning overlapping portfolio-wide scans.
+concurrency:
+  group: ecosystem-links-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 jobs:
   ecosystem-links:
     name: Check links across the ten public repositories
@@ -36,6 +41,7 @@ jobs:
           persist-credentials: false
 
       - name: Check out public website
+        if: ${{ github.event_name != 'pull_request' }}
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/donfelohke.github.io
@@ -44,6 +50,7 @@ jobs:
           persist-credentials: false
 
       - name: Check out NAKEBUSEN
+        if: ${{ github.event_name != 'pull_request' }}
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/NAKEBUSEN
@@ -52,6 +59,7 @@ jobs:
           persist-credentials: false
 
       - name: Check out WARENA
+        if: ${{ github.event_name != 'pull_request' }}
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/WARENA
@@ -60,6 +68,7 @@ jobs:
           persist-credentials: false
 
       - name: Check out IKAI
+        if: ${{ github.event_name != 'pull_request' }}
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/Ikai
@@ -67,7 +76,15 @@ jobs:
           path: repositories/Ikai
           persist-credentials: false
 
+      - name: Build IKAI portal for link inspection
+        if: ${{ github.event_name != 'pull_request' }}
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: repositories/Ikai
+          destination: repositories/Ikai/_site
+
       - name: Check out GENJE
+        if: ${{ github.event_name != 'pull_request' }}
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/Genje
@@ -75,13 +92,8 @@ jobs:
           path: repositories/Genje
           persist-credentials: false
 
-      - name: Build IKAI portal for link inspection
-        uses: actions/jekyll-build-pages@v1
-        with:
-          source: repositories/Ikai
-          destination: repositories/Ikai/_site
-
       - name: Check out Gallery
+        if: ${{ github.event_name != 'pull_request' }}
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/Gallery
@@ -90,6 +102,7 @@ jobs:
           persist-credentials: false
 
       - name: Check out profile README
+        if: ${{ github.event_name != 'pull_request' }}
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/donfelohke
@@ -98,6 +111,7 @@ jobs:
           persist-credentials: false
 
       - name: Check out dwl-guile
+        if: ${{ github.event_name != 'pull_request' }}
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/dwl-guile
@@ -106,6 +120,7 @@ jobs:
           persist-credentials: false
 
       - name: Check out home-service-dwl-guile
+        if: ${{ github.event_name != 'pull_request' }}
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/home-service-dwl-guile
@@ -113,9 +128,8 @@ jobs:
           path: repositories/home-service-dwl-guile
           persist-credentials: false
 
-      # First pass is deliberately non-blocking. Jekyll output is checked instead of
-      # raw Liquid templates; the raw IKAI wiki is excluded from source parsing.
-      # Triage historical links, network blocks and genuine missing targets before gating.
+      # Pull requests get a fast local-only check of the Corpus change.
+      # Scheduled/manual/default-branch runs perform the full ten-repository external audit.
       - name: Verify audit configuration path
         run: test -f repositories/feloh-corpus/lychee.toml
 
@@ -124,7 +138,10 @@ jobs:
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         continue-on-error: true
         with:
-          args: --verbose --no-progress --config repositories/feloh-corpus/lychee.toml './repositories/**/*.md' './repositories/**/*.html' './repositories/**/*.org'
+          args: >-
+            ${{ github.event_name == 'pull_request'
+              && '--offline --verbose --no-progress --config repositories/feloh-corpus/lychee.toml ./repositories/feloh-corpus/**/*.md ./repositories/feloh-corpus/**/*.html ./repositories/feloh-corpus/**/*.org'
+              || '--verbose --no-progress --config repositories/feloh-corpus/lychee.toml ./repositories/**/*.md ./repositories/**/*.html ./repositories/**/*.org' }}
           fail: false
           format: markdown
           output: lychee/out.md
@@ -135,5 +152,6 @@ jobs:
         if: always()
         shell: bash
         run: |
-          echo "The first ecosystem link audit is a non-blocking baseline."
+          echo "Pull requests validate Corpus-local links without network access."
+          echo "Scheduled/manual/default-branch runs audit the ten-repository portfolio."
           echo "Review the lychee job summary and triage false positives before promoting this check to a required gate."
