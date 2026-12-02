@@ -2,6 +2,8 @@
 
 **Date:** 2 December 2026 · **Status:** Portfolio-wide operating standard · **Scope:** Ten public repositories, profile README, GitHub Pages, docs, navigation, copy, engagement and interactive experiences.
 
+**Implementation evidence:** [Portfolio Quality Release Record · 2 December 2026](PORTFOLIO-QUALITY-RELEASE-RECORD-2026-12-02.md).
+
 ## Purpose
 
 Make the public GitHub presence coherent, discoverable, trustworthy, usable and maintainable. “Full-proof” means resilient, evidence-backed and failure-aware; it does not mean literally foolproof. This is a standard and verification contract, not a claim that every gate has passed.
