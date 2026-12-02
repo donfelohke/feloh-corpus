@@ -117,3 +117,7 @@ This decision governs the current public/private service boundary and records th
 - [Core Glossary](glossary.md) — concise terminology record with a link to the main dossier.
 
 This is a bounded historical terminology study, not a universal identity taxonomy. It distinguishes archival language from present-day description and does not treat US naming history as a template for all African or diaspora communities. The companion deep dive is a research document, not a claim that every primary census instrument or regional case study has been exhaustively reviewed.
+
+## Beauty × Movement ecosystem architecture · 2 December 2026
+
+- [Beauty × Movement — Ecosystem Architecture](BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md) — canonical Beauty/Movement matrix, specialist responsibilities, content and events, commercial boundaries, evidence states and research roadmap.
