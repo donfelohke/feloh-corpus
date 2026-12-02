@@ -1,6 +1,6 @@
 # FELOH Corpus — One Corpus · Many Views · One Practice
 
-**Human author:** Felix Lwova · Don Feloh · [@donfelohke](https://github.com/donfelohke)  
+**Founder & author:** Felix Lwova · Don Feloh · [@donfelohke](https://github.com/donfelohke)  
 **Constitutional source of record:** this repository  
 **Public entry:** [donfelohke.github.io](https://donfelohke.github.io/)  
 **Programme:** [Coordinated GitHub revamp · Issue #78](https://github.com/donfelohke/feloh-corpus/issues/78)
@@ -72,11 +72,11 @@ NAKEBUSEN is the primary enterprise and the only current customer-facing transac
 
 The canonical NAKEBUSEN service catalogue and website Public Facts Register govern public service facts. Current approved price presentation:
 
-- Retouch & Styling — **KES 700+** (starting price)
-- Sisterlocs Retie — **KES 1,500+** (starting price)
-- Artificial Locs Installation — **KES 3,500**
+- Retouch & Styling — **KES 700** (fixed price for the listed scope)
+- Sisterlocs Retie — **KES 1,500** (fixed price for the listed scope)
+- Artificial Locs Installation — **KES 3,500** (fixed price for the listed scope)
 
-Retouch & Styling and Sisterlocs Retie are starting prices; Artificial Locs Installation is fixed at KES 3,500. Final scope and any additional work are agreed directly before work begins. Scope, availability and final terms are agreed directly. **An enquiry does not confirm a booking.** Do not offer braiding or shaving. Do not copy operational payment details into this Corpus.
+All three published prices are fixed for their listed service scopes. Any additional work, materials or scope changes must be explained and agreed before proceeding. Availability, appointment timing and final terms are agreed directly with NAKEBUSEN. **An enquiry does not confirm a booking.** Braiding and nail care remain available only by private enquiry and are not publicly advertised or priced. Do not offer shaving. Do not copy operational payment details into this Corpus.
 
 ## Repository responsibilities
 
@@ -141,3 +141,7 @@ The framework distinguishes two major domains—**BEAUTY** and **MOVEMENT**—ac
 **WARENA MOVEMENT** develops the technical and operational systems for movement and performance. **GENJE ZA WARENA** owns the cultural, creative, choreographic and expressive practice. WARENA builds and enables; GENJE creates and embodies.
 
 **IKAI = NAKEBUSEN + WARENA** is integration R&D / WIP, not a merger, separate enterprise, released product or transaction domain. **ONLY NAKEBUSEN TRANSACTS.** Do not promote unlaunched products, events, labs, shows, wholesale or manufacturing as operating offers.
+
+## Portfolio-wide quality and navigation
+
+Use the [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) for shared requirements covering navigation, design, copy, accessibility, working interactions, links, engagement, security and evidence-based release claims. This standard complements this repository's specialist README and documentation; it does not override the owning project's technical or commercial authority.
