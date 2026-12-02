@@ -76,9 +76,9 @@ Do not reintroduce historical proposals for icon-only navigation, multi-page por
 
 | ID | Finding | Priority | Action |
 |---|---|---|---|
-| D-01 | Price notation conflict: live site/profile README and PR #214 record fixed KES 700 / 1,500 / 3,500; current NAKEBUSEN service catalogue and 30 Nov market audit still show KES 700+ / 1,500+ / 3,500 | P0 | Obtain one explicit owner ruling and align catalogue, market audit, website Public Facts Register, site and translations. Do not change amounts by inference |
+| D-01 | Fixed-price decision confirmed by owner on 2 December 2026: KES 700 / 1,500 / 3,500 for the three listed scopes | RESOLVED IN REVIEW BRANCH | NAKEBUSEN PR #51 aligns the service catalogue and dated decision; website PR #241 aligns public facts, bilingual copy and tests. Merge and post-merge verification remain pending |
 | D-02 | Website repository README contains a legacy Plus Code/map pin that NAKEBUSEN's current operations record says not to publish; exact entrance remains unverified | P0 | Remove stale map/Plus Code from public-facing README and use approved locality wording; retain owner-supplied orientation link only where authorised |
-| D-03 | Current service catalogue and current page differ on whether first two prices are fixed or starting | P0 | Catalogue is designated source of truth; resolve the conflict before future price copy changes |
+| D-03 | Historical starting-price notation conflicts with the explicit 2 December owner decision | RESOLVED IN REVIEW BRANCH | All three listed prices are fixed for their published scopes; no plus signs or starting-price wording. See NAKEBUSEN PR #51 and website PR #241 |
 | D-04 | Existing English/Kiswahili copy needs a fresh bilingual terminology and accessibility review | P1 | Review each visible state and language attribute; verify assistive technology behaviour |
 | D-05 | Full palette/contrast matrix and rendered visual QA remain open in prior audit | P1 | Recompute every active token pair and test actual surfaces, opacity and focus |
 | D-06 | Manual keyboard, screen-reader, physical-device and live-page QA are outstanding in programme records | P1 | Record device/browser, steps, result, defect and evidence |
@@ -87,11 +87,9 @@ Do not reintroduce historical proposals for icon-only navigation, multi-page por
 | D-09 | IKAI repository Pages is intentionally disabled; do not link it as a live deployed portal | P1 | Keep research links to source files; only announce deployment after a separately approved Pages decision |
 | D-10 | Repository-level research/test presence is not equivalent to technical validation | P1 | Improve tests and evidence gates per specialist repository |
 
-### 3.4 Price conflict: do not silently resolve
+### 3.4 Price decision · resolved 2 December 2026
 
-The public website currently renders KES 700, KES 1,500 and KES 3,500 without plus signs. The website PR #214 records a founder confirmation dated 26 November that all three public prices are fixed figures. The current NAKEBUSEN service catalogue, however, states KES 700+ and KES 1,500+ while keeping Artificial Locs at KES 3,500 fixed. The 30 November market audit repeats the plus-sign form.
-
-This is a canonical register conflict, not a design choice. Obtain an explicit ruling and update the source catalogue first, then the Public Facts Register, bilingual page and dependent documentation. Do not let market competitor prices decide NAKEBUSEN's own prices.
+The owner explicitly confirmed Retouch & Styling at KES 700, Sisterlocs Retie at KES 1,500 and Artificial Locs Installation at KES 3,500, each fixed for its listed service scope. This supersedes earlier starting-price notation. NAKEBUSEN PR #51 updates the service catalogue and dated decision record; website PR #241 updates the public facts register, bilingual page copy and regression assertions. Both remain review branches until merged. Post-merge source and deployment verification remain separate acceptance gates.
 
 ### 3.5 Location conflict
 NAKEBUSEN's current operations note says the approved locality is **Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County · Kenya**. The exact entrance is not independently verified; the old F743+R35 Plus Code and previous pin are expressly disallowed by the current operations note. Remove stale directions from README/profile copy. Do not publish guessed coordinates or entrance instructions.
@@ -99,7 +97,7 @@ NAKEBUSEN's current operations note says the approved locality is **Beside King'
 ## 4. Website implementation priorities
 
 ### P0 — factual correctness
-- Resolve price notation.
+- Verify that the fixed-price decision is present consistently after PR #51 and website PR #241 are merged.
 - Remove stale location pin/Plus Code.
 - Recheck all public service names and scope against NAKEBUSEN catalogue.
 - Ensure private extras (nails, braiding, facials/general hair care) are not exposed in public navigation, service cards, public prices, metadata or promotional copy.
@@ -194,14 +192,14 @@ Do not copy full technical dossiers across repositories. Link to the owner. Keep
 ## 8. Execution sequence
 
 **Wave 0 — Resolve facts**
-1. Price notation owner ruling.
-2. Location copy cleanup.
-3. Current service scope review.
-4. Legal ownership decision for trademarks.
+1. Merge and verify the fixed-price decision across NAKEBUSEN and the public website.
+2. Complete location copy cleanup and live-page verification.
+3. Confirm current service scope and public claims.
+4. Record legal ownership decisions for marks before registration or licensing.
 
 **Wave 1 — Improve discoverability**
 1. Publish the Corpus brand architecture/identity standards.
-2. Add NAKEBUSEN competitive and unit-economics research.
+2. Add NAKEBUSEN customer-value, service-quality and unit-economics research.
 3. Update documentation indexes.
 4. Align profile and repository descriptions manually.
 
