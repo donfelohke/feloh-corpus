@@ -5,6 +5,7 @@
 **Authority rule:** the Corpus governs shared identity, cross-project relationships, evidence, provenance and navigation. Each specialist repository remains authoritative for its own business, engineering, research, creative and asset records.
 
 ## 1. Current identity and authority
+- [Knowledge, Meaning & Systems Atlas (2026-12-02)](KNOWLEDGE-MEANING-SYSTEMS-ATLAS-2026-12-02.md) — shared interdisciplinary definitions, evidence boundaries, knowledge organisation and computing standards; specialist repositories retain domain authority.
 
 - [FELOH Canonical Research Synthesis · 27 November 2026](FELOH-CANONICAL-RESEARCH-SYNTHESIS-2026-11-27.md) — current shared identity, practice architecture, public boundaries and evidence vocabulary.
 - [Current identity clarification · 26 November 2026](IDENTITY-CANONICAL-CLARIFICATION-2026-11-26.md) — GRACE / GRIT / GLORY and the separate human-authorship role.
