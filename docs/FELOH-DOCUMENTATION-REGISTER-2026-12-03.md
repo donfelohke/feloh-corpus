@@ -175,3 +175,14 @@ These are open audit tasks, not presumed failures. Update this register only whe
 The Corpus `ecosystem-link-integrity.yml` workflow was inspected through the PR #142 run log. On pull-request events, the nine specialist/public repositories were skipped at checkout and Lychee scanned only `repositories/feloh-corpus` in offline mode. The workflow's job name therefore overstated PR coverage. A correction has been committed to the replacement documentation branch in PR #142: all ten repositories are checked out for PRs and local Markdown/HTML/Org link checks target the complete repository set. The updated workflow's own run must confirm that all nine non-Corpus checkout steps execute before this correction is considered validated. Scheduled/manual/default-branch runs continue to perform the network-enabled scan.
 
 The correction is not yet merged and does not establish external-link validity, semantic correctness, or full documentation quality.
+
+
+## 12. Branch governance and workflow-run snapshot
+
+A ruleset inventory was retrieved for all ten repositories on 2026-12-03. Only two active `main` rulesets were returned: FELOH Corpus and the public website. Each currently prevents branch deletion and non-fast-forward updates; neither ruleset specifies required pull-request approvals or required status checks. Both allow the repository role used by the connected account to bypass the ruleset at all times. The other eight repositories returned no repository rulesets.
+
+The legacy branch-protection endpoint returned HTTP 403 (resource not accessible by this integration). Therefore this register does not claim that legacy branch-protection settings are absent; they remain unverified.
+
+Latest workflow-run snapshots showed successful main-branch validation for NAKEBUSEN, WARENA, GENJE, IKAI, Gallery and the public website. FELOH Corpus validation was running on the updated register branch when inspected. Profile, dwl-guile and home-service-dwl-guile have no Actions runs because their current trees contain no workflow files.
+
+**Recommendation:** review required PR approvals, required status checks, administrator bypass policy and code-owner review as explicit governance decisions. Do not activate rules until each repository has meaningful checks and a documented recovery/bypass procedure. This is a finding and recommendation, not a settings change.
