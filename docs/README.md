@@ -35,7 +35,7 @@
 ## 5. Current cross-domain research additions · 27 November 2026
 
 - [WARENA — Freedom in machine-learning applications](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-FREEDOM-IN-MACHINE-LEARNING-RESEARCH-2026-11-27.md) — user freedom across code, models, weights, data, training, inference, hardware and governance.
-- [WARENA — Utility Shell, Kernel Boundaries and Composable Systems](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-UTILITY-SHELL-KERNEL-AND-COMPOSABLE-SYSTEMS-RESEARCH-2026-11-27.md) — separates shell, kernel, service, IPC and I/O responsibilities; reuse-first feasibility agenda.
+- [WARENA — Utility Shell, Kernel Boundaries and Composable Systems](https://github.com/donfelohke/WARENA/blob/main/docs/UTILITY-SHELL-KERNEL-AND-COMPOSABLE-SYSTEMS-RESEARCH-2026-11-27.md) — separates shell, kernel, service, IPC and I/O responsibilities; reuse-first feasibility agenda.
 
 These are research briefs, not implementation or product announcements. WARENA owns the technical records; the Corpus provides cross-project navigation and governance.
 
@@ -98,3 +98,10 @@ Use the reference index for historical or specialist topic discovery. Use the cu
 - [DEC-2026-11-30-001 — NAKEBUSEN public LOCS focus and private beauty extras](decisions/DEC-2026-11-30-001-NAKEBUSEN-PUBLIC-LOCS-AND-PRIVATE-EXTRAS.md)
 
 This decision governs the current public/private service boundary and records the historical BLACK PEARL distinction. The NAKEBUSEN repository remains the specialist operational authority.
+
+## 7C. Historical racial terminology and the politics of naming — 2 December 2026
+
+- [NEGRO / NEGROES — History, Racialisation and the Politics of Naming](research/NEGRO-NEGROES-HISTORY-RACIALISATION-AND-NAMING-2026-12-02.md) — etymology, US historical usage, Black self-designation and disagreement, the shift toward Black/African American, archival handling, contemporary editorial practice and global-scope safeguards.
+- [Core Glossary](glossary.md) — concise terminology record with a link to the full dossier.
+
+This is a bounded historical terminology study, not a universal identity taxonomy. It distinguishes archival language from present-day description and does not treat US naming history as a template for all African or diaspora communities.
