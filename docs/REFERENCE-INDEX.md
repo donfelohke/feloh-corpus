@@ -59,6 +59,9 @@ These are research programmes and topic classifications, not additional practice
 - [Sages & Knowledge Traditions](sages-and-knowledge-traditions-2026-11-17.md) — African intellectual histories, knowledge custodianship and philosophic sagacity.
 - [Henry Odera Oruka — Sage Philosophy & Philosophic Sagacity (2026-11-20)](ORUKA-SAGE-PHILOSOPHY-AND-PHILOSOPHIC-SAGACITY-2026-11-20.md) — foundational scholarly synthesis and earlier research agenda.
 - [Oruka primary texts and critical debates (2026-12-02)](research/ORUKA-SAGE-PHILOSOPHY-PRIMARY-TEXTS-AND-CRITICAL-DEBATES-2026-12-02.md) — expanded source-led analysis, gender audit, translation and interview-governance questions.
+- [Women and epistemic authority (2026-12-02)](research/WOMEN-EPISTEMIC-AUTHORITY-AND-SAGE-PHILOSOPHY-2026-12-02.md) — feminist critique, archival visibility and gender-aware research design.
+- [Kenyan intellectual traditions (2026-12-02)](research/KENYAN-INTELLECTUAL-TRADITIONS-AND-PHILOSOPHICAL-HISTORY-2026-12-02.md) — selected intellectual pathways, institutions, canon formation and regional coverage.
+- [Oral history and knowledge governance method (2026-12-02)](research/RESEARCH-METHOD-ORAL-HISTORY-TRANSLATION-AND-KNOWLEDGE-GOVERNANCE-2026-12-02.md) — ethical research lifecycle, translation chain, data rights and access controls.
 - [Turkana intellectual history (2026-12-02)](research/TURKANA-INTELLECTUAL-HISTORY-ORAL-KNOWLEDGE-AND-PASTORAL-REASONING-2026-12-02.md) — oral history, pastoral reasoning, ecological knowledge, institutions, language and research protocol.
 - [African deep-time population evidence update (2026-12-02)](research/AFRICAN-DEEP-TIME-POPULATION-EVIDENCE-UPDATE-TAKARKORI-SOUTHERN-AFRICA-2026-12-02.md) — Takarkori and southern African ancient-DNA evidence with bounded interpretation.
 - [Peoples, Lands & Civilisations](peoples-lands-and-civilisations-2026-11-17.md)
