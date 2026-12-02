@@ -120,7 +120,9 @@ This dossier proposes a research design; it does not authorise interviews or cla
 - Oruka, H. O. (1990). *Sage Philosophy: Indigenous Thinkers and Modern Debate on African Philosophy*. Brill. Publisher record: https://www.degruyterbrill.com/document/isbn/9789004452268/html
 - Internet Encyclopedia of Philosophy. “African Sage Philosophy.” https://iep.utm.edu/african-sage/
 - Stanford Encyclopedia of Philosophy. “African Sage Philosophy.” https://plato.stanford.edu/entries/african-sage/
-- Presbey, G. M. “Attempts to Raise the Voices of Women in the Sage Philosophy Project.” Locate and verify full publication metadata before formal citation; related scholarship is discussed in the sources below.
+- Presbey, Gail M. (1997). “Who Counts as a Sage? Problems in the Further Implementation of Sage Philosophy.” *Quest: Philosophical Discussions* 11(1–2): 53–65. https://philpapers.org/rec/PREWCA
+- Presbey, Gail M. (2007). “Sage Philosophy: Criteria that Distinguish It from Ethnophilosophy and Make It a Unique Approach within African Philosophy.” *Philosophia Africana* 10(2): 127–160. https://www.africabib.org/rec.php?RID=306107848
+- Presbey, Gail M. (2002). “African Sage Philosophy and Socrates.” *International Philosophical Quarterly* 42(2): 177–192. https://doi.org/10.5840/ipq20024223
 - University of Bayreuth, “Women as Sages: Exploring the Nature and Value of ‘Feminine’ Wisdom.” https://www.africamultiple.uni-bayreuth.de/en/unneeded2-Research/Research-Projects/Knowledges/Knowledges_Women-as-Sages/index.php
 - “Women Sages in Male Epistemic Spaces.” Brill chapter PDF. https://brill.com/display/book/9789004701441/BP000019.pdf
 - Maluleka, P. & Mathebula, T. (2022). “Trends in African philosophy and their implications for the Africanisation of the South Africa history CAPS curriculum: a case study of Odera Oruka philosophy.” https://www.scielo.org.za/scielo.php?lng=en&nrm=iso&pid=S2223-03862022000100004&script=sci_arttext&tlng=en
