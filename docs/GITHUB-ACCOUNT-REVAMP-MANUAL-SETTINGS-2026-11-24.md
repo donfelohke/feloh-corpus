@@ -1,6 +1,6 @@
 # GitHub Account Revamp — Manual Settings and Copy
 
-**Updated:** 29 November 2026 · original guide 24 November 2026  
+**Updated:** 2 December 2026 · original guide 24 November 2026  
 **Programme:** [Coordinated revamp issue #78](https://github.com/donfelohke/feloh-corpus/issues/78)  
 **Status:** Copy and order proposal for manual GitHub account settings  
 **Authority:** Founder-approved identity and repository architecture
@@ -25,7 +25,7 @@ See the [current identity clarification](IDENTITY-CANONICAL-CLARIFICATION-2026-1
 
 ## 1. Profile presentation
 
-**Display name:** Felix Lwova · Don Feloh
+**Current GitHub display name (API observed 2 December 2026):** F3L0H #HisGenjeness. Preserve the short public identity; use Felix Lwova only where legal or formal attribution is needed.
 
 **Bio (copy-ready):**
 ```text
@@ -37,7 +37,7 @@ Founder · CTO · Loctician · Creative Technologist | Kenya
 https://donfelohke.github.io/
 ```
 
-**Location:** Eldoret, Kenya
+**Location:** Kenya (or leave blank if a more specific public location is not deliberately chosen). Do not infer the account holder's current location from the business address.
 
 **Social link:** X — https://x.com/donfelohke
 
@@ -240,3 +240,50 @@ The connected GitHub integration cannot write profile fields, pinned-repository 
 6. Verify the public profile and repository About panels in a signed-out/private browser session.
 
 Do not mark the GitHub account overhaul complete until those settings are applied and independently verified.
+
+
+## 6. Recheck · 2 December 2026
+
+The authenticated GitHub account is @donfelohke. The GitHub profile API currently returns the display name **F3L0H #HisGenjeness**. The profile README repository is the detailed public introduction and has been aligned with the current practice architecture.
+
+The connected GitHub actions available in this workflow can read profile data and repository content, create branches/commits and update files. They do **not** expose writes for the account display name, bio, location, social links, pinned-repository order, repository descriptions, repository topics or repository homepage metadata. Those settings remain manual GitHub web actions. No account metadata or pin changes are claimed as completed here.
+
+### Copy-ready repository descriptions
+
+| Repository | Description |
+|---|---|
+| donfelohke.github.io | Public home for Don Feloh: NAKEBUSEN loc care, WARENA systems, GENJE creative practice and ecosystem research |
+| NAKEBUSEN | Loc care, beauty craft and customer operations in Eldoret, Kenya |
+| WARENA | Libre-first systems engineering, computing infrastructure and technology R&D |
+| feloh-corpus | Shared identity, governance, research evidence, provenance and cross-project architecture |
+| Ikai | Research into local-first reflective computing, human experience and modular mirror interfaces |
+| Genje | Genge-rooted sound, livecoding, music, movement and creative technology |
+| Gallery | Asset provenance, rights, consent, curation and publication approval |
+| donfelohke | Founder profile and public overview of the FELOH practice |
+| dwl-guile | Guile-configurable dwl compositor project and GNU/Linux desktop engineering |
+| home-service-dwl-guile | GNU Guix Home service for configuring and managing dwl-guile |
+
+### Suggested topic sets
+
+Use only relevant topics, not keyword stuffing:
+
+- **Website:** personal-website, github-pages, naikebusen, loc-care, eldoret, kenya, bilingual
+- **NAKEBUSEN:** loc-care, beauty, dreadlocks, hair-care, eldoret, kenya
+- **WARENA:** systems-engineering, gnu-linux, libre-software, infrastructure, reproducible-builds, local-first
+- **FELOH Corpus:** governance, research, provenance, knowledge-management, documentation, evidence
+- **IKAI:** reflective-computing, human-computer-interaction, local-first, privacy, mirror-interface, research
+- **GENJE:** genge, livecoding, creative-coding, dance, movement, choreography, performance
+- **Gallery:** digital-asset-management, provenance, consent, copyright, curation
+- **dwl-guile:** guile, scheme, dwl, wayland, linux, window-manager
+- **home-service-dwl-guile:** guix, guix-home, guile, dwl, linux
+
+### Pin order
+
+1. donfelohke.github.io
+2. NAKEBUSEN
+3. WARENA
+4. feloh-corpus
+5. Ikai
+6. Genje
+
+Do not pin Gallery or supporting compositor repositories ahead of these six primary discovery destinations. Set repository homepage URLs only where a maintained public destination genuinely exists; do not use the umbrella website to fill every blank field.
