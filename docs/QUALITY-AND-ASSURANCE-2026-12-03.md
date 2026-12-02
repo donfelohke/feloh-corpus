@@ -58,4 +58,6 @@ A documentation workflow proves structural checks only. It does not prove factua
 
 - [Portfolio-wide experience, documentation and assurance standard](FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md)
 - [Repository security and branch governance audit](GITHUB-REPOSITORY-SECURITY-AND-BRANCH-GOVERNANCE-AUDIT-2026-11-29.md)
+- [GitHub Actions event and token-scope review](GITHUB-ACTIONS-EVENT-AND-TOKEN-SCOPE-REVIEW-2026-12-03.md)
+- [Canonical GitHub account and repository metadata settings](GITHUB-ACCOUNT-SETTINGS-CANONICAL-2026-12-03.md)
 - [Coordinated revamp execution register](ECOSYSTEM-REVAMP-EXECUTION-REGISTER-2026-11-26.md)
