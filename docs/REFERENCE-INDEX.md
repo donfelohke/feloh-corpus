@@ -57,7 +57,10 @@ These are research programmes and topic classifications, not additional practice
 - [Before Africa research dossier](before-africa-research-dossier-2026-11-07.md)
 - [BLACKS: THE DOCS & DATA](black-docs-and-data-2026-11-17.md)
 - [Sages & Knowledge Traditions](sages-and-knowledge-traditions-2026-11-17.md) — African intellectual histories, knowledge custodianship and philosophic sagacity.
-- [Henry Odera Oruka — Sage Philosophy & Philosophic Sagacity (2026-11-20)](ORUKA-SAGE-PHILOSOPHY-AND-PHILOSOPHIC-SAGACITY-2026-11-20.md) — dedicated scholarly synthesis, methodological critiques and cross-domain boundaries.
+- [Henry Odera Oruka — Sage Philosophy & Philosophic Sagacity (2026-11-20)](ORUKA-SAGE-PHILOSOPHY-AND-PHILOSOPHIC-SAGACITY-2026-11-20.md) — foundational scholarly synthesis and earlier research agenda.
+- [Oruka primary texts and critical debates (2026-12-02)](research/ORUKA-SAGE-PHILOSOPHY-PRIMARY-TEXTS-AND-CRITICAL-DEBATES-2026-12-02.md) — expanded source-led analysis, gender audit, translation and interview-governance questions.
+- [Turkana intellectual history (2026-12-02)](research/TURKANA-INTELLECTUAL-HISTORY-ORAL-KNOWLEDGE-AND-PASTORAL-REASONING-2026-12-02.md) — oral history, pastoral reasoning, ecological knowledge, institutions, language and research protocol.
+- [African deep-time population evidence update (2026-12-02)](research/AFRICAN-DEEP-TIME-POPULATION-EVIDENCE-UPDATE-TAKARKORI-SOUTHERN-AFRICA-2026-12-02.md) — Takarkori and southern African ancient-DNA evidence with bounded interpretation.
 - [Peoples, Lands & Civilisations](peoples-lands-and-civilisations-2026-11-17.md)
 - [Master Topic Register](MASTER-TOPIC-REGISTER.md)
 - [Twelve Research Areas programme (2026-10-30)](../research/PROGRAMME-12-RESEARCH-AREAS-2026-10-30.md) — research taxonomy and source-discovery plan, not practice-domain architecture.
