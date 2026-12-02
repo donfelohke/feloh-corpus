@@ -11,7 +11,7 @@
 Ancient DNA research is adding direct genomic evidence to regions where preservation has historically been difficult. Two studies deserve explicit integration into the African deep-time chronology:
 
 1. Takarkori rock shelter in southwestern Libya: two approximately 7,000-year-old individuals from a Green Sahara pastoral context, reported in *Nature* in April 2025.
-2. Southern Africa: whole-genome data from 28 ancient individuals, dated from approximately 10,200 to 150 calibrated years before present, published online in December 2025 and in *Nature* volume 650 (2026).
+2. Southern Africa: whole-genome data from 28 ancient individuals, dated from approximately 10,200 to 150 calibrated years before present, published on 3 December 2025 in *Nature* volume 650 (2026).
 
 These studies expand knowledge but do not produce a single genetic map of “Africa's original people.” They sample particular sites, periods and individuals. Their findings must be interpreted alongside archaeology, palaeoclimate, linguistics, oral histories and regional histories.
 
@@ -37,7 +37,7 @@ Two individuals are a very small sample. Preservation, sampling geography, datin
 
 ## 3. Southern African ancient genomes — online 2025 / print 2026
 
-**Primary study:** “Homo sapiens-specific evolution unveiled by ancient southern African genomes,” *Nature* 650, 156–163 (2026), published online 3 December 2025. Open-access full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC12872451/ . DOI: https://doi.org/10.1038/s41586-025-09811-4
+**Primary study:** “Homo sapiens-specific evolution unveiled by ancient southern African genomes,” *Nature* 650, 156–163 (2026), published 3 December 2025. Open-access full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC12872451/ . DOI: https://doi.org/10.1038/s41586-025-09811-4
 
 ### Main reported findings
 
@@ -115,7 +115,7 @@ The wider African deep-time chronology must continue to incorporate eastern, cen
 
 ## 9. Sources
 
-- Lipson et al. (2025). “Ancient DNA from the Green Sahara reveals ancestral North African lineage.” *Nature* 641, 144–150. https://doi.org/10.1038/s41586-025-08793-7
+- Salem, N. et al. (2025). “Ancient DNA from the Green Sahara reveals ancestral North African lineage.” *Nature* 641, 144–150. https://doi.org/10.1038/s41586-025-08793-7
 - Full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC12043513/
 - Jakobsson et al. (2026). “Homo sapiens-specific evolution unveiled by ancient southern African genomes.” *Nature* 650, 156–163. https://doi.org/10.1038/s41586-025-09811-4
 - Full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC12872451/
