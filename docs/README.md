@@ -134,3 +134,7 @@ This is a bounded historical terminology study, not a universal identity taxonom
 ## Quality and assurance
 
 - [Project-specific quality and assurance review](QUALITY-AND-ASSURANCE-2026-12-03.md) — validation, publication, maintenance and evidence requirements for this repository.
+
+## GitHub account settings
+
+- [Canonical account and repository metadata settings](GITHUB-ACCOUNT-SETTINGS-CANONICAL-2026-12-03.md) — current profile copy, pinned order, repository descriptions, topics and manual verification checklist. This supersedes conflicting historical settings proposals.
