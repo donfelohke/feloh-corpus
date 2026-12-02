@@ -254,3 +254,14 @@ Colonial historiography should be examined through archives, archaeological inte
 African societies were not passive recipients of civilisation. They built, adapted, debated, traded, healed, engineered, governed, cultivated, worshipped, wrote, remembered and innovated within diverse regional and global networks. The task is to document those histories precisely, restore African agency where it has been denied, recognise exchange without diminishing local ingenuity, and connect historical understanding to contemporary capability without romanticising the past.
 
 **AFRICA IN WORLD HISTORY → AFRICAN KNOWLEDGE → HISTORICAL AGENCY → SOVEREIGN FUTURES.**
+
+
+## 11. Expanded research tracks — 2 December 2026
+
+This synthesis is now supported by three dedicated research dossiers:
+
+- [Henry Odera Oruka and Sage Philosophy — Primary Texts, Method and Critical Debates](research/ORUKA-SAGE-PHILOSOPHY-PRIMARY-TEXTS-AND-CRITICAL-DEBATES-2026-12-02.md) — Kenyan intellectual history, individual philosophical authorship, the interview archive, methodological debates and gender representation.
+- [Turkana Intellectual History — Oral Knowledge, Pastoral Reasoning and Living Memory](research/TURKANA-INTELLECTUAL-HISTORY-ORAL-KNOWLEDGE-AND-PASTORAL-REASONING-2026-12-02.md) — a situated regional study of oral history, pastoral ecology, institutions, language, proverbs and knowledge governance.
+- [African Deep-Time Population Evidence Update — Takarkori and Southern African Genomes](research/AFRICAN-DEEP-TIME-POPULATION-EVIDENCE-UPDATE-TAKARKORI-SOUTHERN-AFRICA-2026-12-02.md) — study-level synthesis of recent ancient-DNA findings and their limits.
+
+The three tracks are complementary but not interchangeable. Philosophical interviews are not archaeological evidence; oral histories are not genetic proxies; ancient DNA does not establish modern ethnic identity. Each claim must retain its own source type, method, period and uncertainty.
