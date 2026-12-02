@@ -4,7 +4,7 @@ This is the comprehensive inventory of research, governance and specialist recor
 
 ## Constitutional authority
 
-- [FELOH Documentation Register — FELOH-MANIFEST-001 (2026-12-03)](FELOH-DOCUMENTATION-REGISTER-2026-12-03.md) — repository ownership, evidence boundaries, current PRs, CI and audit baseline. Draft authority record pending review.
+- [FELOH Documentation Register — FELOH-MANIFEST-001 (2026-12-03)](https://github.com/donfelohke/feloh-corpus/pull/141) — repository ownership, evidence boundaries, current PRs, CI and audit baseline. Draft authority record pending review.
 - [Brand Architecture, Research & Identity Standards (2026-12-02)](BRAND-ECOSYSTEM-ARCHITECTURE-AND-IDENTITY-STANDARDS-2026-12-02.md) — shared design foundation and distinct practice identities; proposed visual extensions remain subject to approval.
 - [WARENA · GENJE · IKAI Practice Strategy (2026-12-02)](WARENA-GENJE-IKAI-PRACTICE-STRATEGY-2026-12-02.md) — specialist capabilities, research programmes and maturity gates.
 - [Legal, IP & International Protection Register (2026-12-02)](LEGAL-IP-AND-INTERNATIONAL-PROTECTION-REGISTER-2026-12-02.md) — preliminary Kenya-first rights and protection register; not legal clearance or evidence of registration.
