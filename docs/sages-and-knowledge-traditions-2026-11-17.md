@@ -368,3 +368,11 @@ The Kenyan Sage Philosophy Project demonstrates the importance of recording indi
 ## 9. Dedicated Oruka research dossier — 20 November 2026
 
 The focused study [Henry Odera Oruka — Sage Philosophy & Philosophic Sagacity](ORUKA-SAGE-PHILOSOPHY-AND-PHILOSOPHIC-SAGACITY-2026-11-20.md) expands the Kenyan project’s historical setting, terminology, four trends, conversational method, methodological criticisms, source bibliography and links to IKAI, GENJE and WARENA. It is the current specialist synthesis; this broader programme dossier remains the parent framework. **Status: RESEARCH.**
+
+ 
+## 2026-12-02 research extensions
+
+- [Oruka — Sage Philosophy primary texts and critical debates](research/ORUKA-SAGE-PHILOSOPHY-PRIMARY-TEXTS-AND-CRITICAL-DEBATES-2026-12-02.md) — expanded source-led reading plan, interview method, gender representation, translation and research governance.
+- [Turkana intellectual history — oral knowledge and pastoral reasoning](research/TURKANA-INTELLECTUAL-HISTORY-ORAL-KNOWLEDGE-AND-PASTORAL-REASONING-2026-12-02.md) — priority regional track on oral memory, ecology, language, institutions and community authority.
+
+These are literature syntheses and research protocols, not a completed inventory of sages or community knowledge. Any new fieldwork requires participant and community governance.
