@@ -137,3 +137,13 @@ All remain RESEARCH. A source catalogue is not proof that every item has been re
 - Supporting compositor/service forks remain technical repositories and are not historical research repositories.
 
 All material remains RESEARCH unless a specific claim or deliverable has its own evidence and maturity record.
+
+
+## 14. African intellectual history and deep-time evidence — 2 December 2026
+
+- Canonical source of record: FELOH Corpus research dossiers under `docs/research/`.
+- Oruka Sage Philosophy: primary texts, project method, critical debates, gender representation and translation.
+- Turkana intellectual history: oral memory, pastoral reasoning, ecological knowledge, language, social institutions and community-governed research.
+- African deep-time population evidence: Takarkori and southern African ancient genomes, with sample limits and strict separation of genetic ancestry from present-day identity.
+- Specialist interpretation: IKAI links participant authority and knowledge governance; GENJE links oral/cultural memory to contemporary creative provenance. WARENA is not assigned ownership of this historical research.
+- Status: literature synthesis / RESEARCH. No new fieldwork, interviews, community archive, genomic analysis or deployment is claimed.
