@@ -23,7 +23,6 @@ on:
 permissions:
   contents: read
 
-# Keep repeated edits to the same PR from spawning overlapping portfolio-wide scans.
 concurrency:
   group: ecosystem-links-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
@@ -128,8 +127,6 @@ jobs:
           path: repositories/home-service-dwl-guile
           persist-credentials: false
 
-      # Pull requests get a fast local-only check of the Corpus change.
-      # Scheduled/manual/default-branch runs perform the full ten-repository external audit.
       - name: Verify audit configuration path
         run: test -f repositories/feloh-corpus/lychee.toml
 
@@ -140,8 +137,8 @@ jobs:
         with:
           args: >-
             ${{ github.event_name == 'pull_request'
-              && '--offline --verbose --no-progress --config repositories/feloh-corpus/lychee.toml ./repositories/feloh-corpus/**/*.md ./repositories/feloh-corpus/**/*.html ./repositories/feloh-corpus/**/*.org'
-              || '--verbose --no-progress --config repositories/feloh-corpus/lychee.toml ./repositories/**/*.md ./repositories/**/*.html ./repositories/**/*.org' }}
+              && '--offline --verbose --no-progress --config repositories/feloh-corpus/lychee.toml ''./repositories/feloh-corpus/**/*.md'' ''./repositories/feloh-corpus/**/*.html'' ''./repositories/feloh-corpus/**/*.org'''
+              || '--verbose --no-progress --config repositories/feloh-corpus/lychee.toml ''./repositories/**/*.md'' ''./repositories/**/*.html'' ''./repositories/**/*.org''' }}
           fail: false
           format: markdown
           output: lychee/out.md
