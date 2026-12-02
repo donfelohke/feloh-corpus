@@ -77,7 +77,7 @@ Do not reintroduce historical proposals for icon-only navigation, multi-page por
 | ID | Finding | Priority | Action |
 |---|---|---|---|
 | D-01 | Fixed-price decision confirmed by owner on 2 December 2026: KES 700 / 1,500 / 3,500 for the three listed scopes | MERGED 2 DEC 2026 — POST-MERGE VERIFICATION OPEN | NAKEBUSEN PR #51 aligns the service catalogue and dated decision; website PR #241 aligns public facts, bilingual copy and tests. Both source PRs merged 2 December; post-merge source and deployment verification remain separate gates |
-| D-02 | Website repository README contains a legacy Plus Code/map pin that NAKEBUSEN's current operations record says not to publish; exact entrance remains unverified | P0 | Remove stale map/Plus Code from public-facing README and use approved locality wording; retain owner-supplied orientation link only where authorised |
+| D-02 | Current website README and public HTML use the approved King's Square / Kisumu Road locality and owner-supplied Maps link as orientation only; older roadmap/research records retained the superseded F743+R35 Plus Code | P0 | Website PR #247 updates the roadmap and earlier research record; keep the exact destination and shop entrance labelled unverified until independently confirmed |
 | D-03 | Historical starting-price notation conflicts with the explicit 2 December owner decision | RESOLVED IN REVIEW BRANCH | All three listed prices are fixed for their published scopes; no plus signs or starting-price wording. See NAKEBUSEN PR #51 and website PR #241 |
 | D-04 | Existing English/Kiswahili copy needs a fresh bilingual terminology and accessibility review | P1 | Review each visible state and language attribute; verify assistive technology behaviour |
 | D-05 | Full palette/contrast matrix and rendered visual QA remain open in prior audit | P1 | Recompute every active token pair and test actual surfaces, opacity and focus |
@@ -91,14 +91,14 @@ Do not reintroduce historical proposals for icon-only navigation, multi-page por
 
 The owner explicitly confirmed Retouch & Styling at KES 700, Sisterlocs Retie at KES 1,500 and Artificial Locs Installation at KES 3,500, each fixed for its listed service scope. This supersedes earlier starting-price notation. NAKEBUSEN PR #51 updates the service catalogue and dated decision record; website PR #241 updates the public facts register, bilingual page copy and regression assertions. Both PRs merged on 2 December 2026. Verify the merged service catalogue and website source independently; live deployment and manual visual/accessibility QA remain separate acceptance gates.
 
-### 3.5 Location conflict
-NAKEBUSEN's current operations note says the approved locality is **Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County · Kenya**. The exact entrance is not independently verified; the old F743+R35 Plus Code and previous pin are expressly disallowed by the current operations note. Remove stale directions from README/profile copy. Do not publish guessed coordinates or entrance instructions.
+### 3.5 Location status
+NAKEBUSEN's approved locality is **Beside King's Square · Kisumu Road · Eldoret Town · Uasin Gishu County · Kenya**. The current website README and public HTML use the owner-supplied Google Maps link as an orientation reference only. Its exact destination and the shop entrance are not independently verified. The former F743+R35 Plus Code and QE9 map link are superseded and must not be published as the business destination. Website PR #247 reconciles the older roadmap and consolidated research record; it remains a draft until checks and review complete. Do not publish guessed coordinates or entrance instructions.
 
 ## 4. Website implementation priorities
 
 ### P0 — factual correctness
 - Verify that the fixed-price decision is present consistently after PR #51 and website PR #241 are merged.
-- Remove stale location pin/Plus Code.
+- Preserve the current locality wording and orientation-only Maps link; keep the superseded Plus Code and unverified entrance details out of public copy.
 - Recheck all public service names and scope against NAKEBUSEN catalogue.
 - Ensure private extras (nails, braiding, facials/general hair care) are not exposed in public navigation, service cards, public prices, metadata or promotional copy.
 - Preserve manual M-PESA safeguards; no STK/API/automated success claim.
