@@ -373,6 +373,9 @@ The focused study [Henry Odera Oruka — Sage Philosophy & Philosophic Sagacity]
 ## 2026-12-02 research extensions
 
 - [Oruka — Sage Philosophy primary texts and critical debates](research/ORUKA-SAGE-PHILOSOPHY-PRIMARY-TEXTS-AND-CRITICAL-DEBATES-2026-12-02.md) — expanded source-led reading plan, interview method, gender representation, translation and research governance.
+- [Women and epistemic authority](research/WOMEN-EPISTEMIC-AUTHORITY-AND-SAGE-PHILOSOPHY-2026-12-02.md) — dedicated gender-aware extension; does not assume a universal feminine knowledge system.
+- [Kenyan intellectual traditions](research/KENYAN-INTELLECTUAL-TRADITIONS-AND-PHILOSOPHICAL-HISTORY-2026-12-02.md) — wider intellectual landscape and institutional history.
+- [Oral history and knowledge governance method](research/RESEARCH-METHOD-ORAL-HISTORY-TRANSLATION-AND-KNOWLEDGE-GOVERNANCE-2026-12-02.md) — consent, language, attribution, preservation and community authority.
 - [Turkana intellectual history — oral knowledge and pastoral reasoning](research/TURKANA-INTELLECTUAL-HISTORY-ORAL-KNOWLEDGE-AND-PASTORAL-REASONING-2026-12-02.md) — priority regional track on oral memory, ecology, language, institutions and community authority.
 
 These are literature syntheses and research protocols, not a completed inventory of sages or community knowledge. Any new fieldwork requires participant and community governance.
