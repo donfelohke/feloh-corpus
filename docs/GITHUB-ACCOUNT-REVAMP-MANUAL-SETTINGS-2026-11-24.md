@@ -244,7 +244,7 @@ Do not mark the GitHub account overhaul complete until those settings are applie
 
 ## 6. Recheck · 2 December 2026
 
-The authenticated GitHub account is @donfelohke. The GitHub profile API currently returns the display name **F3L0H #HisGenjeness**. The profile README repository is the detailed public introduction. Its current architecture update is proposed in [profile PR #34](https://github.com/donfelohke/donfelohke/pull/34) and is not yet merged.
+The authenticated GitHub account is @donfelohke. The GitHub profile API currently returns the display name **F3L0H #HisGenjeness**. The profile README repository is the detailed public introduction. At the time of this 29 November snapshot, its architecture update was still proposed in [profile PR #34](https://github.com/donfelohke/donfelohke/pull/34); that proposal was superseded by [profile PR #36](https://github.com/donfelohke/donfelohke/pull/36), merged on 2 December. The current main-branch README heading is **F3L0H 🇰🇪**.
 
 The connected GitHub actions available in this workflow can read profile data and repository content, create branches/commits and update files. They do **not** expose writes for the account display name, bio, location, social links, pinned-repository order, repository descriptions, repository topics or repository homepage metadata. Those settings remain manual GitHub web actions. No account metadata or pin changes are claimed as completed here.
 
