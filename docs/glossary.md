@@ -82,7 +82,7 @@ The following entries provide shared working definitions. They are orientation-l
 | Alternative label | A recognised synonym, variant or other label for a concept. | Record the type and source of the variant. |
 | Scope note | Explanation of a concept's intended coverage and limits in a vocabulary. | Use to prevent overbroad or ambiguous application. |
 | Cross-language equivalence | A documented relationship between concepts or labels in different languages. | Do not assume exact one-to-one equivalence; preserve partial, broader, narrower and contested mappings. |
-
+| Negro / Negroes | Historical English racial label for people classified as Black or of African descent in particular contexts; adopted by some Black people and institutions as a self-designation in parts of US history. | Historical term, not a recommended contemporary default. Preserve in quotations, archival titles and analysis; identify who used it, when, for whom and with what purpose. It is distinct from the N-word and from obsolete racial typologies such as *Negroid*. See [Negro / Negroes research dossier](research/NEGRO-NEGROES-HISTORY-RACIALISATION-AND-NAMING-2026-12-02.md). |
 
 ## Status labels
 
