@@ -131,16 +131,13 @@ BLACK HINTERLAND — BEFORE AFRICA, BLACKS: THE DOCS & DATA, Sages & Knowledge T
 
 - [Beauty × Movement — Ecosystem Architecture](docs/BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md) — canonical matrix for Beauty and Movement science/technology and business; NAKEBUSEN, WARENA, IKAI, GENJE ZA WARENA, content, events, governance and R&D boundaries.
 
-
-## Beauty × Movement architecture · 2 December 2026
-
-The current cross-domain framework is maintained in the [Beauty × Movement — Ecosystem Architecture](docs/BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md).
+The framework distinguishes two major domains—**BEAUTY** and **MOVEMENT**—across **Science & Technology** and **Business**. These are opportunity and research maps, not assumed live services or launched products.
 
 - **BEAUTY × Science & Technology:** hair and loc science, BeautyTech, reflective interfaces, salon systems and product research.
-- **BEAUTY × Business:** loc care, salons and studios, cosmetics, retail, wholesale, manufacturing, professional education and exhibitions. These are sector maps, not assumed live NAKEBUSEN offers.
+- **BEAUTY × Business:** loc care, salons and studios, cosmetics, retail, wholesale, manufacturing, professional education and exhibitions.
 - **MOVEMENT × Science & Technology:** movement science, biomechanics, motion systems, sensing, capture, performance infrastructure and creative computing.
-- **MOVEMENT × Business:** dance, choreography, performance, entertainment, production, events, education and creative enterprises. Proposed activity requires market, rights, regulatory and economic validation.
+- **MOVEMENT × Business:** dance, choreography, performance, entertainment, production, events, education and creative enterprises.
 
 **WARENA MOVEMENT** develops the technical and operational systems for movement and performance. **GENJE ZA WARENA** owns the cultural, creative, choreographic and expressive practice. WARENA builds and enables; GENJE creates and embodies.
 
-**ONLY NAKEBUSEN TRANSACTS.** IKAI remains R&D / WIP. Do not promote unlaunched products, events, labs, shows, wholesale or manufacturing as operating offers.
+**IKAI = NAKEBUSEN + WARENA** is integration R&D / WIP, not a merger, separate enterprise, released product or transaction domain. **ONLY NAKEBUSEN TRANSACTS.** Do not promote unlaunched products, events, labs, shows, wholesale or manufacturing as operating offers.
