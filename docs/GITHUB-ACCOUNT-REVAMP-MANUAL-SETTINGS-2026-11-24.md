@@ -267,7 +267,7 @@ The connected GitHub actions available in this workflow can read profile data an
 
 Use only relevant topics, not keyword stuffing:
 
-- **Website:** personal-website, github-pages, naikebusen, loc-care, eldoret, kenya, bilingual
+- **Website:** personal-website, github-pages, nakebusen, loc-care, eldoret, kenya, bilingual
 - **NAKEBUSEN:** loc-care, beauty, dreadlocks, hair-care, eldoret, kenya
 - **WARENA:** systems-engineering, gnu-linux, libre-software, infrastructure, reproducible-builds, local-first
 - **FELOH Corpus:** governance, research, provenance, knowledge-management, documentation, evidence
