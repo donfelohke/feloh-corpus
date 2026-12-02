@@ -102,6 +102,7 @@ This decision governs the current public/private service boundary and records th
 ## 7C. Historical racial terminology and the politics of naming — 2 December 2026
 
 - [NEGRO / NEGROES — History, Racialisation and the Politics of Naming](research/NEGRO-NEGROES-HISTORY-RACIALISATION-AND-NAMING-2026-12-02.md) — etymology, US historical usage, Black self-designation and disagreement, the shift toward Black/African American, archival handling, contemporary editorial practice and global-scope safeguards.
-- [Core Glossary](glossary.md) — concise terminology record with a link to the full dossier.
+- [NEGRO / NEGROES — Deep Dive: Census, Self-Naming, Institutions and African Comparisons](research/NEGRO-NEGROES-DEEP-DIVE-CENSUS-SELF-NAMING-AND-AFRICAN-COMPARISONS-2026-12-02.md) — US census category changes, Black-led institution-building, internal naming debates, reparative archival description and a 2026 comparative study of 53 African countries.
+- [Core Glossary](glossary.md) — concise terminology record with a link to the main dossier.
 
-This is a bounded historical terminology study, not a universal identity taxonomy. It distinguishes archival language from present-day description and does not treat US naming history as a template for all African or diaspora communities.
+This is a bounded historical terminology study, not a universal identity taxonomy. It distinguishes archival language from present-day description and does not treat US naming history as a template for all African or diaspora communities. The companion deep dive is a research document, not a claim that every primary census instrument or regional case study has been exhaustively reviewed.
