@@ -10,6 +10,8 @@ The FELOH Corpus governs shared identity, terminology, domain relationships, evi
 **ONE CORPUS → MANY VIEWS → ONE PRACTICE.**
 
 ## Start here
+- [Knowledge, Meaning & Systems Atlas (2026-12-02)](docs/KNOWLEDGE-MEANING-SYSTEMS-ATLAS-2026-12-02.md) — interdisciplinary framework for philosophy, language, signs, interpretation, knowledge organisation, evidence and semantic technologies.
+- [Core Glossary](docs/glossary.md) · [Terminology, Naming & Translation Register](docs/TERMINOLOGY-AND-TRANSLATION-REGISTER.md) · [Knowledge, Meaning Research Sources](docs/KNOWLEDGE-MEANING-RESEARCH-SOURCES.md) — controlled definitions, language-evidence method and curated references.
 
 - [Kenya 50-claim evidence review (2026-11-27)](docs/KENYA-50-CLAIMS-EVIDENCE-REVIEW-2026-11-27.md) — initial claim-level evidence assessment, source limitations and unresolved primary-source requests.
 - [African Civilizations — Knowledge, Science, Technology and Historical Representation (2026-12-02)](docs/AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) — evidence-layered synthesis of African intellectual traditions, medicine and surgery, metallurgy, cities, trade, environmental knowledge, cartography and Kenya/Eastern Africa research priorities.
