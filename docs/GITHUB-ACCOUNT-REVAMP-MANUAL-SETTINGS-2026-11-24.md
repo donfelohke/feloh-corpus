@@ -294,3 +294,10 @@ Do not pin Gallery or supporting compositor repositories ahead of these six prim
 The authenticated profile read returned the current display name **F3L0H #HisGenjeness** and account login **donfelohke**. The preferred public display name remains **F3L0H 🇰🇪**; the profile editor and pin controls are not exposed through the connected GitHub integration. No account-level change is claimed.
 
 The NAKEBUSEN repository description above has been narrowed to the actual loc-care beauty enterprise. Do not describe NAKEBUSEN as a general technology-services umbrella; WARENA owns the systems-engineering capability.
+
+
+## 14. Portfolio quality release — 2 December 2026
+
+The ten-repository portfolio quality tranche has been merged. The public website's main-branch static validation, ten-test regression suite, GitHub Pages build and deployment workflows passed. The exact merge commits, per-repository CI outcomes, source-level checks, link-audit status and release limitations are recorded in the [Portfolio Quality Release Record](PORTFOLIO-QUALITY-RELEASE-RECORD-2026-12-02.md).
+
+**Still manual:** preferred display name, profile bio and public fields; six pinned repositories; repository descriptions/topics; and signed-out profile verification. The connected profile still reads **F3L0H #HisGenjeness**; the preferred public display name remains **F3L0H 🇰🇪**. Do not mark account settings complete until the manual steps are applied and verified.
