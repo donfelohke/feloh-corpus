@@ -2,7 +2,7 @@
 
 **Register ID:** FELOH-MANIFEST-001  
 **Audit date:** 2026-12-03  
-**Status:** INITIAL BASELINE — METADATA AND README REVIEW COMPLETED; FULL FILE / WORKFLOW AUDIT INCOMPLETE  
+**Status:** INITIAL BASELINE — TEN-REPOSITORY METADATA, README AND RECURSIVE TREE INVENTORY COMPLETED; WORKFLOW CONTENT AND FULL DOCUMENTATION QUALITY AUDIT IN PROGRESS  
 **Authority:** FELOH Corpus; specialist repositories remain authoritative for their own implementation and operational records.  
 **Principle:** ONE CORPUS → MANY VIEWS → ONE PRACTICE.
 
@@ -27,7 +27,7 @@ It extends the existing `docs/corpus-manifest.yml`; it does not create a second 
 
 ## 3. Ten-repository baseline
 
-Repository metadata was queried on 2026-12-03. All ten repositories are public, use `main` as the default branch, and the connected account reports administrative and push permissions. README files were fetched for all ten repositories. These checks do not establish full file-tree completeness, branch rules, workflow health, security posture, deployment state or runtime correctness.
+Repository metadata and recursive Git trees were queried on 2026-12-03. All ten repositories are public, use `main` as the default branch, and the connected account reports administrative and push permissions. All ten README files were fetched. Recursive trees returned without truncation. The inventory totals 735 tracked tree entries across the ten repositories. Workflow files were located, but their contents and run histories have not yet been fully audited. Tree counts do not establish documentation quality, branch rules, security posture, deployment state or runtime correctness.
 
 | Repository | Documentation authority / role | Baseline evidence | Next audit gate |
 |---|---|---|---|
@@ -41,6 +41,32 @@ Repository metadata was queried on 2026-12-03. All ten repositories are public, 
 | `donfelohke/donfelohke.github.io` | Public, bilingual, text-first website; NAKEBUSEN-first customer entry | Repository metadata and README inspected | Audit public facts against NAKEBUSEN source records; inspect build, accessibility, browser/device and live deployment evidence separately |
 | `donfelohke/dwl-guile` | Supporting Guile-configurable dwl compositor engineering | Repository metadata and README inspected | Inspect source, dependency/channel provenance, CI, build reproducibility, test strategy and runtime qualification |
 | `donfelohke/home-service-dwl-guile` | Supporting GNU Guix Home integration for dwl-guile | Repository metadata and README inspected | Inspect upstream lineage, Guix channel provenance, evaluation/build/activation, CI and rollback evidence |
+
+### 3.1 Recursive tree and workflow inventory
+
+| Repository | Tree entries | `docs/` or `wiki/` entries | GitHub Actions workflows |
+|---|---:|---:|---|
+| FELOH Corpus | 207 | 120 | 2 |
+| NAKEBUSEN | 49 | 38 | 1 |
+| WARENA | 101 | 88 | 1 |
+| IKAI | 92 | 58 | 1 |
+| GENJE | 49 | 38 | 1 |
+| Gallery | 26 | 11 | 1 |
+| Profile | 12 | 6 | 0 |
+| Public website | 129 | 77 | 3 |
+| dwl-guile | 42 | 4 | 0 |
+| home-service-dwl-guile | 28 | 6 | 0 |
+| **Total** | **735** | **446** | **10** |
+
+The `docs/` or `wiki/` count is a path-prefix count, not a quality score or count of substantive Markdown pages. Workflow counts are files found under `.github/workflows/`, not passing checks.
+
+Observed workflow filenames:
+- Corpus: `ecosystem-link-integrity.yml`, `knowledge-base-validation.yml`.
+- NAKEBUSEN, WARENA, IKAI, GENJE and Gallery: `validate.yml` in each repository.
+- Public website: `html-check.yml`, `pages.yml`, `site-checks.yml`.
+- Profile, dwl-guile and home-service-dwl-guile: no workflow files found under `.github/workflows/` in the current recursive tree.
+
+No conclusion about CI health or build reproducibility is drawn from file presence alone. The three repositories without workflow files are candidates for a later CI assessment, not automatic mandates to add workflows; the appropriate checks depend on their actual build and maintenance model.
 
 ## 4. Current open pull-request register
 
@@ -116,9 +142,9 @@ A merged document is not proof of implementation. A passing documentation check 
 
 ## 10. Audit limitations
 
-This 2026-12-03 baseline verifies repository metadata and README presence/content for all ten repositories, selected Corpus documentation, and open PR search results. It does **not** yet verify:
+This 2026-12-03 baseline verifies repository metadata, all ten README files, recursive Git trees (735 entries, no truncated responses), selected Corpus documentation, and open PR search results. It does **not** yet verify:
 
-- every file or nested documentation directory;
+- substantive content and quality of every file or nested documentation directory;
 - workflow definitions, latest run results or required checks;
 - branch protection / ruleset configuration;
 - dependency, licence or security scans;
