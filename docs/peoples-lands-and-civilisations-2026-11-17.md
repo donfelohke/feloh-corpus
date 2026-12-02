@@ -367,3 +367,9 @@ The following sources are research entry points. They are not a substitute for r
 ## Programme alignment — 22 November 2026
 
 Use [BLACK HINTERLAND — BEFORE AFRICA](BLACK-HINTERLAND-BEFORE-AFRICA-MASTER-DOSSIER-2026-11-22.md) as the integrated chronology and geography framework. Keep peoples, territories, languages, polities, archaeological cultures and genetic populations as distinct registers. Extend the atlas beyond state boundaries and include ecological regions, island histories, interior networks and diaspora connections. All mapped community territories require source attribution, uncertainty and sensitivity review.
+
+ 
+## 2026-12-02 research extensions
+
+- [Turkana intellectual history — oral knowledge and pastoral reasoning](research/TURKANA-INTELLECTUAL-HISTORY-ORAL-KNOWLEDGE-AND-PASTORAL-REASONING-2026-12-02.md) — a locality- and source-sensitive regional study of oral histories, pastoral ecology, institutions and language.
+- [African deep-time population evidence update — Takarkori and southern African genomes](research/AFRICAN-DEEP-TIME-POPULATION-EVIDENCE-UPDATE-TAKARKORI-SOUTHERN-AFRICA-2026-12-02.md) — integrates two major ancient-genome studies without equating ancestry, archaeological culture, language or modern identity.
