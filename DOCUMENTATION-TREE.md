@@ -141,6 +141,15 @@ All material remains RESEARCH unless a specific claim or deliverable has its own
 
 ## 14. African intellectual history and deep-time evidence — 2 December 2026
 
+- Oruka Sage Philosophy: primary texts, project method, critical debates, gender representation and translation.
+- Women and epistemic authority: feminist critique, recognition, archival gaps and situated knowledge.
+- Kenyan intellectual traditions: academic philosophy, religious thought, literary and language work, political and ecological reasoning, institutions and canon formation.
+- Research method: oral history, consent, translation, attribution, preservation, access and Indigenous data governance.
+- Turkana intellectual history: oral memory, pastoral reasoning, ecological knowledge, language, institutions and community-governed research.
+- African deep-time population evidence: Takarkori and southern African ancient genomes, with sample limits and strict separation of genetic ancestry from present-day identity.
+- Specialist interpretation: IKAI links participant authority and knowledge governance; GENJE links oral/cultural memory to contemporary creative provenance. WARENA is not assigned ownership of this historical research.
+- Status: literature synthesis / RESEARCH. No new fieldwork, interviews, community archive, genomic analysis or deployment is claimed.
+
 - Canonical source of record: FELOH Corpus research dossiers under `docs/research/`.
 - Oruka Sage Philosophy: primary texts, project method, critical debates, gender representation and translation.
 - Turkana intellectual history: oral memory, pastoral reasoning, ecological knowledge, language, social institutions and community-governed research.
