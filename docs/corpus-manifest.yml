@@ -134,6 +134,11 @@ pull_requests_as_of_2026_12_03:
     title: "Restore ecosystem programme on current main"
     state: "OPEN_DRAFT"
     handling: "Replacement for #136; includes all-ten-repository local link workflow correction"
+  - repository: "donfelohke/donfelohke.github.io"
+    number: 247
+    title: "Remove superseded Eldoret Plus Code directions"
+    state: "OPEN_DRAFT"
+    handling: "Reconcile derivative roadmap and historical research with approved location facts"
   - repository: "donfelohke/WARENA"
     number: 77
     title: "Research NeXT, GNUstep, DEVA3, MAVERIK and spatial alternatives"
