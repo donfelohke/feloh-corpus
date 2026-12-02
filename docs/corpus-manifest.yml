@@ -8,7 +8,9 @@ repository:
   name: "donfelohke/feloh-corpus"
   default_branch: "main"
   role: "Canonical governance, shared terminology, architecture, and decision provenance"
-  inventory_status: "PARTIAL: README inspected; full tree and workflows not yet audited"
+  inventory_status: "INITIAL TEN-REPOSITORY METADATA AND README REVIEW COMPLETED 2026-12-03; full file trees, workflows, branch rules, security and runtime evidence remain unaudited"
+  documentation_register: "docs/FELOH-DOCUMENTATION-REGISTER-2026-12-03.md"
+  last_audited: "2026-12-03"
 canonical_rules:
   - "Do not replace a canonical document without inspecting its current content and authority."
   - "A claim is not an implementation."
@@ -21,57 +23,57 @@ repositories:
   - id: REPO-CORPUS
     name: "donfelohke/feloh-corpus"
     role: "Shared canon and decision provenance"
-    status: "EXISTENCE_VERIFIED"
-    evidence: "Repository search and README inspection"
+    status: "METADATA_AND_README_REVIEWED"
+    evidence: "Repository metadata, README, docs index, existing manifest and wiki-system proposal inspected 2026-12-03"
   - id: REPO-SITE
     name: "donfelohke/donfelohke.github.io"
     role: "Public website and approved public views"
-    status: "EXISTENCE_VERIFIED"
-    evidence: "Repository search; detailed content audit pending"
+    status: "METADATA_AND_README_REVIEWED"
+    evidence: "Repository metadata and README inspected 2026-12-03; full source, workflow and deployed-site checks pending"
   - id: REPO-WARENA
     name: "donfelohke/WARENA"
     role: "Computing systems, reproducibility, networking, and recovery"
-    status: "EXISTENCE_VERIFIED"
-    evidence: "Repository search and README inspection"
+    status: "METADATA_AND_README_REVIEWED"
+    evidence: "Repository metadata and README inspected 2026-12-03; open PRs #77 and #78 recorded for review"
   - id: REPO-NAKEBUSEN
     name: "donfelohke/NAKEBUSEN"
     role: "Beauty craft, approved public information, and business operations"
-    status: "EXISTENCE_VERIFIED"
-    evidence: "Repository search and README inspection"
+    status: "METADATA_AND_README_REVIEWED"
+    evidence: "Repository metadata and README inspected 2026-12-03; full service and operational source audit pending"
   - id: REPO-GENJE
     name: "donfelohke/Genje"
     role: "Creative technology, livecoding, performance, and embodied practice"
-    status: "EXISTENCE_VERIFIED"
-    evidence: "Repository search"
+    status: "METADATA_AND_README_REVIEWED"
+    evidence: "Repository metadata and README inspected 2026-12-03; full creative provenance audit pending"
   - id: REPO-IKAI
     name: "donfelohke/Ikai"
-    role: "Reflexive-compute research and privacy boundaries"
-    status: "EXISTENCE_VERIFIED"
-    evidence: "Repository search"
+    role: "Reflective-compute research and privacy boundaries"
+    status: "METADATA_AND_README_REVIEWED"
+    evidence: "Repository metadata and README inspected 2026-12-03; full research, experiment and Pages audit pending"
   - id: REPO-GALLERY
     name: "donfelohke/Gallery"
     role: "Curated assets and rights records"
-    status: "EXISTENCE_VERIFIED"
-    evidence: "Repository search"
+    status: "METADATA_AND_README_REVIEWED"
+    evidence: "Repository metadata and README inspected 2026-12-03; item-level rights and consent review pending"
   - id: REPO-PROFILE
     name: "donfelohke/donfelohke"
     role: "Founder identity and public repository navigation"
-    status: "EXISTENCE_VERIFIED"
-    evidence: "Repository search and ecosystem alignment documentation"
+    status: "METADATA_AND_README_REVIEWED"
+    evidence: "Repository metadata and README inspected 2026-12-03; account-level pins, descriptions and topics require separate review"
   - id: REPO-DWL-GUILE
     name: "donfelohke/dwl-guile"
     role: "Supporting WARENA Guile-configurable Wayland compositor engineering"
-    status: "EXISTENCE_VERIFIED"
-    evidence: "Repository search and ecosystem alignment documentation"
+    status: "METADATA_AND_README_REVIEWED"
+    evidence: "Repository metadata and README inspected 2026-12-03; full source, CI, build and runtime qualification pending"
   - id: REPO-HOME-SERVICE-DWL-GUILE
     name: "donfelohke/home-service-dwl-guile"
     role: "Supporting WARENA GNU Guix Home integration"
-    status: "EXISTENCE_VERIFIED"
-    evidence: "Repository search and ecosystem alignment documentation"
+    status: "METADATA_AND_README_REVIEWED"
+    evidence: "Repository metadata and README inspected 2026-12-03; full source, upstream, Guix evaluation and activation audit pending"
 topic_registers:
   status: "LOCATED_AND_UPDATED"
   primary_path: "docs/MASTER-TOPIC-REGISTER.md"
-  notes: "The master topic register is located and now includes the 2026-11-24 ecosystem and cooperative-infrastructure records. Full topic-by-topic source coverage remains incomplete."
+  notes: "The master topic register is located and includes ecosystem and cooperative-infrastructure records. Full topic-by-topic source coverage remains incomplete."
 evidence_policy:
   evidence_statuses:
     - VERIFIED
@@ -91,7 +93,7 @@ evidence_policy:
   rule: "Evidence status and lifecycle status are separate dimensions."
 upgrade_stages:
   - id: A
-    name: "Repository and file inventory"
+    name: "Repository metadata, file inventory and documentation coverage"
     status: "IN_PROGRESS"
   - id: B
     name: "Metadata and source/claim schema"
@@ -109,19 +111,34 @@ upgrade_stages:
     name: "Release manifest, checksums, export, and restoration test"
     status: "PROPOSED"
 open_questions:
-  - "Audit existing repository tree, workflows, and branch protections before selecting a build tool."
-  - "Locate and reconcile existing canonical documents and topic registers."
+  - "Complete full file-tree and workflow inventory for all ten repositories."
+  - "Inspect branch protection and ruleset configuration before recommending settings changes."
+  - "Reconcile existing canonical documents, topic registers and current open pull requests."
   - "Determine whether restricted research requires a separate private repository."
   - "Confirm licensing and attribution rules for each content class."
-  - "Choose a static-site and search implementation only after inspecting existing Pages configuration."
-
+  - "Choose any static-site or search implementation only after inspecting existing Pages configuration and offline requirements."
+  - "Verify runtime, deployment, accessibility, asset rights and consent separately from documentation or merge status."
+open_pull_requests_as_of_2026_12_03:
+  - repository: "donfelohke/feloh-corpus"
+    number: 136
+    title: "Brand ecosystem research, identity standards and implementation registers"
+    state: "OPEN_DRAFT"
+    handling: "Review existing work; avoid duplicating its five changed files"
+  - repository: "donfelohke/WARENA"
+    number: 77
+    title: "Research NeXT, GNUstep, DEVA3, MAVERIK and spatial alternatives"
+    state: "OPEN"
+  - repository: "donfelohke/WARENA"
+    number: 78
+    title: "Define Gate B GNUstep and Gershwin Guix qualification"
+    state: "OPEN"
 ecosystem_alignment:
-  last_updated: "2026-11-24"
+  last_updated: "2026-12-03"
   canonical_brand_platform: "docs/NAKEBUSEN-WARENA-BRAND-PLATFORM-2026-11-24.md"
   alignment_record: "docs/ECOSYSTEM-ALIGNMENT-2026-11-24.md"
   cooperative_infrastructure_research:
     - "docs/research/COOPERATIVE-DIGITAL-INFRASTRUCTURE-CROSS-DOMAIN-UPDATE-2026-11-23.md"
     - "https://github.com/donfelohke/WARENA/blob/main/docs/research/cooperative-networking-and-self-hosted-services-2026-11-23.md"
     - "https://github.com/donfelohke/Genje/blob/main/docs/research/GENJE-COOPERATIVE-NETWORKS-AND-EMBODIED-MEDIA-2026-11-23.md"
-  website_change_policy: "Public website repository is excluded from this integration phase; no website files were modified."
-  audit_limit: "Repository inventory and selected documentation were inspected; full nested-file, workflow, build, test, deployment and external-source verification remains pending."
+  website_change_policy: "Public website is a publication surface and is audited separately; this Corpus register does not authorise website changes."
+  audit_limit: "Repository metadata and all ten README files were inspected; selected Corpus records and open PRs were inspected. Full nested-file, workflow, build, test, deployment, branch-rules, security, runtime and external-source verification remains pending."
