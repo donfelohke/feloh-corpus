@@ -63,13 +63,13 @@ Use concise descriptions that explain the actual project without claiming unveri
 | Repository | Suggested description |
 |---|---|
 | `donfelohke.github.io` | Public home for Don Feloh: NAKEBUSEN enterprise, WARENA systems engineering, IKAI research, GENJE creative practice and FELOH Corpus |
-| `NAKEBUSEN` | Natural loc care and practical technical services in Eldoret, Kenya — the primary enterprise and sole transaction interface |
+| `NAKEBUSEN` | Loc care and natural-hair craft in Eldoret, Kenya — the primary beauty enterprise and sole transaction interface |
 | `WARENA` | Libre-first, local-first systems engineering, GNU/Linux, infrastructure and reproducible computing |
 | `feloh-corpus` | Shared canon, research governance, evidence, provenance and cross-project indexes |
 | `Ikai` | Reflective-computing, mirror-systems and human-directed interaction research — work in progress |
 | `Genje` | Genge-rooted sound, livecoding, movement, choreography and embodied creative practice |
 | `Gallery` | Asset provenance, rights, consent and approval records for the FELOH ecosystem |
-| `donfelohke` | GitHub profile and project index for Felix Lwova · Don Feloh |
+| `donfelohke` | Profile README and public project index for F3L0H / @donfelohke |
 | `dwl-guile` | Guile-configurable dwl Wayland compositor with REPL — supporting WARENA engineering project |
 | `home-service-dwl-guile` | GNU Guix Home service for dwl-guile configuration in Guile Scheme |
 
@@ -287,3 +287,10 @@ Use only relevant topics, not keyword stuffing:
 6. Genje
 
 Do not pin Gallery or supporting compositor repositories ahead of these six primary discovery destinations. Set repository homepage URLs only where a maintained public destination genuinely exists; do not use the umbrella website to fill every blank field.
+
+
+## 13. Connected-account recheck — 2 December 2026
+
+The authenticated profile read returned the current display name **F3L0H #HisGenjeness** and account login **donfelohke**. The preferred public display name remains **F3L0H 🇰🇪**; the profile editor and pin controls are not exposed through the connected GitHub integration. No account-level change is claimed.
+
+The NAKEBUSEN repository description above has been narrowed to the actual loc-care beauty enterprise. Do not describe NAKEBUSEN as a general technology-services umbrella; WARENA owns the systems-engineering capability.
