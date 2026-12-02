@@ -228,13 +228,15 @@ These are scholarly secondary reference articles, not primary historical sources
 
 Use the current Corpus glossary and owner-confirmed identity records as the authority for ecosystem names. The following distinctions are mandatory:
 
-- **GENJE:** the authored English interpretation is **GREATNESS**. Linguistic and popular-culture uses of *genje* must be recorded separately, with language, speaker/community, context and source.
-- **WARENA:** the authored English interpretation is **THE POWERFUL**. Its technical expansion, **Warena Architecture Re Network/ed Artefact**, is a separate authored construction and must not be presented as the etymology or translation of the Sheng word *warena*.
-- **GENJE ZA WARENA:** the preferred creative identity/brand phrase. Do not replace GENJE's authored interpretation with an invented literal translation of the full phrase.
-- **IKAI:** the founder-provided Turkana naming note is attributed and retained as such; do not claim independent linguistic validation unless documented.
-- **NAKEBUSEN:** linguistic and cultural claims about the name remain subject to source and speaker validation; do not turn an owner-provided interpretation into a verified dictionary entry without evidence.
+- **FELOH:** the human author and founder. Attribute creative and technical authorship to the person; do not turn FELOH into an additional commercial division or use the superseded verb-based ecosystem formula.
+- **NAKEBUSEN:** **GRACE**; the primary customer-facing enterprise and the only current transaction interface. **ONLY NAKEBUSEN TRANSACTS.**
+- **WARENA:** **GRIT**; the authored English interpretation is **THE POWERFUL**. Its technical expansion, **Warena Architecture Re Network/ed Artefact**, is a separate authored construction and must not be presented as the etymology or translation of the Sheng word *warena*.
+- **GENJE:** **GLORY**; the authored English interpretation is **GREATNESS**. Linguistic and popular-culture uses of *genje* must be recorded separately, with language, speaker/community, context and source.
+- **IKAI:** a reflective-computing research practice. The founder-provided Turkana naming note is attributed and retained as such; do not claim independent linguistic validation unless documented.
+- **GENJE ZA WARENA:** the preferred creative identity/brand phrase. Do not replace the separate authored interpretations of GENJE and WARENA with an invented literal translation of the full phrase.
+- **NAKEBUSEN · WARENA POWERED:** preserve the commercial boundary: WARENA provides capability; NAKEBUSEN owns customer-facing transactions.
 
-The current Corpus glossary is the canonical shared terminology record. This atlas explains disciplines and methods; it does not silently override identity decisions.
+These are ecosystem identity and authorship decisions, not dictionary definitions or claims of linguistic etymology. The current Corpus glossary and specialist source records remain authoritative. This atlas explains disciplines and methods; it does not silently override identity decisions.
 
 ## 10. Status and maintenance
 
