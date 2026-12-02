@@ -1,6 +1,6 @@
 # FELOH Corpus — One Corpus · Many Views · One Practice
 
-**Human author:** Felix Lwova · Don Feloh · [@donfelohke](https://github.com/donfelohke)  
+**Founder & author:** Felix Lwova · Don Feloh · [@donfelohke](https://github.com/donfelohke)  
 **Constitutional source of record:** this repository  
 **Public entry:** [donfelohke.github.io](https://donfelohke.github.io/)  
 **Programme:** [Coordinated GitHub revamp · Issue #78](https://github.com/donfelohke/feloh-corpus/issues/78)
