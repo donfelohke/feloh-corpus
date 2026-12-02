@@ -4,7 +4,7 @@ This glossary records working meanings for terms used across the corpus. A defin
 
 | Term | Working meaning | Boundary or note |
 |---|---|---|
-| FELOH | Human-authored generative and expressive practice within the wider ecosystem. | FELOH generates. |
+| FELOH | Human author and founder associated with the ecosystem's creative and technical work. | Human authorship attribution; not a separate commercial or operating division. |
 | NAKEBUSEN | Parent enterprise and only commercial interface, bringing beauty craft and practical digital services under one public identity. Current proposition: **Beautiful Roots. Sovereign Systems.** | Service scope, prices and availability require current approval. |
 | LOCS · CROWN | NAKEBUSEN customer-facing path for loc care, styling and beauty craft. | Service scope, prices, location and availability require current approval. |
 | DIGITAL · WARENA | NAKEBUSEN customer-facing path for practical technology and systems services. | WARENA is the systems architecture identity powering this practice. |
@@ -15,7 +15,7 @@ This glossary records working meanings for terms used across the corpus. A defin
 | genjeness | Creative English–Sheng formation used to express a quality, state or presence associated with *genje*. | Authored/pop-cultural usage; not a fixed dictionary definition. |
 | His Genjeness | Honorific/identity expression playing on formal English titles and the creative term *genjeness*. | Personal creative identity expression; do not universalise as a general Sheng honorific. |
 | IKAI | Turkana female name meaning **home**; reflective, embodied and spatial-computing research. | Owner-confirmed 2026-11-17. “Reflective Compute” is a functional descriptor; “a mirror, not a judge” is a metaphor, not a translation. Research, not a released product. See [name record](research-briefs/ikai-name-exploration-2026-11.md). |
-| GENJE | Cultural and creative practice spanning Genge, livecoding, performance, movement and choreohacking; authored English interpretation: **GREATNESS**. | See [name exploration brief](research-briefs/genje-name-exploration-2026-11.md). Keep this authored interpretation separate from attested Sheng senses and from claims of verified etymology. GENJE embodies. |
+| GENJE | Cultural and creative practice spanning Genge, livecoding, performance, movement and choreohacking; authored English interpretation: **GREATNESS**. | See [name exploration brief](research-briefs/genje-name-exploration-2026-11.md). Keep this authored interpretation separate from attested Sheng senses and from claims of verified etymology. |
 | GENJE ZA WARENA | Preferred creative identity and collaboration phrase. | Preserve GENJE = authored interpretation GREATNESS and WARENA = authored interpretation THE POWERFUL as distinct meanings; the combined phrase is not a literal translation or separate commercial division. |
 | Don Feloh / Felix Lwova / #HisGenjeness | Human founder, author and creative/technical practitioner identity. | Preserve human authorship and attribution. |
 | FELOH Corpus | Shared source of record for terminology, governance, evidence standards, provenance and cross-domain indexes. | Specialist repositories own their domain-specific material. |
