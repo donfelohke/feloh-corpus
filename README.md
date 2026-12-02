@@ -149,3 +149,7 @@ Use the [FELOH GitHub Portfolio — Experience, Documentation and Assurance Stan
 ## Project-specific quality and assurance
 
 - [Quality, documentation and release assurance review](docs/QUALITY-AND-ASSURANCE-2026-12-03.md) — current project-specific standards, priorities and evidence required for trustworthy publication or release.
+
+## GitHub account settings
+
+- [Canonical account and repository metadata settings](docs/GITHUB-ACCOUNT-SETTINGS-CANONICAL-2026-12-03.md) — copy-ready profile fields, six pinned repositories, repository descriptions/topics and manual verification.
