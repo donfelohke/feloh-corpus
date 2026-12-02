@@ -2,7 +2,7 @@
 
 **Register ID:** FELOH-MANIFEST-001  
 **Audit date:** 2026-12-03  
-**Status:** TEN-REPOSITORY METADATA, README, RECURSIVE TREE AND WORKFLOW-FILE REVIEW COMPLETED; WORKFLOW RUN / FULL DOCUMENTATION QUALITY AUDIT IN PROGRESS  
+**Status:** TEN-REPOSITORY METADATA, README, RECURSIVE TREE AND WORKFLOW SOURCE REVIEW COMPLETED; SELECTED WORKFLOW RUNS REVIEWED; FULL DOCUMENTATION QUALITY AUDIT IN PROGRESS  
 **Authority:** FELOH Corpus; specialist repositories remain authoritative for their own implementation and operational records.  
 **Principle:** ONE CORPUS → MANY VIEWS → ONE PRACTICE.
 
@@ -27,7 +27,7 @@ It extends the existing `docs/corpus-manifest.yml`; it does not create a second 
 
 ## 3. Ten-repository baseline
 
-Repository metadata and recursive Git trees were queried on 2026-12-03. All ten repositories are public, use `main` as the default branch, and the connected account reports administrative and push permissions. All ten README files were fetched. Recursive trees returned without truncation. The inventory totals 735 tracked tree entries across the ten repositories. Workflow files were located, but their contents and run histories have not yet been fully audited. Tree counts do not establish documentation quality, branch rules, security posture, deployment state or runtime correctness.
+Repository metadata and recursive Git trees were queried on 2026-12-03. All ten repositories are public, use `main` as the default branch, and the connected account reports administrative and push permissions. All ten README files were fetched. Recursive trees returned without truncation. The inventory totals 735 tracked tree entries across the ten repositories. A fresh 2026-12-03 path recount found 449 entries under `docs/`, `doc/` or `wiki/` (including directories), containing 433 files; an additional 73 entries under top-level `research/` contain 60 files. Thus 493 documentation/research files are present in those locations. Workflow source files were inspected and selected run histories were reviewed; this remains a point-in-time inventory, not a completed quality audit. Tree counts do not establish documentation quality, branch rules, security posture, deployment state or runtime correctness.
 
 | Repository | Documentation authority / role | Baseline evidence | Next audit gate |
 |---|---|---|---|
@@ -54,11 +54,11 @@ Repository metadata and recursive Git trees were queried on 2026-12-03. All ten 
 | Gallery | 26 | 11 | 1 |
 | Profile | 12 | 6 | 0 |
 | Public website | 129 | 77 | 3 |
-| dwl-guile | 42 | 4 | 0 |
+| dwl-guile | 42 | 7 | 0 |
 | home-service-dwl-guile | 28 | 6 | 0 |
-| **Total** | **735** | **446** | **10** |
+| **Total** | **735** | **449** | **10** |
 
-The `docs/` or `wiki/` count is a path-prefix count, not a quality score or count of substantive Markdown pages. Workflow counts are files found under `.github/workflows/`, not passing checks.
+The `docs/`, `doc/` or `wiki/` count is a path-prefix count and includes directories; it is not a count of substantive Markdown pages or a quality score. A separate file-only count found 433 files in those locations. Top-level `research/` adds 73 tree entries, including 60 files. Workflow counts are files found under `.github/workflows/`, not passing checks.
 
 Observed workflow filenames:
 - Corpus: `ecosystem-link-integrity.yml`, `knowledge-base-validation.yml`.
@@ -75,17 +75,19 @@ The ten located workflow files were opened and inspected at source level. Initia
 
 Workflow source inspection is not a run-history audit. Latest run results, branch protection / required checks, dependency/security scanning and actual build/runtime evidence remain unverified. No conclusion about CI health or build reproducibility is drawn from file presence or YAML contents alone.
 
-## 4. Current open pull-request register
+## 4. Current pull-request register
 
-Open PRs were searched on 2026-12-03.
+Pull-request states and checks were refreshed on 2026-12-03.
 
 | Repository | PR | Current state | Handling |
 |---|---|---|---|
-| FELOH Corpus | [#136 — Brand ecosystem research, identity standards and implementation registers](https://github.com/donfelohke/feloh-corpus/pull/136) | Open, draft; 5 files, 1,131 additions; mergeability not confirmed | Review as an existing substantive tranche. Do not duplicate its brand, strategy, legal/IP or digital-audit documents. |
+| FELOH Corpus | [#136](https://github.com/donfelohke/feloh-corpus/pull/136) | Closed, not merged; diverged from `main` | Superseded by replacement PR #142; five-file programme carried forward. |
 | WARENA | [#77 — NeXT, GNUstep, DEVA3, MAVERIK and spatial alternatives research](https://github.com/donfelohke/WARENA/pull/77) | Open | Review on its own technical merits and evidence boundaries. |
-| WARENA | [#78 — Gate B GNUstep and Gershwin Guix qualification](https://github.com/donfelohke/WARENA/pull/78) | Open | Review against upstream provenance, reproducibility and explicit qualification criteria. |
+| WARENA | [#77 — NeXT/GNUstep/DEVA3/MAVERIK research](https://github.com/donfelohke/WARENA/pull/77) | Open; documentation-baseline check passed; review comments submitted | Improve full bibliographic metadata, source types, commit pins and claim-to-source mapping. |
 
-No open PRs were returned by the search for NAKEBUSEN, IKAI, GENJE, Gallery, profile, public website, dwl-guile or home-service-dwl-guile. This search result is a snapshot, not a claim that no issues or unmerged work exist.
+| WARENA | [#78 — Gate B GNUstep/Gershwin qualification](https://github.com/donfelohke/WARENA/pull/78) | Open; documentation-baseline check passed; review comments submitted | Gate B correctly remains NOT PASSED until package, build, runtime and recovery evidence exists. |
+
+NAKEBUSEN PR #51 and public website PR #241 both merged on 2026-12-02. Their source merges do not establish live deployment or post-merge manual QA.
 
 ## 5. Documentation standard
 
@@ -140,7 +142,7 @@ A merged document is not proof of implementation. A passing documentation check 
 
 ## 9. Immediate next actions
 
-1. Review the existing Corpus PR #136 and WARENA PRs #77/#78; do not duplicate their work.
+1. Track Corpus PRs #141 and #142 separately; #136 is closed and superseded. WARENA #77/#78 have received non-approval review comments.
 2. Inspect all ten repository trees and documentation/workflow directories before proposing a shared template migration.
 3. Reconcile the Corpus manifest and this register after the full-tree pass.
 4. Audit specialist source records in this order: NAKEBUSEN customer/service truth; WARENA engineering truth; IKAI research truth; GENJE creative provenance; Gallery rights/consent.
@@ -149,10 +151,10 @@ A merged document is not proof of implementation. A passing documentation check 
 
 ## 10. Audit limitations
 
-This 2026-12-03 baseline verifies repository metadata, all ten README files, recursive Git trees (735 entries, no truncated responses), all ten located workflow files at source level, selected Corpus documentation, and open PR search results. It does **not** yet verify:
+This 2026-12-03 baseline verifies repository metadata, all ten README files, recursive Git trees (735 entries, no truncated responses), documentation path counts, all ten located workflow files at source level, selected workflow run logs, selected Corpus documents, and current PR states. It does **not** yet verify:
 
 - substantive content and quality of every file or nested documentation directory;
-- latest workflow run results or required checks / branch-protection enforcement;
+- all workflow run histories or required-check / branch-protection enforcement;
 - branch protection / ruleset configuration;
 - dependency, licence or security scans;
 - build reproducibility, runtime operation or hardware compatibility;
@@ -165,3 +167,10 @@ These are open audit tasks, not presumed failures. Update this register only whe
 ---
 
 **Governing rule:** Documentation describes what is known, decided, implemented and tested—without collapsing those states into one another.
+
+
+## 11. Newly identified CI coverage defect
+
+The Corpus `ecosystem-link-integrity.yml` workflow was inspected through the PR #142 run log. On pull-request events, the nine specialist/public repositories were skipped at checkout and Lychee scanned only `repositories/feloh-corpus` in offline mode. The workflow's job name therefore overstated PR coverage. A correction has been committed to the replacement documentation branch in PR #142: all ten repositories are checked out for PRs and local Markdown/HTML/Org link checks target the complete repository set. The updated workflow's own run must confirm that all nine non-Corpus checkout steps execute before this correction is considered validated. Scheduled/manual/default-branch runs continue to perform the network-enabled scan.
+
+The correction is not yet merged and does not establish external-link validity, semantic correctness, or full documentation quality.
