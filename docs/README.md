@@ -21,7 +21,6 @@
 ## 3. GitHub security and branch governance
 
 - [GitHub Repository Security and Branch Governance Audit · 29 November 2026](GITHUB-REPOSITORY-SECURITY-AND-BRANCH-GOVERNANCE-AUDIT-2026-11-29.md) — verified active rulesets, inaccessible legacy branch-protection endpoints, branch cleanup safeguards and recommended baseline. Read-only audit; no settings changed.
-- [GitHub Actions Event and Token-Scope Review · 3 December 2026](GITHUB-ACTIONS-EVENT-AND-TOKEN-SCOPE-REVIEW-2026-12-03.md) — ten-repository workflow-trigger and permission review following GitHub's December 2 pull_request_target enforcement. No use of that event found in the inspected workflows.
 
 ## 4. Programme status and audit
 
@@ -63,6 +62,8 @@ The four practice domains are distinct. **FELOH is the human author.** GENJE is 
 
 These are research and proposals only; they do not imply programme launch, integration, partnership or deployment.
 
+
+
 - [Repository governance](../GOVERNANCE.md) · [Contributing](../CONTRIBUTING.md) · [Security](../SECURITY.md).
 - [Evidence and editorial standards](../EVIDENCE-AND-EDITORIAL-STANDARDS.md) · [Evidence and provenance method](../EVIDENCE-AND-PROVENANCE-METHOD.md).
 - [Source register](source-register.md) · [Decision provenance](decision-provenance.md) · [Succession and stewardship](succession.md).
@@ -86,8 +87,12 @@ The new dossier expands the master programme; it does not replace it. Historical
 
 These are research dossiers and literature syntheses, not fieldwork or community-authored records. The Corpus owns the shared historical framework; IKAI and GENJE retain bounded interpretive responsibilities.
 
+
+
 - [#NotYetUhuru — The Unfinished Independence](not-yet-uhuru/README.md) — research dossier, source register and editorial/visual system; baseline research, not a completed audit.
+
 - [Kenya 50-claim evidence review (2026-11-27)](KENYA-50-CLAIMS-EVIDENCE-REVIEW-2026-11-27.md) — initial review; empirical claims, metaphysical propositions and serious allegations are kept distinct.
+
 - [Comprehensive reference index](REFERENCE-INDEX.md) — all research programmes, topic archives, bibliographies and historical records.
 - [Documentation and repository map](../DOCUMENTATION-TREE.md) — ownership, authority and repository-level structure.
 
@@ -97,6 +102,7 @@ Use the reference index for historical or specialist topic discovery. Use the cu
 
 - [Cross-domain research synthesis](research/COOPERATIVE-FEDERATED-COMPUTING-AND-EMBODIED-INTERACTION-SYNTHESIS-2026-11-27.md) — Cathedral/Bazaar/Cooperative framework; GNU/Linux and GNU/Hurd service architecture; Guix; human-governed agents; spatial XR and real-time I/O; livecoding; Fediverse/federation; independent workers and cooperative infrastructure.
 - Specialist source records remain authoritative in [WARENA](https://github.com/donfelohke/WARENA), [IKAI](https://github.com/donfelohke/Ikai) and [GENJE](https://github.com/donfelohke/Genje). This synthesis does not create a new product, legal structure or implementation claim.
+
 
 ## 2026-11-30 service and publication decision
 
@@ -120,9 +126,15 @@ This is a bounded historical terminology study, not a universal identity taxonom
 
 - [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared expectations for navigation, copy, design, accessibility, working interactions, engagement, security, verification and release evidence.
 
+
 ## Release evidence
 
 - [Portfolio Quality Release Record · 2 December 2026](PORTFOLIO-QUALITY-RELEASE-RECORD-2026-12-02.md) — ten merged repository updates, main-branch CI, Pages deployment evidence and remaining manual account work.
+
+
+## 3A. GitHub Actions security review · 3 December 2026
+
+- [GitHub Actions Event and Token-Scope Review · 3 December 2026](GITHUB-ACTIONS-EVENT-AND-TOKEN-SCOPE-REVIEW-2026-12-03.md) — inspected ten workflow files across seven repositories; no `pull_request_target` trigger found. Static source review only; effective account/repository settings are not asserted.
 
 ## Quality and assurance
 
