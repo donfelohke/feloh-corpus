@@ -121,3 +121,12 @@ This is a bounded historical terminology study, not a universal identity taxonom
 ## Beauty × Movement ecosystem architecture · 2 December 2026
 
 - [Beauty × Movement — Ecosystem Architecture](BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md) — canonical Beauty/Movement matrix, specialist responsibilities, content and events, commercial boundaries, evidence states and research roadmap.
+
+## 8. Brand, practice and protection programme · 2 December 2026
+
+- [Brand Architecture, Research & Identity Standards](BRAND-ECOSYSTEM-ARCHITECTURE-AND-IDENTITY-STANDARDS-2026-12-02.md) — canonical relationship alignment, naming rules, context-native shared colour foundation, practice accents, typography, logo, photography and release gates. Strategic addendum; proposed visual extensions require approval.
+- [WARENA · GENJE · IKAI Practice Strategy](WARENA-GENJE-IKAI-PRACTICE-STRATEGY-2026-12-02.md) — capability families, creative production workflow, reflective-computing research programmes, maturity gates and 90-day priorities. Does not claim product or deployment status.
+- [Legal, IP & International Protection Register](LEGAL-IP-AND-INTERNATIONAL-PROTECTION-REGISTER-2026-12-02.md) — ownership decision, KIPI search/filing workflow, Nice classes, copyright, privacy, cultural rights and Madrid-system sequencing. Preliminary research, not legal advice or clearance.
+- [Digital Ecosystem Audit & Implementation Register](DIGITAL-ECOSYSTEM-AUDIT-AND-IMPLEMENTATION-2026-12-02.md) — connected repository inventory, website audit, unresolved price/location conflicts, account settings and implementation acceptance gates.
+
+The NAKEBUSEN market and unit-economics research remains in the NAKEBUSEN repository, which owns its service, customer and commercial records.
