@@ -130,3 +130,16 @@ This is a bounded historical terminology study, not a universal identity taxonom
 ## Release evidence
 
 - [Portfolio Quality Release Record · 2 December 2026](PORTFOLIO-QUALITY-RELEASE-RECORD-2026-12-02.md) — ten merged repository updates, main-branch CI, Pages deployment evidence and remaining manual account work.
+
+
+## 3A. GitHub Actions security review · 3 December 2026
+
+- [GitHub Actions Event and Token-Scope Review · 3 December 2026](GITHUB-ACTIONS-EVENT-AND-TOKEN-SCOPE-REVIEW-2026-12-03.md) — inspected ten workflow files across seven repositories; no `pull_request_target` trigger found. Static source review only; effective account/repository settings are not asserted.
+
+## Quality and assurance
+
+- [Project-specific quality and assurance review](QUALITY-AND-ASSURANCE-2026-12-03.md) — validation, publication, maintenance and evidence requirements for this repository.
+
+## GitHub account settings
+
+- [Canonical account and repository metadata settings](GITHUB-ACCOUNT-SETTINGS-CANONICAL-2026-12-03.md) — current profile copy, pinned order, repository descriptions, topics and manual verification checklist. This supersedes conflicting historical settings proposals.
