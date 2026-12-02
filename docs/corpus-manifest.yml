@@ -139,6 +139,21 @@ pull_requests_as_of_2026_12_03:
     title: "Remove superseded Eldoret Plus Code directions"
     state: "OPEN_DRAFT"
     handling: "Reconcile derivative roadmap and historical research with approved location facts"
+  - repository: "donfelohke/donfelohke"
+    number: 38
+    title: "Validate profile documentation links"
+    state: "OPEN_DRAFT"
+    handling: "Documentation-only local link validation workflow"
+  - repository: "donfelohke/dwl-guile"
+    number: 20
+    title: "Validate dwl-guile documentation links"
+    state: "OPEN_DRAFT"
+    handling: "Documentation-only local link validation workflow; not build/runtime validation"
+  - repository: "donfelohke/home-service-dwl-guile"
+    number: 21
+    title: "Validate Guix Home service documentation links"
+    state: "OPEN_DRAFT"
+    handling: "Documentation-only local link validation workflow; not Guix build/runtime validation"
   - repository: "donfelohke/WARENA"
     number: 77
     title: "Research NeXT, GNUstep, DEVA3, MAVERIK and spatial alternatives"
