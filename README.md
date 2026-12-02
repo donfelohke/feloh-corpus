@@ -72,11 +72,11 @@ NAKEBUSEN is the primary enterprise and the only current customer-facing transac
 
 The canonical NAKEBUSEN service catalogue and website Public Facts Register govern public service facts. Current approved price presentation:
 
-- Retouch & Styling — **KES 700+** (starting price)
-- Sisterlocs Retie — **KES 1,500+** (starting price)
-- Artificial Locs Installation — **KES 3,500**
+- Retouch & Styling — **KES 700** (fixed price for the listed scope)
+- Sisterlocs Retie — **KES 1,500** (fixed price for the listed scope)
+- Artificial Locs Installation — **KES 3,500** (fixed price for the listed scope)
 
-Retouch & Styling and Sisterlocs Retie are starting prices; Artificial Locs Installation is fixed at KES 3,500. Final scope and any additional work are agreed directly before work begins. Scope, availability and final terms are agreed directly. **An enquiry does not confirm a booking.** Do not offer braiding or shaving. Do not copy operational payment details into this Corpus.
+All three published prices are fixed for their listed service scopes. Any additional work, materials or scope changes must be explained and agreed before proceeding. Availability, appointment timing and final terms are agreed directly with NAKEBUSEN. **An enquiry does not confirm a booking.** Braiding and nail care remain available only by private enquiry and are not publicly advertised or priced. Do not offer shaving. Do not copy operational payment details into this Corpus.
 
 ## Repository responsibilities
 
