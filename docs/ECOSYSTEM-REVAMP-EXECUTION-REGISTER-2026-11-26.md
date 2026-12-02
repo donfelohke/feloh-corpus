@@ -1,6 +1,6 @@
 # FELOH Ecosystem Revamp — Execution Register
 
-**Date:** 26 November 2026  
+**Date:** 26 November 2026 · updated 2 December 2026  
 **Programme:** [Coordinated revamp issue #78](https://github.com/donfelohke/feloh-corpus/issues/78)  
 **Scope:** All ten existing public repositories, the public website and GitHub account  
 **Status:** ACTIVE — implementation in focused branches and pull requests  
@@ -41,8 +41,8 @@ This inventory is not a complete security, dependency, runtime or source-code au
 - **Current pillars:** GRACE → NAKEBUSEN; GRIT → WARENA; GLORY → GENJE / GENJENESS.
 - **Commercial boundary:** ONLY NAKEBUSEN TRANSACTS.
 - **Public lockup:** NAKEBUSEN · WARENA POWERED / GRACE · GRIT · GLORY | GENJE ZA WARENA / BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.
-- **Relationship:** FELOH generates. NAKEBUSEN grounds. IKAI reflects. WARENA enables. GENJE embodies.
-- **IKAI:** founder-provided Turkana naming context meaning “home”; reflective-computing research, not a released product.
+- **Relationship:** FELOH is the human author; NAKEBUSEN is ROOT; WARENA is CAPABILITY; IKAI integrates NAKEBUSEN + WARENA through reflective-computing R&D; GENJE is EXPRESSION.
+- **IKAI:** IKAI = NAKEBUSEN + WARENA; integration research / WIP, not a merger, released product or transaction domain. The founder-provided Turkana naming context associates the name with “home”; validation remains open.
 - **WARENA:** libre-first, local-first, native-first, reproducible and human-controlled; GNU is foundational but not an exclusive technology boundary.
 - **JavaScript:** not an approved WARENA/IKAI application runtime, language, framework or architectural dependency. Static documentation/publication is distinct.
 - **Reuse:** investigate existing scholarship, standards, projects and hardware before proposing new inventions; reuse, adapt and credit creators.
@@ -481,3 +481,34 @@ These checks are source-level only. Rendered contrast, zoom/reflow, physical mob
 No repositories were created, renamed, deleted or archived; no history was rewritten. No production prices, transaction flows, website content, account settings, repository rulesets, legacy branch protections, hardware or network infrastructure were changed.
 
 **Programme status: ACTIVE — documentation and audit-tooling tranche merged; account, security, Guix runtime, link-report and manual browser/assistive-technology acceptance gates remain open.**
+
+
+## 8. Coordinated alignment update · 2 December 2026
+
+### Canonical architecture
+
+The [Beauty × Movement — Ecosystem Architecture](BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md) is the current strategic framework. It distinguishes BEAUTY and MOVEMENT across Science & Technology and Business; maps WARENA MOVEMENT as a developing technical programme; preserves GENJE ZA WARENA as cultural and creative expression; and defines IKAI = NAKEBUSEN + WARENA as integration R&D / WIP.
+
+**ONLY NAKEBUSEN TRANSACTS.** The wider matrix is a research and opportunity map, not an announcement that salons, cosmetics, retail, wholesale, manufacturing, beauty shows, hackathons, performance programmes or products are already operating.
+
+### Website implementation
+
+Website PR #241 remains open and unmerged. The current branch now includes a stronger loc-care hook/proposition/sinker, desktop masthead navigation, bilingual WARENA and GENJE content, +254 contact formatting, KES and Kenya localisation, current public-facts clarifications and an experience-refinement record. The homepage remains NAKEBUSEN-first; IKAI is not presented as a public service.
+
+Release remains gated on execution of repository tests, responsive and accessibility review, language-state parity, external-link handoff checks and verified Pages deployment.
+
+### Account and repository metadata
+
+The GitHub account's current display name was observed as **F3L0H #HisGenjeness**. The profile README and six practice/source READMEs have been aligned through reviewable branches. The connected GitHub tools do not expose writes for account profile fields, pinned repositories, repository descriptions, topics or homepage metadata. Copy-ready settings and the six-repository pin order are documented in [GitHub Account Revamp — Manual Settings and Copy](GITHUB-ACCOUNT-REVAMP-MANUAL-SETTINGS-2026-11-24.md). No manual metadata changes are claimed as applied.
+
+### Repository work delivered for review
+
+- Website: PR #241 updated in place; no merge or production deployment performed.
+- FELOH Corpus: architecture orientation, documentation index and account-settings guide updated on a dedicated branch.
+- Profile README: founder introduction and practice architecture updated.
+- NAKEBUSEN: README clarifies its contribution to IKAI integration without adding public services.
+- WARENA: README defines WARENA MOVEMENT and IKAI integration boundaries.
+- IKAI: README foregrounds the integration proposition and R&D maturity.
+- GENJE: README distinguishes creative/cultural expression from WARENA MOVEMENT engineering.
+
+All specialist changes remain on dedicated branches pending PR review. No repository was renamed, deleted, relicensed or merged by this update.

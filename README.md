@@ -44,14 +44,14 @@ F3L0H / FELOH is the overarching human authorship identity, not an additional pr
 
 **FELOH** is the human author, founder and creative/technical decision-maker. It is not displaced by the GLORY practice mapping.
 
-Two further distinct domains complete the working architecture:
+One integration layer and one governance layer complement the three principal practices:
 
-- **IKAI · MIRROR:** reflective computing, mirror systems, perception, memory and embodied interaction research. IKAI is a Turkana female name meaning “home”; this is the founder-provided naming context.
+- **IKAI · INTEGRATION / MIRROR:** the founder-directed proposition is **IKAI = NAKEBUSEN + WARENA**. It integrates NAKEBUSEN's Beauty and embodied-care context with WARENA's systems engineering through reflective-computing research. It is R&D / WIP, not a merger, separate enterprise, released product or transaction domain. The founder-provided Turkana naming context associates IKAI with “home”; independent linguistic and community validation remains open.
 - **FELOH Corpus:** shared constitution, governance, evidence, provenance and cross-project indexes; not a commercial practice or fifth brand domain.
 
 The current-facing relationship is:
 
-**FELOH is the author. NAKEBUSEN is ROOT. WARENA is CAPABILITY. GENJE is EXPRESSION. IKAI is MIRROR.**
+**FELOH is the author. NAKEBUSEN is ROOT. WARENA is CAPABILITY. GENJE is EXPRESSION. IKAI integrates NAKEBUSEN + WARENA through reflective-computing R&D.**
 
 Earlier verb-based relationship wording is superseded. Preserve it only in historical records with its date and provenance; do not reuse it as current copy.
 
@@ -130,3 +130,14 @@ BLACK HINTERLAND — BEFORE AFRICA, BLACKS: THE DOCS & DATA, Sages & Knowledge T
 ## Beauty × Movement ecosystem architecture · 2 December 2026
 
 - [Beauty × Movement — Ecosystem Architecture](docs/BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md) — canonical matrix for Beauty and Movement science/technology and business; NAKEBUSEN, WARENA, IKAI, GENJE ZA WARENA, content, events, governance and R&D boundaries.
+
+The framework distinguishes two major domains—**BEAUTY** and **MOVEMENT**—across **Science & Technology** and **Business**. These are opportunity and research maps, not assumed live services or launched products.
+
+- **BEAUTY × Science & Technology:** hair and loc science, BeautyTech, reflective interfaces, salon systems and product research.
+- **BEAUTY × Business:** loc care, salons and studios, cosmetics, retail, wholesale, manufacturing, professional education and exhibitions.
+- **MOVEMENT × Science & Technology:** movement science, biomechanics, motion systems, sensing, capture, performance infrastructure and creative computing.
+- **MOVEMENT × Business:** dance, choreography, performance, entertainment, production, events, education and creative enterprises.
+
+**WARENA MOVEMENT** develops the technical and operational systems for movement and performance. **GENJE ZA WARENA** owns the cultural, creative, choreographic and expressive practice. WARENA builds and enables; GENJE creates and embodies.
+
+**IKAI = NAKEBUSEN + WARENA** is integration R&D / WIP, not a merger, separate enterprise, released product or transaction domain. **ONLY NAKEBUSEN TRANSACTS.** Do not promote unlaunched products, events, labs, shows, wholesale or manufacturing as operating offers.
