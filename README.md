@@ -125,3 +125,8 @@ BLACK HINTERLAND — BEFORE AFRICA, BLACKS: THE DOCS & DATA, Sages & Knowledge T
 **GRACE · GRIT · GLORY**  
 **HERITAGE · BLACK EXCELLENCE · SOVEREIGN FUTURES**  
 **NAKEBUSEN · WARENA · DON FELOH**
+
+
+## Beauty × Movement ecosystem architecture · 2 December 2026
+
+- [Beauty × Movement — Ecosystem Architecture](docs/BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md) — canonical matrix for Beauty and Movement science/technology and business; NAKEBUSEN, WARENA, IKAI, GENJE ZA WARENA, content, events, governance and R&D boundaries.
