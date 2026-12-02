@@ -74,7 +74,15 @@ These are research and proposals only; they do not imply programme launch, integ
 
 The new dossier expands the master programme; it does not replace it. Historical accounts are bounded by their sources and contexts. No clinical comparison, fieldwork, new archaeological survey or community consultation is claimed.
 
-## 8. Research archives and full inventory
+## 7B. Kenyan intellectual history and Turkana knowledge — 2 December 2026
+
+- [Henry Odera Oruka and Sage Philosophy — Primary Texts, Method and Critical Debates](research/ORUKA-SAGE-PHILOSOPHY-PRIMARY-TEXTS-AND-CRITICAL-DEBATES-2026-12-02.md) — primary-text reading path, philosophic-sagacity method, debate map, gender critique, translation and community-governed research agenda.
+- [Turkana Intellectual History — Oral Knowledge, Pastoral Reasoning and Living Memory](research/TURKANA-INTELLECTUAL-HISTORY-ORAL-KNOWLEDGE-AND-PASTORAL-REASONING-2026-12-02.md) — oral history, pastoral ecology, institutions, language, proverbs, food/plant knowledge and consent-first research design.
+- [African Deep-Time Population Evidence Update — Takarkori and Southern African Genomes](research/AFRICAN-DEEP-TIME-POPULATION-EVIDENCE-UPDATE-TAKARKORI-SOUTHERN-AFRICA-2026-12-02.md) — integrates the 2025 Takarkori and 2025/2026 southern African ancient-genome studies with explicit sampling and identity limitations.
+
+These are research dossiers and literature syntheses, not fieldwork or community-authored records. The Corpus owns the shared historical framework; IKAI and GENJE retain bounded interpretive responsibilities.
+
+
 
 - [#NotYetUhuru — The Unfinished Independence](not-yet-uhuru/README.md) — research dossier, source register and editorial/visual system; baseline research, not a completed audit.
 
