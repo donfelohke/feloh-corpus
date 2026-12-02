@@ -87,6 +87,9 @@ Pull-request states and checks were refreshed on 2026-12-03.
 | WARENA | [#77 — NeXT/GNUstep/DEVA3/MAVERIK research](https://github.com/donfelohke/WARENA/pull/77) | Open; documentation-baseline check passed; review comments submitted | Improve bibliographic metadata, source types, commit pins and claim-to-source mapping. |
 | WARENA | [#78 — Gate B GNUstep/Gershwin qualification](https://github.com/donfelohke/WARENA/pull/78) | Open; documentation-baseline check passed; review comments submitted | Gate B remains NOT PASSED until package, build, runtime and recovery evidence exists. |
 | Public website | [#247 — Superseded Eldoret directions](https://github.com/donfelohke/donfelohke.github.io/pull/247) | Open, draft; documentation-only correction | Removes obsolete Plus Code from roadmap/research records; no public HTML change. |
+| Profile | [#38 — Documentation link validation](https://github.com/donfelohke/donfelohke/pull/38) | Open, draft; local-link workflow passed | Documentation-only validation; no profile content change. |
+| dwl-guile | [#20 — Documentation link validation](https://github.com/donfelohke/dwl-guile/pull/20) | Open, draft; local-link workflow passed | Documentation-only validation; no build/runtime claim. |
+| home-service-dwl-guile | [#21 — Documentation link validation](https://github.com/donfelohke/home-service-dwl-guile/pull/21) | Open, draft; workflow running at inspection | Documentation-only validation; Guix evaluation/build/runtime remain separate. |
 
 NAKEBUSEN PR #51 and public website PR #241 both merged on 2026-12-02. Their source merges do not establish live deployment or post-merge manual QA.
 
@@ -183,6 +186,6 @@ A ruleset inventory was retrieved for all ten repositories on 2026-12-03. Only t
 
 The legacy branch-protection endpoint returned HTTP 403 (resource not accessible by this integration). Therefore this register does not claim that legacy branch-protection settings are absent; they remain unverified.
 
-Latest workflow-run snapshots showed successful main-branch validation for NAKEBUSEN, WARENA, GENJE, IKAI, Gallery and the public website. FELOH Corpus validation was running on the updated register branch when inspected. Profile, dwl-guile and home-service-dwl-guile have no Actions runs because their current trees contain no workflow files.
+Latest workflow-run snapshots showed successful main-branch validation for NAKEBUSEN, WARENA, GENJE, IKAI, Gallery and the public website. FELOH Corpus validation was running on the updated register branch when inspected. Profile, dwl-guile and home-service-dwl-guile had no main-branch workflows/runs at initial inventory. Draft documentation-only link-validation workflows are now proposed in PRs #38, #20 and #21 respectively; #38 and #20 passed, while #21 was still running at the latest check.
 
 **Recommendation:** review required PR approvals, required status checks, administrator bypass policy and code-owner review as explicit governance decisions. Do not activate rules until each repository has meaningful checks and a documented recovery/bypass procedure. This is a finding and recommendation, not a settings change.
