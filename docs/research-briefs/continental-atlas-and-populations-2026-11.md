@@ -83,3 +83,8 @@ For each region, assemble site reports, stratigraphy, direct dating, artefact ca
 The current framework is [BLACK HINTERLAND — BEFORE AFRICA](../BLACK-HINTERLAND-BEFORE-AFRICA-MASTER-DOSSIER-2026-11-22.md). This brief remains the narrower regional and population-genetics synthesis. Its sample and model limitations remain in force.
 
 For the contemporary statistical layer, use dated source releases rather than copying undated figures: UN DESA Population Division, [World Population Prospects 2024](https://population.un.org/wpp/); AfDB, [November 2026 Macroeconomic Performance and Outlook](https://www.afdb.org/en/documents/africas-macroeconomic-performance-outlook-november-98553); ITU, [Facts and Figures 2026](https://www.itu.int/itu-d/reports/statistics/facts-figures-2026/); KNBS for Kenya; UNHCR/IOM for displacement. The AfDB November 2026 forecast is 4.6% African growth in 2026 and 4.5% in 2027; ITU's 2026 report places internet use in its Africa region at 42%. These are forecast/indicator values with source-specific definitions, not final outcomes or universal lived-experience measures.
+
+ 
+## Dedicated 2026-12-02 evidence update
+
+See [African Deep-Time Population Evidence Update — Takarkori and Southern African Genomes](../research/AFRICAN-DEEP-TIME-POPULATION-EVIDENCE-UPDATE-TAKARKORI-SOUTHERN-AFRICA-2026-12-02.md) for the detailed study-level synthesis, sample limits, claim register and chronology entries. This brief remains the regional atlas and population-genetics overview; the new dossier is the dated evidence update.
