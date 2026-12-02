@@ -125,3 +125,8 @@ This is a bounded historical terminology study, not a universal identity taxonom
 ## Portfolio-wide quality standard
 
 - [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared expectations for navigation, copy, design, accessibility, working interactions, engagement, security, verification and release evidence.
+
+
+## Release evidence
+
+- [Portfolio Quality Release Record · 2 December 2026](PORTFOLIO-QUALITY-RELEASE-RECORD-2026-12-02.md) — ten merged repository updates, main-branch CI, Pages deployment evidence and remaining manual account work.
