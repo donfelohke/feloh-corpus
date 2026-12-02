@@ -77,6 +77,9 @@ The new dossier expands the master programme; it does not replace it. Historical
 ## 7B. Kenyan intellectual history and Turkana knowledge — 2 December 2026
 
 - [Henry Odera Oruka and Sage Philosophy — Primary Texts, Method and Critical Debates](research/ORUKA-SAGE-PHILOSOPHY-PRIMARY-TEXTS-AND-CRITICAL-DEBATES-2026-12-02.md) — primary-text reading path, philosophic-sagacity method, debate map, gender critique, translation and community-governed research agenda.
+- [Women, Epistemic Authority and Sage Philosophy](research/WOMEN-EPISTEMIC-AUTHORITY-AND-SAGE-PHILOSOPHY-2026-12-02.md) — gendered recognition, feminist philosophy, archival omissions and research design.
+- [Kenyan Intellectual Traditions — Philosophical History, Institutions and Debates](research/KENYAN-INTELLECTUAL-TRADITIONS-AND-PHILOSOPHICAL-HISTORY-2026-12-02.md) — Kenyan scholarly and community traditions beyond a single thinker or school.
+- [Research Method — Oral History, Translation and Knowledge Governance](research/RESEARCH-METHOD-ORAL-HISTORY-TRANSLATION-AND-KNOWLEDGE-GOVERNANCE-2026-12-02.md) — consent, attribution, translation, preservation, access and secondary-use controls.
 - [Turkana Intellectual History — Oral Knowledge, Pastoral Reasoning and Living Memory](research/TURKANA-INTELLECTUAL-HISTORY-ORAL-KNOWLEDGE-AND-PASTORAL-REASONING-2026-12-02.md) — oral history, pastoral ecology, institutions, language, proverbs, food/plant knowledge and consent-first research design.
 - [African Deep-Time Population Evidence Update — Takarkori and Southern African Genomes](research/AFRICAN-DEEP-TIME-POPULATION-EVIDENCE-UPDATE-TAKARKORI-SOUTHERN-AFRICA-2026-12-02.md) — integrates the 2025 Takarkori and 2025/2026 southern African ancient-genome studies with explicit sampling and identity limitations.
 
