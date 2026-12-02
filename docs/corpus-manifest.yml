@@ -8,7 +8,7 @@ repository:
   name: "donfelohke/feloh-corpus"
   default_branch: "main"
   role: "Canonical governance, shared terminology, architecture, and decision provenance"
-  inventory_status: "TEN-REPOSITORY METADATA, README AND RECURSIVE TREE INVENTORY COMPLETED 2026-12-03 (735 TREE ENTRIES; NO TRUNCATED RESPONSES); ten workflow files inspected at source level; latest run results, required-check enforcement, branch rules, security and runtime evidence remain unaudited"
+  inventory_status: "TEN-REPOSITORY METADATA, README AND RECURSIVE TREE INVENTORY COMPLETED 2026-12-03 (735 TREE ENTRIES; 449 DOC/DOCS/WIKI PATH ENTRIES INCLUDING DIRECTORIES; 433 FILES THERE; 60 TOP-LEVEL RESEARCH FILES); ten workflow files inspected at source level; selected workflow runs reviewed; full documentation quality audit and required-check enforcement, branch rules, security and runtime evidence remain in progress"
   documentation_register: "docs/FELOH-DOCUMENTATION-REGISTER-2026-12-03.md"
   last_audited: "2026-12-03"
 canonical_rules:
@@ -118,12 +118,17 @@ open_questions:
   - "Confirm licensing and attribution rules for each content class."
   - "Choose any static-site or search implementation only after inspecting existing Pages configuration and offline requirements."
   - "Verify runtime, deployment, accessibility, asset rights and consent separately from documentation or merge status."
-open_pull_requests_as_of_2026_12_03:
+pull_requests_as_of_2026_12_03:
   - repository: "donfelohke/feloh-corpus"
     number: 136
     title: "Brand ecosystem research, identity standards and implementation registers"
+    state: "CLOSED_SUPERSEDED"
+    handling: "Replaced by Corpus PR #142 on current main baseline"
+  - repository: "donfelohke/feloh-corpus"
+    number: 142
+    title: "Restore ecosystem programme on current main"
     state: "OPEN_DRAFT"
-    handling: "Review existing work; avoid duplicating its five changed files"
+    handling: "Replacement for #136; includes all-ten-repository local link workflow correction"
   - repository: "donfelohke/WARENA"
     number: 77
     title: "Research NeXT, GNUstep, DEVA3, MAVERIK and spatial alternatives"
@@ -141,4 +146,4 @@ ecosystem_alignment:
     - "https://github.com/donfelohke/WARENA/blob/main/docs/research/cooperative-networking-and-self-hosted-services-2026-11-23.md"
     - "https://github.com/donfelohke/Genje/blob/main/docs/research/GENJE-COOPERATIVE-NETWORKS-AND-EMBODIED-MEDIA-2026-11-23.md"
   website_change_policy: "Public website is a publication surface and is audited separately; this Corpus register does not authorise website changes."
-  audit_limit: "Repository metadata and all ten README files were inspected; selected Corpus records and open PRs were inspected. Full nested-file, workflow, build, test, deployment, branch-rules, security, runtime and external-source verification remains pending."
+  audit_limit: "Repository metadata, all ten README files, recursive trees, documentation path counts, ten workflow files and selected workflow run logs were inspected. Full content-level review of 493 documentation/research files, all workflow histories, branch rules, security, runtime, deployment and external-source verification remains pending."
