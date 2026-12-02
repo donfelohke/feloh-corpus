@@ -2,7 +2,7 @@
 
 **Register ID:** FELOH-MANIFEST-001  
 **Audit date:** 2026-12-03  
-**Status:** INITIAL BASELINE — TEN-REPOSITORY METADATA, README AND RECURSIVE TREE INVENTORY COMPLETED; WORKFLOW CONTENT AND FULL DOCUMENTATION QUALITY AUDIT IN PROGRESS  
+**Status:** TEN-REPOSITORY METADATA, README, RECURSIVE TREE AND WORKFLOW-FILE REVIEW COMPLETED; WORKFLOW RUN / FULL DOCUMENTATION QUALITY AUDIT IN PROGRESS  
 **Authority:** FELOH Corpus; specialist repositories remain authoritative for their own implementation and operational records.  
 **Principle:** ONE CORPUS → MANY VIEWS → ONE PRACTICE.
 
@@ -66,7 +66,14 @@ Observed workflow filenames:
 - Public website: `html-check.yml`, `pages.yml`, `site-checks.yml`.
 - Profile, dwl-guile and home-service-dwl-guile: no workflow files found under `.github/workflows/` in the current recursive tree.
 
-No conclusion about CI health or build reproducibility is drawn from file presence alone. The three repositories without workflow files are candidates for a later CI assessment, not automatic mandates to add workflows; the appropriate checks depend on their actual build and maintenance model.
+The ten located workflow files were opened and inspected at source level. Initial design observations:
+- Corpus has a scheduled / PR / push cross-repository link-integrity workflow and a separate knowledge-base validation workflow. The latter asserts required documentation and canonical wording; it is not a substitute for source-level correctness or a complete semantic review.
+- NAKEBUSEN, WARENA, GENJE and Gallery each have a repository validation workflow focused substantially on required documentation and canonical-boundary assertions. These checks are useful regression guards but do not, by themselves, validate business operations, system builds, creative releases or asset permissions.
+- IKAI's workflow validates the static portal, checks for prohibited script/iframe patterns, builds the Jekyll site and has a fail-closed deployment condition requiring an explicit repository variable.
+- The public website has static unit/regression checks and a GitHub Pages build/deploy workflow. A separate site-check workflow also runs source tests; overlapping workflow responsibility should be reviewed for maintainability.
+- Profile, dwl-guile and home-service-dwl-guile have no workflow files under `.github/workflows/` in their current trees. This is an identified validation-coverage gap, not an automatic instruction to add CI without first defining meaningful checks.
+
+Workflow source inspection is not a run-history audit. Latest run results, branch protection / required checks, dependency/security scanning and actual build/runtime evidence remain unverified. No conclusion about CI health or build reproducibility is drawn from file presence or YAML contents alone.
 
 ## 4. Current open pull-request register
 
@@ -142,10 +149,10 @@ A merged document is not proof of implementation. A passing documentation check 
 
 ## 10. Audit limitations
 
-This 2026-12-03 baseline verifies repository metadata, all ten README files, recursive Git trees (735 entries, no truncated responses), selected Corpus documentation, and open PR search results. It does **not** yet verify:
+This 2026-12-03 baseline verifies repository metadata, all ten README files, recursive Git trees (735 entries, no truncated responses), all ten located workflow files at source level, selected Corpus documentation, and open PR search results. It does **not** yet verify:
 
 - substantive content and quality of every file or nested documentation directory;
-- workflow definitions, latest run results or required checks;
+- latest workflow run results or required checks / branch-protection enforcement;
 - branch protection / ruleset configuration;
 - dependency, licence or security scans;
 - build reproducibility, runtime operation or hardware compatibility;
