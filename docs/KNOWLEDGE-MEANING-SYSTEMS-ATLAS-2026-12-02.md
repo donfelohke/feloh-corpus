@@ -178,7 +178,7 @@ For the FELOH Corpus, ordinary Markdown, stable identifiers, clear metadata, cro
 | FELOH Corpus | Epistemology, logic, semantics, ontology, terminology, knowledge organisation, historiography | Shared definitions, claim records, provenance, cross-domain navigation |
 | WARENA | Formal semantics, logic, ontology engineering, information science, software architecture | Precise system models, interfaces, configuration and reproducible technical records |
 | IKAI | Phenomenology, cognitive science, semiotics, human–computer interaction, research ethics | Participant-controlled reflection, perception and interaction research; no diagnosis or biometric authority |
-| GENJE ZA WARENA | Semiotics, aesthetics, rhetoric, cultural studies, movement notation and music studies | Authored expression, performance, movement and sound documentation with provenance |
+| GENJE ZA WARENA | Semiotics, aesthetics, rhetoric, cultural studies, movement notation and music studies | Creative identity and collaboration; preserve GENJE's authored interpretation GREATNESS and WARENA's authored interpretation THE POWERFUL as distinct from lexical claims |
 | NAKEBUSEN | Onomastics, lexical semantics, pragmatics, cultural interpretation, service taxonomy | Accurate naming, customer communication and clear distinctions between public offers and private capabilities |
 
 These are research-routing relationships, not claims that every discipline has been fully researched or that any proposed technical system has been implemented.
@@ -213,8 +213,9 @@ These are scholarly secondary reference articles, not primary historical sources
 - W3C, [OWL 2 Web Ontology Language — Document Overview](https://www.w3.org/TR/owl-overview/).
 - W3C, [SPARQL 1.1 Query Language](https://www.w3.org/TR/sparql11-query/).
 - W3C, [SKOS Simple Knowledge Organization System Reference](https://www.w3.org/TR/skos-reference/).
-- NISO, [ISO 25964 — Thesauri and interoperability with other vocabularies](https://www.niso.org/schemas/iso25964).
-- ISO, [ISO 25964-1:2011](https://www.iso.org/standard/53657.html). The ISO catalogue currently identifies the 2011 edition as current while a replacement edition is under publication; check the catalogue before claiming a newer edition is published.
+- NISO, [ISO 25964 — Thesauri and interoperability with other vocabularies](https://www.niso.org/schemas/iso25964). Part 1 addresses monolingual and multilingual thesauri; Part 2 addresses interoperability with other vocabularies.
+- ISO, [ISO 25964-1 catalogue record](https://www.iso.org/standard/86713.html). At the research date (2026-12-02), Edition 2 is listed as under publication for 2027-01 and will replace ISO 25964-1:2011. Do not describe the new edition as already published.
+- Library of Congress, [Authorities Search](https://authorities.loc.gov/) and [Linked Data Service](https://www.loc.gov/apis/additional-apis/linked-data-service/) for authority records and resolvable controlled-vocabulary identifiers.
 
 ### Research cautions
 - A reference article is a starting point, not a substitute for original scholarship.
@@ -222,6 +223,18 @@ These are scholarly secondary reference articles, not primary historical sources
 - Translation requires language-specific evidence and competent speakers.
 - Cultural comparison should identify the communities, periods and sources being compared.
 - Do not use “African” as if it named one homogeneous language, epistemology or cultural tradition.
+
+## 10A. FELOH canon and semantic boundaries
+
+Use the current Corpus glossary and owner-confirmed identity records as the authority for ecosystem names. The following distinctions are mandatory:
+
+- **GENJE:** the authored English interpretation is **GREATNESS**. Linguistic and popular-culture uses of *genje* must be recorded separately, with language, speaker/community, context and source.
+- **WARENA:** the authored English interpretation is **THE POWERFUL**. Its technical expansion, **Warena Architecture Re Network/ed Artefact**, is a separate authored construction and must not be presented as the etymology or translation of the Sheng word *warena*.
+- **GENJE ZA WARENA:** the preferred creative identity/brand phrase. Do not replace GENJE's authored interpretation with an invented literal translation of the full phrase.
+- **IKAI:** the founder-provided Turkana naming note is attributed and retained as such; do not claim independent linguistic validation unless documented.
+- **NAKEBUSEN:** linguistic and cultural claims about the name remain subject to source and speaker validation; do not turn an owner-provided interpretation into a verified dictionary entry without evidence.
+
+The current Corpus glossary is the canonical shared terminology record. This atlas explains disciplines and methods; it does not silently override identity decisions.
 
 ## 10. Status and maintenance
 
