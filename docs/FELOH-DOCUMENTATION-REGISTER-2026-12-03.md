@@ -189,3 +189,17 @@ The legacy branch-protection endpoint returned HTTP 403 (resource not accessible
 Latest workflow-run snapshots showed successful main-branch validation for NAKEBUSEN, WARENA, GENJE, IKAI, Gallery and the public website. FELOH Corpus validation was running on the updated register branch when inspected. Profile, dwl-guile and home-service-dwl-guile had no main-branch workflows/runs at initial inventory. Draft documentation-only link-validation workflows are now proposed in PRs #38, #20 and #21 respectively; #38 and #20 passed, while #21 was still running at the latest check.
 
 **Recommendation:** review required PR approvals, required status checks, administrator bypass policy and code-owner review as explicit governance decisions. Do not activate rules until each repository has meaningful checks and a documented recovery/bypass procedure. This is a finding and recommendation, not a settings change.
+
+
+## 13. Existing citation and claim infrastructure
+
+A targeted inventory of the current Corpus reference files found:
+
+| Record | Extracted inventory | Interpretation |
+|---|---:|---|
+| `docs/source-register.md` | 127 distinct `SRC-` identifiers; 133 unique URLs | Existing cross-domain source register; records vary in depth and are not all independently re-verified in this audit. |
+| `docs/claim-register.md` | 15 claim headings on current `main` | One duplicate identifier (`CLM-0013`) was found; PR #142 corrects the second record to `CLM-0016`, producing 16 unique claims after merge. |
+| `research/bibliography/master-bibliography.md` | 8 individually annotated external entries; 9 internal source-family inventory targets | Explicitly an initial working bibliography, not an exhaustive catalogue. |
+| `docs/REFERENCE-INDEX.md` | Navigation index | Links to research and specialist records; not itself a source bibliography. |
+
+Existing subject bibliographies include African sovereignty and compute arts. The programme should extend these and the source register rather than create another competing bibliography. The next source-audit pass must reconcile source IDs, full bibliographic metadata, exact versions/access dates, claim-level support, contradictory evidence and review status. A URL being present in a document does not establish that the source was read, verified or supports every adjacent claim.
