@@ -321,3 +321,22 @@ For each development, distinguish the event from its announcement, adoption, fun
 This contemporary stream is not a separate repository, a substitute for historical research or a claim that Black communities share one identity or political position. It is a cross-cutting, global and continually updated research stream within the existing programme.
 
 **Status:** ADOPTED RESEARCH DIRECTION. The initial snapshot is preliminary and selective; regional coverage and independent verification remain outstanding.
+
+
+## 14. Kenya and East Africa — first substantive regional research baseline
+
+**Programme direction confirmed 2026-12-06:** Move from programme architecture into substantive, source-backed regional research, beginning with Kenya and East Africa. Treat the region as historically connected but internally diverse. Do not equate the contemporary EAC membership with a timeless historical or geographical boundary.
+
+The initial baseline is:
+
+- `docs/research/KENYA-EAST-AFRICA-HISTORICAL-AND-CONTEMPORARY-RESEARCH-BASELINE-2026-12-06.md`
+
+The dossier integrates deep-time landscapes and archaeology, Holocene environmental change, foraging, pastoralism and farming, political formations and principalities, intellectual and philosophical traditions, livelihoods and material life, languages and social histories, regional connections, colonial and contemporary state formation, and current developments.
+
+It records Kenya's launch of commercial crude-oil production from South Lokichar on 2 December 2026 as a major contemporary historical development. Research must track pastoral land use, compensation, community rights, local employment, environmental effects, public revenue, transparency and actual community benefit. The Petroleum Act's 75/20/5 shorthand must be explained correctly: the county's 20 per cent and community's 5 per cent are shares of the national government's share of petroleum profits, not gross production or total project revenue.
+
+The dossier also records the EAC policy package announced on 30 November 2026 and the regional El Niño preparedness plan. Institutional adoption, forecasts, implementation and measured outcomes must remain distinct.
+
+This is a preliminary synthesis and research agenda, not a completed regional history or field study. It must be reconciled with existing Turkana and African history dossiers and with the separate open World Today · Africa Today PR #144. No duplicate country profile, source register, metadata system or repository is authorised.
+
+**Status:** ADOPTED FIRST SUBSTANTIVE REGIONAL RESEARCH STREAM. Further regional, country, thematic and community-level research remains outstanding.
