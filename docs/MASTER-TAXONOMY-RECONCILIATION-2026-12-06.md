@@ -4,6 +4,7 @@
 **Purpose:** Preserve and reconcile the reconstructed 48-topic / 27-dossier taxonomy supplied on 6 December 2026 with Master Topic Register v2.0.  
 **Canonical index:** [Master Topic Register](MASTER-TOPIC-REGISTER.md)  
 **Machine-readable index:** [master-topic-register.yml](master-topic-register.yml)  
+**Archived full source taxonomy:** [Master Topic & Subtopic Taxonomy — Source Snapshot](archive/MASTER-TOPIC-TAXONOMY-SOURCE-2026-12-06.md)  
 **Manifest:** [corpus-manifest.yml](corpus-manifest.yml)
 
 ## 1. Decision
