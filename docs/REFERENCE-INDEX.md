@@ -2,6 +2,10 @@
 
 This is the comprehensive inventory of research, governance and specialist records. For the concise current entry point, use [Documentation Start](README.md). This index is navigational, not a second canonical source.
 
+## Portfolio-wide consolidation · 6 December 2026
+
+- [Everything Thus Far — Research, Documentation and Repository Consolidation](FELOH-EVERYTHING-THUS-FAR-RESEARCH-AND-REPOSITORY-CONSOLIDATION-2026-12-06.md) — consolidated record of recent research, practice boundaries, all ten repositories, open documentation/research PRs, canonical registers, evidence limits and next-work sequence. Working snapshot; not a claim of exhaustive file or conversation audit.
+
 ## Constitutional authority
 
 - [Current identity clarification (2026-11-26)](IDENTITY-CANONICAL-CLARIFICATION-2026-11-26.md) — current GRACE / GRIT / GLORY mapping and the separate FELOH authorship role.
@@ -83,7 +87,8 @@ These are research programmes and topic classifications, not additional practice
 
 - [Research ecosystem update (2026-11-20)](RESEARCH-ECOSYSTEM-UPDATE-2026-11-20.md) — network, storage, payment, Hurd, desktop and spatial/XR reconciliation.
 - [Research ecosystem update (2026-11-18)](RESEARCH-ECOSYSTEM-UPDATE-2026-11-18.md)
-- [WARENA camera, display and real-time I/O at scale (2026-11-24)](https://github.com/donfelohke/WARENA/blob/main/docs/CAMERA-DISPLAY-REALTIME-IO-SCALE-RESEARCH-2026-11-24.md) — native Linux capture/display interfaces, buffer sharing, clock domains, throughput, queueing, scale and validation; research only.\n- [IKAI Mirror Cross-Project Alignment (2026-11-18)](IKAI-MIRROR-CROSS-PROJECT-ALIGNMENT-2026-11-18.md)
+- [WARENA camera, display and real-time I/O at scale (2026-11-24)](https://github.com/donfelohke/WARENA/blob/main/docs/CAMERA-DISPLAY-REALTIME-IO-SCALE-RESEARCH-2026-11-24.md) — native Linux capture/display interfaces, buffer sharing, clock domains, throughput, queueing, scale and validation; research only.
+- [IKAI Mirror Cross-Project Alignment (2026-11-18)](IKAI-MIRROR-CROSS-PROJECT-ALIGNMENT-2026-11-18.md)
 - [Cross-project desktop-stack alignment](desktop-stack-alignment-2026-11.md)
 - [Spatial/XR/AI cross-project alignment (2026-11-20)](SPATIAL-XR-AI-CROSS-PROJECT-ALIGNMENT-2026-11-20.md)
 - [WARENA spatial/XR/opt-in AI architecture](https://github.com/donfelohke/WARENA/blob/main/docs/SPATIAL-COMPUTING-XR-AI-ARCHITECTURE-2026-11-20.md)

@@ -11,6 +11,7 @@ The FELOH Corpus governs shared identity, terminology, domain relationships, evi
 
 ## Start here
 - [FELOH Research & Documentation Programme Master (2026-12-06)](docs/FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md) — consolidated research architecture: twelve domains, Kenya Decolonisation Dossier, comprador/elite analysis, methodology and priorities. **RESEARCH / PROGRAMME ARCHITECTURE.**
+- [Everything Thus Far — Research, Documentation and Repository Consolidation (2026-12-06)](docs/FELOH-EVERYTHING-THUS-FAR-RESEARCH-AND-REPOSITORY-CONSOLIDATION-2026-12-06.md) — ten-repository snapshot, practice boundaries, recent research threads, open PR register, canonical authorities and next work. **CONSOLIDATION / WORKING SNAPSHOT.**
 - [Master Research Programme Register (2026-12-06)](docs/MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md) — domain status, documentation map, open leads and execution priorities.
 - [Knowledge, Meaning & Systems Atlas (2026-12-02)](docs/KNOWLEDGE-MEANING-SYSTEMS-ATLAS-2026-12-02.md) — interdisciplinary framework for philosophy, language, signs, interpretation, knowledge organisation, evidence and semantic technologies.
 - [Core Glossary](docs/glossary.md) · [Terminology, Naming & Translation Register](docs/TERMINOLOGY-AND-TRANSLATION-REGISTER.md) · [Knowledge, Meaning Research Sources](docs/KNOWLEDGE-MEANING-RESEARCH-SOURCES.md) — controlled definitions, language-evidence method and curated references.

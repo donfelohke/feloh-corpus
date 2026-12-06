@@ -168,3 +168,10 @@ Ownership: FELOH Corpus governs shared pursuit definitions, IDs, provenance and 
 
 - [FELOH Technology & Tooling Execution Register](docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — cross-pursuit capability inventory, technology candidates, repository ownership, adoption gates, evidence and priorities.
 - [WARENA Desktop and Packaging Candidate Reconciliation](https://github.com/donfelohke/WARENA/blob/main/docs/WARENA-DESKTOP-AND-PACKAGING-CANDIDATE-RECONCILIATION-2026-12-06.md) — Guix/Nonguix/RDE, Nix/NixOS, X.Org/XLibre, Gershwin, Guile-WM, Niri and Noctalia.
+
+
+## 16. Portfolio-wide consolidation · 6 December 2026
+
+- [Everything Thus Far — Research, Documentation and Repository Consolidation](docs/FELOH-EVERYTHING-THUS-FAR-RESEARCH-AND-REPOSITORY-CONSOLIDATION-2026-12-06.md) — ten-repository snapshot, canonical authority map, current open PR register, research streams and next-work sequence.
+- Authority boundaries remain unchanged: FELOH Corpus governs shared canon and provenance; specialist repositories own their own business, technical, creative, research and asset records.
+- This is a navigation and status record, not a new manifest, topic taxonomy, source register or claim register.
