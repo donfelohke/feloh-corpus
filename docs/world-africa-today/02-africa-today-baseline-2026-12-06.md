@@ -96,7 +96,7 @@ This is not a full continental statistical yearbook. It uses selected 2026 insti
 
 - [AfDB — Africa's Macroeconomic Performance and Outlook, November 2026](https://www.afdb.org/en/documents/africas-macroeconomic-performance-outlook-november-98553)
 - [World Bank — Africa Economic Update, October 2026: Building AI-Readiness](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099805410062611671)
-- [AUC/OECD — Africa's Development Dynamics 2026](https://www.oecd.org/en/publications/africa-s-development-dynamics-2026.html)
+- [AUC/OECD — Africa's Development Dynamics 2026](https://www.oecd.org/en/publications/africa-s-development-dynamics-2026_92938db2-en/full-report.html)
 - [IEA — A record number of people in Africa gained electricity access in 2025](https://www.iea.org/commentaries/a-record-number-of-people-in-africa-gained-electricity-access-in-2025)
 - [UNHCR — Mid-Year Trends 2026](https://www.unhcr.org/mid-year-trends)
 - [UN — World Population Prospects 2024](https://population.un.org/wpp)
