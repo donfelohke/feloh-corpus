@@ -17,6 +17,8 @@ This is the integrated topic inventory for the FELOH research programme and rela
 
 - **Kenya 50-claim evidence review:** [dated claim register](KENYA-50-CLAIMS-EVIDENCE-REVIEW-2026-11-27.md) — RESEARCH / INITIAL REVIEW; not exhaustive, with primary-source requests still open.
 
+- **World Today · Africa Today:** [integrated contemporary research atlas](world-africa-today/README.md) — global systems, Africa-wide and regional baselines, historical context, country evidence and conditional futures. Initial baseline dated 2026-12-06; country profiles pending.
+
 | Code | Research topic group | Focus |
 |---|---|---|
 | **A** | Black Knowledge Archive | History, memory, people, ideas, culture, evidence, preservation |
