@@ -58,7 +58,7 @@ The status labels below describe the role/maturity evidenced by the existing doc
 | [Source acquisition and knowledge stewardship](SOURCE-ACQUISITION-ORAL-HISTORY-AND-KNOWLEDGE-STEWARDSHIP.md) | Source evaluation, multilingual work, oral history, consent, rights and access |
 | [This consolidation register](WORLD-HISTORY-AFRICAN-HERITAGE-CONSOLIDATION-REGISTER.md) | Cross-document reconciliation and gap control |
 
-### B. African deep time, prehistory and population history
+### B. African deep time, prehistory and population history\n\n| [Green Sahara / African Humid Period dossier](GREEN-SAHARA-AFRICAN-HUMID-PERIOD-DOSSIER-2026-12-06.md) | Initial evidence synthesis for GAP-01: palaeoclimate, water landscapes, human lifeways, pastoralism, aridification, site studies and population-history limits. RESEARCH / initial working edition; source registration and full review remain pending |
 
 | Existing record | Scope and boundary |
 |---|---|
@@ -187,7 +187,7 @@ These are identified gaps in the current branch inventory, not claims that no sc
 
 | Gap ID | Required research dossier | Initial scope |
 |---|---|---|
-| GAP-01 | Green Sahara / African Humid Period | Palaeoclimate, palaeolakes, vegetation, settlement, lifeways, pastoralism, rock art, aridification and regional connections |
+| GAP-01 | Green Sahara / African Humid Period | Initial dossier created; extend proxy transects, site gazetteer, source registration and claim review |
 | GAP-02 | Nile Valley, Nubia, Kush and Egypt | Chronology, regional polities, language, archaeology, knowledge, relations and historiography; avoid flattening distinct societies |
 | GAP-03 | Afroasiatic and Semitic language histories | Comparative method, language families, contact, chronology, reconstruction, migration and limits of linguistic inference |
 | GAP-04 | African trade and migration atlas | Trans-Saharan, Nile, Red Sea, Mediterranean, Atlantic and Indian Ocean routes; coast/hinterland and intermediaries |
