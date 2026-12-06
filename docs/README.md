@@ -79,6 +79,7 @@ The new dossier expands the master programme; it does not replace it. Historical
 ## 7C. World History and African Heritage — research programme
 
 - [Programme index](research/WORLD-HISTORY-AFRICAN-HERITAGE-PROGRAMME-INDEX.md) — entry point for the two-track programme and connected world-history frame.
+- [Consolidation register](research/WORLD-HISTORY-AFRICAN-HERITAGE-CONSOLIDATION-REGISTER.md) — reconciles related African history, Black heritage, deep-time, language, civilization, intellectual-history, historiography and contemporary research records; identifies gaps and dependencies.
 - [Programme charter](research/WORLD-HISTORY-AFRICAN-HERITAGE-PROGRAMME-CHARTER.md) — mandate, scope and governance.
 - [Corpus architecture](research/WORLD-HISTORY-AFRICAN-HERITAGE-CORPUS-ARCHITECTURE.md) — intellectual layers, geography, time, records and relationships.
 - [Execution plan](research/WORLD-HISTORY-AFRICAN-HERITAGE-PROGRAMME-EXECUTION-PLAN.md) — workstreams, phases, priorities, review gates and measures.
