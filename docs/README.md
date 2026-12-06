@@ -45,7 +45,7 @@ Governing directive: **EVERYTHING. CONNECTED. DOCUMENTED.** No claim that resear
 ## 5. Current cross-domain research additions · 27 November 2026
 
 - [WARENA — Freedom in machine-learning applications](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-FREEDOM-IN-MACHINE-LEARNING-RESEARCH-2026-11-27.md) — user freedom across code, models, weights, data, training, inference, hardware and governance.
-- [WARENA — Utility Shell, Kernel Boundaries and Composable Systems](https://github.com/donfelohke/WARENA/blob/main/docs/UTILITY-SHELL-KERNEL-AND-COMPOSABLE-SYSTEMS-RESEARCH-2026-11-27.md) — separates shell, kernel, service, IPC and I/O responsibilities; reuse-first feasibility agenda.
+- [WARENA — Utility Shell, Kernel Boundaries and Composable Systems](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-UTILITY-SHELL-KERNEL-AND-COMPOSABLE-SYSTEMS-2026-11-27.md) — separates shell, kernel, service, IPC and I/O responsibilities; reuse-first feasibility agenda.
 
 These are research briefs, not implementation or product announcements. WARENA owns the technical records; the Corpus provides cross-project navigation and governance.
 
