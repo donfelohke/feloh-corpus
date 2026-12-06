@@ -44,6 +44,23 @@ The programme covers the full human timeline and global geography:
 
 The programme maintains global comparative coverage while giving focused attention to neglected African and Black histories. Comparison must not imply that all societies followed one trajectory or that similarities necessarily prove contact or influence.
 
+
+### 3.1 Black intellectual traditions, political formations and lived worlds
+
+Black histories are a major, explicit and cross-cutting priority throughout the programme. Research must move beyond lists of celebrated individuals and reconstruct the intellectual, philosophical, political, economic, social, cultural and everyday worlds of historically situated Black peoples and communities in Africa and across global diasporas.
+
+The programme investigates **thought and intellectual life**: philosophies, epistemologies, logic, ethics, cosmologies, metaphysics, theology, political thought, legal reasoning, mathematics, science, medicine, ecological knowledge, engineering, education, literature, rhetoric, aesthetics and systems of memory. It documents how ideas were developed, debated, taught, transmitted, challenged, translated and transformed. Oral, practical and embodied traditions must be examined rigorously rather than excluded because they do not take the form of a written academic canon. Conversely, a practice must not be labelled a formal philosophical school without evidence of its concepts, reasoning and historical context.
+
+The programme investigates **political formations and principalities** alongside kingdoms, empires, city-states, chiefdoms, confederacies, federations, councils, lineage-based and other community governance systems. It examines authority, legitimacy, sovereignty, succession, law, diplomacy, jurisdiction, territoriality, political economy, conflict, alliance, tributary relations, military organisation and local decision-making. Terms such as *principality*, *kingdom* and *empire* must be historically contextualised; familiar European constitutional meanings must not be imposed automatically on other political formations.
+
+The programme investigates **livelihoods and material life**: hunting, gathering, fishing, pastoralism, farming, food systems, craft, metallurgy, textiles, construction, mining, trade, markets, finance, taxation, land tenure, property, labour, care work, household economies, urban and rural settlements, infrastructure, water management and ecological adaptation. It examines wealth and inequality, slavery and servitude, exploitation and resistance, as well as production, distribution, exchange, consumption and everyday survival.
+
+The programme also documents **social and cultural life**: kinship, family, childhood, gender, age, class, status, disability, health, healing, religion, spirituality, ritual, language, naming, arts, music, dance, architecture, clothing, foodways, recreation, festivals, oral literature and community memory. These are historically changing and internally diverse; no single elite source should be treated as the voice of an entire society.
+
+Across all these subjects, research must include women and men, named individuals and unnamed communities, elites and ordinary people, collective achievements and institutional histories. It must examine internal diversity, debate, innovation, continuity, rupture and global connections. Similarity alone does not establish contact or influence; claims of ancestry, identity, invention, priority and transmission require traceable evidence. Historical labels must be appropriate to their periods, and modern racial or national categories must not be projected backwards without explanation.
+
+These themes are cross-cutting research dimensions, not a new repository structure or competing topic taxonomy. Their detailed classification and metadata must be reconciled with the existing Corpus master topic register and evidence standards.
+
 ## 4. Research divisions
 
 These are disciplinary classifications within the programme, not separate repositories or mandatory permanent departments.
