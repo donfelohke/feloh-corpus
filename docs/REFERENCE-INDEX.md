@@ -31,6 +31,10 @@ This is the comprehensive inventory of research, governance and specialist recor
 
 ## Research programmes and knowledge archives
 
+- [World History and African Heritage — Programme Index](research/WORLD-HISTORY-AFRICAN-HERITAGE-PROGRAMME-INDEX.md) — two-track African history and Black heritage programme, with corpus architecture, execution plan, atlas framework, claim specification and source/knowledge stewardship protocol.
+
+- [Research Programme: Standards, Evidence, Benchmarks & Local Solutions (2026-11-24)](RESEARCH-PROGRAMME-STANDARDS-EVIDENCE-BENCHMARKS-LOCAL-SOLUTIONS-2026-11-24.md) — cross-repository research method, global standards, Kenya/East Africa data, local adaptation questions, benchmark protocols and repository-specific evidence gates.
+
 - [Research Programme: Standards, Evidence, Benchmarks & Local Solutions (2026-11-24)](RESEARCH-PROGRAMME-STANDARDS-EVIDENCE-BENCHMARKS-LOCAL-SOLUTIONS-2026-11-24.md) — cross-repository research method, global standards, Kenya/East Africa data, local adaptation questions, benchmark protocols and repository-specific evidence gates.
 
 - [Historical 70-Document Corpus Extraction & Reconciliation (2026-11-24)](HISTORICAL-70-DOCUMENT-CORPUS-EXTRACTION-2026-11-24.md) — first-pass inventory, bounded substantive extraction, historical-to-current source routing and remaining review work. It does not claim full review of all 70 files.
