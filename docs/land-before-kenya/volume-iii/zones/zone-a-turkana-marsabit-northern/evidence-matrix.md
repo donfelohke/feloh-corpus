@@ -12,8 +12,8 @@
 | A-TUR-005 | Lothagam North and Jarigole ceramics reveal a more variable Nderit-related production/use history than older typologies implied. | Archaeology; ceramic analysis | c. 5,000–4,000 cal BP (broad published frame) | Turkana Basin | SUPPORTED | S-A02 | “Nderit” is an archaeological classification, not an ethnic or linguistic label. |
 | A-TUR-006 | Jarigole is a megalithic communal cemetery associated with Nderit ceramics, dated in a comparative table to c. 5,000–4,500 cal BP. | Archaeology; radiocarbon synthesis | c. 5,000–4,500 cal BP | Eastern Lake Turkana | SUPPORTED | S-A06 | Site-level range; inspect underlying references and dating samples before finer claims. |
 | A-TUR-007 | Dongodien has been interpreted as a settlement with generalized pastoralism alongside wild fauna, including fish. | Archaeology; zooarchaeology | c. 5,000–4,500 cal BP in cited comparison | Eastern Lake Turkana | SUPPORTED | S-A06 | Underlying site publication and faunal identifications need direct review. |
-| A-TUR-008 | Lake Turkana experienced a major mid-Holocene water-level fall, estimated at c. 50 m around 5,270 ± 300 cal BP in one palaeoshoreline study. | Environmental science; radiocarbon; isotope proxies | 5,270 ± 300 cal BP | Lake Turkana basin | SUPPORTED | One reconstruction; consider tectonic deformation, local hydrology and later studies before basin-wide synthesis. |
-| A-TUR-009 | The wet–dry transition was associated with changes in prehistoric cultural contexts. | Environmental science; archaeology | Mid-Holocene transition | Turkana Basin | SUPPORTED as association; CONTESTED as causal explanation | Correlation is not causation; specify local mechanisms and alternative explanations. |
+| A-TUR-008 | Lake Turkana experienced a major mid-Holocene water-level fall, estimated at c. 50 m around 5,270 ± 300 cal BP in one palaeoshoreline study. | Environmental science; radiocarbon; isotope proxies | 5,270 ± 300 cal BP | Lake Turkana basin | SUPPORTED | S-A03, S-A04 | One reconstruction; consider tectonic deformation, local hydrology and later studies before basin-wide synthesis. |
+| A-TUR-009 | The wet–dry transition was associated with changes in prehistoric cultural contexts. | Environmental science; archaeology | Mid-Holocene transition | Turkana Basin | SUPPORTED as association; CONTESTED as causal explanation | S-A03, S-A04, S-A11 | Correlation is not causation; specify local mechanisms and alternative explanations. |
 | A-TUR-010 | Archaeological evidence alone identifies the language or ethnicity of Lothagam North builders. | Archaeology; historical linguistics | c. 5th millennium BP | Lothagam North | UNSUPPORTED | S-A01, S-A02, S-A05 | No direct language record; no ceramic-to-ethnicity equation. |
 | A-TUR-011 | Lothagam North individuals have been shown by published aDNA to be direct ancestors of a present-day named community. | aDNA; population history | Ancient to present | Lothagam North / modern communities | UNSUPPORTED on sources reviewed for this initial matrix | S-A01, S-A07 | No such result is established by the cited 2018 paper; check new specialist publications before revision. |
 | A-TUR-012 | LHEAf research questions simple one-wave models for the early linguistic history of East Africa. | Historical linguistics | Last c. 5,000 years | Kenya and Tanzania; regional comparisons | SUPPORTED | S-A05 | Apply specific reconstruction results; project-level overview is not itself a site-specific linguistic attribution. |
@@ -40,4 +40,10 @@
 - [S-A04] Ashley et al. 2011 — palaeoenvironment and archaeological subsistence contexts.
 - [S-A05] Linguistic History of East Africa project — revised linguistic-history programme and results.
 - [S-A06] Grillo et al. comparative site table — Jarigole and Dongodien site summaries; verify the underlying primary references before expanding.
+- [S-A07] Sawchuk et al. 2019 — bioarchaeology and mortuary variability at four western pillar sites.
+- [S-A08] Klehm et al. 2023 — stone-bead mineralogy and sourcing.
+- [S-A09] Ranhorn et al. 2023 — Late Pleistocene GaJj17 geoarchaeology.
+- [S-A10] Savelkouls et al. 2025 — Koobi Fora tuff geochronology.
+- [S-A11] Kinyanjui et al. 2026 — Holocene phytolith and vegetation reconstruction.
+- [S-A12] Lynch & Robbins 1978 — original archaeoastronomical interpretation of Kalokol.
 
