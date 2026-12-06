@@ -201,3 +201,106 @@ This priority is cross-cutting across all divisions, research streams, chronolog
 Biographical records should link to relevant events, places, institutions, source records, material evidence, related people and scholarship using the Corpus's existing identifiers and metadata conventions. The programme may later develop thematic biographical indexes or prosopographical datasets if research needs justify them; these are implementation proposals, not a new authority.
 
 **Status:** ADOPTED PROGRAMME PRIORITY. The detailed taxonomy, metadata fields and publication schedule remain subject to repository-standard reconciliation and documented review.
+
+
+## 12. Black intellectual, philosophical, political and lived worlds
+
+**Programme direction confirmed 2026-12-06:** The research priority extends beyond notable individuals and biographical achievement to the full intellectual, philosophical, political, economic, social, cultural and everyday worlds of Black peoples and historically situated Black communities.
+
+The programme must investigate not only who people were and what they accomplished, but also how they thought, reasoned, debated, believed, governed, organised, produced, exchanged, learned, taught, created, adapted and lived.
+
+### 12.1 Thought and intellectual traditions
+
+Research the production, preservation, transmission and transformation of ideas, including:
+
+- Philosophical reasoning, schools, debates, arguments, concepts and intellectual lineages.
+- Epistemologies: what counted as knowledge, how it was established, tested, taught, remembered and challenged.
+- Logic, mathematics, astronomy, medicine, ecology, agriculture, engineering and other systems of systematic inquiry.
+- Ethics, moral reasoning, justice, responsibility, personhood, community, authority and obligations.
+- Political thought: sovereignty, power, legitimacy, leadership, law, diplomacy, federation, resistance and collective decision-making.
+- Metaphysics, ontology, cosmology, theology, spirituality, ritual thought and explanations of the natural and social worlds.
+- Aesthetics, literature, rhetoric, oral composition, music, visual expression, architecture and theories of beauty and form.
+- Education, scholarship, institutions of learning, mentorship, specialist knowledge and intergenerational transmission.
+- Intellectual exchange, translation, travel, correspondence, debate, adaptation and documented influence across societies.
+
+Do not assume that a tradition had to be written in a European literary or academic form to constitute philosophy or systematic thought. At the same time, do not label every cultural practice a formal philosophical school without examining its concepts, reasoning, context and evidence.
+
+### 12.2 Philosophies and worldviews
+
+Investigate distinct and internally diverse philosophical traditions, including their primary texts, oral formulations, concepts, practitioners, critics, historical settings and later interpretations.
+
+Research may include African and diasporic philosophies; community and relational philosophies; philosophies of personhood, nature, time, knowledge, language, law, power and social obligation; religious and non-religious thought; and the philosophical dimensions of technical, ecological and practical knowledge.
+
+Use the names and categories attested by the communities and sources wherever possible. Distinguish historical self-understanding from later scholarly classification. Do not manufacture a single pan-Black or pan-African philosophy from traditions that differ in language, period, region and argument.
+
+### 12.3 Political communities, polities and principalities
+
+Document the full range of political organisation and authority, not only empires and modern nation-states. This includes, where supported by evidence:
+
+- Principalities, kingdoms, empires, chiefdoms, city-states, republics, confederacies, federations and other forms of polity.
+- Clan-based, lineage-based, age-grade, council-based, village and other community governance arrangements.
+- Nomadic, pastoral, agricultural, trading, maritime and mixed political formations.
+- Courts, councils, assemblies, succession systems, dynasties, offices, titles, regencies and systems of delegated authority.
+- Laws, customary norms, adjudication, dispute resolution, sanctions, rights, duties and diplomatic protocols.
+- Tributary relations, alliances, vassalage, suzerainty, trade dependencies, military organisation, conflict, peace-making and negotiated coexistence.
+- Boundaries, territoriality, jurisdiction, mobility, overlapping authority and changing political geographies.
+- Relations between political authority, religious institutions, specialist knowledge, economic resources and local communities.
+
+Use *principality* precisely: identify the polity, its period, territory, governing structure and the evidence for the term. Do not apply European constitutional meanings automatically to African or other political formations. Equally, do not impose the labels “kingdom” or “empire” where the evidence supports a different form of organisation.
+
+### 12.4 Livelihoods, economies and material life
+
+Treat livelihoods as central historical evidence, not background detail. Investigate:
+
+- Hunting, gathering, fishing, pastoralism, herding, farming, horticulture, irrigation and mixed subsistence systems.
+- Foodways, cooking, preservation, nutrition, domestication, crop histories and animal management.
+- Craft production, metallurgy, ceramics, textiles, construction, mining, salt production, shipbuilding and specialised trades.
+- Markets, barter, currencies, credit, taxation, tribute, redistribution, property, land tenure and labour systems.
+- Local, regional, continental and oceanic trade networks; merchants, routes, ports, caravan systems and exchange institutions.
+- Household economies, family labour, gendered divisions of work, care work, apprenticeship and intergenerational skills.
+- Urban and rural life, settlements, housing, infrastructure, water management, sanitation and public works.
+- Wealth, poverty, inequality, slavery, servitude, wage labour, dependency, exploitation and systems of resistance.
+- Ecological knowledge, resource management, climate variability, environmental adaptation and sustainability.
+
+Do not reduce economies to trade alone, or livelihoods to subsistence alone. Analyse production, distribution, consumption, labour, care, ownership, exchange, risk and the material conditions that shaped daily life.
+
+### 12.5 Society, culture and everyday experience
+
+Research kinship, family, childhood, age, gender, marriage, inheritance, social status, class, disability, health, healing, clothing, adornment, food, housing, recreation, sport, performance, music, dance, festivals, rites of passage, belief, worship, conflict, cooperation and community memory.
+
+Treat these subjects as historically variable and internally contested. Avoid timeless descriptions of cultures and avoid assuming that elite sources represent the whole population.
+
+### 12.6 Language, memory and transmission
+
+Document languages, dialects, naming systems, scripts, inscriptions, oral literature, praise poetry, proverbs, genealogies, songs, narratives, performance traditions, archives, libraries, schools and systems of memory.
+
+Record who transmitted knowledge, in what settings, to whom, under what rules, and with what transformations. Preserve original wording and translation provenance where permissions and practical conditions allow. Respect custodianship and restrictions on sensitive or sacred knowledge.
+
+### 12.7 Historical change and global connections
+
+Study internal debate, innovation, continuity, rupture, migration, intermarriage, alliance, conflict, conversion, exchange, colonisation, enslavement, displacement, resistance, emancipation, independence, urbanisation, industrialisation, technological change and contemporary transformations.
+
+Demonstrate contact and influence through traceable evidence. Similarity alone does not prove transmission, borrowing, common origin or direct influence. Analyse both local agency and wider structures without reducing Black histories either to isolation or to their relations with external powers.
+
+### 12.8 Required analytical questions
+
+For each relevant society, period or community, researchers should ask:
+
+1. What ideas and knowledge systems were developed, debated and transmitted?
+2. What philosophical, ethical, spiritual and scientific questions were addressed, and by whom?
+3. How was political authority organised, justified, limited, transferred or contested?
+4. What forms of polity existed—including principalities and political arrangements that do not fit familiar state categories?
+5. How did people secure livelihoods, organise labour, produce goods, exchange resources and care for one another?
+6. How were family, gender, age, status, class and community relations structured and contested?
+7. What languages, arts, technologies, institutions and memory systems sustained collective life?
+8. How did environmental conditions shape opportunities and constraints?
+9. What were the experiences of women, men, children, workers, specialists, marginalised groups and ordinary households?
+10. What changed over time, what persisted, and what evidence supports each interpretation?
+11. How did this society connect with neighbouring regions and wider global histories?
+12. What is known, what is contested, what has been lost, and what further evidence is needed?
+
+### 12.9 Classification and documentation
+
+This is a cross-cutting research scope for all relevant programme divisions and collections, not a proposal to create a separate repository. The topics above are research dimensions and prompts; they must be reconciled with the Corpus master topic register, existing metadata, identifiers and evidence standards before any new controlled vocabulary is introduced.
+
+**Status:** ADOPTED RESEARCH SCOPE. Detailed subject taxonomies, metadata schemas and project sequencing remain implementation work subject to audit and review.
