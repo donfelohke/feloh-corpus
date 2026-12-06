@@ -31,6 +31,7 @@ This is a research programme, not a news feed, political endorsement or predicti
 - [Regional systems](03-african-regional-systems.md)
 - [Historical context](04-historical-context.md)
 - [Country profile template](country-profile-template.md)
+- [Kenya — initial country evidence profile](countries/kenya.md)
 - [Country and membership register](country-register.md)
 - [Strategic futures](05-strategic-futures.md)
 - [Source register](sources/README.md)
