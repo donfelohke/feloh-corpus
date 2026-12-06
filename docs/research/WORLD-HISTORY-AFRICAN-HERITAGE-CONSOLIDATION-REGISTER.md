@@ -58,10 +58,11 @@ The status labels below describe the role/maturity evidenced by the existing doc
 | [Source acquisition and knowledge stewardship](SOURCE-ACQUISITION-ORAL-HISTORY-AND-KNOWLEDGE-STEWARDSHIP.md) | Source evaluation, multilingual work, oral history, consent, rights and access |
 | [This consolidation register](WORLD-HISTORY-AFRICAN-HERITAGE-CONSOLIDATION-REGISTER.md) | Cross-document reconciliation and gap control |
 
-### B. African deep time, prehistory and population history\n\n| [Green Sahara / African Humid Period dossier](GREEN-SAHARA-AFRICAN-HUMID-PERIOD-DOSSIER-2026-12-06.md) | Initial evidence synthesis for GAP-01: palaeoclimate, water landscapes, human lifeways, pastoralism, aridification, site studies and population-history limits. RESEARCH / initial working edition; source registration and full review remain pending |
+### B. African deep time, prehistory and population history
 
 | Existing record | Scope and boundary |
 |---|---|
+| [Green Sahara / African Humid Period dossier](GREEN-SAHARA-AFRICAN-HUMID-PERIOD-DOSSIER-2026-12-06.md) | Initial GAP-01 synthesis: palaeoclimate, water landscapes, human lifeways, pastoralism, aridification, site studies and population-history limits; source registration and full review pending |
 | [BLACK HINTERLAND — BEFORE AFRICA master dossier](../BLACK-HINTERLAND-BEFORE-AFRICA-MASTER-DOSSIER-2026-11-22.md) | Current integrated conceptual framework for deep time, geography, populations, terminology, civilisations, colonial cartography, contemporary Africa and futures; not a completed continental history |
 | [Before Africa research dossier](../before-africa-research-dossier-2026-11-07.md) | Earlier conceptual and methodological source history; preserve and cross-link |
 | [Before Africa source catalogue](../research-briefs/before-africa-source-catalogue-2026-11.md) | Annotated archaeological, genetic, linguistic and historiographical discovery/acquisition path |
