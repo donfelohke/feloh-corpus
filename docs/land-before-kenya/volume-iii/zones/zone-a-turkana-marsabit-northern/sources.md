@@ -83,6 +83,12 @@ Current grading:
 - S-A04: A
 - S-A05: C for the overview; individual research outputs require separate A/B entries
 - S-A06: D pending reconciliation with final publication and primary site reports
+- S-A07: A
+- S-A08: A
+- S-A09: A
+- S-A10: A
+- S-A11: A
+- S-A12: A as the original interpretive argument; not independent confirmation of its hypothesis
 
 ## Bibliographic maintenance
 
