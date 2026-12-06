@@ -152,3 +152,6 @@ This is a bounded historical terminology study, not a universal identity taxonom
 ## Portfolio technology programme · 6 December 2026
 - [FELOH Technology & Tooling Execution Register](FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — cross-pursuit capability/tool register, repository ownership, adoption gates and evidence requirements.
 - [WARENA Desktop and Packaging Candidate Reconciliation](https://github.com/donfelohke/WARENA/blob/main/docs/WARENA-DESKTOP-AND-PACKAGING-CANDIDATE-RECONCILIATION-2026-12-06.md) — current desktop and package-management candidate boundaries.
+
+## Portfolio technology and execution · 6 December 2026
+- [FELOH Technology & Tooling Execution Register](FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — pursuit-to-capability mapping, portfolio ownership, shared technology inventory, adoption gates and specialist repository boundaries.
