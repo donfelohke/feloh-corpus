@@ -160,19 +160,19 @@ The dossier uses six evidence classes, which must remain distinguishable:
 
 No class substitutes for another. A high-confidence climate reconstruction cannot by itself prove a migration; a burial cannot by itself prove a language; a genetic affinity cannot by itself identify a people.
 
-### Initial claim register — proposed bounded claims
+### Claim-register cross-reference
 
-These are dossier-level propositions for review, not new canonical claim IDs. They must be reconciled with the existing Corpus claim register before formal registration.
+Six bounded claims from this dossier have now been added to the existing canonical `docs/claim-register.md` as CLM-0016–CLM-0021. Their labels remain deliberately conservative: most are corroborated or verified only at abstract/source-page level, and each record states its limits and next check. No parallel claim ledger was created.
 
-| Proposed claim | Current assessment | What would strengthen or revise it |
+| Claim-register mapping | Current assessment | What would strengthen or revise it |
 |---|---|---|
-| AHP wetness supported human occupation in parts of the Sahara | High confidence, broad scale | More regionally resolved palaeoclimate and archaeological synthesis |
-| The Sahara contained diverse ecological mosaics rather than one uniform habitat | High confidence | Higher-resolution spatial reconstruction |
-| Human lifeways included foraging, fishing, hunting and pastoralism in different combinations | High confidence | Site-level subsistence and chronology review |
-| Aridification was asynchronous and punctuated by drought variability | High confidence | Additional dated regional records and model-data comparison |
-| People adapted through multiple mobility and subsistence strategies | High confidence as a general pattern; local pathways vary | Isotopic mobility studies, settlement histories and regional synthesis |
-| Saharan mobility contributed to later Nile Valley histories | Plausible research hypothesis, not established as one direct migration | Matched chronology, provenance, material transmission and population evidence |
-| Pastoralism spread partly through cultural transmission | Supported in some cases, not a universal conclusion | Wider aDNA sampling and independent archaeological evidence |
+| CLM-0016 — AHP wetness supported occupation in parts of the Sahara | Corroborated at abstract/source-page level | More regionally resolved palaeoclimate and archaeological synthesis |
+| Cross-cutting synthesis — ecological mosaics, not one uniform habitat | High confidence as a synthesis | Higher-resolution spatial reconstruction |
+| Cross-cutting synthesis — diverse foraging, fishing, hunting and pastoral lifeways | High confidence as a synthesis | Site-level subsistence and chronology review |
+| CLM-0017 — asynchronous aridification and drought variability | Corroborated at abstract/source-page level | Additional dated regional records and model-data comparison |
+| Cross-cutting synthesis — multiple adaptation strategies | High confidence as a general pattern; local pathways vary | Isotopic mobility studies, settlement histories and regional synthesis |
+| Research hypothesis — Saharan mobility and later Nile Valley histories | Plausible, not established as one direct migration | Matched chronology, provenance, material transmission and population evidence |
+| CLM-0018 / CLM-0019 / CLM-0020 / CLM-0021 cover the site, aDNA and route-specific controls | Registered claims have deliberately narrow scopes; no universal diffusion or migration model is asserted | Wider aDNA sampling and independent archaeological evidence |
 
 ## 10. Research agenda and next work packages
 
@@ -194,15 +194,15 @@ These are dossier-level propositions for review, not new canonical claim IDs. Th
 
 The following sources were located during this initial synthesis. Inclusion here means **identified as relevant**, not that every full text, dataset or supplementary file has been independently reanalysed. They must be added to the existing source register using its established IDs and metadata schema; no new parallel bibliography authority is created.
 
-1. Trauth et al. (2024), “Early warning signals of the termination of the African Humid Period(s),” *Nature Communications*. Chew Bahir basin record; climate variability and transition dynamics. https://doi.org/10.1038/s41467-024-47921-1
-2. Salem et al. (2025), “Ancient DNA from the Green Sahara reveals ancestral North African lineage,” *Nature* 641, 144–150. Two Takarkori individuals; important but narrow aDNA sample. https://doi.org/10.1038/s41586-025-08793-7
-3. Sylvestre et al. (2026), “Decadal-scale droughts disrupted the African Humid Period in the Sahara,” *Nature*. Lake Yoa varved sediment record; short drought events within the AHP. https://doi.org/10.1038/s41586-026-10336-7
-4. “Early Holocene greening of the Sahara requires Mediterranean winter rainfall” (2021), *Proceedings of the National Academy of Sciences*. Lake Tislit pollen and leaf-wax record; northern moisture-source complexity. https://doi.org/10.1073/pnas.2024898118
-5. Cremaschi et al. (2014), “Takarkori rock shelter (SW Libya): an archive of Holocene climate and environmental changes in the central Sahara,” *Quaternary Science Reviews*. Geoarchaeology and pollen; local human-environment sequence. https://doi.org/10.1016/j.quascirev.2014.07.004
-6. Sereno et al. (2008), “Lakeside Cemeteries in the Sahara: 5000 Years of Holocene Population and Environmental Change,” *PLoS ONE*. Gobero burials, chronology and occupational phases. https://doi.org/10.1371/journal.pone.0002995
-7. Kuper and Kröpelin (2006), “Climate-Controlled Holocene Occupation in the Sahara: Motor of Africa’s Evolution,” *Science*. Regional synthesis of climate and settlement; assess alongside later work and regional records. https://doi.org/10.1126/science.1130989
-8. Drake et al. (2011), “Ancient watercourses and biogeography of the Sahara explain the peopling of the desert,” *PNAS*. Reconstructed water networks and biogeographic corridors; route hypotheses require archaeological corroboration. https://doi.org/10.1073/pnas.1012231108
-9. Wendorf and Schild (1998), “Nabta Playa and Its Role in Northeastern African Prehistory,” *Journal of Anthropological Archaeology*. Site-specific eastern Saharan prehistory. https://doi.org/10.1006/jaar.1998.0319
+1. SRC-AHP-001 — Trauth et al. (2024), “Early warning signals of the termination of the African Humid Period(s),” *Nature Communications*. Chew Bahir basin record; climate variability and transition dynamics. https://doi.org/10.1038/s41467-024-47921-1
+2. SRC-AHP-002 — Salem et al. (2025), “Ancient DNA from the Green Sahara reveals ancestral North African lineage,” *Nature* 641, 144–150. Two Takarkori individuals; important but narrow aDNA sample. https://doi.org/10.1038/s41586-025-08793-7
+3. SRC-AHP-003 — Sylvestre et al. (2026), “Decadal-scale droughts disrupted the African Humid Period in the Sahara,” *Nature*. Lake Yoa varved sediment record; short drought events within the AHP. https://doi.org/10.1038/s41586-026-10336-7
+4. SRC-AHP-004 — “Early Holocene greening of the Sahara requires Mediterranean winter rainfall” (2021), *Proceedings of the National Academy of Sciences*. Lake Tislit pollen and leaf-wax record; northern moisture-source complexity. https://doi.org/10.1073/pnas.2024898118
+5. SRC-AHP-005 — Cremaschi et al. (2014), “Takarkori rock shelter (SW Libya): an archive of Holocene climate and environmental changes in the central Sahara,” *Quaternary Science Reviews*. Geoarchaeology and pollen; local human-environment sequence. https://doi.org/10.1016/j.quascirev.2014.07.004
+6. SRC-AHP-006 — Sereno et al. (2008), “Lakeside Cemeteries in the Sahara: 5000 Years of Holocene Population and Environmental Change,” *PLoS ONE*. Gobero burials, chronology and occupational phases. https://doi.org/10.1371/journal.pone.0002995
+7. SRC-AHP-007 — Kuper and Kröpelin (2006), “Climate-Controlled Holocene Occupation in the Sahara: Motor of Africa’s Evolution,” *Science*. Regional synthesis of climate and settlement; assess alongside later work and regional records. https://doi.org/10.1126/science.1130989
+8. SRC-AHP-008 — Drake et al. (2011), “Ancient watercourses and biogeography of the Sahara explain the peopling of the desert,” *PNAS*. Reconstructed water networks and biogeographic corridors; route hypotheses require archaeological corroboration. https://doi.org/10.1073/pnas.1012231108
+9. SRC-AHP-009 — Wendorf and Schild (1998), “Nabta Playa and Its Role in Northeastern African Prehistory,” *Journal of Anthropological Archaeology*. Site-specific eastern Saharan prehistory. https://doi.org/10.1006/jaar.1998.0319
 10. Barich and colleagues / Nabta Playa literature on early pastoralism and foodways. Specific claims about domestication and social organisation require review of primary excavation reports and subsequent reassessments.
 
 ## 12. Limits and status
