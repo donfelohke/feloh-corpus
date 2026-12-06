@@ -72,12 +72,13 @@ topic_registers:
   status: "V2_CANONICAL_2026-12-06"
   primary_path: "docs/MASTER-TOPIC-REGISTER.md"
   machine_readable: "docs/master-topic-register.yml"
+  reconciliation: "docs/MASTER-TAXONOMY-RECONCILIATION-2026-12-06.md"
   programme_master: "docs/FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md"
   programme_register: "docs/MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md"
   notes: >
     Master Topic Register v2.0 assigns unique IDs T-01–T-48 and dossiers D-49–D-75,
     maps to the 12 research programme domains, and preserves the four practice domains.
-    Full topic-by-topic source coverage remains incomplete. Do not maintain competing master taxonomies.
+    The 2026-12-06 source-taxonomy reconciliation is recorded at docs/MASTER-TAXONOMY-RECONCILIATION-2026-12-06.md. Full topic-by-topic source coverage remains incomplete. Do not maintain competing master taxonomies.
 evidence_policy:
   evidence_statuses:
     - VERIFIED
