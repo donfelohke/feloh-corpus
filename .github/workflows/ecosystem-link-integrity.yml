@@ -40,7 +40,6 @@ jobs:
           persist-credentials: false
 
       - name: Check out public website
-        if: ${{ github.event_name != 'pull_request' }}
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/donfelohke.github.io
@@ -49,7 +48,6 @@ jobs:
           persist-credentials: false
 
       - name: Check out NAKEBUSEN
-        if: ${{ github.event_name != 'pull_request' }}
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/NAKEBUSEN
@@ -58,7 +56,6 @@ jobs:
           persist-credentials: false
 
       - name: Check out WARENA
-        if: ${{ github.event_name != 'pull_request' }}
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/WARENA
@@ -67,7 +64,6 @@ jobs:
           persist-credentials: false
 
       - name: Check out IKAI
-        if: ${{ github.event_name != 'pull_request' }}
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/Ikai
@@ -76,14 +72,12 @@ jobs:
           persist-credentials: false
 
       - name: Build IKAI portal for link inspection
-        if: ${{ github.event_name != 'pull_request' }}
         uses: actions/jekyll-build-pages@v1
         with:
           source: repositories/Ikai
           destination: repositories/Ikai/_site
 
       - name: Check out GENJE
-        if: ${{ github.event_name != 'pull_request' }}
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/Genje
@@ -92,7 +86,6 @@ jobs:
           persist-credentials: false
 
       - name: Check out Gallery
-        if: ${{ github.event_name != 'pull_request' }}
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/Gallery
@@ -101,7 +94,6 @@ jobs:
           persist-credentials: false
 
       - name: Check out profile README
-        if: ${{ github.event_name != 'pull_request' }}
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/donfelohke
@@ -110,7 +102,6 @@ jobs:
           persist-credentials: false
 
       - name: Check out dwl-guile
-        if: ${{ github.event_name != 'pull_request' }}
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/dwl-guile
@@ -119,7 +110,6 @@ jobs:
           persist-credentials: false
 
       - name: Check out home-service-dwl-guile
-        if: ${{ github.event_name != 'pull_request' }}
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/home-service-dwl-guile
@@ -137,7 +127,7 @@ jobs:
         with:
           args: >-
             ${{ github.event_name == 'pull_request'
-              && '--offline --verbose --no-progress --config repositories/feloh-corpus/lychee.toml ''./repositories/feloh-corpus/**/*.md'' ''./repositories/feloh-corpus/**/*.html'' ''./repositories/feloh-corpus/**/*.org'''
+              && '--offline --verbose --no-progress --config repositories/feloh-corpus/lychee.toml ''./repositories/**/*.md'' ''./repositories/**/*.html'' ''./repositories/**/*.org'''
               || '--verbose --no-progress --config repositories/feloh-corpus/lychee.toml ''./repositories/**/*.md'' ''./repositories/**/*.html'' ''./repositories/**/*.org''' }}
           fail: false
           format: markdown
@@ -149,6 +139,6 @@ jobs:
         if: always()
         shell: bash
         run: |
-          echo "Pull requests validate Corpus-local links without network access."
-          echo "Scheduled/manual/default-branch runs audit the ten-repository portfolio."
+          echo "Pull requests validate local Markdown, HTML and Org links across all ten checked-out repositories without network access."
+          echo "Scheduled/manual/default-branch runs audit the same ten-repository corpus with network access for external links."
           echo "Review the lychee job summary and triage false positives before promoting this check to a required gate."
