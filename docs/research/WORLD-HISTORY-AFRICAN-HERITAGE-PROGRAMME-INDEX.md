@@ -11,7 +11,8 @@ Build a comprehensive, evidence-led corpus of human history and African heritage
 
 | Document | Role | Status |
 |---|---|---|
-| [Consolidation register](WORLD-HISTORY-AFRICAN-HERITAGE-CONSOLIDATION-REGISTER.md) | Related existing dossiers, canonical authorities, active PR dependencies and explicit research gaps | WORKING |\n| [Green Sahara / African Humid Period dossier](GREEN-SAHARA-AFRICAN-HUMID-PERIOD-DOSSIER-2026-12-06.md) | Initial evidence synthesis, site studies, climate transition and research agenda (GAP-01) | RESEARCH |
+| [Consolidation register](WORLD-HISTORY-AFRICAN-HERITAGE-CONSOLIDATION-REGISTER.md) | Related existing dossiers, canonical authorities, active PR dependencies and explicit research gaps | WORKING |
+| [Green Sahara / African Humid Period dossier](GREEN-SAHARA-AFRICAN-HUMID-PERIOD-DOSSIER-2026-12-06.md) | Initial evidence synthesis, site studies, climate transition and research agenda (GAP-01) | RESEARCH |
 | [Programme charter](WORLD-HISTORY-AFRICAN-HERITAGE-PROGRAMME-CHARTER.md) | Mandate, scope and principles | PROPOSED |
 | [Corpus architecture](WORLD-HISTORY-AFRICAN-HERITAGE-CORPUS-ARCHITECTURE.md) | Layers, tracks, entities and relationships | PROPOSED |
 | [Execution plan](WORLD-HISTORY-AFRICAN-HERITAGE-PROGRAMME-EXECUTION-PLAN.md) | Workstreams, phases, gates and measures | PROPOSED |
