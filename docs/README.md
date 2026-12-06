@@ -110,6 +110,13 @@ Use the reference index for historical or specialist topic discovery. Use the cu
 
 This decision governs the current public/private service boundary and records the historical BLACK PEARL distinction. The NAKEBUSEN repository remains the specialist operational authority.
 
+## Historical Evidence Atlas — The Land Before Kenya · 6 December 2026
+
+- [THE LAND BEFORE KENYA — Historical Evidence Atlas](land-before-kenya/README.md) — research programme on the human histories of the territory now called Kenya, with explicit evidence classes, claim confidence, regional zones and cross-border context.
+- [Volume III — Method, chronology and regional evidence atlas](land-before-kenya/volume-iii/README.md) — adopted method, chronological scaffold and initial Zone A Turkana Basin overview, evidence matrix and source register.
+
+This is an incremental research programme, not a completed national history or a claim that prehistoric populations map onto present-day ethnic or linguistic communities. It complements the [BLACK HINTERLAND — BEFORE AFRICA dossier](BLACK-HINTERLAND-BEFORE-AFRICA-MASTER-DOSSIER-2026-11-22.md) and the [Kenya 50-claim evidence review](KENYA-50-CLAIMS-EVIDENCE-REVIEW-2026-11-27.md).
+
 ## 7C. Historical racial terminology and the politics of naming — 2 December 2026
 
 - [NEGRO / NEGROES — History, Racialisation and the Politics of Naming](research/NEGRO-NEGROES-HISTORY-RACIALISATION-AND-NAMING-2026-12-02.md) — etymology, US historical usage, Black self-designation and disagreement, the shift toward Black/African American, archival handling, contemporary editorial practice and global-scope safeguards.
