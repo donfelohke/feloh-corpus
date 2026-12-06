@@ -10,7 +10,7 @@ The FELOH Corpus governs shared identity, terminology, domain relationships, evi
 **ONE CORPUS → MANY VIEWS → ONE PRACTICE.**
 
 ## Start here
-- [The World Today · Africa Today](docs/world-africa-today/README.md) — integrated contemporary research atlas: global systems, African systems, historical context, regional and country evidence, East Africa/Kenya and strategic futures. Initial baseline dated 6 December 2026; country profiles remain pending.
+- [The World Today · Africa Today](docs/world-africa-today/README.md) — integrated contemporary research atlas: global systems, African systems, historical context, regional and country evidence, East Africa/Kenya and strategic futures. Initial baseline dated 6 December 2026; Kenya has an initial profile; the remaining 53 country profiles and harmonised dataset remain pending.
 
 - [Knowledge, Meaning & Systems Atlas (2026-12-02)](docs/KNOWLEDGE-MEANING-SYSTEMS-ATLAS-2026-12-02.md) — interdisciplinary framework for philosophy, language, signs, interpretation, knowledge organisation, evidence and semantic technologies.
 - [Core Glossary](docs/glossary.md) · [Terminology, Naming & Translation Register](docs/TERMINOLOGY-AND-TRANSLATION-REGISTER.md) · [Knowledge, Meaning Research Sources](docs/KNOWLEDGE-MEANING-RESEARCH-SOURCES.md) — controlled definitions, language-evidence method and curated references.
