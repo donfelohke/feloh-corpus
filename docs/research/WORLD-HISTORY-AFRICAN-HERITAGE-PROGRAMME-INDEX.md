@@ -11,7 +11,7 @@ Build a comprehensive, evidence-led corpus of human history and African heritage
 
 | Document | Role | Status |
 |---|---|---|
-| [Consolidation register](WORLD-HISTORY-AFRICAN-HERITAGE-CONSOLIDATION-REGISTER.md) | Related existing dossiers, canonical authorities, active PR dependencies and explicit research gaps | WORKING |
+| [Consolidation register](WORLD-HISTORY-AFRICAN-HERITAGE-CONSOLIDATION-REGISTER.md) | Related existing dossiers, canonical authorities, active PR dependencies and explicit research gaps | WORKING |\n| [Green Sahara / African Humid Period dossier](GREEN-SAHARA-AFRICAN-HUMID-PERIOD-DOSSIER-2026-12-06.md) | Initial evidence synthesis, site studies, climate transition and research agenda (GAP-01) | RESEARCH |
 | [Programme charter](WORLD-HISTORY-AFRICAN-HERITAGE-PROGRAMME-CHARTER.md) | Mandate, scope and principles | PROPOSED |
 | [Corpus architecture](WORLD-HISTORY-AFRICAN-HERITAGE-CORPUS-ARCHITECTURE.md) | Layers, tracks, entities and relationships | PROPOSED |
 | [Execution plan](WORLD-HISTORY-AFRICAN-HERITAGE-PROGRAMME-EXECUTION-PLAN.md) | Workstreams, phases, gates and measures | PROPOSED |
@@ -46,7 +46,7 @@ Path availability must be checked against the current canonical branch before re
 
 1. Reconcile Corpus inventory, manifest, topic register and existing dossiers.
 2. Continue Turkana Basin / Land Before Kenya Zone A work in PR #143; do not duplicate it.
-3. Build Green Sahara / African Humid Period comparative research.
+3. Extend and source-audit the [Green Sahara / African Humid Period dossier](GREEN-SAHARA-AFRICAN-HUMID-PERIOD-DOSSIER-2026-12-06.md) (GAP-01).
 4. Build Nile Valley / Nubia / Egypt evidence dossiers.
 5. Develop Afroasiatic and Semitic historical-linguistics methodology and source register.
 6. Develop the continental historical-geography gazetteer.
