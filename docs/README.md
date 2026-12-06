@@ -145,3 +145,6 @@ This is a bounded historical terminology study, not a universal identity taxonom
 ## GitHub account settings
 
 - [Canonical account and repository metadata settings](GITHUB-ACCOUNT-SETTINGS-CANONICAL-2026-12-03.md) — current profile copy, pinned order, repository descriptions, topics and manual verification checklist. This supersedes conflicting historical settings proposals.
+
+## Technology Atlas — 6 December 2026
+- **[FELOH Technology Atlas — Pursuit, Capability and Tool Architecture](FELOH-TECHNOLOGY-ATLAS-2026-12-06.md)** — canonical cross-pursuit map and register schema; FELOH governance, WARENA technical authority and specialist pursuit boundaries. WARENA Stage A–B foundation audit is the first detailed tranche.
