@@ -52,8 +52,6 @@ The 06 December 2026 programme master consolidates twelve research domains (Hist
 
 ## 3. Complete topic inventory
 
-*The detailed topic sections (01–26+) remain as previously established in this file. Programme-level domain mapping and status tracking are maintained in the [Master Research Programme Register (2026-12-06)](MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md).*
-
 ### 01 — Black history, identity and collective memory
 
 African history and chronology; Black histories across Africa and the diaspora; civilisations, societies, kingdoms, states and communities; colonialism, enslavement, resistance and liberation; decolonisation and unfinished independence; consciousness, identity, belonging and representation; excellence, intellectual traditions and creative achievements; oral histories, biographies, family and community memory; living memory, testimony, silences and contested narratives; historiography and competing interpretations; political, economic, social and intellectual history; contemporary Black life and intergenerational experience.
@@ -66,10 +64,106 @@ African philosophy and epistemology; knowledge systems, truth, evidence and inte
 
 Turkana history, identity, language and heritage; Ateker peoples and comparative histories; migration, settlement, ancestry and historical geography; oral traditions, genealogies and community narratives; Turkana vocabulary, etymology, idioms and naming; knowledge transmission and community custodianship; land, pastoralism, ecology, livestock and livelihoods; local knowledge, memory and continuity; indigenous knowledge rights, consent and attribution; contemporary Turkana life; comparative linguistic and cultural research; local-first knowledge infrastructure and cultural self-determination.
 
-### 04–26 — (unchanged topic inventory)
+### 04 — Culture, language and expression
 
-Sections 04 through 26 and any subsequent topic inventory content remain as previously recorded in this register. Refer to the repository history for the full text of those sections. Programme-level status and priorities are tracked in the Master Research Programme Register.
+African languages and linguistic diversity; Swahili, Sheng, English and multilingual communication; oral literature, poetry, proverbs, storytelling and performance; music, rhythm, dance and embodied knowledge; fashion, hair, adornment, aesthetics and self-expression; contemporary African creative movements; cultural exchange, appropriation, ownership and attribution; popular and digital culture; naming systems, symbolism and semiotics; cultural documentation, translation and contextual interpretation.
 
----
+### 05 — People, lived experience and biography
 
-**Note (2026-12-06):** Full topic-body text is preserved on branch history. This update prioritises programme linkage and navigation. A subsequent editorial pass may restore or refine full section bodies without changing research status claims.
+Biographies and life histories; community testimony and oral-history interviews; family and intergenerational memory; education, work, entrepreneurship and livelihoods; migration, place, belonging and displacement; identity formation, self-representation and agency; everyday experience; creative practitioners and community contributors; consent, privacy, dignity and responsible representation; human authorship and preservation of individual contributions.
+
+### 06 — Politics, society, law and political economy
+
+Governance, institutions and public administration; political history and self-determination movements; citizenship, rights and civic participation; colonial and postcolonial political economies; land, property, resources and economic power; inequality, class, labour and livelihoods; education, public services and social infrastructure; law, intellectual property and cultural rights; media, public discourse and information power; community institutions and collective stewardship; African economic development and technological sovereignty.
+
+### 07 — Science, technology and futures
+
+African contributions to science, mathematics and engineering; technology histories and knowledge transfer; computing, communications and digital infrastructure; scientific literacy and evidence interpretation; appropriate and locally maintainable technology; AI and social implications; human-centred and assistive systems; technology sovereignty and local capability; climate, ecology and environmental futures; digital inclusion and technological inequality; emerging research and speculative futures (labelled as such).
+
+### 08 — Research methodology and evidence standards
+
+Source discovery and inventories; primary, secondary and tertiary sources; archives, manuscripts, books and articles; official statistics and datasets; oral testimony and community-generated evidence; annotated master bibliography; citation standards and bibliographic metadata; fact-checking, corroboration and claim verification; historical criticism, bias and limitations; quantitative and qualitative methods; comparative, historical, linguistic and interdisciplinary methods; surveys, interviews and sampling; research gaps and conflicting evidence; reproducible analysis and version-controlled research; separation of verified fact, interpretation, opinion, hypothesis and recommendation; research ethics, consent, privacy and community review.
+
+### 09 — Documentation architecture and knowledge management
+
+Master documentation tree and taxonomy; topic registers, glossaries and controlled vocabularies; research indexes and catalogues; entity records (person, place, event, concept); metadata schemas and identifiers; bibliographies and citation management; evidence registers and claims-to-sources mapping; data dictionaries; research and decision logs; archival structure and naming conventions; knowledge graphs and project relationships; completeness audits; publication versions and errata; long-term preservation and format sustainability; access controls, permissions and provenance.
+
+### 10 — FELOH Corpus and Sun Burn — Black Musings
+
+FELOH research, writing and creative corpus; *Sun Burn — Black Musings* source inventory; recovery from accessible conversations and files; original-source preservation and provenance; authored text vs quotations vs paraphrases vs external references; essays, notes, fragments, aphorisms and unfinished drafts; Black thought, cultural memory and philosophical reflections; taxonomy, tagging and thematic classification; cross-references across writing, research and projects; editorial review and publication readiness; authorship and IP boundaries; missing sources and unresolved provenance; controlled publication without importing unverified material.
+
+### 11 — Research publishing and communications
+
+Research website architecture and editorial strategy; web, technical and documentation copy; public summaries and detailed reports; annotated bibliographies and directories; explainers and educational material; evidence-led public scholarship; English-first global communication and Swahili localisation; language toggles; accessibility and plain language; SEO and metadata; canonical URLs and link integrity; corrections and version histories; research vs marketing communication; open access, licences and attribution.
+
+### 12 — AI research and automation
+
+AI-assisted discovery and synthesis; repository audits; research workflows; literature and bibliography support; structured extraction; claim verification and citation validation; human review of AI output; provenance, hallucination detection and uncertainty; reproducible prompts and procedures; automated documentation and link checks; agents, tools, integrations and permissions; automation safety and change control; limits of automated interpretation; integrity, privacy and IP; evidence-backed release processes.
+
+### 13 — GitHub, repositories and project governance
+
+Audit of related repositories; inventory, purpose, ownership and dependencies; README and contributor guidance; branch strategy, PRs, review order and change records; CI and deployment status; issues, milestones and releases; governance and distributed stewardship; onboarding and succession; commit history, tags and changelogs; GitHub Pages publishing; documentation and code review; testing, accessibility and link checks; asset inventories, licences and provenance; security, secrets and supply-chain risk; reviewable changes and verifiable completion evidence.
+
+### 14 — Website design, development and QA
+
+NAKEBUSEN site architecture and hierarchy; hero, beauty, technology and connect; journeys, navigation and CTAs; mobile-first responsive design; typography, spacing, contrast; accessibility and semantic HTML; contact and booking flows; canonical URL, Open Graph, text-only policy; SEO; performance and dependency reduction; offline-capable static HTML; Gallery linked not embedded; browser errors and release verification; web copy and language toggle; mock-up vs implementation vs live deployment evidence. Website repository changes are outside the 2026-10-31 documentation update scope.
+
+### 15 — NAKEBUSEN brand, beauty and loc-care business
+
+Name, meaning and cultural context; Lodwar to Eldoret development; positioning and customer promise; loc care, retouch, styling; Sisterlocs reties; artificial loc installation; service definitions, prices and booking; customer experience and trust; salon operations; natural loc craft; communication, photography and consent; marketing and referrals; quality and capacity; pricing, margins and sustainability; beauty vs training/products; distinction between NAKEBUSEN beauty and NAKEBUSEN Digital.
+
+**Eldoret campaign starting-price baseline:** Retouch & Styling from **KES 700+** · Sisterlocs Retie from **KES 1,500+** · Artificial Locs Installation from **KES 3,500+**. Final cost depends on scope; verify before reuse. **ONLY NAKEBUSEN TRANSACTS.**
+
+### 16 — Market research, TAM, SAM and SOM
+
+TAM, SAM, SOM; Eldoret / Uasin Gishu beachhead; Kenya-wide and regional expansion; loc-care counts and frequency; competitor mapping; segments and willingness to pay; digital-services market; school/SME/office IT demand; product and training markets; interviews and surveys; sizing from population and spending data; scenarios and sensitivity; acquisition, conversion and retention; capacity and obtainable revenue; source dates, confidence and reproducibility.
+
+**Note:** Population context (e.g. Eldoret 2019 census figures) is public context only — not proof of local demand at listed prices.
+
+### 17 — WARENA brand and business model
+
+WARENA as systems practice; NAKEBUSEN DIGITAL relationship; technology services and engineering; Freedom Is a System; local-first and libre-first; sovereign systems offline-capable; Linux administration; infrastructure audits and support contracts; client profiles; productised services and recurring revenue; pricing and capacity; technical docs and catalogues; continuity and recovery; differentiation; long-term development and stewardship.
+
+### 18 — GNU/Linux, free software and sovereign infrastructure
+
+GNU/Linux administration; FOSS; reproducible and declarative systems; local-first and offline architectures; Guix / RDE where documented; Btrfs, SQLite, Git, Restic; backup, recovery and portability; lightweight desktop; network design; local servers and caches; reproducible research environments; hardware selection and repairability; software freedom and security; reduced cloud dependence; runbooks. WARENA specialist records: [network/federation/payment architecture](https://github.com/donfelohke/WARENA/blob/main/docs/NETWORK-FEDERATION-AND-PAYMENT-ARCHITECTURE-2026-11-20.md), [distributed storage/AFS](https://github.com/donfelohke/WARENA/blob/main/docs/DISTRIBUTED-STORAGE-AFS-COMPARISON-2026-11-20.md), and [GNU Hurd/Guix status](https://github.com/donfelohke/WARENA/blob/main/docs/research/gnu-hurd-nix-compatibility-and-cross-build-2026-11.md).
+
+### 19 — Networks, hardware and technical services
+
+Edge hardware concepts (e.g. H68K, RK3568) where researched; x86 routers and OPNsense/pfSense; LAN, Wi-Fi, VLANs, mesh; multi-ISP failover; WireGuard/IPsec; QoS; hotspot concepts; offline caching; PXE and lab deployment; school/SME networks; firewalling and security; monitoring and remote support; BOM and lifecycle costs; storage and DR; audits and pricing; offline resilience. Specialist comparison: [GNUnet, Reticulum, libp2p, Yggdrasil, ActivityPub, Pubstrate and Taler](https://github.com/donfelohke/WARENA/blob/main/docs/NETWORK-FEDERATION-AND-PAYMENT-ARCHITECTURE-2026-11-20.md); [OpenAFS and distributed storage](https://github.com/donfelohke/WARENA/blob/main/docs/DISTRIBUTED-STORAGE-AFS-COMPARISON-2026-11-20.md).
+
+Label **PROPOSAL** or **RESEARCH** until deployed evidence exists.
+
+### 20 — IKAI: reflective computing
+
+IKAI Reflective Compute; observation, reflection and digital memory; human-centred interaction; Laban / Bartenieff explorations; movement and expressive interaction; local-first storage and private processing; local data models; Guile / Tidal / SuperCollider explorations; transparent behaviour; **mirror, not judge**; privacy, consent and agency; **no facial ID, diagnosis or behavioural scoring**; hardware feasibility; prototypes vs released products; validation and accessibility.
+
+**Maturity:** RESEARCH / WIP unless implementation evidence is recorded.
+
+### 21 — GENJE, GENJE-NESS, Genge and embodied expression
+
+- [GENJE TidalCycles, SuperCollider and live audiovisual research (2026-11-27)](https://github.com/donfelohke/Genje/blob/main/docs/TIDALCYCLES-SUPERCOLLIDER-LIVECODING-RESEARCH-2026-11-27.md) — proposed topology, editor roles, timing and reproducibility gates; no integrated rig is claimed.
+
+GENJE / GENJE-NESS architecture; Genge and Kenyan music culture; livecoding and algorave; music, code, rhythm and improvisation; dance and choreography; Laban and Bartenieff; embodied knowledge; performance and participatory art; expression through sound, movement and technology; creative practice as research; documentation of works; FELOH authorship and GENJE expression.
+
+### 22 — Visual identity, photography and design research
+
+FELOH, WARENA, NAKEBUSEN identity; monogram / emblem candidates (research, not validated uniqueness); IKAI reflection concept; monochrome-first development; semiotics and recognition; applications (flag, icon, engraving); palette (ink, ivory, ochre gold, terracotta, dark forest); Kenyan/East African colour context; typography and hierarchy; photography and consent; asset inventories and provenance; consistency across surfaces; legibility; controlled validation vs preference alone.
+
+Gallery holds approved assets only after review; website remains text-first.
+
+### 23 — Education, knowledge infrastructure and open learning
+
+Information literacy; OER; digital libraries; technical training; computer labs and institutional IT; African knowledge production and access; documentation as education; multilingual learning; community-led transfer; reproducible learning environments; FOSS educational tech; public scholarship.
+
+### 24 — Entrepreneurship, finance and digital economies
+
+SME development; market entry and acquisition; pricing, revenue, expenses, margins and cash flow; M-Pesa and digital payments; digital commerce; recurring revenue; productised consulting; validation and discovery; procurement and cost models; infrastructure as economic capability; livelihoods; financial assumptions vs evidence; total market spending vs obtainable revenue. Payment architecture and Kenya provider/regulatory boundaries: [WARENA GNU Taler and mobile-money study](https://github.com/donfelohke/WARENA/blob/main/docs/NETWORK-FEDERATION-AND-PAYMENT-ARCHITECTURE-2026-11-20.md).
+
+### 25 — Ecology, land, food and material life
+
+Land and resource stewardship; pastoralism and livelihoods; ecology and climate; indigenous environmental knowledge; food systems; place and cultural landscapes; resource access and political economy; environmental change and community memory; appropriate technology; long-term resilience.
+
+### 26 — Governance continuity note
+
+Subsequent numbered topic sections and historical addenda that existed prior to the 06 December 2026 programme alignment remain part of this register's documentary history. Programme-level domain status and priorities are maintained in the [Master Research Programme Register (2026-12-06)](MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md). Research programme records are documentation and research updates. They do not establish a deployed network, a released IKAI product, a new commercial service, a verified linguistic etymology or a website revision.
