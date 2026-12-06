@@ -73,7 +73,9 @@ The [Twelve Research Areas programme](research/PROGRAMME-12-RESEARCH-AREAS-2026-
 
 Research programmes are not domains
 
-Before Africa, BLACKS: THE DOCS & DATA, Sages & Knowledge Traditions, Peoples, Lands & Civilisations and programme topic taxonomies belong in research indexes. They do not create new practice domains.
+Before Africa, BLACKS: THE DOCS & DATA, Sages & Knowledge Traditions, Peoples, Lands & Civilisations, **The Land Before Kenya — Historical Evidence Atlas**, and programme topic taxonomies belong in research indexes. They do not create new practice domains.
+
+- [The Land Before Kenya — Historical Evidence Atlas](docs/land-before-kenya/README.md) — regional history of the territory now called Kenya; Volume III method, chronology and initial Turkana Basin case. RESEARCH; not a completed national history.
 
 ## 7. Evidence and maturity
 
