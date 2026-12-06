@@ -1,169 +1,364 @@
-# Master Topic Register — FELOH Research & Documentation
+# Master Topic Register — FELOH Sovereign Corpus
 
-**Consolidated register · 25 October 2026; portfolio reconciliation · 31 October 2026; programme alignment · 06 December 2026**  
-**Status:** LIVE index · not a claim that every topic is researched or every repo is updated  
-**Evidence rule:** [EVIDENCE-AND-EDITORIAL-STANDARDS.md](../EVIDENCE-AND-EDITORIAL-STANDARDS.md)  
-**Tree:** [DOCUMENTATION-TREE.md](../DOCUMENTATION-TREE.md)  
-**Portfolio decision:** [2026-10-31](portfolio-decision-2026-10-31.md)  
-**Bibliography:** [research/bibliography/](../research/bibliography/)
+**Version:** 2.0 · 06 December 2026  
+**Status:** LIVE working index · RESEARCH taxonomy  
+**Authority:** [FELOH Research & Documentation Programme Master](FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md) · [Master Research Programme Register](MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md) · [F3L0H Sovereign Master Corpus](F3L0H-SOVEREIGN-MASTER-CORPUS-2026-11-20.md)  
+**Machine-readable companion:** [master-topic-register.yml](master-topic-register.yml)  
+**Evidence rule:** [EVIDENCE-AND-EDITORIAL-STANDARDS.md](../EVIDENCE-AND-EDITORIAL-STANDARDS.md)
 
-**Programme authority (2026-12-06):** [FELOH Research & Documentation Programme Master](FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md) · [Master Research Programme Register](MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md)
+This is the **canonical subject index** for FELOH research and documentation. It reconciles earlier overlapping taxonomies (29-domain, 24-subject, brand/identity, technical, and programme lists) into one hierarchy.
 
-This is the integrated topic inventory for the FELOH research programme and related projects: Black knowledge documentation, GitHub repositories, AI research, NAKEBUSEN, WARENA, IKAI, GENJE, the FELOH Corpus, and market research. Its lettered groups are **research topic classifications**, not practice-domain definitions. The current practice architecture has four domains only: NAKEBUSEN / ROOT, IKAI / MIRROR, GENJE / EXPRESSION and WARENA / CAPABILITY; F3L0H is the overarching authorship identity.
-
-The 06 December 2026 programme master consolidates twelve research domains (History & Human Civilisation through Futures & Human Development), the Kenya Decolonisation Dossier, comprador/elite analysis, and evidence standards. Use that document and the Master Research Programme Register for domain-level status and priorities; use this register for the detailed topic inventory.
-
-**Governing rule:** evidence first — verified facts, source interpretations, hypotheses, opinions and recommendations must be clearly distinguished.
+**It is not a claim** that every topic is researched, every subtopic recovered, or every repository updated.
 
 ---
 
-## 1. Master index
+## Governing distinctions
 
-- **Programme master (2026-12-06):** [FELOH Research & Documentation Programme](FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md) — RESEARCH / PROGRAMME ARCHITECTURE.
-- **Programme register (2026-12-06):** [Master Research Programme Register](MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md) — domain status, priorities and open leads.
-- **Kenya 50-claim evidence review:** [dated claim register](KENYA-50-CLAIMS-EVIDENCE-REVIEW-2026-11-27.md) — RESEARCH / INITIAL REVIEW; not exhaustive, with primary-source requests still open.
+| Layer | What it is | What it is not |
+|-------|------------|----------------|
+| **Practice domains (4)** | NAKEBUSEN · ROOT · IKAI · MIRROR · GENJE · EXPRESSION · WARENA · CAPABILITY | Not the same as research topic groups |
+| **Authorship** | F3L0H / Feloh Warena / @donfelohke | Not a fifth practice domain |
+| **Research programme domains (12)** | History through Futures (programme master §2) | Not commercial products |
+| **Topics (T-01…)** | Distinct research subjects | Not automatically LIVE work |
+| **Dossiers (D-49…)** | Named programmes that must stay identifiable | Not additional knowledge disciplines |
+| **Commercial rule** | **ONLY NAKEBUSEN TRANSACTS** | WARENA/IKAI/GENJE do not sell |
 
-| Code | Research topic group | Focus |
-|---|---|---|
-| **A** | Black Knowledge Archive | History, memory, people, ideas, culture, evidence, preservation |
-| **B** | Research, sources and evidence | Bibliographies, methods, provenance, verification |
-| **C** | GitHub and AI-assisted publishing | Repo audits, automation, documentation, website delivery |
-| **D** | Business, brand and markets | NAKEBUSEN, WARENA, TAM/SAM/SOM, audiences, revenue |
-| **E** | Systems engineering and digital products | GNU/Linux, local-first, networking, reproducibility, IKAI |
-| **F** | Creative practice and living heritage | FELOH authorship, GENJE, Genge, movement, visual arts |
-| **G** | Reflective and spatial computing | IKAI Mirror, voice wearables, smart glasses, OpenXR, NVIDIA XR AI architecture, privacy and local intelligence |
-| **H** | Kinetics and computational performance | GENJE movement dynamics, Laban-related notation, livecoding, choreography and embodied interaction |
+**Evidence labels:** VERIFIED · CORROBORATED · DISPUTED · UNVERIFIED · INTERPRETATION · OPINION · TESTIMONY · PROPOSAL  
+**Lifecycle labels:** LIVE · PROTOTYPE · RESEARCH · PROPOSED · PLANNED · HISTORICAL · DEPRECATED · UNKNOWN · DISPUTED
 
 ---
 
-## 2. Core portfolio canon — superseded summary
+## Map: 12 programme domains → topic blocks
 
-**Current authority:** [F3L0H Sovereign Master Corpus (2026-11-20)](FELOH-SOVEREIGN-MASTER-CORPUS-2026-11-20.md). The table below is a historical topic-routing summary; it must not be used as the current domain hierarchy.
-
-| Identity | Current role | Boundary |
-|---|---|---|
-| **NAKEBUSEN / ROOT** | Physical practice, beauty, heritage, craft and only live commercial interface | **ONLY NAKEBUSEN TRANSACTS.** |
-| **IKAI / MIRROR** | Reflective-computing and embodied spatial research | Research / WIP; not a released product |
-| **GENJE / EXPRESSION** | Genge, sound, movement, livecoding and creative practice | Not a checkout brand |
-| **WARENA / CAPABILITY** | Reproducibility, infrastructure and systems engineering | Do not claim a deployment without host evidence |
-| **F3L0H** | Overarching human authorship and practice identity | Not a fifth practice domain |
+| Programme domain | Primary topic IDs |
+|------------------|-------------------|
+| I History & Human Civilisation | T-01, T-02, T-49 |
+| II Black Heritage & African Diaspora | T-01–T-06, T-50 |
+| III Philosophy & Intellectual History | T-07, T-51 |
+| IV Great Men and Women | T-06, T-53 |
+| V Political Formations & Principalities | T-11 |
+| VI Livelihoods, Economies & Material Life | T-17, T-21, T-33 |
+| VII Religion, Culture & Society | T-05, T-19, T-20 |
+| VIII Colonialism, Imperialism & Liberation | T-02, T-03, T-58 |
+| IX Comprador Mentalities & Black Elites | T-09, T-52 |
+| X Africa Today | T-14, T-55 |
+| XI The World Today | T-13, T-16, T-55 |
+| XII Futures & Human Development | T-18, T-25 |
+| Kenya Decolonisation (cross-cut) | T-15, programme Kenya dossier |
+| Practice / tech / culture / enterprise | T-22–T-42 |
+| Meta research systems | T-43–T-48 |
 
 ---
 
-## 3. Complete topic inventory
+## PART I — Knowledge, history & civilisation
 
-### 01 — Black history, identity and collective memory
+### T-01 · Black heritage & human civilisations
+Human origins; African archaeological record; Turkana Basin; regional civilisations; indigenous knowledge; migration; languages; trade; technology; political and social organisation; religion and cosmology; African contributions to world civilisation; diaspora beyond geographic Africa; historiography and reconstruction.  
+**Status:** RESEARCH · **Docs:** BLACK-HINTERLAND; African Civilizations (2026-12-02); continental atlas materials
 
-African history and chronology; Black histories across Africa and the diaspora; civilisations, societies, kingdoms, states and communities; colonialism, enslavement, resistance and liberation; decolonisation and unfinished independence; consciousness, identity, belonging and representation; excellence, intellectual traditions and creative achievements; oral histories, biographies, family and community memory; living memory, testimony, silences and contested narratives; historiography and competing interpretations; political, economic, social and intellectual history; contemporary Black life and intergenerational experience.
+### T-02 · Black history & historical justice
+Ancient/medieval histories; precolonial systems; colonialism; enslavement (transatlantic and Indian Ocean); resistance; independence; neocolonialism; borders; dispossession; land; cultural appropriation; reparations; restitution; archives; suppressed histories.  
+**Status:** RESEARCH
 
-### 02 — Philosophy, thought and intellectual traditions
+### T-03 · Black nationalism & liberation
+Pan-Africanism; African/Black nationalism and internationalism; anti-colonial movements; self-determination; sovereignty; political/economic/cultural/intellectual liberation; continental integration; liberation philosophies; contemporary movements.  
+**Status:** RESEARCH · **Related:** #NotYetUhuru
 
-African philosophy and epistemology; knowledge systems, truth, evidence and interpretation; indigenous knowledge and oral intellectual traditions; African humanism, ethics and social responsibility; freedom, justice, dignity, agency and personhood; power, knowledge, authority and legitimacy; decolonial and postcolonial critique; African political philosophy and social theory; intellectual biographies and schools of thought; Henry Odera Oruka and African philosophical traditions; Sage Philosophy Project; philosophic sagacity; folk and philosophic sages; oral dialogue and interview methodology; comparative philosophy; thought, opinion, argument and evidence as distinct categories. See [Oruka Sage Philosophy research dossier](ORUKA-SAGE-PHILOSOPHY-AND-PHILOSOPHIC-SAGACITY-2026-11-20.md).
+### T-04 · Black ingenuity & knowledge
+Science, mathematics, astronomy, medicine, engineering, architecture, agriculture, metallurgy, navigation, computing; inventions; indigenous technologies; knowledge transmission; inventors, scientists, engineers, entrepreneurs, institutions; contemporary innovation ecosystems.  
+**Status:** RESEARCH
 
-### 03 — Turkana, Ateker and indigenous knowledge
+### T-05 · Black expression & cultural production
+Music, dance, literature, oral traditions, theatre, film, visual arts, fashion, hair and aesthetics, architecture, photography, digital culture; cultural ownership and IP; preservation; creative economies.  
+**Status:** RESEARCH · **Cross-ref:** T-29–T-32, T-34
 
-Turkana history, identity, language and heritage; Ateker peoples and comparative histories; migration, settlement, ancestry and historical geography; oral traditions, genealogies and community narratives; Turkana vocabulary, etymology, idioms and naming; knowledge transmission and community custodianship; land, pastoralism, ecology, livestock and livelihoods; local knowledge, memory and continuity; indigenous knowledge rights, consent and attribution; contemporary Turkana life; comparative linguistic and cultural research; local-first knowledge infrastructure and cultural self-determination.
+---
 
-### 04 — Culture, language and expression
+## PART II — People, thought & philosophy
 
-African languages and linguistic diversity; Swahili, Sheng, English and multilingual communication; oral literature, poetry, proverbs, storytelling and performance; music, rhythm, dance and embodied knowledge; fashion, hair, adornment, aesthetics and self-expression; contemporary African creative movements; cultural exchange, appropriation, ownership and attribution; popular and digital culture; naming systems, symbolism and semiotics; cultural documentation, translation and contextual interpretation.
+### T-06 · Great Black men and women
+Historical and contemporary figures across philosophy, science, politics, arts, enterprise; women in intellectual and political history; comparative biographies; intellectual genealogies; legacies. Structured entries required (context, ideas, works, institutions, limits, relevance).  
+**Status:** PROPOSED / partial RESEARCH
 
-### 05 — People, lived experience and biography
+### T-07 · Worldview, philosophy & epistemology
+African, Black, indigenous, and comparative philosophies; metaphysics, ontology, epistemology, ethics, aesthetics, political philosophy; philosophy of history, science, technology, liberation, sovereignty.  
+**Status:** RESEARCH · **Docs:** Oruka Sage Philosophy; Women & Epistemic Authority (2026-12-02)
 
-Biographies and life histories; community testimony and oral-history interviews; family and intergenerational memory; education, work, entrepreneurship and livelihoods; migration, place, belonging and displacement; identity formation, self-representation and agency; everyday experience; creative practitioners and community contributors; consent, privacy, dignity and responsible representation; human authorship and preservation of individual contributions.
+### T-08 · Psyche, personhood & consciousness
+Identity, consciousness, cognition, memory, motivation, character; cultural and social psychology; colonial mentality; internalised oppression; agency; dignity.  
+**Status:** RESEARCH
 
-### 06 — Politics, society, law and political economy
+### T-09 · Comprador mentalities & Black elite
+**Priority dossier.** Historical intermediaries; postcolonial elites (political, economic, intellectual, religious, corporate, media, cultural); elite formation; capture; patronage; dependency; accountability; alternatives to comprador development. Analytical categories, not automatic personal labels.  
+**Status:** PROPOSED · **Parent:** Programme master §4
 
-Governance, institutions and public administration; political history and self-determination movements; citizenship, rights and civic participation; colonial and postcolonial political economies; land, property, resources and economic power; inequality, class, labour and livelihoods; education, public services and social infrastructure; law, intellectual property and cultural rights; media, public discourse and information power; community institutions and collective stewardship; African economic development and technological sovereignty.
+### T-10 · Modus operandi, power & human conduct
+Individual and institutional behaviour; leadership; strategy; influence; propaganda; conflict and cooperation; incentives; accountability; resistance; ethical conduct.  
+**Status:** RESEARCH
 
-### 07 — Science, technology and futures
+### T-11 · Principalities, governance & political thought
+Sovereignty, statehood, nationhood; republics, monarchies, empires, federations, chiefdoms; indigenous governance; constitutions; citizenship; public administration; comparative systems; political theory.  
+**Status:** RESEARCH
 
-African contributions to science, mathematics and engineering; technology histories and knowledge transfer; computing, communications and digital infrastructure; scientific literacy and evidence interpretation; appropriate and locally maintainable technology; AI and social implications; human-centred and assistive systems; technology sovereignty and local capability; climate, ecology and environmental futures; digital inclusion and technological inequality; emerging research and speculative futures (labelled as such).
+### T-12 · Historical & contemporary ideologies
+Liberalism, conservatism, socialism, communism, capitalism, fascism, nationalism, Pan-Africanism, Marxism, anti-colonialism, feminism, indigenous political thought, neoliberalism, neocolonialism, decolonial thought, political theology.  
+**Status:** RESEARCH
 
-### 08 — Research methodology and evidence standards
+---
 
-Source discovery and inventories; primary, secondary and tertiary sources; archives, manuscripts, books and articles; official statistics and datasets; oral testimony and community-generated evidence; annotated master bibliography; citation standards and bibliographic metadata; fact-checking, corroboration and claim verification; historical criticism, bias and limitations; quantitative and qualitative methods; comparative, historical, linguistic and interdisciplinary methods; surveys, interviews and sampling; research gaps and conflicting evidence; reproducible analysis and version-controlled research; separation of verified fact, interpretation, opinion, hypothesis and recommendation; research ethics, consent, privacy and community review.
+## PART III — World, Africa & contemporary affairs
 
-### 09 — Documentation architecture and knowledge management
+### T-13 · The world today
+Geopolitics; multipolarity; trade and finance; energy; food; technology and AI competition; climate politics; inequality; migration; global institutions; future scenarios.  
+**Status:** PROPOSED / standing cycle
 
-Master documentation tree and taxonomy; topic registers, glossaries and controlled vocabularies; research indexes and catalogues; entity records (person, place, event, concept); metadata schemas and identifiers; bibliographies and citation management; evidence registers and claims-to-sources mapping; data dictionaries; research and decision logs; archival structure and naming conventions; knowledge graphs and project relationships; completeness audits; publication versions and errata; long-term preservation and format sustainability; access controls, permissions and provenance.
+### T-14 · Africa today
+AU and RECs (EAC, IGAD, ECOWAS, SADC, COMESA); political economy; industrialisation; infrastructure; energy; agriculture; mining; debt; monetary sovereignty; education; health; digital sovereignty; youth; urbanisation; land; security; democracy; diaspora; African futures.  
+**Status:** PROPOSED · Eight-domain frame in programme master
 
-### 10 — FELOH Corpus and Sun Burn — Black Musings
+### T-15 · Kenya & East Africa
+Kenyan history (precolonial–present); constitution and devolution; political economy; land; public finance; debt; accountability; elections; Turkana, Lodwar/Kanamkemer, Eldoret/Uasin Gishu; regional trade; international relations.  
+**Status:** RESEARCH · **Docs:** Kenya 50-claims; #NotYetUhuru; Kenya Decolonisation pillars
 
-FELOH research, writing and creative corpus; *Sun Burn — Black Musings* source inventory; recovery from accessible conversations and files; original-source preservation and provenance; authored text vs quotations vs paraphrases vs external references; essays, notes, fragments, aphorisms and unfinished drafts; Black thought, cultural memory and philosophical reflections; taxonomy, tagging and thematic classification; cross-references across writing, research and projects; editorial review and publication readiness; authorship and IP boundaries; missing sources and unresolved provenance; controlled publication without importing unverified material.
+### T-16 · United Nations & global governance
+UN system; Security Council and veto; ICJ/ICC; agencies; peacekeeping; Global South representation; reform proposals; multilateralism and alternatives.  
+**Status:** PROPOSED
 
-### 11 — Research publishing and communications
+### T-17 · Political economy & development
+Capital, class, labour, production, distribution; industrial and trade policy; public finance; debt; FDI; dependency theory; economic sovereignty; cooperatives; informal economies; entrepreneurship.  
+**Status:** RESEARCH
 
-Research website architecture and editorial strategy; web, technical and documentation copy; public summaries and detailed reports; annotated bibliographies and directories; explainers and educational material; evidence-led public scholarship; English-first global communication and Swahili localisation; language toggles; accessibility and plain language; SEO and metadata; canonical URLs and link integrity; corrections and version histories; research vs marketing communication; open access, licences and attribution.
+---
 
-### 12 — AI research and automation
+## PART IV — Human development & society
 
-AI-assisted discovery and synthesis; repository audits; research workflows; literature and bibliography support; structured extraction; claim verification and citation validation; human review of AI output; provenance, hallucination detection and uncertainty; reproducible prompts and procedures; automated documentation and link checks; agents, tools, integrations and permissions; automation safety and change control; limits of automated interpretation; integrity, privacy and IP; evidence-backed release processes.
+### T-18 · Education & intellectual development
+African and indigenous education systems; formal/informal/higher/technical education; curriculum; pedagogy; research institutions; literacy; open education; intellectual independence.  
+**Status:** RESEARCH
 
-### 13 — GitHub, repositories and project governance
+### T-19 · Language, meaning & living memory
+African languages; Turkana; Swahili; English; semantics; oral history; naming systems; language politics; GENJE/WARENA terminology.  
+**Status:** RESEARCH
 
-Audit of related repositories; inventory, purpose, ownership and dependencies; README and contributor guidance; branch strategy, PRs, review order and change records; CI and deployment status; issues, milestones and releases; governance and distributed stewardship; onboarding and succession; commit history, tags and changelogs; GitHub Pages publishing; documentation and code review; testing, accessibility and link checks; asset inventories, licences and provenance; security, secrets and supply-chain risk; reviewable changes and verifiable completion evidence.
+### T-20 · Health, care & human wellbeing
+Indigenous and public health; nutrition; mental and physical wellbeing; movement and biomechanics; beauty and personal care (research link to T-34).  
+**Status:** RESEARCH
 
-### 14 — Website design, development and QA
+### T-21 · Environment, land & materials
+Ecology; climate; land tenure; water; minerals; renewable energy; circular economy; Turkana and ASALs.  
+**Status:** RESEARCH
 
-NAKEBUSEN site architecture and hierarchy; hero, beauty, technology and connect; journeys, navigation and CTAs; mobile-first responsive design; typography, spacing, contrast; accessibility and semantic HTML; contact and booking flows; canonical URL, Open Graph, text-only policy; SEO; performance and dependency reduction; offline-capable static HTML; Gallery linked not embedded; browser errors and release verification; web copy and language toggle; mock-up vs implementation vs live deployment evidence. Website repository changes are outside the 2026-10-31 documentation update scope.
+---
 
-### 15 — NAKEBUSEN brand, beauty and loc-care business
+## PART V — Technology, computing & engineering
 
-Name, meaning and cultural context; Lodwar to Eldoret development; positioning and customer promise; loc care, retouch, styling; Sisterlocs reties; artificial loc installation; service definitions, prices and booking; customer experience and trust; salon operations; natural loc craft; communication, photography and consent; marketing and referrals; quality and capacity; pricing, margins and sustainability; beauty vs training/products; distinction between NAKEBUSEN beauty and NAKEBUSEN Digital.
+### T-22 · Digital sovereignty & libre computing
+Free Software; GNU philosophy; local-first / offline-first; reproducible builds; open standards; privacy; self-hosting; data ownership; digital colonialism resistance.  
+**Status:** RESEARCH · **Owner practice:** WARENA
 
-**Eldoret campaign starting-price baseline:** Retouch & Styling from **KES 700+** · Sisterlocs Retie from **KES 1,500+** · Artificial Locs Installation from **KES 3,500+**. Final cost depends on scope; verify before reuse. **ONLY NAKEBUSEN TRANSACTS.**
+### T-23 · WARENA — computing & infrastructure
+GNU/Linux; Guix; Hurd; Debian/Arch; desktops and WMs; X11/XLibre/Wayland; RDE; Guile; GNUstep; filesystems; networking; edge/HPC; containers; IaC; recovery.  
+**Status:** RESEARCH · **Repo:** donfelohke/WARENA
 
-### 16 — Market research, TAM, SAM and SOM
+### T-24 · Software engineering & development
+Languages; build systems; Git/GitHub; CI/CD; testing; architecture; web and static sites; licensing; lifecycle.  
+**Status:** RESEARCH
 
-TAM, SAM, SOM; Eldoret / Uasin Gishu beachhead; Kenya-wide and regional expansion; loc-care counts and frequency; competitor mapping; segments and willingness to pay; digital-services market; school/SME/office IT demand; product and training markets; interviews and surveys; sizing from population and spending data; scenarios and sensitivity; acquisition, conversion and retention; capacity and obtainable revenue; source dates, confidence and reproducibility.
+### T-25 · AI, ML & knowledge infrastructure
+AI/ML; local and edge AI; knowledge graphs; data governance; AI safety; human–AI collaboration; AI sovereignty; archives.  
+**Status:** RESEARCH
 
-**Note:** Population context (e.g. Eldoret 2019 census figures) is public context only — not proof of local demand at listed prices.
+### T-26 · Networks, storage & distributed computing
+Internet architecture; mesh; P2P; AFS/NFS/Ceph/Gluster/IPFS; replication; network sovereignty.  
+**Status:** RESEARCH · **Docs:** WARENA network/federation; distributed storage comparisons
 
-### 17 — WARENA brand and business model
+### T-27 · Hardware, electronics & edge computing
+CPU/GPU; embedded; SBC/SoC; sensors; repairability; edge clusters; hardware lifecycle.  
+**Status:** RESEARCH
 
-WARENA as systems practice; NAKEBUSEN DIGITAL relationship; technology services and engineering; Freedom Is a System; local-first and libre-first; sovereign systems offline-capable; Linux administration; infrastructure audits and support contracts; client profiles; productised services and recurring revenue; pricing and capacity; technical docs and catalogues; continuity and recovery; differentiation; long-term development and stewardship.
+### T-28 · IKAI — reflective computing
+ReflectiveIO; Light In / Light Out; mirror systems; spatial computing; local memory; privacy; non-biometric authority; modular hardware; **mirror ≠ judge**.  
+**Status:** RESEARCH / WIP · **Repo:** donfelohke/Ikai · **Not a released product**
 
-### 18 — GNU/Linux, free software and sovereign infrastructure
+---
 
-GNU/Linux administration; FOSS; reproducible and declarative systems; local-first and offline architectures; Guix / RDE where documented; Btrfs, SQLite, Git, Restic; backup, recovery and portability; lightweight desktop; network design; local servers and caches; reproducible research environments; hardware selection and repairability; software freedom and security; reduced cloud dependence; runbooks. WARENA specialist records: [network/federation/payment architecture](https://github.com/donfelohke/WARENA/blob/main/docs/NETWORK-FEDERATION-AND-PAYMENT-ARCHITECTURE-2026-11-20.md), [distributed storage/AFS](https://github.com/donfelohke/WARENA/blob/main/docs/DISTRIBUTED-STORAGE-AFS-COMPARISON-2026-11-20.md), and [GNU Hurd/Guix status](https://github.com/donfelohke/WARENA/blob/main/docs/research/gnu-hurd-nix-compatibility-and-cross-build-2026-11.md).
+## PART VI — Culture, movement & creative technology
 
-### 19 — Networks, hardware and technical services
+### T-29 · GENJE ZA WARENA — expression & embodied computation
+GENJE philosophy; Genge; livecoding; choreohacking; digital performance; creative authorship; cultural provenance.  
+**Status:** RESEARCH / PRACTICE · **Repo:** donfelohke/Genje
 
-Edge hardware concepts (e.g. H68K, RK3568) where researched; x86 routers and OPNsense/pfSense; LAN, Wi-Fi, VLANs, mesh; multi-ISP failover; WireGuard/IPsec; QoS; hotspot concepts; offline caching; PXE and lab deployment; school/SME networks; firewalling and security; monitoring and remote support; BOM and lifecycle costs; storage and DR; audits and pricing; offline resilience. Specialist comparison: [GNUnet, Reticulum, libp2p, Yggdrasil, ActivityPub, Pubstrate and Taler](https://github.com/donfelohke/WARENA/blob/main/docs/NETWORK-FEDERATION-AND-PAYMENT-ARCHITECTURE-2026-11-20.md); [OpenAFS and distributed storage](https://github.com/donfelohke/WARENA/blob/main/docs/DISTRIBUTED-STORAGE-AFS-COMPARISON-2026-11-20.md).
+### T-30 · Movement science & notation
+Labanotation; LMA; Bartenieff; biomechanics; motion capture; pose estimation; movement datasets; XR performance.  
+**Status:** RESEARCH
 
-Label **PROPOSAL** or **RESEARCH** until deployed evidence exists.
+### T-31 · Sound, music & audio computing
+African music traditions; Genge; synthesis; TidalCycles; SuperCollider; Hydra (evaluate, not silent dependency); spatial audio; rights.  
+**Status:** RESEARCH
 
-### 20 — IKAI: reflective computing
+### T-32 · Creative economies & cultural industries
+Music/dance/performance markets; creative labour; cooperatives; heritage economies; IP.  
+**Status:** RESEARCH
 
-IKAI Reflective Compute; observation, reflection and digital memory; human-centred interaction; Laban / Bartenieff explorations; movement and expressive interaction; local-first storage and private processing; local data models; Guile / Tidal / SuperCollider explorations; transparent behaviour; **mirror, not judge**; privacy, consent and agency; **no facial ID, diagnosis or behavioural scoring**; hardware feasibility; prototypes vs released products; validation and accessibility.
+---
 
-**Maturity:** RESEARCH / WIP unless implementation evidence is recorded.
+## PART VII — Enterprise, commerce & institutions
 
-### 21 — GENJE, GENJE-NESS, Genge and embodied expression
+### T-33 · Business, markets & enterprise
+Business models; operations; pricing; risk; cooperative enterprise; partnerships.  
+**Status:** RESEARCH
 
-- [GENJE TidalCycles, SuperCollider and live audiovisual research (2026-11-27)](https://github.com/donfelohke/Genje/blob/main/docs/TIDALCYCLES-SUPERCOLLIDER-LIVECODING-RESEARCH-2026-11-27.md) — proposed topology, editor roles, timing and reproducibility gates; no integrated rig is claimed.
+### T-34 · NAKEBUSEN — beauty, locs & care
+Loc installation, retouch, Sisterlocs, artificial locs; hair and nail care (catalogue discipline); pricing; Eldoret operations; brand; **ONLY NAKEBUSEN TRANSACTS**.  
+**Status:** LIVE commercial practice (operations) · research overlays remain RESEARCH  
+**Public prices (Eldoret campaign, verify before change):** Retouch & Styling KES 700+ · Sisterlocs Retie KES 1,500+ · Artificial Locs Installation KES 3,500+
 
-GENJE / GENJE-NESS architecture; Genge and Kenyan music culture; livecoding and algorave; music, code, rhythm and improvisation; dance and choreography; Laban and Bartenieff; embodied knowledge; performance and participatory art; expression through sound, movement and technology; creative practice as research; documentation of works; FELOH authorship and GENJE expression.
+### T-35 · Commercial operations & customer experience
+Service design; enquiries vs bookings; payments; quality; documentation.  
+**Status:** LIVE / operational with research gaps
 
-### 22 — Visual identity, photography and design research
+### T-36 · Institutions, law & governance
+Constitutional and IP law; data governance; privacy regulation; cooperative governance; records.  
+**Status:** RESEARCH
 
-FELOH, WARENA, NAKEBUSEN identity; monogram / emblem candidates (research, not validated uniqueness); IKAI reflection concept; monochrome-first development; semiotics and recognition; applications (flag, icon, engraving); palette (ink, ivory, ochre gold, terracotta, dark forest); Kenyan/East African colour context; typography and hierarchy; photography and consent; asset inventories and provenance; consistency across surfaces; legibility; controlled validation vs preference alone.
+### T-37 · Philanthropy, mutual aid & stewardship
+Black philanthropy; mutual aid; community wealth; knowledge stewardship.  
+**Status:** RESEARCH
 
-Gallery holds approved assets only after review; website remains text-first.
+---
 
-### 23 — Education, knowledge infrastructure and open learning
+## PART VIII — FELOH identity & ecosystem architecture
 
-Information literacy; OER; digital libraries; technical training; computer labs and institutional IT; African knowledge production and access; documentation as education; multilingual learning; community-led transfer; reproducible learning environments; FOSS educational tech; public scholarship.
+### T-38 · FELOH — authorship & personal identity
+Don Feloh · F3L0H · @donfelohke · #HisGenjeness; public representation; authorial provenance.  
+**Status:** LIVE identity · documentation continuous
 
-### 24 — Entrepreneurship, finance and digital economies
+### T-39 · GRACE · GRIT · GLORY
+GRACE—NAKEBUSEN · GRIT—WARENA · GLORY—GENJE/creative; brand architecture; commercial boundaries.  
+**Status:** LIVE brand constitution
 
-SME development; market entry and acquisition; pricing, revenue, expenses, margins and cash flow; M-Pesa and digital payments; digital commerce; recurring revenue; productised consulting; validation and discovery; procurement and cost models; infrastructure as economic capability; livelihoods; financial assumptions vs evidence; total market spending vs obtainable revenue. Payment architecture and Kenya provider/regulatory boundaries: [WARENA GNU Taler and mobile-money study](https://github.com/donfelohke/WARENA/blob/main/docs/NETWORK-FEDERATION-AND-PAYMENT-ARCHITECTURE-2026-11-20.md).
+### T-40 · WARENA brand & institutional identity
+Flying Wolf; technical endorsement; libre systems; public technical portfolio.  
+**Status:** LIVE identity · engineering RESEARCH
 
-### 25 — Ecology, land, food and material life
+### T-41 · NAKEBUSEN brand & institutional identity
+Beauty enterprise; local presence; WARENA-powered digital path.  
+**Status:** LIVE
 
-Land and resource stewardship; pastoralism and livelihoods; ecology and climate; indigenous environmental knowledge; food systems; place and cultural landscapes; resource access and political economy; environmental change and community memory; appropriate technology; long-term resilience.
+### T-42 · IKAI & GENJE relationships
+Shared foundations; ownership; public/private boundaries; experimental documentation.  
+**Status:** RESEARCH
 
-### 26 — Governance continuity note
+---
 
-Subsequent numbered topic sections and historical addenda that existed prior to the 06 December 2026 programme alignment remain part of this register's documentary history. Programme-level domain status and priorities are maintained in the [Master Research Programme Register (2026-12-06)](MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md). Research programme records are documentation and research updates. They do not establish a deployed network, a released IKAI product, a new commercial service, a verified linguistic etymology or a website revision.
+## PART IX — Research, documentation & knowledge management
+
+### T-43 · Research methodology
+Design, methods, ethics, peer review, reproducibility.  
+**Status:** LIVE standards (policy) · practice continuous
+
+### T-44 · Evidence & source verification
+Primary/secondary/tertiary sources; oral testimony; confidence grading; gaps.  
+**Status:** LIVE policy
+
+### T-45 · Documentation engineering
+Indexes; IDs; version control; decision/evidence/source registers; audits.  
+**Status:** LIVE / continuous
+
+### T-46 · FELOH Sovereign Corpus
+Canonical corpus; knowledge graph; archives; preservation; governance.  
+**Status:** LIVE · **Repo:** donfelohke/feloh-corpus
+
+### T-47 · Publishing, media & public communication
+Reports; websites; social media; multilingual; open access.  
+**Status:** LIVE partial (site + GitHub)
+
+### T-48 · Cross-domain research & integration
+History×tech; philosophy×political economy; culture×computing; movement×math; AI×historical research; beauty×enterprise.  
+**Status:** RESEARCH
+
+---
+
+## PART X — Named research programmes & dossiers (D-49–D-75)
+
+These stay **individually identifiable**; they are not extra disciplines.
+
+| ID | Programme / dossier | Status |
+|----|---------------------|--------|
+| D-49 | Turkana Basin: human origins & chronology | RESEARCH |
+| D-50 | Missing pages of world history & Black heritage | RESEARCH |
+| D-51 | Black intellectual genealogies | PROPOSED |
+| D-52 | Comprador mentalities & Black elite | PROPOSED |
+| D-53 | Great Black men and women (structured register) | PROPOSED |
+| D-54 | African political economy | RESEARCH |
+| D-55 | Africa Today & the World Today | PROPOSED |
+| D-56 | United Nations reform | PROPOSED |
+| D-57 | African sovereignty & continental integration | RESEARCH |
+| D-58 | Neocolonialism & institutional dependency | RESEARCH |
+| D-59 | Black wealth, capital & enterprise | RESEARCH |
+| D-60 | Indigenous knowledge & intellectual sovereignty | RESEARCH |
+| D-61 | Historical justice, restitution & reparations | RESEARCH |
+| D-62 | African technological development | RESEARCH |
+| D-63 | Digital sovereignty & libre infrastructure | RESEARCH |
+| D-64 | Distributed filesystems & computing alternatives | RESEARCH |
+| D-65 | Desktop architecture & GNU/Linux systems | RESEARCH |
+| D-66 | Guix, Hurd, X11/XLibre & Wayland | RESEARCH |
+| D-67 | Terrain-aware edge computing | PROPOSED |
+| D-68 | Industry Intelligence Atlas | PROPOSED |
+| D-69 | Movement science & embodied computation | RESEARCH |
+| D-70 | Reflective computing & IKAI Mirror | RESEARCH |
+| D-71 | GENJE creative technology | RESEARCH |
+| D-72 | Movement and Dance Economy Atlas | PROPOSED |
+| D-73 | Technology and Tooling Register | RESEARCH |
+| D-74 | FELOH Research & Documentation Programme | LIVE programme architecture |
+| D-75 | FELOH GitHub & repository documentation audit | RESEARCH / continuous |
+
+---
+
+## PART XI — Cross-cutting governance registers
+
+Maintain as systems, not topics: Master Topic · Subtopic · Research Programme · Project · Document · Repository · Source · Evidence · Citation · Terminology · Definitions · People/Biography · Institutions · Geography · Chronology · Events · Dataset · Software/Tooling · Hardware · Standards · Licensing · IP · Decision · Proposal · Conflict · Risk · Gap · Roadmap · Change · Preservation.
+
+---
+
+## PART XII — Public planes (practice)
+
+| Plane | Signature | Role |
+|-------|-----------|------|
+| **NAKEBUSEN** | GRACE · Commercial | Beauty, locs, customer service — **only transacting surface** |
+| **WARENA** | GRIT · Engineering | Computing, infrastructure, R&D |
+| **IKAI + GENJE** | GLORY · Research & creative | Reflective computing; movement, sound, embodied expression |
+| **FELOH Corpus + Gallery** | Governance · Authorship | Research, archives, provenance, publishing |
+
+---
+
+## Maintenance hierarchy
+
+```text
+FELOH SOVEREIGN CORPUS
+  └── Programme domains (I–XII + Kenya)
+        └── Topics (T-01…)
+              └── Subtopics / research questions
+                    └── Evidence · sources · documents · implementations
+```
+
+**Rules**
+
+1. One canonical topic ID; cross-reference rather than duplicate.  
+2. Distinguish evidence, interpretation, hypothesis, proposal.  
+3. Reconcile competing taxonomies into this register — do not maintain parallel masters.  
+4. GitHub remains the version-control foundation; no new repo implied.  
+5. Update status when work advances; presence of a row ≠ completed research.
+
+---
+
+## Change log
+
+| Date | Change |
+|------|--------|
+| 2026-10-25 | Initial consolidated register |
+| 2026-10-31 | Portfolio reconciliation |
+| 2026-12-06 | v1 programme alignment notes |
+| **2026-12-06** | **v2.0 — numbered T/D IDs; 12-domain map; dossier table; YAML companion; superseded competing master lists** |
+
+**Limitation:** Broad reconstructed index. Not every historical sub-bullet or previously numbered “312 entries” is individually recovered. Prefer progressive enrichment of T/D records over parallel taxonomies.

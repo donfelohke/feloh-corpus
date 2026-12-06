@@ -1,0 +1,121 @@
+schema_version: 2
+manifest_id: FELOH-MTR-2026-12-06
+title: "FELOH Master Topic Register"
+status: LIVE_INDEX
+updated: "2026-12-06"
+authority:
+  programme_master: "docs/FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md"
+  programme_register: "docs/MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md"
+  constitution: "docs/F3L0H-SOVEREIGN-MASTER-CORPUS-2026-11-20.md"
+  human_readable: "docs/MASTER-TOPIC-REGISTER.md"
+practice_domains:
+  - id: NAKEBUSEN
+    role: ROOT
+    commercial: true
+  - id: IKAI
+    role: MIRROR
+    commercial: false
+  - id: GENJE
+    role: EXPRESSION
+    commercial: false
+  - id: WARENA
+    role: CAPABILITY
+    commercial: false
+authorship_identity: F3L0H
+commercial_rule: "ONLY NAKEBUSEN TRANSACTS"
+programme_domains:
+  - { id: I, name: "History & Human Civilisation" }
+  - { id: II, name: "Black Heritage & African Diaspora" }
+  - { id: III, name: "Philosophy & Intellectual History" }
+  - { id: IV, name: "Great Men and Women" }
+  - { id: V, name: "Political Formations & Principalities" }
+  - { id: VI, name: "Livelihoods, Economies & Material Life" }
+  - { id: VII, name: "Religion, Culture & Society" }
+  - { id: VIII, name: "Colonialism, Imperialism & Liberation" }
+  - { id: IX, name: "Comprador Mentalities & Black Elites" }
+  - { id: X, name: "Africa Today" }
+  - { id: XI, name: "The World Today" }
+  - { id: XII, name: "Futures & Human Development" }
+topics:
+  - { id: T-01, title: "Black heritage & human civilisations", status: RESEARCH, programme: [I, II] }
+  - { id: T-02, title: "Black history & historical justice", status: RESEARCH, programme: [I, VIII] }
+  - { id: T-03, title: "Black nationalism & liberation", status: RESEARCH, programme: [VIII] }
+  - { id: T-04, title: "Black ingenuity & knowledge", status: RESEARCH, programme: [I, II] }
+  - { id: T-05, title: "Black expression & cultural production", status: RESEARCH, programme: [II, VII] }
+  - { id: T-06, title: "Great Black men and women", status: PROPOSED, programme: [IV] }
+  - { id: T-07, title: "Worldview, philosophy & epistemology", status: RESEARCH, programme: [III] }
+  - { id: T-08, title: "Psyche, personhood & consciousness", status: RESEARCH, programme: [III, XII] }
+  - { id: T-09, title: "Comprador mentalities & Black elite", status: PROPOSED, programme: [IX], priority: true }
+  - { id: T-10, title: "Modus operandi, power & human conduct", status: RESEARCH, programme: [V, IX] }
+  - { id: T-11, title: "Principalities, governance & political thought", status: RESEARCH, programme: [V] }
+  - { id: T-12, title: "Historical & contemporary ideologies", status: RESEARCH, programme: [III, V] }
+  - { id: T-13, title: "The world today", status: PROPOSED, programme: [XI] }
+  - { id: T-14, title: "Africa today", status: PROPOSED, programme: [X] }
+  - { id: T-15, title: "Kenya & East Africa", status: RESEARCH, programme: [X, VIII] }
+  - { id: T-16, title: "United Nations & global governance", status: PROPOSED, programme: [XI] }
+  - { id: T-17, title: "Political economy & development", status: RESEARCH, programme: [VI] }
+  - { id: T-18, title: "Education & intellectual development", status: RESEARCH, programme: [XII, VII] }
+  - { id: T-19, title: "Language, meaning & living memory", status: RESEARCH, programme: [VII] }
+  - { id: T-20, title: "Health, care & human wellbeing", status: RESEARCH, programme: [XII] }
+  - { id: T-21, title: "Environment, land & materials", status: RESEARCH, programme: [VI, X] }
+  - { id: T-22, title: "Digital sovereignty & libre computing", status: RESEARCH, practice: WARENA }
+  - { id: T-23, title: "WARENA — computing & infrastructure", status: RESEARCH, practice: WARENA }
+  - { id: T-24, title: "Software engineering & development", status: RESEARCH, practice: WARENA }
+  - { id: T-25, title: "AI, ML & knowledge infrastructure", status: RESEARCH }
+  - { id: T-26, title: "Networks, storage & distributed computing", status: RESEARCH, practice: WARENA }
+  - { id: T-27, title: "Hardware, electronics & edge computing", status: RESEARCH, practice: WARENA }
+  - { id: T-28, title: "IKAI — reflective computing", status: RESEARCH, practice: IKAI }
+  - { id: T-29, title: "GENJE ZA WARENA — expression & embodied computation", status: RESEARCH, practice: GENJE }
+  - { id: T-30, title: "Movement science & notation", status: RESEARCH, practice: GENJE }
+  - { id: T-31, title: "Sound, music & audio computing", status: RESEARCH, practice: GENJE }
+  - { id: T-32, title: "Creative economies & cultural industries", status: RESEARCH }
+  - { id: T-33, title: "Business, markets & enterprise", status: RESEARCH }
+  - { id: T-34, title: "NAKEBUSEN — beauty, locs & care", status: LIVE, practice: NAKEBUSEN }
+  - { id: T-35, title: "Commercial operations & customer experience", status: LIVE, practice: NAKEBUSEN }
+  - { id: T-36, title: "Institutions, law & governance", status: RESEARCH }
+  - { id: T-37, title: "Philanthropy, mutual aid & stewardship", status: RESEARCH }
+  - { id: T-38, title: "FELOH — authorship & personal identity", status: LIVE }
+  - { id: T-39, title: "GRACE · GRIT · GLORY", status: LIVE }
+  - { id: T-40, title: "WARENA brand & institutional identity", status: LIVE, practice: WARENA }
+  - { id: T-41, title: "NAKEBUSEN brand & institutional identity", status: LIVE, practice: NAKEBUSEN }
+  - { id: T-42, title: "IKAI & GENJE relationships", status: RESEARCH }
+  - { id: T-43, title: "Research methodology", status: LIVE }
+  - { id: T-44, title: "Evidence & source verification", status: LIVE }
+  - { id: T-45, title: "Documentation engineering", status: LIVE }
+  - { id: T-46, title: "FELOH Sovereign Corpus", status: LIVE }
+  - { id: T-47, title: "Publishing, media & public communication", status: LIVE }
+  - { id: T-48, title: "Cross-domain research & integration", status: RESEARCH }
+dossiers:
+  - { id: D-49, title: "Turkana Basin: human origins & chronology", status: RESEARCH }
+  - { id: D-50, title: "Missing pages of world history & Black heritage", status: RESEARCH }
+  - { id: D-51, title: "Black intellectual genealogies", status: PROPOSED }
+  - { id: D-52, title: "Comprador mentalities & Black elite", status: PROPOSED, priority: true }
+  - { id: D-53, title: "Great Black men and women register", status: PROPOSED }
+  - { id: D-54, title: "African political economy", status: RESEARCH }
+  - { id: D-55, title: "Africa Today & the World Today", status: PROPOSED }
+  - { id: D-56, title: "United Nations reform", status: PROPOSED }
+  - { id: D-57, title: "African sovereignty & continental integration", status: RESEARCH }
+  - { id: D-58, title: "Neocolonialism & institutional dependency", status: RESEARCH }
+  - { id: D-59, title: "Black wealth, capital & enterprise", status: RESEARCH }
+  - { id: D-60, title: "Indigenous knowledge & intellectual sovereignty", status: RESEARCH }
+  - { id: D-61, title: "Historical justice, restitution & reparations", status: RESEARCH }
+  - { id: D-62, title: "African technological development", status: RESEARCH }
+  - { id: D-63, title: "Digital sovereignty & libre infrastructure", status: RESEARCH }
+  - { id: D-64, title: "Distributed filesystems & computing alternatives", status: RESEARCH }
+  - { id: D-65, title: "Desktop architecture & GNU/Linux systems", status: RESEARCH }
+  - { id: D-66, title: "Guix, Hurd, X11/XLibre & Wayland", status: RESEARCH }
+  - { id: D-67, title: "Terrain-aware edge computing", status: PROPOSED }
+  - { id: D-68, title: "Industry Intelligence Atlas", status: PROPOSED }
+  - { id: D-69, title: "Movement science & embodied computation", status: RESEARCH }
+  - { id: D-70, title: "Reflective computing & IKAI Mirror", status: RESEARCH }
+  - { id: D-71, title: "GENJE creative technology", status: RESEARCH }
+  - { id: D-72, title: "Movement and Dance Economy Atlas", status: PROPOSED }
+  - { id: D-73, title: "Technology and Tooling Register", status: RESEARCH }
+  - { id: D-74, title: "FELOH Research & Documentation Programme", status: LIVE }
+  - { id: D-75, title: "FELOH GitHub & repository documentation audit", status: RESEARCH }
+rules:
+  - "One canonical ID per topic; cross-reference instead of duplicating."
+  - "Evidence status and lifecycle status are separate dimensions."
+  - "Presence of a row is not completed research."
+  - "Do not maintain competing master taxonomies."
+  - "ONLY NAKEBUSEN TRANSACTS."
