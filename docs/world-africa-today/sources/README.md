@@ -71,7 +71,7 @@ Grades describe source relevance and type, not whether every claim is true. Reco
 - Institutions: African Union Commission and OECD.
 - Title: *Managing Debt for Transformation*.
 - Publication: 2026.
-- URL: https://www.oecd.org/en/publications/africa-s-development-dynamics-2026.html
+- URL: https://www.oecd.org/en/publications/africa-s-development-dynamics-2026_92938db2-en/full-report.html
 - Grade: A/B.
 - Use: debt service, fiscal capacity, investment and development scenarios.
 - Limit: check aggregate definitions and country coverage in the report before reusing values.
