@@ -30,7 +30,7 @@ Build a comprehensive, evidence-led corpus of human history and African heritage
 - [Before Africa research dossier](../before-africa-research-dossier-2026-11-07.md) — existing conceptual and source-led framework.
 - [BLACK HINTERLAND / BEFORE AFRICA master dossier](../BLACK-HINTERLAND-BEFORE-AFRICA-MASTER-DOSSIER-2026-11-22.md) — broad synthesis/framework, not completed continental history.
 - [African Civilizations — Knowledge, Science, Technology and Historical Representation](../AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) — assess existing coverage before expanding.
-- [World Today / Africa Today](../../research/world-africa-today/README.md) — contemporary baseline; methods/data vintages remain distinct from ancient history.
+- [World Today / Africa Today baseline (PR #144)](https://github.com/donfelohke/feloh-corpus/pull/144) — contemporary baseline; methods/data vintages remain distinct from ancient history.
 
 Path availability must be checked against the current canonical branch before relying on a link.
 
