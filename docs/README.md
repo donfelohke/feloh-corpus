@@ -149,6 +149,15 @@ This is a bounded historical terminology study, not a universal identity taxonom
 ## Technology Atlas — 6 December 2026
 - **[FELOH Technology Atlas — Pursuit, Capability and Tool Architecture](FELOH-TECHNOLOGY-ATLAS-2026-12-06.md)** — canonical cross-pursuit map and register schema; FELOH governance, WARENA technical authority and specialist pursuit boundaries. WARENA Stage A–B foundation audit is the first detailed tranche.
 
+
+## Imported technical and commercial report reconciliation · 6 December 2026
+
+- [FELOH Technical & Commercial Chat Import](FELOH-TECHNICAL-AND-COMMERCIAL-CHAT-IMPORT-2026-12-06.md) — provenance-aware archive of the two partial-history assistant reports; tool inventory, proposed services, workflows, historical price ideas and unresolved claims. Not an implementation or commercial approval record.
+- [FELOH Chat Import Reconciliation](FELOH-CHAT-IMPORT-RECONCILIATION-2026-12-06.md) — resolves imported wording against the existing four-domain architecture, specialist ownership, technology policy and **ONLY NAKEBUSEN TRANSACTS** boundary.
+- [WARENA Capability & Service Claims Register](WARENA-CAPABILITY-AND-SERVICE-CLAIMS-REGISTER-2026-12-06.md) — evidence gates for deployment, rollback, savings, offline operation, testimonials and historical service-price proposals. No service offer or price is approved by this register.
+
+The imported report is a partial, assistant-generated account of prior conversations. It is preserved as historical source material; repeated statements are not independent corroboration. The Technology Atlas and Technology & Tooling Execution Register remain the existing cross-pursuit technical references. WARENA and other specialist repositories retain detailed domain authority.
+
 ## Portfolio technology programme · 6 December 2026
 - [FELOH Technology & Tooling Execution Register](FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — cross-pursuit capability/tool register, repository ownership, adoption gates and evidence requirements.
 - [WARENA Desktop and Packaging Candidate Reconciliation](https://github.com/donfelohke/WARENA/blob/main/docs/WARENA-DESKTOP-AND-PACKAGING-CANDIDATE-RECONCILIATION-2026-12-06.md) — current desktop and package-management candidate boundaries.
