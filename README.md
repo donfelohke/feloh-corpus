@@ -10,6 +10,8 @@ The FELOH Corpus governs shared identity, terminology, domain relationships, evi
 **ONE CORPUS → MANY VIEWS → ONE PRACTICE.**
 
 ## Start here
+- [FELOH Research & Documentation Programme Master (2026-12-06)](docs/FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md) — consolidated research architecture: twelve domains, Kenya Decolonisation Dossier, comprador/elite analysis, methodology and priorities. **RESEARCH / PROGRAMME ARCHITECTURE.**
+- [Master Research Programme Register (2026-12-06)](docs/MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md) — domain status, documentation map, open leads and execution priorities.
 - [Knowledge, Meaning & Systems Atlas (2026-12-02)](docs/KNOWLEDGE-MEANING-SYSTEMS-ATLAS-2026-12-02.md) — interdisciplinary framework for philosophy, language, signs, interpretation, knowledge organisation, evidence and semantic technologies.
 - [Core Glossary](docs/glossary.md) · [Terminology, Naming & Translation Register](docs/TERMINOLOGY-AND-TRANSLATION-REGISTER.md) · [Knowledge, Meaning Research Sources](docs/KNOWLEDGE-MEANING-RESEARCH-SOURCES.md) — controlled definitions, language-evidence method and curated references.
 
@@ -116,6 +118,8 @@ A file on `main` proves its presence on that branch only. A research note is not
 
 ## Research programmes
 
+- [FELOH Research & Documentation Programme Master (2026-12-06)](docs/FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md) — coordinated research architecture across history, Black heritage, philosophy, political economy, Kenya, Africa Today, World Today and futures. Working edition; not a claim of completed research.
+- [Master Research Programme Register (2026-12-06)](docs/MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md) — domain status and priorities.
 - [#NotYetUhuru — The Unfinished Independence](docs/not-yet-uhuru/README.md) — independent research on Kenya, continental institutions and diaspora sovereignty; initial dossier and source register, not a completed audit or political endorsement.
 
 BLACK HINTERLAND — BEFORE AFRICA, BLACKS: THE DOCS & DATA, Sages & Knowledge Traditions, Peoples, Lands & Civilisations and related classifications are research programmes, not additional practice domains. Their records and source routing are maintained in the [documentation index](docs/README.md) and [Master Topic Register](docs/MASTER-TOPIC-REGISTER.md).
