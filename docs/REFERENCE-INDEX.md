@@ -72,6 +72,14 @@ These are research programmes and topic classifications, not additional practice
 - [GitHub Account Research and Maintenance Update (2026-11-21)](ACCOUNT-RESEARCH-UPDATE-2026-11-21.md) — current ten-repository inventory, sampled workflow outcomes, new specialist research links and unresolved deployment/validation gates.
 - [F3L0H Master Research Dossier (2026-11-21)](F3L0H-MASTER-RESEARCH-DOSSIER-2026-11-21.md) — cross-domain research overview and shared work packages.
 
+
+## Imported technical and commercial report · 6 December 2026
+
+- [FELOH Technical & Commercial Chat Import](FELOH-TECHNICAL-AND-COMMERCIAL-CHAT-IMPORT-2026-12-06.md) — historical source archive and extracted technical inventory; partial assistant-generated chat-history retrieval, not proof of deployment or business activity.
+- [FELOH Chat Import Reconciliation](FELOH-CHAT-IMPORT-RECONCILIATION-2026-12-06.md) — conflict resolution against the four-domain constitution, specialist ownership and transaction boundary.
+- [WARENA Capability & Service Claims Register](WARENA-CAPABILITY-AND-SERVICE-CLAIMS-REGISTER-2026-12-06.md) — capability workstreams, claims ledger, evidence gates and historical prices explicitly marked unapproved.
+
+
 ## Specialist research and cross-domain records
 
 - [GENJE TidalCycles, SuperCollider and live audiovisual research (2026-11-27)](https://github.com/donfelohke/Genje/blob/main/docs/TIDALCYCLES-SUPERCOLLIDER-LIVECODING-RESEARCH-2026-11-27.md) — proposed topology, editor roles, timing and reproducibility gates; no integrated rig is claimed.
