@@ -41,6 +41,15 @@ Governing directive: **EVERYTHING. CONNECTED. DOCUMENTED.** No claim that resear
 - [Repository-wide baseline audit](REPOSITORY-WIDE-BASELINE-AUDIT-2026-11-21.md) · [Documentation reconciliation](ECOSYSTEM-DOCUMENTATION-RECONCILIATION-2026-11-18.md).
 - [Research programme: standards, evidence, benchmarks and local solutions](RESEARCH-PROGRAMME-STANDARDS-EVIDENCE-BENCHMARKS-LOCAL-SOLUTIONS-2026-11-24.md).
 
+## 4A. Imported technical/commercial report and specialist reconciliation · 6 December 2026
+
+- [FELOH Technical & Commercial Chat Import](FELOH-TECHNICAL-AND-COMMERCIAL-CHAT-IMPORT-2026-12-06.md) — partial-history source archive; historical tool inventory and unapproved service/pricing proposals.
+- [FELOH Chat Import Reconciliation](FELOH-CHAT-IMPORT-RECONCILIATION-2026-12-06.md) — resolves imported identity, architecture, technical and commercial conflicts against current Corpus and specialist authority.
+- [WARENA Capability & Service Claims Register](WARENA-CAPABILITY-AND-SERVICE-CLAIMS-REGISTER-2026-12-06.md) — evidence gates for technical capabilities and claims; historical prices are not approvals.
+- [FELOH Specialist Repository Reconciliation Audit](FELOH-SPECIALIST-REPOSITORY-RECONCILIATION-AUDIT-2026-12-06.md) — read-only review of WARENA, IKAI, GENJE and NAKEBUSEN source-of-truth documents, imported conflicts, evidence gaps and work programme.
+
+The imported report is historical input, not a current-state or deployment record. Specialist repositories retain their domain authority. **ONLY NAKEBUSEN TRANSACTS.**
+
 ## 5. Current cross-domain research additions · 27 November 2026
 
 - [WARENA — Freedom in machine-learning applications](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-FREEDOM-IN-MACHINE-LEARNING-RESEARCH-2026-11-27.md) — user freedom across code, models, weights, data, training, inference, hardware and governance.
