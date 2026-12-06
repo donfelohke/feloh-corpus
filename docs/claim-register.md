@@ -153,3 +153,58 @@
 - **Editorial status:** VERIFIED AS A STATEMENT IN THE REFERENCED PROJECT DOCUMENT.
 - **Scope/limits:** This records the project's stated uncertainty; it does not verify the proposed etymology.
 - **Next check:** Obtain competent Turkana linguistic review and attributed community testimony before presenting the meaning as established.
+
+
+## CLM-0016 — Holocene humid conditions supported occupation in parts of the Sahara
+
+- **Claim:** Palaeoclimate and archaeological evidence support substantially wetter early-to-middle Holocene conditions and human occupation in multiple parts of the present-day Sahara.
+- **Sources:** SRC-AHP-001; SRC-AHP-004; SRC-AHP-005; SRC-AHP-006; SRC-AHP-007.
+- **Source type:** Peer-reviewed palaeoclimate and archaeological research.
+- **Editorial status:** CORROBORATED AT ABSTRACT / SOURCE-PAGE LEVEL.
+- **Scope/limits:** This is a broad regional statement. It does not mean the entire Sahara was uniformly green, continuously wet or occupied at all times.
+- **Next check:** Build a region-by-region proxy and site matrix; verify chronology and exact evidence in full texts.
+
+## CLM-0017 — The African Humid Period had regional and temporal variability
+
+- **Claim:** The AHP and its termination were not a single uniform climatic event; proxy records show regional differences and variability, including drought episodes within broader humid intervals.
+- **Sources:** SRC-AHP-001; SRC-AHP-003; SRC-AHP-004; SRC-AHP-005.
+- **Source type:** Peer-reviewed palaeoclimate and geoarchaeological research.
+- **Editorial status:** CORROBORATED AT ABSTRACT / SOURCE-PAGE LEVEL.
+- **Scope/limits:** The timing and magnitude of events differ by basin, proxy, dating method and region; one record cannot establish continental synchrony.
+- **Next check:** Compare calibrated chronologies and proxy resolution across a western-central-eastern Sahara transect.
+
+## CLM-0018 — Takarkori preserves a local sequence of changing environments and lifeways
+
+- **Claim:** Published geoarchaeological and pollen research at Takarkori documents Early and Middle Holocene environmental changes and occupation by hunter-gatherer groups followed by pastoral communities.
+- **Sources:** SRC-AHP-005; SRC-AHP-002.
+- **Source type:** Peer-reviewed geoarchaeology, archaeobotany and ancient-genomics research.
+- **Editorial status:** CORROBORATED AT ABSTRACT / SOURCE-PAGE LEVEL.
+- **Scope/limits:** This is a site-level sequence, not a template for every Saharan region. The aDNA study concerns two individuals and cannot define the full population.
+- **Next check:** Review stratigraphic units, dating, faunal assemblages, sample context and genomic methods in full.
+
+## CLM-0019 — Gobero records distinct Holocene occupation phases and arid-period abandonment
+
+- **Claim:** The published Gobero study identifies two major occupation phases associated with humid intervals, separated by an interval of severe aridity and abandonment.
+- **Sources:** SRC-AHP-006.
+- **Source type:** Peer-reviewed archaeological and bioarchaeological study.
+- **Editorial status:** VERIFIED AT ABSTRACT / SOURCE-PAGE LEVEL.
+- **Scope/limits:** The claim concerns the Gobero site complex and the chronology proposed by that study; it does not establish a universal Saharan population replacement event.
+- **Next check:** Review direct dates, site formation, burial chronology and subsequent scholarly reassessments.
+
+## CLM-0020 — The Takarkori ancient-DNA evidence is geographically and numerically narrow
+
+- **Claim:** The 2025 Takarkori study reports ancient genomic results from two approximately 7,000-year-old individuals, so its population-history conclusions must be bounded to the sampled context.
+- **Sources:** SRC-AHP-002.
+- **Source type:** Peer-reviewed ancient-genomics study.
+- **Editorial status:** VERIFIED AT SOURCE-PAGE / ABSTRACT LEVEL.
+- **Scope/limits:** The study does not provide a census of Green Sahara populations or establish language, ethnicity, cultural identity or modern racial classification.
+- **Next check:** Review the full methods, supplementary data, ancestry models and comparative sample coverage.
+
+## CLM-0021 — Reconstructed Saharan water networks are not proof of a specific human migration route
+
+- **Claim:** Palaeohydrological reconstructions identify ancient watercourses and connected aquatic habitats, but archaeological corroboration is required before assigning a specific human route or migration.
+- **Sources:** SRC-AHP-008.
+- **Source type:** Peer-reviewed palaeohydrology and biogeography research.
+- **Editorial status:** INTERPRETATION / METHOD CONTROL, grounded in the source's stated reconstruction.
+- **Scope/limits:** Animal biogeography and water-network reconstruction are not direct evidence of a named human migration, language or ethnic group.
+- **Next check:** Compare dated archaeological sites, mobility isotopes and route accessibility for each proposed corridor.
