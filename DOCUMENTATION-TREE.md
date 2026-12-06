@@ -168,3 +168,6 @@ Ownership: FELOH Corpus governs shared pursuit definitions, IDs, provenance and 
 
 - [FELOH Technology & Tooling Execution Register](docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — cross-pursuit capability inventory, technology candidates, repository ownership, adoption gates, evidence and priorities.
 - [WARENA Desktop and Packaging Candidate Reconciliation](https://github.com/donfelohke/WARENA/blob/main/docs/WARENA-DESKTOP-AND-PACKAGING-CANDIDATE-RECONCILIATION-2026-12-06.md) — Guix/Nonguix/RDE, Nix/NixOS, X.Org/XLibre, Gershwin, Guile-WM, Niri and Noctalia.
+
+## Portfolio technology coordination · 6 December 2026
+- [FELOH Technology & Tooling Execution Register](docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — shared pursuit/activity/capability/tool method, cross-project technology inventory, ownership boundaries, adoption states and next evidence gates. Specialist repositories retain implementation authority.
