@@ -298,3 +298,14 @@ Still not completed:
 - Manual website/profile accessibility, browser/device and live deployment verification.
 
 This refresh does not claim the entire corpus has been rewritten. The next updates should be driven by specific discrepancies, missing evidence, broken links or genuinely incomplete documentation—not blanket file replacement.
+
+
+### 11.7 Specialist content-audit tranche · 6 December 2026
+
+The first substantive specialist content pass has now inspected the current `main` entry points and selected source-of-truth records in NAKEBUSEN and WARENA. This is a focused audit tranche, not a line-by-line review of either repository's complete documentation set.
+
+**NAKEBUSEN:** the root README, documentation index, quality/assurance record, service catalogue, fixed-price decision, customer journey, service operations, privacy policy and Eldoret regulatory research were inspected. The service catalogue and owner decision were consistent, but `docs/SERVICE-OPS.md` still described the three services as starting prices and retained a superseded locality phrase. The regulatory research record also retained earlier variable-price claims. NAKEBUSEN PR [#55](https://github.com/donfelohke/NAKEBUSEN/pull/55) corrects the operations note, expands privacy/media handling controls and adds a dated supersession notice to the historical regulatory record. Its documentation-baseline workflow passed on the inspected PR head. This does not establish legal compliance, service readiness or a complete customer-data audit.
+
+**WARENA:** the root README, documentation index, quality/assurance record, Technology Constitution, Stack Register, Evidence Status, Validation, Architecture, Gate A plan, research update, Governance and Contributing records were inspected. The central engineering policies already make strong distinctions between research, upstream existence, builds, runtime and deployment. The remaining weakness was a compact validation contract and explicit statuses for not-tested, failed and superseded evidence; the stack register also contains dated October/November snapshots that must be revalidated before implementation. WARENA PR [#79](https://github.com/donfelohke/WARENA/pull/79) strengthens those records without changing the Technology Constitution or claiming new upstream verification. Its documentation-baseline workflow passed on the inspected PR head. Existing WARENA PRs #77 and #78 were left untouched.
+
+Both new PRs are open, draft and unmerged. The current main branches were not modified. No host, customer data, payment system, production site, package, firmware or service was changed. Full semantic review, source re-verification, specialist runtime qualification and remaining repository audits are still open.
