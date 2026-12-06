@@ -86,6 +86,7 @@ Before Africa, BLACKS: THE DOCS & DATA, Sages & Knowledge Traditions, Peoples, L
 - Regional systems: [03-african-regional-systems.md](docs/world-africa-today/03-african-regional-systems.md)
 - Historical context: [04-historical-context.md](docs/world-africa-today/04-historical-context.md)
 - Country register and template: [country-register.md](docs/world-africa-today/country-register.md) · [country-profile-template.md](docs/world-africa-today/country-profile-template.md)
+- Initial country profile: [Kenya](docs/world-africa-today/countries/kenya.md)
 - Strategic futures: [05-strategic-futures.md](docs/world-africa-today/05-strategic-futures.md)
 - Source register: [sources/README.md](docs/world-africa-today/sources/README.md)
 
