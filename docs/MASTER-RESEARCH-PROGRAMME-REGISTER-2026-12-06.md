@@ -12,6 +12,15 @@ This register maps research domains to existing documentation, status and next w
 
 ---
 
+## 0. Portfolio consolidation — 6 December 2026
+
+- [Everything Thus Far — Research, Documentation and Repository Consolidation](FELOH-EVERYTHING-THUS-FAR-RESEARCH-AND-REPOSITORY-CONSOLIDATION-2026-12-06.md) — ten-repository status snapshot, research conversation map, open PR register, canonical authorities and next-work sequence.
+- **Current active research proposals:** Land Before Kenya (PR #143), World Today · Africa Today (PR #144), World History and African Heritage / Green Sahara GAP-01 (PR #145).
+- **Current documentation proposals:** documentation/research integrity standard (PR #146), imported technical/commercial report reconciliation (PR #147), documentation register refresh (PR #141), ecosystem documentation/validation (PR #142).
+- These are open draft proposals in the 6 December snapshot, not merged outcomes. Refresh PR and workflow state before relying on status.
+- The Green Sahara dossier and its nine source / six claim intake records are on the PR #145 research branch pending review and reconciliation with current main.
+- No new manifest, master topic taxonomy, source register or claim register is introduced by the consolidation snapshot.
+
 ## 1. Programme governance
 
 | Item | Location / status |
@@ -175,7 +184,7 @@ From prior evidence reviews and programme priorities:
 
 | Date | Change |
 |------|--------|
-| 2026-12-06 | Initial Master Research Programme Register created from programme consolidation. |
+| 2026-12-06 | Initial Master Research Programme Register created from programme consolidation. |\n| 2026-12-06 | Linked the ten-repository portfolio consolidation snapshot and current open research/documentation PR streams. |
 
 ---
 
