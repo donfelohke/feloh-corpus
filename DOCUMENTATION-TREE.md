@@ -163,3 +163,8 @@ All material remains RESEARCH unless a specific claim or deliverable has its own
 - **WARENA technical foundation:** [WARENA Capability & Technology Audit](https://github.com/donfelohke/WARENA/blob/main/docs/WARENA-CAPABILITY-AND-TECHNOLOGY-AUDIT-2026-12-06.md) — exact reference-hardware inventory protocol, GNU/Linux/Guix foundation, firmware/kernel/driver, storage, network/security, desktop and operations requirements.
 
 Ownership: FELOH Corpus governs shared pursuit definitions, IDs, provenance and cross-project navigation. WARENA owns technical implementation specifications. NAKEBUSEN, IKAI and GENJE retain their specialist requirements and evidence. This is RESEARCH / NOT EXECUTED; it does not authorize installation, firmware changes, partitioning or deployment.
+
+## Technology and tooling programme · 6 December 2026
+
+- [FELOH Technology & Tooling Execution Register](docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — cross-pursuit capability inventory, technology candidates, repository ownership, adoption gates, evidence and priorities.
+- [WARENA Desktop and Packaging Candidate Reconciliation](https://github.com/donfelohke/WARENA/blob/main/docs/WARENA-DESKTOP-AND-PACKAGING-CANDIDATE-RECONCILIATION-2026-12-06.md) — Guix/Nonguix/RDE, Nix/NixOS, X.Org/XLibre, Gershwin, Guile-WM, Niri and Noctalia.
