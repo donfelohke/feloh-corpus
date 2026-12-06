@@ -11,6 +11,8 @@ This is the integrated topic inventory for the FELOH research programme and rela
 
 **Governing rule:** evidence first — verified facts, source interpretations, hypotheses, opinions and recommendations must be clearly distinguished.
 
+**World History and African Heritage programme:** [Programme index](research/WORLD-HISTORY-AFRICAN-HERITAGE-PROGRAMME-INDEX.md) · [Consolidation register](research/WORLD-HISTORY-AFRICAN-HERITAGE-CONSOLIDATION-REGISTER.md). These are navigation and reconciliation views; this Master Topic Register remains the sole topic taxonomy.
+
 ---
 
 ## 1. Master index
