@@ -340,3 +340,19 @@ The dossier also records the EAC policy package announced on 30 November 2026 an
 This is a preliminary synthesis and research agenda, not a completed regional history or field study. It must be reconciled with existing Turkana and African history dossiers and with the separate open World Today · Africa Today PR #144. No duplicate country profile, source register, metadata system or repository is authorised.
 
 **Status:** ADOPTED FIRST SUBSTANTIVE REGIONAL RESEARCH STREAM. Further regional, country, thematic and community-level research remains outstanding.
+
+
+## 15. Comprador mentalities and Black elites — new research theme
+
+**Programme direction:** Add the historical formation, internal diversity, institutional power, political economy and intellectual roles of Black elites as an explicit research theme. Examine comprador class relations and the proposed concept of comprador mentality as analytical questions, not racialised or moral labels.
+
+Research must distinguish elites by their sources of power—political office, wealth, land, bureaucracy, education, professional status, intellectual authority, media, technology, religious and customary institutions, and transnational networks. It must distinguish comprador bourgeoisie, national bourgeoisie, petty bourgeoisie, bureaucratic bourgeoisie, political class, Black middle class and intellectual elite.
+
+The framework centres on the relationship between domestic elite formation, external capital and authority, productive capacity, value capture, knowledge sovereignty, public accountability and the distribution of benefits and costs. It includes precolonial, colonial, anti-colonial, post-independence, contemporary and diasporic formations. It does not assume that international engagement, foreign education, wealth, Black identity or imported technologies prove compradorism.
+
+The initial conceptual genealogy includes Fanon, Nkrumah, Rodney, Cabral and Biko, with contemporary debate including the CODESRIA Bulletin contribution on compradorial intellectualism (May 2026) and Rebecca Simson's 2025 working paper on elite persistence in Africa. The frameworks must be tested against historical and empirical evidence and their limitations documented.
+
+Initial research framework:
+- `docs/research/COMPRADOR_MENTALITIES_BLACK_ELITES_CLASS_POWER_AND_INTELLECTUAL_SOVEREIGNTY.md`
+
+**Status:** RESEARCH THEME ESTABLISHED; case-specific conclusions remain open. No individual, institution or community is to be labelled comprador without transparent definitions and evidence.
