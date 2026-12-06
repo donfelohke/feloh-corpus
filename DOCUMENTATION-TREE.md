@@ -75,6 +75,23 @@ Research programmes are not domains
 
 Before Africa, BLACKS: THE DOCS & DATA, Sages & Knowledge Traditions, Peoples, Lands & Civilisations and programme topic taxonomies belong in research indexes. They do not create new practice domains.
 
+
+
+## 13. World Today · Africa Today research programme — 2026-12-06
+
+- Programme index: [docs/world-africa-today/README.md](docs/world-africa-today/README.md)
+- Method and evidence framework: [00-method-and-evidence-framework.md](docs/world-africa-today/00-method-and-evidence-framework.md)
+- World baseline: [01-world-today-baseline-2026-12-06.md](docs/world-africa-today/01-world-today-baseline-2026-12-06.md)
+- Africa baseline: [02-africa-today-baseline-2026-12-06.md](docs/world-africa-today/02-africa-today-baseline-2026-12-06.md)
+- Regional systems: [03-african-regional-systems.md](docs/world-africa-today/03-african-regional-systems.md)
+- Historical context: [04-historical-context.md](docs/world-africa-today/04-historical-context.md)
+- Country register and template: [country-register.md](docs/world-africa-today/country-register.md) · [country-profile-template.md](docs/world-africa-today/country-profile-template.md)
+- Initial country profile: [Kenya](docs/world-africa-today/countries/kenya.md)
+- Strategic futures: [05-strategic-futures.md](docs/world-africa-today/05-strategic-futures.md)
+- Source register: [sources/README.md](docs/world-africa-today/sources/README.md)
+
+Status: RESEARCH / INITIAL BASELINE. The programme is separate from the archaeological evidence protocol for The Land Before Kenya; cross-links do not merge their evidence classes.
+
 ## 7. Evidence and maturity
 
 ### #NotYetUhuru research programme
