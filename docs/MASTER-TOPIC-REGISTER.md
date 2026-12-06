@@ -4,6 +4,7 @@
 **Status:** LIVE working index · RESEARCH taxonomy  
 **Authority:** [FELOH Research & Documentation Programme Master](FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md) · [Master Research Programme Register](MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md) · [F3L0H Sovereign Master Corpus](F3L0H-SOVEREIGN-MASTER-CORPUS-2026-11-20.md)  
 **Machine-readable companion:** [master-topic-register.yml](master-topic-register.yml)  
+**Taxonomy reconciliation:** [Master Taxonomy Reconciliation — 6 December 2026](MASTER-TAXONOMY-RECONCILIATION-2026-12-06.md)  
 **Evidence rule:** [EVIDENCE-AND-EDITORIAL-STANDARDS.md](../EVIDENCE-AND-EDITORIAL-STANDARDS.md)
 
 This is the **canonical subject index** for FELOH research and documentation. It reconciles earlier overlapping taxonomies (29-domain, 24-subject, brand/identity, technical, and programme lists) into one hierarchy.
@@ -16,7 +17,7 @@ This is the **canonical subject index** for FELOH research and documentation. It
 
 | Layer | What it is | What it is not |
 |-------|------------|----------------|
-| **Practice domains (4)** | NAKEBUSEN · ROOT · IKAI · MIRROR · GENJE · EXPRESSION · WARENA · CAPABILITY | Not the same as research topic groups |
+| **Practice domains (4)** | NAKEBUSEN (ROOT) · IKAI (MIRROR) · GENJE (EXPRESSION) · WARENA (CAPABILITY) | Not the same as research topic groups |
 | **Authorship** | F3L0H / Feloh Warena / @donfelohke | Not a fifth practice domain |
 | **Research programme domains (12)** | History through Futures (programme master §2) | Not commercial products |
 | **Topics (T-01…)** | Distinct research subjects | Not automatically LIVE work |
@@ -211,7 +212,7 @@ Business models; operations; pricing; risk; cooperative enterprise; partnerships
 ### T-34 · NAKEBUSEN — beauty, locs & care
 Loc installation, retouch, Sisterlocs, artificial locs; hair and nail care (catalogue discipline); pricing; Eldoret operations; brand; **ONLY NAKEBUSEN TRANSACTS**.  
 **Status:** LIVE commercial practice (operations) · research overlays remain RESEARCH  
-**Public prices (Eldoret campaign, verify before change):** Retouch & Styling KES 700+ · Sisterlocs Retie KES 1,500+ · Artificial Locs Installation KES 3,500+
+**Public fixed prices:** Retouch & Styling KES 700 · Sisterlocs Retie KES 1,500 · Artificial Locs Installation KES 3,500. Artificial Locs Installation covers mid-back length with materials included. Any work outside the agreed scope must be discussed and separately approved before it begins.
 
 ### T-35 · Commercial operations & customer experience
 Service design; enquiries vs bookings; payments; quality; documentation.  
@@ -360,5 +361,6 @@ FELOH SOVEREIGN CORPUS
 | 2026-10-31 | Portfolio reconciliation |
 | 2026-12-06 | v1 programme alignment notes |
 | **2026-12-06** | **v2.0 — numbered T/D IDs; 12-domain map; dossier table; YAML companion; superseded competing master lists** |
+| 2026-12-06 | Added source-taxonomy reconciliation crosswalk; corrected T-34 to fixed public prices and bounded service scope |
 
 **Limitation:** Broad reconstructed index. Not every historical sub-bullet or previously numbered “312 entries” is individually recovered. Prefer progressive enrichment of T/D records over parallel taxonomies.
