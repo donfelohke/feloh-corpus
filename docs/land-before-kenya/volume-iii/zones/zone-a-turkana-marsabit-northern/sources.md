@@ -87,3 +87,70 @@ Current grading:
 ## Bibliographic maintenance
 
 For each new source, record full authorship, year, exact title, journal/publisher, volume/pages, DOI or stable URL, source type, methods, geographical/chronological coverage, claims supported, limitations, source lineage and review date. Do not treat repeated citations to one underlying dataset as independent corroboration.
+
+
+## S-A07 — Bioarchaeology of the western pillar cemeteries
+
+Sawchuk, E. A., Pfeiffer, S., Klehm, C. E., Cameron, M. E., Hill, A. C., Janzen, A., Grillo, K. M., et al. (2019). “The bioarchaeology of mid-Holocene pastoralist cemeteries west of Lake Turkana, Kenya.” *Archaeological and Anthropological Sciences*, 11, 6221–6241.  
+- DOI: https://doi.org/10.1007/s12520-019-00914-4
+- Publisher page: https://link.springer.com/article/10.1007/s12520-019-00914-4
+- **Source type:** Primary bioarchaeological study.
+- **Evidence contribution:** At least 49 individuals represented across four western pillar sites; primary and secondary interments; osteological observations and mortuary variability.
+- **Strength:** A-grade for the excavated contexts and skeletal analyses.
+- **Limitations:** Fragmentary remains, uneven site investigation and sample limits; not a population-wide demographic profile or language attribution.
+- **Used for:** A-TUR-013; correction to the generalized ossuary model; distinction between Lokori and Kalokol.
+
+## S-A08 — Stone-bead mineralogy and sourcing
+
+Klehm, C. E., Helper, M. A., Hildebrand, E., Ndiema, E., & Grillo, K. M. (2023). “Mineralogy and Sourcing of a Stone Bead Industry Found in Communal Cemeteries Associated with Eastern Africa’s First Pastoralists, ca. 5000 B.P.” *Journal of Field Archaeology*, 48(6), 395–414.  
+- DOI: https://doi.org/10.1080/00934690.2023.2232703
+- Publisher page: https://www.tandfonline.com/doi/full/10.1080/00934690.2023.2232703
+- **Source type:** Primary archaeometric and geological sourcing study.
+- **Evidence contribution:** Mineralogical analysis of 806 beads from Lothagam North, Manemanya and Jarigole; identifies local and potentially distant raw-material sources.
+- **Strength:** A-grade for the sampled bead assemblages and mineralogical identifications.
+- **Limitations:** Some source locations remain uncertain; the authors call for additional field sourcing and geochemical analysis. A material source does not by itself prove migration or a specific exchange mechanism.
+- **Used for:** A-TUR-014; material circulation and mobility questions.
+
+## S-A09 — Late Pleistocene Koobi Fora geoarchaeology
+
+Ranhorn, K. L., Mavuso, S. S., Colarossi, D., Dogandžić, T., O’Brien, K., Ribordy, M., Ssebuyungo, C., Warren, S., Harris, J. W. K., Braun, D. R., & Ndiema, E. (2023). “By the lakeshore: Multi-scalar geoarchaeology in the Turkana Basin at GaJj17, Koobi Fora (Kenya).” *Quaternary Science Reviews*, 317, 108257.  
+- DOI: https://doi.org/10.1016/j.quascirev.2023.108257
+- Publisher page: https://www.sciencedirect.com/science/article/pii/S0277379123003050
+- **Source type:** Primary geoarchaeological, archaeological and OSL study.
+- **Evidence contribution:** Sedimentological, micromorphological, archaeological and OSL assessment of a Late Pleistocene artifact-bearing deposit dated c. 52–43 ka.
+- **Strength:** A-grade for the locality and depositional sequence.
+- **Limitations:** Site formation and taphonomic processes remain important; the article notes need for additional faunal taphonomic research.
+- **Used for:** A-TUR-015.
+
+## S-A10 — Koobi Fora Tuff Complex geochronology
+
+Savelkouls, A., Dalton, H., & Phillips, D. (2025). “High-resolution ⁴⁰Ar/³⁹Ar geochronology of the Koobi Fora Tuff Complex, Turkana Basin: Implications for the hominin bearing strata of the Early Pleistocene (1.6–1.4 Ma).” *Quaternary Geochronology*.  
+- DOI: https://doi.org/10.1016/j.quageo.2025.101713
+- Publisher page: https://www.sciencedirect.com/science/article/pii/S1871101425000640
+- **Source type:** Primary geochronology and tephrostratigraphy study.
+- **Evidence contribution:** Refined ages for the Karari Blue, Koobi Fora and Lower Koobi Fora tuffs, with implications for correlated hominin-bearing strata.
+- **Strength:** A-grade for the dated tuff samples and stated Bayesian age model.
+- **Limitations:** Stratigraphic anchor ages apply to correlated geological units, not automatically to every fossil or artefact in a formation.
+- **Used for:** A-TUR-016.
+
+## S-A11 — Holocene vegetation dynamics at Koobi Fora
+
+Kinyanjui, R. N., Mashaka, H. K., Chritz, K. L., Wemanya, S. N., Ndiema, E. K., Braun, D. R., & Bamford, M. (2026). “Holocene vegetation dynamics of the Koobi Fora Basin, East Turkana, Kenya: Insights from phytolith analysis.” *Quaternary International*, 759, 110131.  
+- DOI: https://doi.org/10.1016/j.quaint.2026.110131
+- Publisher page: https://www.sciencedirect.com/science/article/pii/S1040618226000170
+- **Source type:** Primary archaeobotanical/palaeoenvironmental study.
+- **Evidence contribution:** Phytolith and chronological data from five archaeological sites; vegetation change and evidence relevant to subsistence/environment interaction.
+- **Strength:** A-grade for sampled phytolith assemblages and the authors’ stated interpretation.
+- **Limitations:** Limited site/sample coverage; the authors call for larger samples and multiproxy approaches. Avoid deterministic climate-to-culture claims.
+- **Used for:** A-TUR-017 and Zone A environment/subsistence discussion.
+
+## S-A12 — Original archaeoastronomical interpretation of Kalokol
+
+Lynch, B. M., & Robbins, L. H. (1978). “Namoratunga: The first archeoastronomical evidence in sub-Saharan Africa.” *Science*, 200(4343), 766–768.  
+- DOI: https://doi.org/10.1126/science.200.4343.766
+- PubMed: https://pubmed.ncbi.nlm.nih.gov/17743241/
+- **Source type:** Original interpretive study.
+- **Evidence contribution:** The published star-alignment and calendar hypothesis for the basalt pillars identified as Namoratunga II/Kalokol.
+- **Strength:** A-grade as the source of the original hypothesis and its reported observations.
+- **Limitations:** A primary source for what the authors argued is not independent confirmation that the interpretation is correct. Reassess dating, survey methods, statistical assumptions and alternative explanations before accepting the calendrical claim.
+- **Used for:** Namoratunga/Kalokol historiography; no ethnic or linguistic identification is treated as established.
