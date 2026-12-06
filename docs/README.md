@@ -4,6 +4,15 @@
 
 **Authority rule:** the Corpus governs shared identity, cross-project relationships, evidence, provenance and navigation. Each specialist repository remains authoritative for its own business, engineering, research, creative and asset records.
 
+## 0. Research programme master · 6 December 2026
+
+- [FELOH Research & Documentation Programme Master](FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md) — twelve research domains, Kenya Decolonisation Dossier, comprador/elite analysis, methodology, priorities and principles. **RESEARCH / PROGRAMME ARCHITECTURE.**
+- [Master Research Programme Register](MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md) — domain status, existing documentation map, open leads and execution priorities.
+- [Research programme update note](RESEARCH-PROGRAMME-UPDATE-2026-12-06.md) — what changed / what did not.
+- [Master Topic Register](MASTER-TOPIC-REGISTER.md) — detailed topic inventory linked to the programme.
+
+Governing directive: **EVERYTHING. CONNECTED. DOCUMENTED.** No claim that research is complete or that repositories were restructured.
+
 ## 1. Current identity and authority
 - [Knowledge, Meaning & Systems Atlas (2026-12-02)](KNOWLEDGE-MEANING-SYSTEMS-ATLAS-2026-12-02.md) — shared interdisciplinary definitions, evidence boundaries, knowledge organisation and computing standards; specialist repositories retain domain authority.
 - [Core Glossary](glossary.md) · [Terminology, Naming & Translation Register](TERMINOLOGY-AND-TRANSLATION-REGISTER.md) · [Knowledge, Meaning Research Sources](KNOWLEDGE-MEANING-RESEARCH-SOURCES.md) — canonical terminology, translation-evidence protocol and curated scholarly/technical sources.
@@ -62,8 +71,6 @@ The four practice domains are distinct. **FELOH is the human author.** GENJE is 
 
 These are research and proposals only; they do not imply programme launch, integration, partnership or deployment.
 
-
-
 - [Repository governance](../GOVERNANCE.md) · [Contributing](../CONTRIBUTING.md) · [Security](../SECURITY.md).
 - [Evidence and editorial standards](../EVIDENCE-AND-EDITORIAL-STANDARDS.md) · [Evidence and provenance method](../EVIDENCE-AND-PROVENANCE-METHOD.md).
 - [Source register](source-register.md) · [Decision provenance](decision-provenance.md) · [Succession and stewardship](succession.md).
@@ -87,8 +94,6 @@ The new dossier expands the master programme; it does not replace it. Historical
 
 These are research dossiers and literature syntheses, not fieldwork or community-authored records. The Corpus owns the shared historical framework; IKAI and GENJE retain bounded interpretive responsibilities.
 
-
-
 - [#NotYetUhuru — The Unfinished Independence](not-yet-uhuru/README.md) — research dossier, source register and editorial/visual system; baseline research, not a completed audit.
 
 - [Kenya 50-claim evidence review (2026-11-27)](KENYA-50-CLAIMS-EVIDENCE-REVIEW-2026-11-27.md) — initial review; empirical claims, metaphysical propositions and serious allegations are kept distinct.
@@ -102,7 +107,6 @@ Use the reference index for historical or specialist topic discovery. Use the cu
 
 - [Cross-domain research synthesis](research/COOPERATIVE-FEDERATED-COMPUTING-AND-EMBODIED-INTERACTION-SYNTHESIS-2026-11-27.md) — Cathedral/Bazaar/Cooperative framework; GNU/Linux and GNU/Hurd service architecture; Guix; human-governed agents; spatial XR and real-time I/O; livecoding; Fediverse/federation; independent workers and cooperative infrastructure.
 - Specialist source records remain authoritative in [WARENA](https://github.com/donfelohke/WARENA), [IKAI](https://github.com/donfelohke/Ikai) and [GENJE](https://github.com/donfelohke/Genje). This synthesis does not create a new product, legal structure or implementation claim.
-
 
 ## 2026-11-30 service and publication decision
 
@@ -126,11 +130,9 @@ This is a bounded historical terminology study, not a universal identity taxonom
 
 - [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared expectations for navigation, copy, design, accessibility, working interactions, engagement, security, verification and release evidence.
 
-
 ## Release evidence
 
 - [Portfolio Quality Release Record · 2 December 2026](PORTFOLIO-QUALITY-RELEASE-RECORD-2026-12-02.md) — ten merged repository updates, main-branch CI, Pages deployment evidence and remaining manual account work.
-
 
 ## 3A. GitHub Actions security review · 3 December 2026
 
