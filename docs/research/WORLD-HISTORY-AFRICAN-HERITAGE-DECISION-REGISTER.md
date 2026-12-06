@@ -165,3 +165,39 @@ Do not silently overwrite this record. Add dated amendments or update it through
 - Fieldwork, community consent, ethics approval, independent peer review and publication: not claimed as completed.
 
 **Governing rule:** adopted decisions guide programme design; repository evidence governs claims about implementation; open questions remain open until explicitly decided.
+
+
+## 11. Black men and women in world history — explicit research priority
+
+**Programme direction confirmed 2026-12-06:** Research and document Black men and women as a major, explicit priority throughout world history. Their histories are integral to the historical record, not a supplementary category or occasional diversity insert.
+
+The scope includes, without being limited to:
+
+- African peoples, societies, states, intellectual traditions and historical communities across all periods and regions.
+- Black diasporas and communities formed through migration, trade, enslavement, displacement, resistance, settlement and cultural exchange.
+- Black people and communities in the histories of the Americas, Europe, Asia, the Middle East, the Indian Ocean world and other connected regions.
+- Women and men as historical actors, while recognising that gender, status, class, age, disability, occupation, political position and social conditions shaped different experiences and opportunities.
+- Rulers, queens, kings, political leaders, diplomats, scholars, philosophers, scientists, mathematicians, physicians, engineers, inventors, educators, artists, writers, musicians, builders, agriculturalists, navigators, organisers, workers, freedom fighters, spiritual leaders and community custodians.
+- Collective achievements and institutions as well as individual biographies: families, schools, guilds, scholarly networks, kingdoms, communities, movements, labour, military formations, religious institutions and knowledge traditions.
+- Everyday life, material conditions, family histories, social organisation, work, creativity, intellectual production and community survival—not only elite or celebrated lives.
+
+### Biographical and collective-history standards
+
+1. Do not assume that historical people used the modern identity label “Black.” Record self-identification where available and explain the historical, geographical and source-based grounds for the terminology used.
+2. Do not collapse diverse African peoples, diasporas or historical populations into a single timeless racial, cultural or political identity.
+3. Use period-appropriate terminology and explain changes in how identities were named, imposed, understood and contested.
+4. Distinguish well-attested individuals from legendary, semi-legendary, disputed, misattributed or poorly documented figures.
+5. Trace achievements to evidence. Avoid unsupported claims of priority, invention, influence, ancestry, ethnicity or civilisational ownership.
+6. Attribute collective and collaborative work accurately; do not force complex achievements into a single “great person” narrative.
+7. Recover women's agency, scholarship, leadership, labour and intellectual contributions directly from evidence; do not treat women merely as relatives or supporting figures in men's biographies.
+8. Include ordinary people and unnamed communities when evidence permits. An absence of surviving names does not make their historical contribution insignificant.
+9. Record archival silences, biased descriptions, colonial classifications, source destruction, translation problems and unequal preservation without treating absence alone as proof of a particular claim.
+10. Place each person or community in their specific historical setting and connect their story to wider regional and global processes without erasing local context.
+
+### Research and publication treatment
+
+This priority is cross-cutting across all divisions, research streams, chronological periods, regions and seven knowledge collections. It does not require a separate repository or a new competing taxonomy.
+
+Biographical records should link to relevant events, places, institutions, source records, material evidence, related people and scholarship using the Corpus's existing identifiers and metadata conventions. The programme may later develop thematic biographical indexes or prosopographical datasets if research needs justify them; these are implementation proposals, not a new authority.
+
+**Status:** ADOPTED PROGRAMME PRIORITY. The detailed taxonomy, metadata fields and publication schedule remain subject to repository-standard reconciliation and documented review.
