@@ -143,3 +143,12 @@ This is a bounded historical terminology study, not a universal identity taxonom
 ## GitHub account settings
 
 - [Canonical account and repository metadata settings](GITHUB-ACCOUNT-SETTINGS-CANONICAL-2026-12-03.md) — current profile copy, pinned order, repository descriptions, topics and manual verification checklist. This supersedes conflicting historical settings proposals.
+
+
+
+## World Today · Africa Today — 6 December 2026
+
+- [Integrated research atlas](world-africa-today/README.md) — global systems, Africa-wide baseline, regional systems, historical context, country register, East Africa/Kenya and strategic futures.
+- [World Today baseline](world-africa-today/01-world-today-baseline-2026-12-06.md) · [Africa Today baseline](world-africa-today/02-africa-today-baseline-2026-12-06.md) · [Evidence method](world-africa-today/00-method-and-evidence-framework.md) · [Source register](world-africa-today/sources/README.md).
+
+Status: RESEARCH / INITIAL BASELINE. The programme distinguishes 54 African UN member states from the African Union's 55 members, and does not treat ratification, policy announcements or forecasts as demonstrated outcomes.
