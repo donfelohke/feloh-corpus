@@ -26,11 +26,11 @@ The basin preserves long archaeological and palaeoenvironmental sequences, inclu
 
 ### Jarigole (GbJj1)
 
-A megalithic communal cemetery on the eastern side of Lake Turkana, generally dated in the reviewed literature to approximately 5,000–4,500 cal BP and associated with Nderit ceramics. Reported assemblages include varied ceramic forms and decoration, personal ornaments, obsidian artefacts and ceramic figurines. Treat the date as a published site-level range, not a direct date for every object or burial.
+A megalithic communal cemetery on the eastern side of Lake Turkana, generally dated in the reviewed literature to approximately 5,000–4,500 cal BP and associated with [Nderit ceramics](https://www.sciencedirect.com/science/article/pii/S104061822030344X). Reported assemblages include varied ceramic forms and decoration, personal ornaments, obsidian artefacts and ceramic figurines. Treat the date as a published site-level range, not a direct date for every object or burial.
 
 ### Dongodien (Gaji4)
 
-An open-air settlement on the eastern side of Lake Turkana, included in comparative studies of Nderit-associated pastoral contexts. The published comparative table reports evidence interpreted as generalized pastoralism involving small stock and cattle, alongside wild fauna including fish. This is important evidence against a simplistic replacement of fishing/foraging by herding.
+An open-air settlement on the eastern side of Lake Turkana, included in comparative studies of Nderit-associated pastoral contexts. The [published comparative table](https://research-information.bris.ac.uk/ws/portalfiles/portal/222877573/Grillo_Dunne_et_al._revised_manuscript_3_methods_update_1_.pdf) reports evidence interpreted as generalized pastoralism involving small stock and cattle, alongside wild fauna including fish. This is important evidence against a simplistic replacement of fishing/foraging by herding.
 
 ### Namoratunga, Lokori and Kalokol — distinguish the sites
 
