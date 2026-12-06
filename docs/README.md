@@ -148,3 +148,7 @@ This is a bounded historical terminology study, not a universal identity taxonom
 
 ## Technology Atlas — 6 December 2026
 - **[FELOH Technology Atlas — Pursuit, Capability and Tool Architecture](FELOH-TECHNOLOGY-ATLAS-2026-12-06.md)** — canonical cross-pursuit map and register schema; FELOH governance, WARENA technical authority and specialist pursuit boundaries. WARENA Stage A–B foundation audit is the first detailed tranche.
+
+## Portfolio technology programme · 6 December 2026
+- [FELOH Technology & Tooling Execution Register](FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — cross-pursuit capability/tool register, repository ownership, adoption gates and evidence requirements.
+- [WARENA Desktop and Packaging Candidate Reconciliation](https://github.com/donfelohke/WARENA/blob/main/docs/WARENA-DESKTOP-AND-PACKAGING-CANDIDATE-RECONCILIATION-2026-12-06.md) — current desktop and package-management candidate boundaries.
