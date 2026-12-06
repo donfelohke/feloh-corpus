@@ -222,7 +222,7 @@ AI-assisted work must preserve source provenance, prompt/context limitations whe
 6. **GAP-05 foreign records and historiography.** Catalogue external records, original-language context, translation history, author position, transmission and corroboration by African sources.
 7. **Deepen philosophy and intellectual history.** Oruka, Sage Philosophy, women’s epistemic authority, Kenyan/Turkana traditions, African and global thinkers and their institutions.
 8. **Continue the Kenya and contemporary tracks.** Reconcile primary statistical and legal sources; preserve dated data vintages and separate forecasts from outcomes.
-9. **Run a file-level audit of all ten repositories.** Inspect all documentation indexes, manifests, source registers, workflows, licences, internal/external links and implementation evidence; produce exact changed-file lists and repository-specific PRs only where justified.
+9. **Continue the file-level audit of all ten repositories.** The first tranche now includes complete main-branch tree inventories and key README, AGENTS, documentation-index, quality, manifest and workflow reviews. Full document-by-document, licence, source-register and link validation remains outstanding; continue with exact changed-file lists and repository-specific PRs only where justified.
 10. **Close the loop.** Update the master topic and programme registers, source and claim records, reference index and documentation tree after each accepted work package.
 
 ## 11. Acceptance gates
@@ -252,3 +252,36 @@ A work package is not complete merely because a file exists. Before adoption, re
 - Did not claim fieldwork, interviews, oral-history consent, community consultation, legal clearance or independent peer review.
 
 **Consolidated conclusion:** FELOH now has a coherent research architecture, defined specialist repository boundaries and a growing set of evidence-led workstreams. The next improvement is disciplined reconciliation and completion—not more parallel indexes, speculative claims, duplicated systems or premature publication.
+
+
+## 13. File-level audit tranche · 6 December 2026
+
+**Coverage completed:** read-only recursive main-branch tree inventories for all ten repositories. All ten tree responses were complete (not truncated), covering 746 tree entries in total. This is a repository-tree inventory, not a line-by-line review of all 746 entries or proof that every linked destination works.
+
+**Key files inspected:** root READMEs and contributor/agent instructions across the practice repositories; documentation indexes for the Corpus, NAKEBUSEN, WARENA, IKAI, GENJE, Gallery, public website, dwl-guile and home-service-dwl-guile; selected quality-and-assurance records; NAKEBUSEN's service catalogue and fixed-price decision; WARENA's stack register and capability audit; IKAI's research protocol; GENJE's creative provenance standard; Gallery's asset manifest and approval workflow; and the website's browser-release checklist.
+
+### Findings and corrections submitted
+
+| Finding | Evidence / correction | Review record |
+|---|---|---|
+| NAKEBUSEN documentation index contained two stale local research links and duplicated the unit-economics entry. | Repointed the market-context and unit-economics entries to the existing files; consolidated navigation without changing service facts. | [NAKEBUSEN PR #56](https://github.com/donfelohke/NAKEBUSEN/pull/56) · OPEN / DRAFT |
+| Gallery's asset manifest still showed Retouch & Styling and Sisterlocs Retie as plus-sign / starting-price values. | Updated copy-check references to the approved fixed prices KES 700, KES 1,500 and KES 3,500; linked NAKEBUSEN's catalogue and pricing decision. No asset was approved. | [Gallery PR #38](https://github.com/donfelohke/Gallery/pull/38) · OPEN / DRAFT |
+| Several public-website historical supersession notices described a balanced FELOH ecosystem homepage as current, and one audit recommendation still instructed use of starting-price language. | Corrected the current-direction notices to NAKEBUSEN-first and loc-care-led, kept WARENA and GENJE as distinct secondary destinations, kept IKAI out of the public service offer, and corrected the obsolete price instruction. Historical research and original dated PR records remain preserved. | [Website PR #249](https://github.com/donfelohke/donfelohke.github.io/pull/249) · OPEN / DRAFT |
+
+### Validation observed
+
+- NAKEBUSEN PR #56 baseline validation workflow completed successfully.
+- Gallery PR #38 governance validation workflow completed successfully.
+- Website PR #249 static-site validation and site-regression workflows completed successfully. The GitHub Pages workflow's validation job passed; its build and deploy jobs were skipped for the pull-request event. **No deployment is claimed.**
+- Corpus PR #148 knowledge-base validation and ecosystem-link-integrity workflows completed successfully for the inspected head at the time of the check. Any later commit requires its own fresh status check.
+- PRs #141–#148 were checked: all remained open drafts at the time of this tranche. No merge was performed.
+
+### Remaining audit limits
+
+- No complete line-by-line audit of every file in every repository has been completed.
+- Cross-repository links have not yet been exhaustively validated for case, anchors, redirect behavior and external availability.
+- Not every workflow, licence notice, dependency manifest, source register, claim register, issue or PR in all ten repositories has been reviewed.
+- No production workstation, live service, customer journey, payment, website deployment, optical bench, compositor runtime or Guix Home activation was tested in this tranche.
+- Human review, community consultation, rights clearance and field validation remain separate gates.
+
+**Next audit order:** (1) automated local and cross-repository link validation; (2) manifest/source/claim-register reconciliation; (3) workflow and licence inventory; (4) technical implementation evidence in WARENA and its two supporting code repositories; (5) public website content and accessibility verification; (6) final cross-project status reconciliation.
