@@ -5,6 +5,7 @@
 **Authority:** [FELOH Research & Documentation Programme Master](FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md) · [Master Research Programme Register](MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md) · [F3L0H Sovereign Master Corpus](F3L0H-SOVEREIGN-MASTER-CORPUS-2026-11-20.md)  
 **Machine-readable companion:** [master-topic-register.yml](master-topic-register.yml)  
 **Taxonomy reconciliation:** [Master Taxonomy Reconciliation — 6 December 2026](MASTER-TAXONOMY-RECONCILIATION-2026-12-06.md)  
+**Archived source taxonomy:** [Full 48-topic / 27-dossier source snapshot](archive/MASTER-TOPIC-TAXONOMY-SOURCE-2026-12-06.md)  
 **Evidence rule:** [EVIDENCE-AND-EDITORIAL-STANDARDS.md](../EVIDENCE-AND-EDITORIAL-STANDARDS.md)
 
 This is the **canonical subject index** for FELOH research and documentation. It reconciles earlier overlapping taxonomies (29-domain, 24-subject, brand/identity, technical, and programme lists) into one hierarchy.
