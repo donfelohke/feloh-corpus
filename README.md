@@ -157,3 +157,6 @@ Use the [FELOH GitHub Portfolio — Experience, Documentation and Assurance Stan
 ## GitHub account settings
 
 - [Canonical account and repository metadata settings](docs/GITHUB-ACCOUNT-SETTINGS-CANONICAL-2026-12-03.md) — copy-ready profile fields, six pinned repositories, repository descriptions/topics and manual verification.
+
+## FELOH Technology Atlas — 6 December 2026
+- **[FELOH Technology Atlas — Pursuit, Capability and Tool Architecture](docs/FELOH-TECHNOLOGY-ATLAS-2026-12-06.md)** — cross-pursuit registers, stable identifiers, shared capabilities, evidence vocabulary and specialist ownership. WARENA Stage A–B foundation tranche linked to its technical audit. Research architecture; not an implementation claim.
