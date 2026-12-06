@@ -26,13 +26,20 @@ Build a comprehensive, evidence-led corpus of human history and African heritage
 
 ## Existing and adjacent work
 
-- [The Land Before Kenya — historical evidence atlas](../land-before-kenya/README.md) — active regional deep-time work; review its current PR and do not duplicate.
+- [The Land Before Kenya — historical evidence atlas (PR #143)](https://github.com/donfelohke/feloh-corpus/pull/143) — active regional deep-time work; review and integrate, do not duplicate.
 - [Before Africa research dossier](../before-africa-research-dossier-2026-11-07.md) — existing conceptual and source-led framework.
 - [BLACK HINTERLAND / BEFORE AFRICA master dossier](../BLACK-HINTERLAND-BEFORE-AFRICA-MASTER-DOSSIER-2026-11-22.md) — broad synthesis/framework, not completed continental history.
-- [African Civilizations dossier](../AFRICAN-CIVILIZATIONS-2026-12-02.md) — assess existing coverage before expanding.
+- [African Civilizations — Knowledge, Science, Technology and Historical Representation](../AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) — assess existing coverage before expanding.
 - [World Today / Africa Today](../../research/world-africa-today/README.md) — contemporary baseline; methods/data vintages remain distinct from ancient history.
 
 Path availability must be checked against the current canonical branch before relying on a link.
+
+## Existing programme dossiers and decision records
+
+- [Foundational decision register](WORLD-HISTORY-AFRICAN-HERITAGE-DECISION-REGISTER.md) — records user-confirmed programme decisions, refinements, open questions and proposals.
+- [Kenya and East Africa baseline](KENYA-EAST-AFRICA-HISTORICAL-AND-CONTEMPORARY-RESEARCH-BASELINE-2026-12-06.md) — preliminary regional synthesis and research agenda.
+- [Comprador mentalities and Black elites](COMPRADOR_MENTALITIES_BLACK_ELITES_CLASS_POWER_AND_INTELLECTUAL_SOVEREIGNTY.md) — conceptual political-economy framework, not a verdict on individuals.
+- [Contemporary Black Worlds snapshot](CONTEMPORARY-BLACK-WORLDS-DEVELOPMENTS-2026-12-06.md) — selected, dated 2026 developments; not a comprehensive survey.
 
 ## First research queue
 
