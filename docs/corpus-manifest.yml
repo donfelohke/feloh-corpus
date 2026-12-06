@@ -73,6 +73,7 @@ topic_registers:
   primary_path: "docs/MASTER-TOPIC-REGISTER.md"
   machine_readable: "docs/master-topic-register.yml"
   reconciliation: "docs/MASTER-TAXONOMY-RECONCILIATION-2026-12-06.md"
+  source_taxonomy_snapshot: "docs/archive/MASTER-TOPIC-TAXONOMY-SOURCE-2026-12-06.md"
   programme_master: "docs/FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md"
   programme_register: "docs/MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md"
   notes: >
