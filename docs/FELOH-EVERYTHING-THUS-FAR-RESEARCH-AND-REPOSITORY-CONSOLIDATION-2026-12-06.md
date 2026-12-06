@@ -279,6 +279,16 @@ A work package is not complete merely because a file exists. Before adoption, re
 - Local relative Markdown links were checked in all ten root READMEs and nine documentation indexes (620 link targets); after the branch corrections, no missing local file or directory targets remained. This check does not validate anchors, redirects or external URL availability.
 - PRs #141–#148 were checked: all remained open drafts at the time of this tranche. No merge was performed.
 
+### Technical source review — WARENA desktop support repositories
+
+- WARENA's desktop/packaging reconciliation keeps Guix System as the preferred research baseline, Nonguix as a conditional firmware exception, X.Org as compatibility baseline, XLibre as an experiment, Gershwin as a desktop research target, and Guile-WM/dwl-guile as programmable Wayland experiments. No migration, installation, package build or compositor runtime test is claimed.
+- The Guix Foundation Gate A plan remains **PLAN / NOT EXECUTED**. Exact EliteBook SKU and component IDs, backup/restore evidence, firmware state, channel pins, hardware operation and rollback remain acceptance requirements.
+- The WARENA repository workflow checks the documentation baseline and commercial/corpus boundaries. It does not build or test the desktop stack.
+- The dwl-guile Makefile declares wlroots, Wayland server/client, xkbcommon, libinput, Guile 3.0 and pixman dependencies, uses wayland-scanner/protocols, and disables XWayland by default. The README's compile instructions are not runtime evidence; no dedicated Makefile test target or repository GitHub Actions workflow was found in the inspected tree.
+- The home-service package definition pins the upstream engstrand-config/dwl-guile v2.0.2 source. It does not package the separate WARENA fork (documented separately at v2.0.3); a custom package override exists, but no Guix evaluation, package build, Home activation, graphical-session test or rollback result is claimed. No repository GitHub Actions workflow was found in the inspected tree.
+
+**Engineering disposition:** retain the current source boundary and do not switch the Home service default to the WARENA fork until a pinned source revision, verified Guix hash, package evaluation/build, isolated Home configuration, activation and rollback evidence are available. Any future CI should separate Scheme/package evaluation and build checks from graphical runtime and hardware qualification; a generic hosted runner cannot prove the latter.
+
 ### Remaining audit limits
 
 - No complete line-by-line audit of every file in every repository has been completed.
