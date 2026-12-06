@@ -304,3 +304,20 @@ For each relevant society, period or community, researchers should ask:
 This is a cross-cutting research scope for all relevant programme divisions and collections, not a proposal to create a separate repository. The topics above are research dimensions and prompts; they must be reconciled with the Corpus master topic register, existing metadata, identifiers and evidence standards before any new controlled vocabulary is introduced.
 
 **Status:** ADOPTED RESEARCH SCOPE. Detailed subject taxonomies, metadata schemas and project sequencing remain implementation work subject to audit and review.
+
+
+## 13. Contemporary Black worlds — continuing research stream
+
+**Programme direction confirmed 2026-12-06:** Document contemporary developments in Africa and Black communities worldwide alongside the historical programme. Treat the present as history in formation and preserve dated records of political, intellectual, philosophical, economic, scientific, technological, social and cultural developments.
+
+Contemporary coverage must include policy and institutional decisions, political formations and governance, livelihoods and economies, education and research, science and technology, culture and memory, land and ecology, migration and diaspora, reparatory justice, community organising and everyday life. Coverage must not be limited to state announcements or elite actors.
+
+The first dated source-led snapshot is:
+
+- `docs/research/CONTEMPORARY-BLACK-WORLDS-DEVELOPMENTS-2026-12-06.md`
+
+For each development, distinguish the event from its announcement, adoption, funding, implementation, operation and evaluated outcomes. Preserve the event date and publication date, original source, geographical and community context, relevant actors, competing accounts, evidence limitations and follow-up questions. Official statements establish the issuing institution's position or reported action; they do not independently establish impact or community experience.
+
+This contemporary stream is not a separate repository, a substitute for historical research or a claim that Black communities share one identity or political position. It is a cross-cutting, global and continually updated research stream within the existing programme.
+
+**Status:** ADOPTED RESEARCH DIRECTION. The initial snapshot is preliminary and selective; regional coverage and independent verification remain outstanding.
