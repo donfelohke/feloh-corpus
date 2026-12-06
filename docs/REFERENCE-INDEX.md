@@ -2,6 +2,10 @@
 
 This is the comprehensive inventory of research, governance and specialist records. For the concise current entry point, use [Documentation Start](README.md). This index is navigational, not a second canonical source.
 
+## Portfolio-wide consolidation · 6 December 2026
+
+- [Everything Thus Far — Research, Documentation and Repository Consolidation](FELOH-EVERYTHING-THUS-FAR-RESEARCH-AND-REPOSITORY-CONSOLIDATION-2026-12-06.md) — consolidated record of recent research, practice boundaries, all ten repositories, open documentation/research PRs, canonical registers, evidence limits and next-work sequence. Working snapshot; not a claim of exhaustive file or conversation audit.
+
 ## Constitutional authority
 
 - [Current identity clarification (2026-11-26)](IDENTITY-CANONICAL-CLARIFICATION-2026-11-26.md) — current GRACE / GRIT / GLORY mapping and the separate FELOH authorship role.
