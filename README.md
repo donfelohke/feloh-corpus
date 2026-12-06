@@ -15,6 +15,7 @@ The FELOH Corpus governs shared identity, terminology, domain relationships, evi
 
 - [Kenya 50-claim evidence review (2026-11-27)](docs/KENYA-50-CLAIMS-EVIDENCE-REVIEW-2026-11-27.md) — initial claim-level evidence assessment, source limitations and unresolved primary-source requests.
 - [African Civilizations — Knowledge, Science, Technology and Historical Representation (2026-12-02)](docs/AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) — evidence-layered synthesis of African intellectual traditions, medicine and surgery, metallurgy, cities, trade, environmental knowledge, cartography and Kenya/Eastern Africa research priorities.
+- [World History and African Heritage programme](docs/research/WORLD-HISTORY-AFRICAN-HERITAGE-PROGRAMME-INDEX.md) — coordinated research corpus, programme phases, regional atlas, claim methodology and source stewardship.
 
 - [GitHub Repository Security and Branch Governance Audit · 29 November 2026](docs/GITHUB-REPOSITORY-SECURITY-AND-BRANCH-GOVERNANCE-AUDIT-2026-11-29.md) — ten-repository ruleset inventory, branch-protection access limitation and recommended security baseline.
 - [Software Freedom and GPL Governance Decision · 29 November 2026](docs/decisions/DEC-2026-11-29-002-GPL-SOFTWARE-FREEDOM-GOVERNANCE.md) — binding software-freedom baseline, upstream preservation, repository licence inventory and release checks.
