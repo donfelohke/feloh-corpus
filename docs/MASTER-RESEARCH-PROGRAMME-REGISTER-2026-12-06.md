@@ -1,0 +1,182 @@
+# Master Research Programme Register
+
+**FELOH Research & Documentation Programme · 06 December 2026**  
+**Status:** RESEARCH / WORKING REGISTER  
+**Parent:** [FELOH Research & Documentation Programme Master (2026-12-06)](FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md)  
+**Related:** [Master Topic Register](MASTER-TOPIC-REGISTER.md) · [Documentation Tree](../DOCUMENTATION-TREE.md) · [Reference Index](REFERENCE-INDEX.md)
+
+This register maps research domains to existing documentation, status and next work. It is a living index, not a claim that every subject is researched or every source verified.
+
+**Status vocabulary:** LIVE · PROTOTYPE · RESEARCH · PROPOSED · UNKNOWN  
+**Evidence vocabulary:** VERIFIED · CORROBORATED · DISPUTED · UNVERIFIED · INTERPRETATION · OPINION · TESTIMONY · PROPOSAL
+
+---
+
+## 1. Programme governance
+
+| Item | Location / status |
+|------|-------------------|
+| Programme master consolidation | [FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md](FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md) · RESEARCH |
+| Evidence and editorial standards | [EVIDENCE-AND-EDITORIAL-STANDARDS.md](../EVIDENCE-AND-EDITORIAL-STANDARDS.md) · LIVE |
+| Evidence and provenance method | [EVIDENCE-AND-PROVENANCE-METHOD.md](../EVIDENCE-AND-PROVENANCE-METHOD.md) · LIVE |
+| Research programme standards | [RESEARCH-PROGRAMME-STANDARDS-EVIDENCE-BENCHMARKS-LOCAL-SOLUTIONS-2026-11-24.md](RESEARCH-PROGRAMME-STANDARDS-EVIDENCE-BENCHMARKS-LOCAL-SOLUTIONS-2026-11-24.md) · RESEARCH |
+| Master topic register | [MASTER-TOPIC-REGISTER.md](MASTER-TOPIC-REGISTER.md) · LIVE index |
+| Documentation tree | [DOCUMENTATION-TREE.md](../DOCUMENTATION-TREE.md) · LIVE |
+| Sovereign Master Corpus | [FELOH-SOVEREIGN-MASTER-CORPUS-2026-11-20.md](FELOH-SOVEREIGN-MASTER-CORPUS-2026-11-20.md) · LIVE constitutional |
+| Canonical research synthesis | [FELOH-CANONICAL-RESEARCH-SYNTHESIS-2026-11-27.md](FELOH-CANONICAL-RESEARCH-SYNTHESIS-2026-11-27.md) · RESEARCH |
+
+---
+
+## 2. Domain register
+
+### I. History & Human Civilisation
+
+| Subdomain | Existing documentation | Status | Priority notes |
+|-----------|------------------------|--------|----------------|
+| Human origins / archaeology | BLACK HINTERLAND master dossier; continental atlas; deep-time population evidence | RESEARCH | Turkana Basin chronological priority |
+| Ancient civilisations & knowledge | African Civilizations dossier (2026-12-02) | RESEARCH | Expand metallurgy, medicine, cities, trade |
+| Historical chronology & contested narratives | Before Africa; BLACK HINTERLAND | RESEARCH | Evidence layers; no uniform continental narrative |
+| Colonialism & resistance | #NotYetUhuru; Kenya 50-claims | RESEARCH | Link to Kenya dossier |
+
+### II. Black Heritage & African Diaspora
+
+| Subdomain | Existing documentation | Status | Priority notes |
+|-----------|------------------------|--------|----------------|
+| Peoples & indigenous identities | BLACK HINTERLAND; Turkana intellectual history | RESEARCH | Consent-first; no identity collapse |
+| Diaspora formations | Topic register §01–05 | PROPOSED | Dedicated diaspora register needed |
+| Intellectual, artistic, scientific contributions | African Civilizations; Oruka; Kenyan intellectual traditions | RESEARCH | Women and overlooked contributors |
+
+### III. Philosophy & Intellectual History
+
+| Subdomain | Existing documentation | Status | Priority notes |
+|-----------|------------------------|--------|----------------|
+| African philosophical traditions | Oruka Sage Philosophy; Kenyan intellectual traditions | RESEARCH | Primary texts + critical debates |
+| Women & epistemic authority | Women, Epistemic Authority and Sage Philosophy (2026-12-02) | RESEARCH | Archival gaps explicit |
+| Political & liberation thought | Topic register; #NotYetUhuru | RESEARCH | Fanon, Rodney, Nkrumah, Amin, Hountondji, Ake as foundations |
+| Knowledge, meaning & systems | Knowledge Meaning Systems Atlas (2026-12-02) | RESEARCH | Interdisciplinary frame |
+
+### IV. Great Men and Women
+
+| Subdomain | Existing documentation | Status | Priority notes |
+|-----------|------------------------|--------|----------------|
+| Intellectual register | Fragmentary across dossiers | PROPOSED | Structured biographical template needed |
+| Women overlooked by conventional narratives | Women epistemic authority dossier | RESEARCH | Expand beyond philosophy |
+
+### V. Political Formations & Principalities
+
+| Subdomain | Existing documentation | Status | Priority notes |
+|-----------|------------------------|--------|----------------|
+| Kingdoms, empires, republics | African Civilizations; BLACK HINTERLAND | RESEARCH | Avoid single-civilisation reduction |
+| Governance & sovereignty | Kenya constitutional materials; #NotYetUhuru | RESEARCH | |
+
+### VI. Livelihoods, Economies & Material Life
+
+| Subdomain | Existing documentation | Status | Priority notes |
+|-----------|------------------------|--------|----------------|
+| Agriculture, pastoralism, trade | Turkana intellectual history; livelihoods topics | RESEARCH | |
+| Economic sovereignty & dependency | Comprador programme (below); Kenya political economy | RESEARCH | |
+
+### VII. Religion, Culture & Society
+
+| Subdomain | Existing documentation | Status | Priority notes |
+|-----------|------------------------|--------|----------------|
+| Indigenous spiritual traditions | Topic register; cultural dossiers | RESEARCH | |
+| Language, oral history, education | Research method oral history (2026-12-02); Turkana | RESEARCH | Consent, translation, attribution |
+
+### VIII. Colonialism, Imperialism & Liberation
+
+| Subdomain | Existing documentation | Status | Priority notes |
+|-----------|------------------------|--------|----------------|
+| Colonial state & land | Kenya 50-claims; #NotYetUhuru | RESEARCH | Crown land vs 2010 Constitution |
+| Liberation struggles | #NotYetUhuru; Raila/Second Liberation (planned) | RESEARCH / PROPOSED | |
+| Neo-colonialism & dependency | Comprador programme | RESEARCH | |
+
+### IX. Comprador Mentalities & Black Elites
+
+| Subdomain | Existing documentation | Status | Priority notes |
+|-----------|------------------------|--------|----------------|
+| Analytical framework | Programme master §4 | PROPOSED | Dedicated dossier still to be written |
+| Archetypes & governing questions | Programme master §4 | PROPOSED | Research categories, not personal labels |
+| Intellectual foundations | Named thinkers in programme master | RESEARCH | Primary texts + critique |
+
+### X. Africa Today
+
+| Subdomain | Existing documentation | Status | Priority notes |
+|-----------|------------------------|--------|----------------|
+| Eight domains (People…Futures) | Programme master §3B | PROPOSED | 16-division expansion + comparative atlas |
+| Country / regional profiles | Fragmentary | PROPOSED | No continental uniformity assumption |
+
+### XI. The World Today
+
+| Subdomain | Existing documentation | Status | Priority notes |
+|-----------|------------------------|--------|----------------|
+| Geopolitics, UN, finance, AI, climate | Programme master §3C | PROPOSED | Connect to African realities |
+
+### XII. Futures & Human Development
+
+| Subdomain | Existing documentation | Status | Priority notes |
+|-----------|------------------------|--------|----------------|
+| Self-determination, capacity, institutions | Programme master §2.XII | PROPOSED | |
+
+### Kenya Decolonisation Dossier
+
+| Subdomain | Existing documentation | Status | Priority notes |
+|-----------|------------------------|--------|----------------|
+| COLONIAL STATE SHALL FALL framework | Programme master §5 | RESEARCH | Seven pillars defined |
+| Kenya 50 claims | [KENYA-50-CLAIMS-EVIDENCE-REVIEW-2026-11-27.md](KENYA-50-CLAIMS-EVIDENCE-REVIEW-2026-11-27.md) | RESEARCH | Primary-source requests open |
+| #NotYetUhuru | [not-yet-uhuru/](not-yet-uhuru/README.md) | RESEARCH | |
+| Contemporary politics (2024–2027) | Programme master §5 | RESEARCH | Distinguish contribution, compromise, contradiction |
+| Raila Odinga / Second Liberation | Named in programme master | PROPOSED | Dedicated study |
+
+---
+
+## 3. Cross-cutting practice research (not programme domains)
+
+These remain owned by specialist repositories; Corpus indexes only.
+
+| Practice | Repository | Notes |
+|----------|------------|-------|
+| NAKEBUSEN · ROOT | donfelohke/NAKEBUSEN | ONLY NAKEBUSEN TRANSACTS |
+| WARENA · CAPABILITY | donfelohke/WARENA | Systems, libre/local-first |
+| IKAI · MIRROR | donfelohke/Ikai | Reflective computing R&D; not a product |
+| GENJE · EXPRESSION | donfelohke/Genje | Creative/embodied practice |
+
+Beauty × Movement architecture: [BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md](BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md).
+
+---
+
+## 4. Immediate priorities (from programme master §12)
+
+1. Research governance and master index — **this register + programme master** (in progress).
+2. Black heritage and historical reconstruction — continue African Civilizations, BLACK HINTERLAND, deep-time evidence.
+3. Philosophy and intellectual traditions — Oruka, women epistemic authority, Kenyan traditions.
+4. Political formations and material life.
+5. Colonialism, liberation and compradorism — write dedicated comprador dossier; deepen Kenya pillars.
+6. Africa Today and World Today — standing cycle.
+7. Kenya Decolonisation Dossier — expand seven pillars and contemporary track.
+8. Synthesis and future development.
+
+---
+
+## 5. Open research leads (high value)
+
+From prior evidence reviews and programme priorities:
+
+- Namoratung’a / Namoratunga archaeoastronomy (Lynch & Robbins 1978; later reassessments).
+- Mount Kenya geomagnetic anomaly (documented geophysics; not intergalactic claims).
+- Colonial land law → 2010 Constitution Article 61 and National Land Commission jurisprudence.
+- Turkana oral intellectual history under community-governed research design.
+- Cardiac bioelectromagnetism and consciousness research boundaries (physiology ≠ spiritual energy claims).
+- Collective action thresholds (Chenoweth 3.5% rule vs unverified 8% awakening claims).
+
+---
+
+## 6. Change log
+
+| Date | Change |
+|------|--------|
+| 2026-12-06 | Initial Master Research Programme Register created from programme consolidation. |
+
+---
+
+**Limitation:** This register maps intention and existing records. Presence of a row does not prove completed research, verified sources or implementation. Update through reviewable commits when domains advance.
