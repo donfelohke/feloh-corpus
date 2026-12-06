@@ -267,6 +267,7 @@ A work package is not complete merely because a file exists. Before adoption, re
 | NAKEBUSEN documentation index contained two stale local research links and duplicated the unit-economics entry. | Repointed the market-context and unit-economics entries to the existing files; consolidated navigation without changing service facts. | [NAKEBUSEN PR #56](https://github.com/donfelohke/NAKEBUSEN/pull/56) · OPEN / DRAFT |
 | Gallery's asset manifest still showed Retouch & Styling and Sisterlocs Retie as plus-sign / starting-price values. | Updated copy-check references to the approved fixed prices KES 700, KES 1,500 and KES 3,500; linked NAKEBUSEN's catalogue and pricing decision. No asset was approved. | [Gallery PR #38](https://github.com/donfelohke/Gallery/pull/38) · OPEN / DRAFT |
 | FELOH Corpus documentation index pointed to an obsolete WARENA Utility Shell path. | Corrected the cross-repository link to WARENA's existing research-directory path. | Included in [Corpus PR #148](https://github.com/donfelohke/feloh-corpus/pull/148) · OPEN / DRAFT |
+| FELOH-MANIFEST-001 still described the portfolio inventory as README-only. | Updated its inventory note and repository evidence fields to record complete recursive tree inventories and selected documentation review, while retaining PARTIAL status and open audit limitations. | Included in [Corpus PR #148](https://github.com/donfelohke/feloh-corpus/pull/148) · OPEN / DRAFT |
 | Several public-website historical supersession notices described a balanced FELOH ecosystem homepage as current, and one audit recommendation still instructed use of starting-price language. | Corrected the current-direction notices to NAKEBUSEN-first and loc-care-led, kept WARENA and GENJE as distinct secondary destinations, kept IKAI out of the public service offer, and corrected the obsolete price instruction. Historical research and original dated PR records remain preserved. | [Website PR #249](https://github.com/donfelohke/donfelohke.github.io/pull/249) · OPEN / DRAFT |
 
 ### Validation observed
@@ -275,6 +276,7 @@ A work package is not complete merely because a file exists. Before adoption, re
 - Gallery PR #38 governance validation workflow completed successfully.
 - Website PR #249 static-site validation and site-regression workflows completed successfully. The GitHub Pages workflow's validation job passed; its build and deploy jobs were skipped for the pull-request event. **No deployment is claimed.**
 - Corpus PR #148 knowledge-base validation and ecosystem-link-integrity workflows completed successfully for the inspected head at the time of the check. Any later commit requires its own fresh status check.
+- Local relative Markdown links were checked in all ten root READMEs and nine documentation indexes (620 link targets); after the branch corrections, no missing local file or directory targets remained. This check does not validate anchors, redirects or external URL availability.
 - PRs #141–#148 were checked: all remained open drafts at the time of this tranche. No merge was performed.
 
 ### Remaining audit limits
