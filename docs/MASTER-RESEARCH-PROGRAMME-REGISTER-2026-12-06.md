@@ -184,7 +184,8 @@ From prior evidence reviews and programme priorities:
 
 | Date | Change |
 |------|--------|
-| 2026-12-06 | Initial Master Research Programme Register created from programme consolidation. |\n| 2026-12-06 | Linked the ten-repository portfolio consolidation snapshot and current open research/documentation PR streams. |
+| 2026-12-06 | Initial Master Research Programme Register created from programme consolidation. |
+| 2026-12-06 | Linked the ten-repository portfolio consolidation snapshot and current open research/documentation PR streams. |
 
 ---
 
