@@ -57,7 +57,7 @@ repositories:
     name: "donfelohke/donfelohke"
     role: "Founder identity and public repository navigation"
     status: "EXISTENCE_VERIFIED"
-    evidence: "Recursive repository tree inventory; README, documentation index or ecosystem alignment and selected domain records inspected"
+    evidence: "Recursive repository tree inventory; profile README and selected identity / asset-credit records inspected"
   - id: REPO-DWL-GUILE
     name: "donfelohke/dwl-guile"
     role: "Supporting WARENA Guile-configurable Wayland compositor engineering"
