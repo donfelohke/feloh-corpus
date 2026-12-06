@@ -156,3 +156,10 @@ All material remains RESEARCH unless a specific claim or deliverable has its own
 - African deep-time population evidence: Takarkori and southern African ancient genomes, with sample limits and strict separation of genetic ancestry from present-day identity.
 - Specialist interpretation: IKAI links participant authority and knowledge governance; GENJE links oral/cultural memory to contemporary creative provenance. WARENA is not assigned ownership of this historical research.
 - Status: literature synthesis / RESEARCH. No new fieldwork, interviews, community archive, genomic analysis or deployment is claimed.
+
+## 8. Technology Atlas and pursuit-to-capability architecture — 2026-12-06
+
+- **Canonical cross-pursuit atlas:** [FELOH Technology Atlas](docs/FELOH-TECHNOLOGY-ATLAS-2026-12-06.md) — pursuit register, capability register, stable IDs, shared capabilities, evidence vocabulary and execution programme.
+- **WARENA technical foundation:** [WARENA Capability & Technology Audit](https://github.com/donfelohke/WARENA/blob/main/docs/WARENA-CAPABILITY-AND-TECHNOLOGY-AUDIT-2026-12-06.md) — exact reference-hardware inventory protocol, GNU/Linux/Guix foundation, firmware/kernel/driver, storage, network/security, desktop and operations requirements.
+
+Ownership: FELOH Corpus governs shared pursuit definitions, IDs, provenance and cross-project navigation. WARENA owns technical implementation specifications. NAKEBUSEN, IKAI and GENJE retain their specialist requirements and evidence. This is RESEARCH / NOT EXECUTED; it does not authorize installation, firmware changes, partitioning or deployment.
