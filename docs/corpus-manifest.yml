@@ -72,6 +72,15 @@ topic_registers:
   status: "LOCATED_AND_UPDATED"
   primary_path: "docs/MASTER-TOPIC-REGISTER.md"
   notes: "The master topic register is located and now includes the 2026-11-24 ecosystem and cooperative-infrastructure records. Full topic-by-topic source coverage remains incomplete."
+research_programmes:
+  - id: "LAND-BEFORE-KENYA"
+    title: "The Land Before Kenya — Historical Evidence Atlas"
+    status: "RESEARCH"
+    primary_path: "docs/land-before-kenya/README.md"
+    first_volume: "docs/land-before-kenya/volume-iii/README.md"
+    initial_case: "Turkana Basin / Zone A"
+    authority: "FELOH Corpus shared research governance; source-specific scholarship remains authoritative for cited findings"
+    notes: "Regional historical research programme; complements the Before Africa dossier and Kenya 50-claim review. Does not create a new practice domain or imply a single ancient Kenyan polity."
 evidence_policy:
   evidence_statuses:
     - VERIFIED
