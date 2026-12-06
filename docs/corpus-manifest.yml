@@ -72,6 +72,22 @@ topic_registers:
   status: "LOCATED_AND_UPDATED"
   primary_path: "docs/MASTER-TOPIC-REGISTER.md"
   notes: "The master topic register is located and now includes the 2026-11-24 ecosystem and cooperative-infrastructure records. Full topic-by-topic source coverage remains incomplete."
+research_programmes:
+  - id: "WORLD-AFRICA-TODAY"
+    title: "The World Today · Africa Today — Integrated Research Atlas"
+    status: "RESEARCH"
+    primary_path: "docs/world-africa-today/README.md"
+    baseline_date: "2026-12-06"
+    initial_documents:
+      - "docs/world-africa-today/00-method-and-evidence-framework.md"
+      - "docs/world-africa-today/01-world-today-baseline-2026-12-06.md"
+      - "docs/world-africa-today/02-africa-today-baseline-2026-12-06.md"
+      - "docs/world-africa-today/03-african-regional-systems.md"
+      - "docs/world-africa-today/04-historical-context.md"
+      - "docs/world-africa-today/country-register.md"
+      - "docs/world-africa-today/05-strategic-futures.md"
+    authority: "FELOH Corpus shared research governance; source-specific datasets and institutional publications remain authoritative"
+    notes: "Contemporary research programme. Distinguishes 54 African UN member states from 55 AU members; country profiles and comparable datasets remain pending. Kept separate from The Land Before Kenya archaeological evidence atlas."
 evidence_policy:
   evidence_statuses:
     - VERIFIED
