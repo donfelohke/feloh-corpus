@@ -160,3 +160,7 @@ Use the [FELOH GitHub Portfolio — Experience, Documentation and Assurance Stan
 
 ## FELOH Technology Atlas — 6 December 2026
 - **[FELOH Technology Atlas — Pursuit, Capability and Tool Architecture](docs/FELOH-TECHNOLOGY-ATLAS-2026-12-06.md)** — cross-pursuit registers, stable identifiers, shared capabilities, evidence vocabulary and specialist ownership. WARENA Stage A–B foundation tranche linked to its technical audit. Research architecture; not an implementation claim.
+
+## Portfolio technology and tooling · 6 December 2026
+
+See the [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) for the cross-pursuit capability map, technology candidates, repository ownership, adoption gates and evidence requirements. This register does not override this repository's domain-specific source of truth.
