@@ -1,7 +1,8 @@
 # FELOH Ecosystem Documentation Register
 
 **Register ID:** FELOH-MANIFEST-001  
-**Audit date:** 2026-12-03  
+**Initial audit date:** 2026-12-03  
+**Latest refresh:** 2026-12-06  
 **Status:** TEN-REPOSITORY METADATA, README, RECURSIVE TREE AND WORKFLOW SOURCE REVIEW COMPLETED; SELECTED WORKFLOW RUNS REVIEWED; FULL DOCUMENTATION QUALITY AUDIT IN PROGRESS  
 **Authority:** FELOH Corpus; specialist repositories remain authoritative for their own implementation and operational records.  
 **Principle:** ONE CORPUS → MANY VIEWS → ONE PRACTICE.
@@ -203,3 +204,97 @@ A targeted inventory of the current Corpus reference files found:
 | `docs/REFERENCE-INDEX.md` | Navigation index | Links to research and specialist records; not itself a source bibliography. |
 
 Existing subject bibliographies include African sovereignty and compute arts. The programme should extend these and the source register rather than create another competing bibliography. The next source-audit pass must reconcile source IDs, full bibliographic metadata, exact versions/access dates, claim-level support, contradictory evidence and review status. A URL being present in a document does not establish that the source was read, verified or supports every adjacent claim.
+
+
+## 11. Current refresh · 6 December 2026
+
+This section updates the point-in-time inventory and review state without rewriting the original 3 December baseline.
+
+### 11.1 Current main-branch tree snapshot
+
+All ten repository trees were fetched recursively from their current `main` branches on 2026-12-06. All responses were complete and not truncated.
+
+| Repository | Tree entries | Files | `docs/`, `doc/`, `wiki/` files | Top-level `research/` files | Workflows |
+|---|---:|---:|---:|---:|---:|
+| `donfelohke/donfelohke` | 12 | 11 | 6 | 0 | 0 |
+| `donfelohke/donfelohke.github.io` | 129 | 119 | 76 | 14 | 3 |
+| `donfelohke/NAKEBUSEN` | 49 | 46 | 38 | 0 | 1 |
+| `donfelohke/WARENA` | 101 | 95 | 86 | 0 | 1 |
+| `donfelohke/feloh-corpus` | 210 | 180 | 118 | 35 | 2 |
+| `donfelohke/Ikai` | 92 | 75 | 51 | 11 | 1 |
+| `donfelohke/Genje` | 49 | 45 | 37 | 0 | 1 |
+| `donfelohke/Gallery` | 26 | 23 | 11 | 0 | 1 |
+| `donfelohke/dwl-guile` | 42 | 36 | 7 | 0 | 0 |
+| `donfelohke/home-service-dwl-guile` | 28 | 25 | 6 | 0 | 0 |
+| **Total** | **738** | **655** | **436** | **60** | **10** |
+
+The 436 documentation files are under `docs/`, `doc/` or `wiki/`; the 60 research files are under top-level `research/`. The combined current count is **496 files** in those locations. These are path-based inventory counts, not a count of all possible documentation-like files, a content-quality score or evidence that each file is current. The 3 December counts remain valid for that earlier snapshot and are not overwritten.
+
+### 11.2 README and documentation-entry review
+
+On 6 December, the current root README and the existing `docs/QUALITY-AND-ASSURANCE-2026-12-03.md` were fetched for all ten repositories.
+
+Findings:
+- All ten repositories have a project-specific quality/assurance document.
+- Nine of ten root READMEs already link to the portfolio-wide documentation and assurance standard.
+- The profile repository lacked a `docs/README.md` navigation index and did not link to the shared standard. Profile PR [#39](https://github.com/donfelohke/donfelohke/pull/39) adds both; it is open and unmerged.
+- The other repositories already expose documentation indexes and shared-standard links in their root READMEs. Their specialist quality documents should be retained and improved only where a content-level finding justifies a change.
+- These README and assurance-document reads are a targeted entry-point review, not a line-by-line review of all 496 documentation/research files.
+
+### 11.3 Documentation standard update
+
+Corpus PR [#146](https://github.com/donfelohke/feloh-corpus/pull/146) updates the existing portfolio-wide quality standard in place. It adds document classification, metadata guidance, research dossier structure, claim-to-evidence traceability, source provenance, community/Indigenous knowledge stewardship, AI-assisted research accountability, correction/supersession rules and conversation-to-document handling.
+
+Both current-head Corpus checks passed:
+- [Knowledge base documentation validation](https://github.com/donfelohke/feloh-corpus/actions/runs/47597066103).
+- [Ecosystem link integrity baseline](https://github.com/donfelohke/feloh-corpus/actions/runs/47597066099).
+
+This PR changes the existing standard; it does not introduce another manifest or replace `FELOH-MANIFEST-001`.
+
+### 11.4 Website documentation reconciliation
+
+Website PR [#247](https://github.com/donfelohke/donfelohke.github.io/pull/247) now changes eleven documentation/research files. In addition to the location corrections, it reconciles outdated fixed-price statements and superseded homepage recommendations in legacy records.
+
+The PR branch was re-fetched after changes. The targeted legacy publication architecture no longer contains the old KES 700+ / KES 1,500+ claims, and the UI/UX research supersession note now reflects the NAKEBUSEN-first page and current fixed prices.
+
+The latest inspected workflow runs for commit `ad973add76030281e0228a9a0b9bb0813b776765` passed:
+- Static site validation.
+- Site checks.
+- GitHub Pages build.
+
+A subsequent documentation-only commit `1a73c43124aec03fa4f42a490bd9b0c6812739ae` removed one additional stale starting-price sentence. Its own workflow run was not yet visible at the time of this refresh. No live-site deployment or manual browser QA is claimed from these PR checks.
+
+### 11.5 Current open review work
+
+| Repository | PR | Scope | Current handling |
+|---|---:|---|---|
+| FELOH Corpus | [#141](https://github.com/donfelohke/feloh-corpus/pull/141) | Documentation register and existing manifest extension | This register; preserve as the audit trail |
+| FELOH Corpus | [#142](https://github.com/donfelohke/feloh-corpus/pull/142) | Reconciled ecosystem documentation and all-repository PR link validation | Review independently; do not assume merge |
+| FELOH Corpus | [#143](https://github.com/donfelohke/feloh-corpus/pull/143) | Land Before Kenya / Turkana Basin research atlas | Research review; not a completed national history |
+| FELOH Corpus | [#146](https://github.com/donfelohke/feloh-corpus/pull/146) | Portfolio documentation and research integrity standard | Both current-head checks passed; draft |
+| Public website | [#247](https://github.com/donfelohke/donfelohke.github.io/pull/247) | Location, price and legacy-copy reconciliation | Checks passed on prior head; latest commit requires fresh run confirmation |
+| Profile | [#38](https://github.com/donfelohke/donfelohke/pull/38) | Documentation-link workflow | Draft; separate from profile index update |
+| Profile | [#39](https://github.com/donfelohke/donfelohke/pull/39) | Documentation index and README navigation | Draft; no workflow run available on current main baseline |
+| WARENA | [#77](https://github.com/donfelohke/WARENA/pull/77) | NeXT/GNUstep/DEVA3/MAVERIK research | Review comments remain; assess evidence and scope |
+| WARENA | [#78](https://github.com/donfelohke/WARENA/pull/78) | Gate B GNUstep/Gershwin qualification | Review comments remain; no package/build/runtime qualification claimed |
+| dwl-guile | [#20](https://github.com/donfelohke/dwl-guile/pull/20) | Documentation-link workflow | Draft; documentation checks only |
+| home-service-dwl-guile | [#21](https://github.com/donfelohke/home-service-dwl-guile/pull/21) | Documentation-link workflow | Draft; documentation checks only |
+
+All listed PRs remain unmerged in this refresh. Their presence is not evidence of approval or deployment.
+
+### 11.6 Remaining audit boundary
+
+Still not completed:
+- Line-by-line content audit of all 496 documentation/research files.
+- Full cross-repository source/claim citation verification.
+- Complete issue, commit and release history review for every repository.
+- Full workflow history and required-check enforcement review.
+- Branch protection/ruleset review beyond previously verified accessible endpoints.
+- Item-level Gallery rights, consent and cultural-context audit.
+- NAKEBUSEN operational and regulatory evidence review beyond the current source records.
+- WARENA build/runtime qualification and hardware validation.
+- IKAI experiment and privacy evidence review.
+- GENJE work-level authorship, rights and release review.
+- Manual website/profile accessibility, browser/device and live deployment verification.
+
+This refresh does not claim the entire corpus has been rewritten. The next updates should be driven by specific discrepancies, missing evidence, broken links or genuinely incomplete documentation—not blanket file replacement.
