@@ -32,7 +32,7 @@ All 54 profiles are planned using [country-profile-template.md](country-profile-
 |---|---:|
 | African UN member states | 54 |
 | Additional AU member record | 1 |
-| Completed country profiles at initial publication | 0 |
+| Completed initial profiles | 1 (Kenya; review and primary-data reconciliation pending) |
 | Complete comparable 54-country dataset | Not yet established |
 
 ## 5. Regional assignment
