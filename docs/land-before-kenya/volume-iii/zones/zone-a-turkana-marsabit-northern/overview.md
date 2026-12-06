@@ -32,11 +32,17 @@ A megalithic communal cemetery on the eastern side of Lake Turkana, generally da
 
 An open-air settlement on the eastern side of Lake Turkana, included in comparative studies of Nderit-associated pastoral contexts. The published comparative table reports evidence interpreted as generalized pastoralism involving small stock and cattle, alongside wild fauna including fish. This is important evidence against a simplistic replacement of fishing/foraging by herding.
 
-### Namoratunga / Kalokol
+### Namoratunga, Lokori and Kalokol — distinguish the sites
 
-A group of stone features and associated archaeological contexts in the Lake Turkana region. Older interpretations linked the arrangements to astronomical or calendrical functions and to particular language communities. These attributions require separate assessment of dating, construction history, astronomical method and linguistic inference. Do not present an ethnic or language identification as established from the stone arrangements.
+The name **Namoratunga** has been used in different ways and must not be treated as one unambiguous site label. The 2019 bioarchaeological review distinguishes **Namoratunga I / Lokori**, known for stone-circle graves with human interments, from **Namoratunga II / Kalokol (GcJh3)**, a pillar site first documented through surface survey. The same review notes that the modern name is associated with a Turkana oral explanation of the stones as people turned to stone; that tradition should be documented with its community context rather than treated as a literal archaeological explanation.
+
+Lynch and Robbins (1978) proposed an archaeoastronomical interpretation for the Kalokol pillar alignments, associating them with stars and calendar knowledge among Eastern Cushitic-speaking peoples. This is a published hypothesis, not a settled identification of the builders or their language. Any reassessment must examine the original survey, dating basis, orientation statistics, visibility assumptions, alternative explanations and later critiques independently. Do not infer ethnicity or language from the alignments.
 
 ### Other sites and records
+
+**Koobi Fora / GaJj17:** A 2023 geoarchaeological study describes a Late Pleistocene artifact-bearing deposit dated by optically stimulated luminescence to approximately 52–43 thousand years ago. Sedimentological and micromorphological analysis reconstructs a change from fluvial to aeolian depositional conditions. The associated fauna include hippo, crocodile and fish, with a smaller terrestrial ungulate sample. The authors emphasize site-formation and taphonomic questions; do not turn this one locality into a complete picture of Late Pleistocene subsistence across the basin.
+
+**Koobi Fora Tuff Complex:** A 2025 high-resolution ⁴⁰Ar/³⁹Ar study refined anchoring ages for the Karari Blue, Koobi Fora and Lower Koobi Fora tuffs, with implications for the age of hominin-bearing strata around 1.6–1.4 million years ago. These are stratigraphic/geochronological anchors, not dates for the Holocene pastoral sites discussed elsewhere in this chapter.
 
 Jarigole, Lothagam North, Dongodien and other Turkana Basin localities must be studied within a wider site inventory. The next site tranche should assess Koobi Fora, Lomekwi, Kanapoi, Ileret, Lowasera and other relevant localities without conflating deep hominin history with later Holocene population histories. Each requires its own primary source and chronology.
 
@@ -44,7 +50,13 @@ Jarigole, Lothagam North, Dongodien and other Turkana Basin localities must be s
 
 A palaeoshoreline study reconstructed a major Lake Turkana water-level fall of about 50 m around 5,270 ± 300 cal BP, within the wider mid-Holocene wet–dry transition. This provides environmental context for the changing landscape, but it does not establish a single causal pathway from climate to pastoralism or monumentality.
 
-The evidence indicates diverse economic practices. Pastoralism coexisted with fishing, hunting and use of local ecological refugia in different places and periods. Subsistence should be reconstructed site by site using fauna, botanical evidence, artefacts, settlement context and environmental proxies.
+A 2026 phytolith study analysed samples from five archaeological sites in the Koobi Fora Basin. It reports a broad shift from wooded grasslands in the early Holocene to more open wooded grasslands in the mid-Holocene and open grassy shrublands in the late Holocene. The authors interpret the record as showing progressive drying since about 6,000 years ago, while also identifying intra-site differences and possible small-scale anthropogenic modification at Karari Ridge. The study explicitly calls for larger samples and multiproxy work. These results improve the environmental baseline but should not be generalized beyond their sampled sites without corroboration.
+
+The evidence indicates diverse economic practices. A 2026 synthesis of the five-site phytolith record describes early Holocene hunting, gathering and fishing, and mid-Holocene herding alongside continued use of wild food resources. Pastoralism coexisted with fishing, hunting and use of local ecological refugia in different places and periods. Subsistence should be reconstructed site by site using fauna, botanical evidence, artefacts, settlement context and environmental proxies.
+
+### Material circulation and ornament
+
+A 2023 mineralogical study analysed 806 stone beads from communal cemeteries at Lothagam North, Manemanya and Jarigole. It identified a mixture of local raw materials and minerals whose known sources lie more than 200 km away, including amazonite and fluorite. The authors suggest that all beads may have been produced from sources within or near the Turkana Basin, while acknowledging that further geological sourcing and geochemical work is needed. This is a useful case for testing mobility and exchange without assuming that every non-local material proves long-distance migration.
 
 ## 5. Language history: limits and programme
 
@@ -66,7 +78,9 @@ Avoid describing the basin as an empty corridor through which successive peoples
 
 ## 7. Bioarchaeology and ancient DNA
 
-The Lothagam North publication describes diverse ages and both sexes in the cemetery and records plans for future sampling of aDNA, isotopes and dental calculus. This is not itself a published ancient-DNA result. Do not claim genetic ancestry, language or direct descent from the cemetery population without an appropriate published dataset and a carefully bounded interpretation.
+A 2019 bioarchaeological study of four western Lake Turkana pillar sites—Lothagam North, Lothagam West, Manemanya and Kalokol—reports remains representing at least 49 individuals, including primary and secondary interments. This challenged the earlier general hypothesis that pillar-site platforms were uniformly ossuaries containing only secondary burials. The study also reports fragmentary skeletal evidence relevant to age, probable sex, health and habitual terrestrial mobility. Its findings are site- and sample-bounded; they do not establish that every pillar site had the same mortuary sequence.
+
+The Lothagam North 2018 publication records future sampling possibilities for aDNA, isotopes and dental calculus. That statement is not itself a published ancient-DNA result. Do not claim genetic ancestry, language or direct descent from the cemetery population without an appropriate published dataset and a carefully bounded interpretation.
 
 For every future aDNA source, record sample number, context, dating, preservation, laboratory methods, contamination controls, statistical model, uncertainty and ethical/community context.
 
