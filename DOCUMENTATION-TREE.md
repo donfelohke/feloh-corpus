@@ -156,3 +156,13 @@ All material remains RESEARCH unless a specific claim or deliverable has its own
 - African deep-time population evidence: Takarkori and southern African ancient genomes, with sample limits and strict separation of genetic ancestry from present-day identity.
 - Specialist interpretation: IKAI links participant authority and knowledge governance; GENJE links oral/cultural memory to contemporary creative provenance. WARENA is not assigned ownership of this historical research.
 - Status: literature synthesis / RESEARCH. No new fieldwork, interviews, community archive, genomic analysis or deployment is claimed.
+
+
+## 15. World History and African Heritage — consolidated programme
+
+- [Programme index](docs/research/WORLD-HISTORY-AFRICAN-HERITAGE-PROGRAMME-INDEX.md) — parent navigation for African History, Black Heritage and Global African Histories, with world history as comparative frame.
+- [Consolidation register](docs/research/WORLD-HISTORY-AFRICAN-HERITAGE-CONSOLIDATION-REGISTER.md) — maps existing deep-time, African civilizations, language/identity, intellectual-history, historiography, diaspora, political-economy and contemporary records; records source-of-record boundaries, PR dependencies and research gaps.
+- [Programme charter](docs/research/WORLD-HISTORY-AFRICAN-HERITAGE-PROGRAMME-CHARTER.md) · [decision register](docs/research/WORLD-HISTORY-AFRICAN-HERITAGE-DECISION-REGISTER.md) · [corpus architecture](docs/research/WORLD-HISTORY-AFRICAN-HERITAGE-CORPUS-ARCHITECTURE.md) · [execution plan](docs/research/WORLD-HISTORY-AFRICAN-HERITAGE-PROGRAMME-EXECUTION-PLAN.md).
+- [African Historical Atlas framework](docs/research/AFRICAN-HISTORICAL-ATLAS-REGIONS-AND-CHRONOLOGY.md) · [claim specification](docs/research/DOSSIER-AND-CLAIM-REGISTER-SPECIFICATION.md) · [source and knowledge stewardship](docs/research/SOURCE-ACQUISITION-ORAL-HISTORY-AND-KNOWLEDGE-STEWARDSHIP.md).
+- Related research remains in its existing canonical files and collections. The programme does not replace the Master Topic Register, source/claim registers or FELOH-MANIFEST-001. PRs #143 and #144 remain separate specialist research streams; #145 is the parent programme draft.
+- Status: consolidation map / working edition; no claim of comprehensive historical coverage, completed fieldwork, independent peer review or publication.

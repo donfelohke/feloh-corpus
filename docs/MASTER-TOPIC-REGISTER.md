@@ -12,6 +12,8 @@ This is the **canonical subject index** for FELOH research and documentation. It
 
 **It is not a claim** that every topic is researched, every subtopic recovered, or every repository updated.
 
+**World History and African Heritage programme:** [Programme index](research/WORLD-HISTORY-AFRICAN-HERITAGE-PROGRAMME-INDEX.md) · [Consolidation register](research/WORLD-HISTORY-AFRICAN-HERITAGE-CONSOLIDATION-REGISTER.md). These are navigation and reconciliation views; this Master Topic Register remains the sole topic taxonomy.
+
 ---
 
 ## Governing distinctions

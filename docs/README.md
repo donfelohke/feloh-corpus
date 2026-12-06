@@ -83,6 +83,19 @@ These are research and proposals only; they do not imply programme launch, integ
 
 The new dossier expands the master programme; it does not replace it. Historical accounts are bounded by their sources and contexts. No clinical comparison, fieldwork, new archaeological survey or community consultation is claimed.
 
+## 7C. World History and African Heritage — research programme
+
+- [Programme index](research/WORLD-HISTORY-AFRICAN-HERITAGE-PROGRAMME-INDEX.md) — entry point for the two-track programme and connected world-history frame.
+- [Consolidation register](research/WORLD-HISTORY-AFRICAN-HERITAGE-CONSOLIDATION-REGISTER.md) — reconciles related African history, Black heritage, deep-time, language, civilization, intellectual-history, historiography and contemporary research records; identifies gaps and dependencies.
+- [Programme charter](research/WORLD-HISTORY-AFRICAN-HERITAGE-PROGRAMME-CHARTER.md) — mandate, scope and governance.
+- [Corpus architecture](research/WORLD-HISTORY-AFRICAN-HERITAGE-CORPUS-ARCHITECTURE.md) — intellectual layers, geography, time, records and relationships.
+- [Execution plan](research/WORLD-HISTORY-AFRICAN-HERITAGE-PROGRAMME-EXECUTION-PLAN.md) — workstreams, phases, priorities, review gates and measures.
+- [African Historical Atlas framework](research/AFRICAN-HISTORICAL-ATLAS-REGIONS-AND-CHRONOLOGY.md) — regional and chronological navigation.
+- [Dossier and claim specification](research/DOSSIER-AND-CLAIM-REGISTER-SPECIFICATION.md) — claim-level evidence and correction requirements.
+- [Source acquisition and knowledge stewardship](research/SOURCE-ACQUISITION-ORAL-HISTORY-AND-KNOWLEDGE-STEWARDSHIP.md) — multilingual sources, oral history, consent, rights and access.
+
+These are proposed programme architecture documents. They do not assert that all regional research, fieldwork, interviews, ethics approvals or scholarly reviews are complete.
+
 ## 7B. Kenyan intellectual history and Turkana knowledge — 2 December 2026
 
 - [Henry Odera Oruka and Sage Philosophy — Primary Texts, Method and Critical Debates](research/ORUKA-SAGE-PHILOSOPHY-PRIMARY-TEXTS-AND-CRITICAL-DEBATES-2026-12-02.md) — primary-text reading path, philosophic-sagacity method, debate map, gender critique, translation and community-governed research agenda.
