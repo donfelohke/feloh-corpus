@@ -297,4 +297,4 @@ A work package is not complete merely because a file exists. Before adoption, re
 - No production workstation, live service, customer journey, payment, website deployment, optical bench, compositor runtime or Guix Home activation was tested in this tranche.
 - Human review, community consultation, rights clearance and field validation remain separate gates.
 
-**Next audit order:** (1) automated local and cross-repository link validation; (2) manifest/source/claim-register reconciliation; (3) workflow and licence inventory; (4) technical implementation evidence in WARENA and its two supporting code repositories; (5) public website content and accessibility verification; (6) final cross-project status reconciliation.
+**Next audit order:** (1) finish cross-repository URL, anchor and redirect validation; (2) manifest/source/claim-register reconciliation; (3) workflow and licence inventory; (4) define suitable evaluation/build CI for WARENA and its two supporting code repositories, keeping graphical runtime and hardware tests separate; (5) public website content and accessibility verification; (6) final cross-project status reconciliation.
