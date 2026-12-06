@@ -5,7 +5,7 @@
 
 ## S-A01 — Lothagam North monumental cemetery
 
-Hildebrand, E. A., et al. (2018). “A monumental cemetery built by eastern Africa’s first herders near Lake Turkana, Kenya.” *Proceedings of the National Academy of Sciences*, 115( abort?).  
+Hildebrand, E. A., et al. (2018). “A monumental cemetery built by eastern Africa’s first herders near Lake Turkana, Kenya.” *Proceedings of the National Academy of Sciences*, 115(36), 8942–8947.  
 - DOI: https://doi.org/10.1073/pnas.1721975115
 - Full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC6130363/
 - PubMed: https://pubmed.ncbi.nlm.nih.gov/30127016/
