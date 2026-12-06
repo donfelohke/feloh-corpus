@@ -16,6 +16,7 @@ This is the integrated topic inventory for the FELOH research programme and rela
 ## 1. Master index
 
 - **Kenya 50-claim evidence review:** [dated claim register](KENYA-50-CLAIMS-EVIDENCE-REVIEW-2026-11-27.md) — RESEARCH / INITIAL REVIEW; not exhaustive, with primary-source requests still open.
+- **The Land Before Kenya — Historical Evidence Atlas:** [programme index](land-before-kenya/README.md) — RESEARCH; Volume III method, chronology and Zone A Turkana Basin evidence matrix/source register. This programme complements the Before Africa dossier; it does not create a new practice domain.
 
 | Code | Research topic group | Focus |
 |---|---|---|
