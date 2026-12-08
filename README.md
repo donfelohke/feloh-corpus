@@ -29,7 +29,7 @@ Research claims must retain their source, date, method, confidence and limitatio
 
 - **GRACE → NAKEBUSEN · ROOT** — loc care, beauty, heritage and enterprise.
 - **GRIT → WARENA · CAPABILITY** — libre-first systems engineering and infrastructure.
-- **GLORY → GENJE / GENJENESS · EXPRESSION** — creative authorship, sound and movement.
+- **GLORY → GENJE / GENJENESS · EXPRESSION** — creative authorship, sound and movement. The practice label is **GENJE / GENJENESS · EXPRESSION**.
 - Retouch & Styling — **KES 700** (fixed price for the listed scope).
 - Sisterlocs Retie — **KES 1,500** (fixed price for the listed scope).
 - Artificial Locs Installation — **KES 3,500** (fixed price for the listed scope).
