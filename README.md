@@ -25,6 +25,17 @@ The FELOH Corpus is the shared source of record for identity, terminology, gover
 
 Research claims must retain their source, date, method, confidence and limitations. Distinguish documented evidence, attributed testimony, interpretation, hypothesis and open question. Do not turn a research programme or proposed method into a completed finding.
 
+## Canonical practice and customer-facing facts
+
+- **GRACE → NAKEBUSEN · ROOT** — loc care, beauty, heritage and enterprise.
+- **GRIT → WARENA · CAPABILITY** — libre-first systems engineering and infrastructure.
+- **GLORY → GENJE / GENJENESS · EXPRESSION** — creative authorship, sound and movement.
+- Retouch & Styling — **KES 700** (fixed price for the listed scope).
+- Sisterlocs Retie — **KES 1,500** (fixed price for the listed scope).
+- Artificial Locs Installation — **KES 3,500** (fixed price for the listed scope).
+
+All three published prices are fixed for their listed service scopes. NAKEBUSEN's service catalogue remains the authority for customer-facing terms. **ONLY NAKEBUSEN TRANSACTS.**
+
 ## Governance and repository stewardship
 
 - [Governance](GOVERNANCE.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md).
