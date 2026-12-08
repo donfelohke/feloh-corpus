@@ -21,7 +21,7 @@ The FELOH Corpus is the shared source of record for identity, terminology, gover
 
 - [African Civilizations: Knowledge, Science, Technology and Historical Representation](docs/AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) — evidence-layered synthesis and regional research priorities.
 - [Kenya 50-claim evidence review](docs/KENYA-50-CLAIMS-EVIDENCE-REVIEW-2026-11-27.md) — claim-level assessment, source limitations and unresolved primary-source requests.
-- Consult the programme register for current dossier ownership, status and open leads.
+- Use the [Master Research Programme Register](docs/MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md) for current dossier ownership, status and open leads.
 
 Research claims must retain their source, date, method, confidence and limitations. Distinguish documented evidence, attributed testimony, interpretation, hypothesis and open question. Do not turn a research programme or proposed method into a completed finding.
 
