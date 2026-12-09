@@ -46,8 +46,8 @@ Earlier verb-based relationship wording is superseded. Its appearance in this da
 NAKEBUSEN is the founder-chosen Turkana-rooted name associated with **“beautiful.”** This is the adopted brand meaning and founder-provided naming context. Exact spelling, pronunciation and morphology remain subject to fluent-speaker validation.
 
 Historical origin: **Kanamkemer / Lodwar, Turkana County, Kenya.**  
-Current business locality: **Lodwar, Turkana County, Kenya.** Exact shop/entrance directions and availability must be confirmed directly; previous Eldoret campaign/map references are superseded.  
-Keep historical origin and current service location distinct.
+Current operating locality: **Eldoret Town, Uasin Gishu County, Kenya.** Appointment-specific meeting point, exact shop/entrance directions and availability must be confirmed directly.  
+Keep historical origin and current operating locality distinct; do not republish obsolete or unverified directions.
 
 ### WARENA
 Current founder-approved recursive expansion:
