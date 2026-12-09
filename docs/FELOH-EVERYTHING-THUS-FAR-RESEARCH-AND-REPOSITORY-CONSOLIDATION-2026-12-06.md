@@ -83,6 +83,8 @@ The specialist service catalogue and website Public Facts Register remain the pu
 
 Prices are fixed for the listed scopes, not “from” prices or plus prices. Artificial Locs Installation includes the agreed mid-back package and materials as specified by the service authority. Additional scope must be explained and agreed before work begins. Enquiry is not booking. Braiding and nail care remain private/on-demand enquiries, not public headline services or public prices. No shaving offer. Do not copy private operational payment details into the shared Corpus.
 
+**Origin and current operations:** NAKEBUSEN began in Kanamkemer, Lodwar, Turkana County, Kenya. Current operations are in Eldoret Town, Uasin Gishu County, Kenya. Lodwar is the enterprise's origin; Eldoret is its present operating locality. The specialist catalogue governs appointment-specific meeting points, directions and home-call coverage; do not infer an exact shop entrance from an unverified map reference.
+
 ### 4.3 Technical constitution
 
 WARENA/IKAI technical choices remain governed by the existing Technology Constitution and specialist Technology Atlas / Tooling Execution Register. The controlling direction is native-first, libre-first, local-first, inspectable, reproducible, interoperable and human-controlled. GNU is foundational but not an exclusive boundary. Reuse and interoperate before creating new systems. No telemetry, tracking, DRM, tivoization, opaque control or default cloud dependency where these undermine user sovereignty. Evaluate fit for purpose against actual pursuits; do not choose a stack merely because it is fashionable.
