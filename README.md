@@ -165,3 +165,8 @@ Use the [FELOH GitHub Portfolio — Experience, Documentation and Assurance Stan
 ## Portfolio technology and tooling · 6 December 2026
 
 See the [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) for the cross-pursuit capability map, technology candidates, repository ownership, adoption gates and evidence requirements. This register does not override this repository's domain-specific source of truth.
+
+
+## Project navigation and current status
+
+- [Everything Thus Far](docs/EVERYTHING_THUS_FAR.md) — current identity, structure, decisions, corrections, unverified items and outstanding work.
