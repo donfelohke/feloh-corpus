@@ -109,7 +109,7 @@ WARENA is **Warena Architecture Re Network/ed Artefact**. Preserve the deliberat
 **GENJE NODE** is a WARENA manifestation for creative/embodied systems, not a separate practice domain. The WARENA repository owns configuration, stack policy, runbooks and implementation evidence. The `dwl-guile` and `home-service-dwl-guile` repositories are supporting forks; fork ownership does not imply upstream ownership, successful deployment or operational maturity.
 
 ### NAKEBUSEN — ROOT
-NAKEBUSEN is used with the founder-supplied interpretation “Beautiful” in Turkana; formal linguistic verification remains open. It is the grounded physical practice and enterprise. Its current public lead is loc care in Lodwar, Turkana County, Kenya. The service catalogue and Public Facts Register, not copied summaries, own the current service and payment facts. Enquiry, booking, quote, payment and completed service are distinct states.
+NAKEBUSEN is used with the founder-supplied interpretation “Beautiful” in Turkana; formal linguistic verification remains open. It is the grounded physical practice and enterprise. Its current public lead is loc care in Eldoret Town, Uasin Gishu County, Kenya. NAKEBUSEN began in Kanamkemer, Lodwar, Turkana County; preserve origin and current operations as distinct facts. The service catalogue and Public Facts Register, not copied summaries, own the current service and payment facts. Enquiry, booking, quote, payment and completed service are distinct states.
 
 ## 6. Runtime and authority model
 
