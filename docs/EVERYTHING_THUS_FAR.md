@@ -60,7 +60,7 @@ Specialist repositories retain authority for their own services, technical imple
 6. **Memento homo:** not established as a classical maxim. **Amor fati:** Nietzsche's term. **#NotYetUhuru:** title of Oginga Odinga's 1967 autobiography; do not claim he coined the phrase.
 7. **Ollama funding:** $65M Series B in July 2026; $88M cumulative. Preserve the distinction and source citations.
 8. **Genge:** commonly dated to the 1990s; Calif Records was founded in 2000.
-9. **NAKEBUSEN location:** current business locality is Lodwar, Turkana County, Kenya. Older Eldoret campaign, service-location and map references are superseded. Do not reuse their address or directions.
+9. **NAKEBUSEN location:** origin is Kanamkemer, Lodwar, Turkana County, Kenya; current operations are in Eldoret Town, Uasin Gishu County, Kenya. Keep origin and operating locality distinct. Confirm appointment-specific directions and shop entrance directly; do not reuse unverified legacy map or entrance details.
 10. **NAKEBUSEN prices:** fixed public prices are KES 700, KES 1,500 and KES 3,500 for the three approved loc-care services. No plus signs. The older KES 2,000 Artificial Locs figure is superseded.
 
 Each correction still requires its supporting source in the detailed verification record; this index is not a substitute for that evidence.
@@ -113,7 +113,7 @@ Distinguish CLAIM UNVERIFIED, SOURCE NOT LOCATED and CITATION DETAILS UNVERIFIED
 - Remove decorative images with unsupported captions.
 - Strip tracking parameters from links before publication.
 - Check live-platform handles and hashtags.
-- Reconcile older architecture and specialist records against the current identity, location and pricing decisions.
+- Reconcile older architecture and specialist records against the current identity, location and pricing decisions. NAKEBUSEN began in Lodwar; current operations are in Eldoret.
 - Rerun repository inventory before relying on file counts or PR status.
 
 ## 9. Dated items
