@@ -48,7 +48,7 @@ The current Lodwar loc-care service facts are maintained in the NAKEBUSEN servic
 - Sisterlocs Retie — **KES 1,500** (fixed price)
 - Artificial Locs Installation — **KES 3,500** (approved price; no plus sign)
 
-These are starting prices, not guaranteed final quotes. Scope, hair condition, time, availability and final terms are agreed directly. **An enquiry does not confirm a booking.** Do not offer braiding or shaving. Do not reproduce payment numbers or operational payment data in this constitutional document; refer to the controlled public facts record and preserve its confirmation requirements.
+These prices are fixed for the listed service scopes. Work outside a listed scope must be explained and separately agreed before work begins. **An enquiry does not confirm a booking.** Braiding and nail care remain private/on-demand enquiries, not public headline services or public prices. Shaving is not offered. Do not reproduce payment numbers or operational payment data in this constitutional document; refer to the controlled public facts record and preserve its confirmation requirements.
 
 Canonical operational facts:
 - Service scope and prices: [NAKEBUSEN service catalogue](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/service-catalogue.md).
