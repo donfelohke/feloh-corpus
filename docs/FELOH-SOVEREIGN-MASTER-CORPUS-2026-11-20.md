@@ -42,7 +42,7 @@ These phrases describe relationships and intent; they are not claims of technica
 
 NAKEBUSEN leads the current physical and commercial practice. WARENA provides technical capability and endorsement where relevant; it does not become a second checkout identity. IKAI and GENJE are not transaction surfaces.
 
-The current Lodwar loc-care service facts are maintained in the NAKEBUSEN service catalogue and website Public Facts Register. The shared public price wording is fixed for the listed service scopes:
+The current Eldoret operating facts are maintained in the NAKEBUSEN service catalogue and website Public Facts Register. NAKEBUSEN's origin is Kanamkemer, Lodwar, Turkana County; its current operations are in Eldoret Town, Uasin Gishu County. The shared public price wording is fixed for the listed service scopes:
 
 - Retouch & Styling — **KES 700** (fixed price)
 - Sisterlocs Retie — **KES 1,500** (fixed price)
@@ -53,9 +53,9 @@ These prices are fixed for the listed service scopes. Work outside a listed scop
 Canonical operational facts:
 - Service scope and prices: [NAKEBUSEN service catalogue](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/service-catalogue.md).
 - Publicly approved facts and payment-release wording: [Website Public Facts Register](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/PUBLIC-FACTS-REGISTER.md).
-- Current business location: Lodwar, Turkana County, Kenya. Exact shop/entrance directions and availability must be confirmed directly; do not reuse the old Eldoret address or map reference.
+- Current operating locality: Eldoret Town, Uasin Gishu County, Kenya. Appointment-specific meeting point, exact shop/entrance directions and availability must be confirmed directly; do not infer an exact destination from an unverified map reference.
 
-Lodwar / Kanamkemer is the current business locality in the latest owner-directed record. Older Eldoret campaign and map references are superseded and must not be republished.
+Kanamkemer / Lodwar, Turkana County is NAKEBUSEN's origin. Current operations are in Eldoret Town, Uasin Gishu County, Kenya. Preserve this distinction in all public and internal records; do not describe Lodwar as the current operating locality or Eldoret as the origin.
 
 ## 4. Technology constitution and capability
 
