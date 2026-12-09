@@ -34,6 +34,8 @@ This is the comprehensive inventory of research, governance and specialist recor
 - [Black International Solidarity — Research Programme (2026-12-09)](BLACK-INTERNATIONAL-SOLIDARITY-RESEARCH-PROGRAMME-2026-12-09.md) — Track C architecture, terminology, principles, global coverage, institutional analysis, research method and work sequence.
 - [Black International Solidarity — Dossier Register C-01–C-18](BLACK-INTERNATIONAL-SOLIDARITY-DOSSIER-REGISTER-2026-12-09.md) — planned research work packages, priorities and completion criteria.
 - [Black International Solidarity — Sources & Claim Register](BLACK-INTERNATIONAL-SOLIDARITY-SOURCES-AND-CLAIM-REGISTER-2026-12-09.md) — initial scholarly and institutional sources, bounded claims and open evidence gaps.
+- [C-01 — Concepts, Definitions & Contested Terms](research/BLACK-INTERNATIONAL-SOLIDARITY-C01-CONCEPTS-DEFINITIONS-AND-CONTESTED-TERMS-2026-12-09.md) — contextual vocabulary, distinctions, solidarity evidence scale and analytical safeguards.
+- [C-02 — Historiography of Black Internationalism](research/BLACK-INTERNATIONAL-SOLIDARITY-C02-HISTORIOGRAPHY-2026-12-09.md) — historiographical interventions, geography, gender, labour, periodisation and research gaps.
 
 - [Research Programme: Standards, Evidence, Benchmarks & Local Solutions (2026-11-24)](RESEARCH-PROGRAMME-STANDARDS-EVIDENCE-BENCHMARKS-LOCAL-SOLUTIONS-2026-11-24.md) — cross-repository research method, global standards, Kenya/East Africa data, local adaptation questions, benchmark protocols and repository-specific evidence gates.
 
