@@ -46,7 +46,7 @@ Earlier verb-based relationship wording is superseded. Its appearance in this da
 NAKEBUSEN is the founder-chosen Turkana-rooted name associated with **“beautiful.”** This is the adopted brand meaning and founder-provided naming context. Exact spelling, pronunciation and morphology remain subject to fluent-speaker validation.
 
 Historical origin: **Kanamkemer / Lodwar, Turkana County, Kenya.**  
-Current loc-care operation: **Eldoret Town, Uasin Gishu County, Kenya.**  
+Current business locality: **Lodwar, Turkana County, Kenya.** Exact shop/entrance directions and availability must be confirmed directly; previous Eldoret campaign/map references are superseded.  
 Keep historical origin and current service location distinct.
 
 ### WARENA
@@ -78,11 +78,11 @@ Current approved public loc-care price presentation:
 
 | Service | Public price | Price type |
 |---|---:|---|
-| Retouch & Styling | **KES 700+** | Starting price |
-| Sisterlocs Retie | **KES 1,500+** | Starting price |
+| Retouch & Styling | **KES 700** | Fixed price |
+| Sisterlocs Retie | **KES 1,500** | Fixed price |
 | Artificial Locs Installation | **KES 3,500** | Fixed published price |
 
-Final scope, additional work and any additional costs are agreed directly before work begins. Do not advertise braiding or shaving. **An enquiry does not confirm a booking.** Availability and final terms are agreed directly.
+Prices are fixed for the listed service scopes. Work outside a listed scope must be explained and separately agreed before work begins. Do not advertise braiding or shaving. **An enquiry does not confirm a booking.** Availability and final terms are agreed directly.
 
 The NAKEBUSEN specialist [service catalogue](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/service-catalogue.md) and the website [Public Facts Register](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/PUBLIC-FACTS-REGISTER.md) own the detailed publication controls. Do not copy operational payment numbers into this Corpus.
 
