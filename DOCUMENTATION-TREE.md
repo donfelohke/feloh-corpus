@@ -175,3 +175,6 @@ Ownership: FELOH Corpus governs shared pursuit definitions, IDs, provenance and 
 - [Everything Thus Far — Research, Documentation and Repository Consolidation](docs/FELOH-EVERYTHING-THUS-FAR-RESEARCH-AND-REPOSITORY-CONSOLIDATION-2026-12-06.md) — ten-repository snapshot, canonical authority map, current open PR register, research streams and next-work sequence.
 - Authority boundaries remain unchanged: FELOH Corpus governs shared canon and provenance; specialist repositories own their own business, technical, creative, research and asset records.
 - This is a navigation and status record, not a new manifest, topic taxonomy, source register or claim register.
+
+
+- `docs/EVERYTHING_THUS_FAR.md` — project navigation and current status.
