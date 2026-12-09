@@ -32,7 +32,7 @@ There are four practice domains. F3L0H is the overarching authorship identity, n
 
 The overarching identity and conceptual sequence are:
 
-**FELOH generates. NAKEBUSEN grounds. IKAI reflects. WARENA enables. GENJE embodies.**
+**LEGACY GOVERNING SENTENCE — SUPERSEDED 26 November 2026.** Retained for historical traceability; use the current identity clarification: FELOH is the author. NAKEBUSEN is ROOT. WARENA is CAPABILITY. GENJE is EXPRESSION. IKAI is MIRROR.
 
 These phrases describe relationships and intent; they are not claims of technical implementation.
 
@@ -42,10 +42,10 @@ These phrases describe relationships and intent; they are not claims of technica
 
 NAKEBUSEN leads the current physical and commercial practice. WARENA provides technical capability and endorsement where relevant; it does not become a second checkout identity. IKAI and GENJE are not transaction surfaces.
 
-The current Eldoret loc-care campaign facts are maintained in the NAKEBUSEN service catalogue and the website Public Facts Register. The shared public price wording is:
+The current Lodwar loc-care service facts are maintained in the NAKEBUSEN service catalogue and website Public Facts Register. The shared public price wording is fixed for the listed service scopes:
 
-- Retouch & Styling — **KES 700+** (starting price)
-- Sisterlocs Retie — **KES 1,500+** (starting price)
+- Retouch & Styling — **KES 700** (fixed price)
+- Sisterlocs Retie — **KES 1,500** (fixed price)
 - Artificial Locs Installation — **KES 3,500** (approved price; no plus sign)
 
 These are starting prices, not guaranteed final quotes. Scope, hair condition, time, availability and final terms are agreed directly. **An enquiry does not confirm a booking.** Do not offer braiding or shaving. Do not reproduce payment numbers or operational payment data in this constitutional document; refer to the controlled public facts record and preserve its confirmation requirements.
@@ -53,9 +53,9 @@ These are starting prices, not guaranteed final quotes. Scope, hair condition, t
 Canonical operational facts:
 - Service scope and prices: [NAKEBUSEN service catalogue](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/service-catalogue.md).
 - Publicly approved facts and payment-release wording: [Website Public Facts Register](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/PUBLIC-FACTS-REGISTER.md).
-- Location and campaign wording: Eldoret Town / Karibu Mdosi, Kenya, subject to the current approved public record.
+- Current business location: Lodwar, Turkana County, Kenya. Exact shop/entrance directions and availability must be confirmed directly; do not reuse the old Eldoret address or map reference.
 
-Historical Lodwar/Kanamkemer records remain historical unless explicitly re-approved for current publication.
+Lodwar / Kanamkemer is the current business locality in the latest owner-directed record. Older Eldoret campaign and map references are superseded and must not be republished.
 
 ## 4. Technology constitution and capability
 
@@ -109,7 +109,7 @@ WARENA is **Warena Architecture Re Network/ed Artefact**. Preserve the deliberat
 **GENJE NODE** is a WARENA manifestation for creative/embodied systems, not a separate practice domain. The WARENA repository owns configuration, stack policy, runbooks and implementation evidence. The `dwl-guile` and `home-service-dwl-guile` repositories are supporting forks; fork ownership does not imply upstream ownership, successful deployment or operational maturity.
 
 ### NAKEBUSEN — ROOT
-NAKEBUSEN is used with the founder-supplied interpretation “Beautiful” in Turkana; formal linguistic verification remains open. It is the grounded physical practice and enterprise. Its current public lead is loc care in Eldoret Town. The service catalogue and Public Facts Register, not copied summaries, own the current service and payment facts. Enquiry, booking, quote, payment and completed service are distinct states.
+NAKEBUSEN is used with the founder-supplied interpretation “Beautiful” in Turkana; formal linguistic verification remains open. It is the grounded physical practice and enterprise. Its current public lead is loc care in Lodwar, Turkana County, Kenya. The service catalogue and Public Facts Register, not copied summaries, own the current service and payment facts. Enquiry, booking, quote, payment and completed service are distinct states.
 
 ## 6. Runtime and authority model
 
@@ -219,6 +219,6 @@ This cross-domain direction does not combine unrelated markets into a single TAM
 
 ## Founder-directed identity clarification — 2026-11-26
 
-This Master Corpus edition remains the constitutional spine for the shared architecture and repository ownership. The current founder-directed pillar mapping is **GRACE → NAKEBUSEN; GRIT → WARENA; GLORY → GENJE / GENJENESS**. **FELOH / DON FELOH / @donfelohke / #HisGenjeness** remains the human author, founder and creative/technical decision-maker; it is not displaced by the pillar mapping. IKAI remains the MIRROR / reflective-computing research domain. The governing relationship remains **FELOH generates. NAKEBUSEN grounds. IKAI reflects. WARENA enables. GENJE embodies.**
+This Master Corpus edition remains the constitutional spine for the shared architecture and repository ownership. The current founder-directed pillar mapping is **GRACE → NAKEBUSEN; GRIT → WARENA; GLORY → GENJE / GENJENESS**. **FELOH / DON FELOH / @donfelohke / #HisGenjeness** remains the human author, founder and creative/technical decision-maker; it is not displaced by the pillar mapping. IKAI remains the MIRROR / reflective-computing research domain. The governing relationship is **FELOH is the author. NAKEBUSEN is ROOT. WARENA is CAPABILITY. GENJE is EXPRESSION. IKAI is MIRROR.** The earlier verb-based sentence is superseded.
 
 This dated clarification supersedes conflicting older GLORY → DON FELOH pillar wording for current and future public-facing copy. Older records remain historical and are not silently rewritten. See [Identity Canonical Clarification (2026-11-26)](IDENTITY-CANONICAL-CLARIFICATION-2026-11-26.md). **ONLY NAKEBUSEN TRANSACTS.**
