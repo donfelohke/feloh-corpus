@@ -1,7 +1,7 @@
 # Black International Solidarity — Dossier Register
 
 **Programme ID:** FELOH-TR-C  
-**Version:** 1.0 · 09 December 2026  
+**Version:** 1.1 · 09 December 2026  
 **Status:** RESEARCH / REGISTER BASELINE  
 **Parent:** [Black International Solidarity Research Programme](BLACK-INTERNATIONAL-SOLIDARITY-RESEARCH-PROGRAMME-2026-12-09.md)
 
@@ -9,8 +9,8 @@ This register reserves stable dossier identifiers C-01–C-18. IDs identify rese
 
 | ID | Dossier | Scope and principal questions | Initial status |
 |---|---|---|---|
-| C-01 | Concepts, Definitions & Contested Terms | Black, African, Africana, African-descended, diaspora, solidarity, internationalism, Pan-Africanism; contextual definitions and disputes. | PROPOSED |
-| C-02 | Historiography of Black Internationalism | Major scholarly debates, periodisation, geography, gender, nationalism and anti-colonialism. | RESEARCH PLANNING |
+| C-01 | [Concepts, Definitions & Contested Terms](research/BLACK-INTERNATIONAL-SOLIDARITY-C01-CONCEPTS-DEFINITIONS-AND-CONTESTED-TERMS-2026-12-09.md) | Working definitions, historical naming, solidarity practice, Pan-Africanism, AU diaspora terminology and analytical safeguards. | RESEARCH / INITIAL REVIEW |
+| C-02 | [Historiography of Black Internationalism](research/BLACK-INTERNATIONAL-SOLIDARITY-C02-HISTORIOGRAPHY-2026-12-09.md) | Scholarly interventions, gender, labour, anti-colonialism, geography, periodisation and archive gaps. | RESEARCH / INITIAL REVIEW |
 | C-03 | Early Black Transnational Networks | Abolition, maritime and print networks, correspondence, migration, religious and educational associations. | PROPOSED |
 | C-04 | Haitian Revolution & Global Afterlives | Revolutionary diplomacy, abolition, slavery, empire, political thought and global reception. | PROPOSED |
 | C-05 | Pan-African Ideas, Congresses & Institutions | Forerunners, 1900 conference, congresses, organisers, intellectual differences and institutional legacies. | RESEARCH PLANNING |
