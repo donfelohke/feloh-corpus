@@ -1,7 +1,7 @@
 # Black International Solidarity — Sources & Claim Register
 
 **Programme ID:** FELOH-TR-C  
-**Version:** 1.0 · 09 December 2026  
+**Version:** 1.1 · 09 December 2026  
 **Status:** RESEARCH / INITIAL SOURCE SEED  
 **Parent:** [Black International Solidarity Research Programme](BLACK-INTERNATIONAL-SOLIDARITY-RESEARCH-PROGRAMME-2026-12-09.md)  
 **Dossiers:** [C-01–C-18 Register](BLACK-INTERNATIONAL-SOLIDARITY-DOSSIER-REGISTER-2026-12-09.md)
@@ -22,6 +22,10 @@ This is a starter bibliography and claim-control sheet, not an exhaustive or ful
 | SRC-C-008 | Columbia University Libraries, “Africa and Black Internationalism since c.1800 CE: Primary Sources & Seminal Texts in English.” [Research guide](https://guides.library.columbia.edu/africa-black-internationalism/books) | Curated research guide | Discovery of books and primary-source leads. | Selection is not exhaustive; bibliographic entries require independent verification and regional supplementation. |
 | SRC-C-009 | Navid Hassanzadeh, “Africa in Du Bois’s Internationalist Thinking,” *Du Bois Review*, published online 11 November 2024. [Cambridge Core](https://www.cambridge.org/core/journals/du-bois-review-social-science-research-on-race/article/africa-in-du-boiss-internationalist-thinking/BC69FF1E30E7B14BB1979E821A362951) | Scholarly journal article | A focused reading of Du Bois's internationalist thought and Africa in relation to war and imperial expansion. | One intellectual case; pair with Du Bois primary texts and critical scholarship. |
 | SRC-C-010 | “The Global Politics of African Identity: Pan-Africanism and the Challenge of Afropolitanism,” *International Studies Quarterly*. [Oxford Academic](https://academic.oup.com/isagsq/article/3/3/ksad046/7276350) | Scholarly article | Contemporary debates on Pan-Africanism, African identity and transnational political thought. | Verify full metadata and distinguish author argument from settled consensus. |
+| SRC-C-011 | Robin D. G. Kelley, “‘But a Local Phase of a World Problem’: Black History's Global Vision, 1883–1950,” *Journal of American History* 86(3), 1999, pp. 1045–1077. [DOI](https://doi.org/10.2307/2568605) | Peer-reviewed historiographical article | Global framing of Black history and transnational connections across the stated period. | Foundational intervention, not an exhaustive global chronology. |
+| SRC-C-012 | Michael O. West, William G. Martin and Fanon Che Wilkins (eds.), *From Toussaint to Tupac: The Black International since the Age of Revolution* (University of North Carolina Press, 2009). [Publisher](https://uncpress.org/9798890883353/from-toussaint-to-tupac/) | Edited scholarly collection | Long historical framing of Black internationalism across revolutionary, interwar and Black Power contexts. | Essays have distinct scopes; do not infer uninterrupted organisation or doctrine. |
+| SRC-C-013 | Ashley D. Farmer, “Black Women's Internationalism: A New Frontier in Intellectual History,” *Modern Intellectual History* 19(2), 2022, pp. 625–637. [Cambridge Core](https://www.cambridge.org/core/journals/modern-intellectual-history/article/black-womens-internationalism-a-new-frontier-in-intellectual-history/7CE99D35A52E59BDCB8B17012ED351B2) | Peer-reviewed historiographical article | Gendered historiography, Jane and Paulette Nardal, and the intellectual infrastructure of Black internationalism. | Read alongside primary text “Internationalisme noir” and wider regional scholarship. |
+| SRC-C-014 | Minkah Makalani, *In the Cause of Freedom: Radical Black Internationalism from Harlem to London, 1917–1939* (University of North Carolina Press, 2011). [Book record](https://academic.oup.com/north-carolina-scholarship-online/book/20751) | Scholarly monograph | Radical Black networks, labour, class, colonialism and organisational autonomy across Harlem and London. | Case and period bounded; supplement with African, Caribbean and other regional sources. |
 
 ## 2. Initial claim ledger
 
@@ -35,6 +39,10 @@ The claims below are deliberately narrow and source-bounded. They are not a subs
 | CL-C-004 | The African Union defines its African diaspora constituency through African origin outside the continent and a stated willingness to contribute to the continent and AU. | SRC-C-005, SRC-C-006 | VERIFIED (institutional definition) | Report as the AU's definition, not as a universal identity definition. |
 | CL-C-005 | The UN Second International Decade for People of African Descent runs from 1 January 2025 to 31 December 2034 and has the theme “recognition, justice and development”. | SRC-C-007 | VERIFIED | This verifies the resolution's text, not implementation. |
 | CL-C-006 | Recent scholarship foregrounds women's activism as part of Black internationalist histories. | SRC-C-004 | CORROBORATED | Full article review and additional regional studies required. |
+| CL-C-007 | Black internationalism has been studied as a global problem connecting local struggles to wider racial and imperial structures. | SRC-C-011 | CORROBORATED | A historiographical intervention within the stated 1883–1950 frame. |
+| CL-C-008 | A scholarly collection traces Black internationalist connections across revolutionary, interwar and Black Power contexts. | SRC-C-012 | CORROBORATED | Collection-level framing; essays require individual review. |
+| CL-C-009 | Scholarship has identified the marginalisation of Black women's intellectual and organisational work in some histories of Black internationalism. | SRC-C-013 | CORROBORATED | Historiographical argument; further regional studies required. |
+| CL-C-010 | A monograph documents radical Black networks connecting Harlem and London from 1917 to 1939 and examines race, class, colonialism and political autonomy. | SRC-C-014 | CORROBORATED | Specific networks and period; not representative of all Black internationalist activity. |
 
 ## 3. Evidence handling
 
@@ -56,7 +64,7 @@ For each new claim record:
 
 ## 4. Source acquisition priorities
 
-1. Full text and cited bibliography for SRC-C-001, SRC-C-002, SRC-C-003 and SRC-C-004.
+1. Full text and cited bibliography for SRC-C-001, SRC-C-002, SRC-C-003, SRC-C-004, SRC-C-011 and SRC-C-013.
 2. Primary documents from the Pan-African Congresses, UNIA, anti-colonial organisations, labour movements, Black feminist networks and anti-apartheid campaigns.
 3. Regional archival and oral-history collections beyond English-language Atlantic sources.
 4. Current African Union policy, ECOSOCC records, diaspora engagement reports and relevant national diaspora policies.
