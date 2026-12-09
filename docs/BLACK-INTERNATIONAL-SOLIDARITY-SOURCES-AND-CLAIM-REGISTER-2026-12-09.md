@@ -1,7 +1,7 @@
 # Black International Solidarity — Sources & Claim Register
 
 **Programme ID:** FELOH-TR-C  
-**Version:** 1.1 · 09 December 2026  
+**Version:** 1.2 · 09 December 2026  
 **Status:** RESEARCH / INITIAL SOURCE SEED  
 **Parent:** [Black International Solidarity Research Programme](BLACK-INTERNATIONAL-SOLIDARITY-RESEARCH-PROGRAMME-2026-12-09.md)  
 **Dossiers:** [C-01–C-18 Register](BLACK-INTERNATIONAL-SOLIDARITY-DOSSIER-REGISTER-2026-12-09.md)
@@ -26,6 +26,7 @@ This is a starter bibliography and claim-control sheet, not an exhaustive or ful
 | SRC-C-012 | Michael O. West, William G. Martin and Fanon Che Wilkins (eds.), *From Toussaint to Tupac: The Black International since the Age of Revolution* (University of North Carolina Press, 2009). [Publisher](https://uncpress.org/9798890883353/from-toussaint-to-tupac/) | Edited scholarly collection | Long historical framing of Black internationalism across revolutionary, interwar and Black Power contexts. | Essays have distinct scopes; do not infer uninterrupted organisation or doctrine. |
 | SRC-C-013 | Ashley D. Farmer, “Black Women's Internationalism: A New Frontier in Intellectual History,” *Modern Intellectual History* 19(2), 2022, pp. 625–637. [Cambridge Core](https://www.cambridge.org/core/journals/modern-intellectual-history/article/black-womens-internationalism-a-new-frontier-in-intellectual-history/7CE99D35A52E59BDCB8B17012ED351B2) | Peer-reviewed historiographical article | Gendered historiography, Jane and Paulette Nardal, and the intellectual infrastructure of Black internationalism. | Read alongside primary text “Internationalisme noir” and wider regional scholarship. |
 | SRC-C-014 | Minkah Makalani, *In the Cause of Freedom: Radical Black Internationalism from Harlem to London, 1917–1939* (University of North Carolina Press, 2011). [Book record](https://academic.oup.com/north-carolina-scholarship-online/book/20751) | Scholarly monograph | Radical Black networks, labour, class, colonialism and organisational autonomy across Harlem and London. | Case and period bounded; supplement with African, Caribbean and other regional sources. |
+| SRC-C-015 | Jane Nardal, “Internationalisme noir” (1928) — primary-text acquisition lead; original publication record and text not yet verified. | Primary-source lead / NOT YET ACQUIRED | Once located and authenticated, may support analysis of Nardal's own formulation of Black internationalism and its original historical context. | Do not quote or make text-specific claims until the original issue or reliable facsimile, publication details, language and translation are checked. The date/title are a research lead, not a completed source record. |
 
 ## 2. Initial claim ledger
 
@@ -64,7 +65,7 @@ For each new claim record:
 
 ## 4. Source acquisition priorities
 
-1. Full text and cited bibliography for SRC-C-001, SRC-C-002, SRC-C-003, SRC-C-004, SRC-C-011 and SRC-C-013.
+1. Full text and cited bibliography for SRC-C-001, SRC-C-002, SRC-C-003, SRC-C-004, SRC-C-011 and SRC-C-013; locate and authenticate the primary text listed as SRC-C-015 before quoting.
 2. Primary documents from the Pan-African Congresses, UNIA, anti-colonial organisations, labour movements, Black feminist networks and anti-apartheid campaigns.
 3. Regional archival and oral-history collections beyond English-language Atlantic sources.
 4. Current African Union policy, ECOSOCC records, diaspora engagement reports and relevant national diaspora policies.
