@@ -10,6 +10,7 @@ The FELOH Corpus governs shared identity, terminology, domain relationships, evi
 **ONE CORPUS → MANY VIEWS → ONE PRACTICE.**
 
 ## Start here
+- [Black International Solidarity — Track C (2026-12-09)](docs/BLACK-INTERNATIONAL-SOLIDARITY-RESEARCH-PROGRAMME-2026-12-09.md) — global Black solidarity, Black internationalism, Pan-African traditions, historical networks, diaspora institutions, economic/knowledge cooperation and evaluation. Includes C-01–C-18 dossier register and claim-level source seed. **RESEARCH / PROGRAMME ARCHITECTURE.**
 - [FELOH Research & Documentation Programme Master (2026-12-06)](docs/FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md) — consolidated research architecture: twelve domains, Kenya Decolonisation Dossier, comprador/elite analysis, methodology and priorities. **RESEARCH / PROGRAMME ARCHITECTURE.**
 - [Master Research Programme Register (2026-12-06)](docs/MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md)
 - [NAKEBUSEN Locality, Language & Market Intelligence (2026-12-09)](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/LOCALITY-LANGUAGE-AND-MARKET-INTELLIGENCE-2026-12-09.md) — Lodwar origin and honour, Eldoret operations, Turkana naming evidence, local population context and a research-led loc-care TAM method. **RESEARCH BASELINE / TAM NOT YET VERIFIED.** — domain status, documentation map, open leads and execution priorities.
