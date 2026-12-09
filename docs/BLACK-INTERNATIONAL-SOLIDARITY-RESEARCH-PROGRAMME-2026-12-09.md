@@ -20,7 +20,7 @@ The programme investigates how Black people and communities have understood, deb
 Core questions:
 
 1. How have Black identities and solidarities been formed, named, contested and transformed in different historical settings?
-2. Which networks connected African, Caribbean, American, Latin American, European, Middle Eastern and Asian locations, and through what institutions?
+2. Which networks connected African, Caribbean, North American, Latin American, European, Middle Eastern and Asian locations, and through what institutions?
 3. How did slavery, colonialism, racialisation, migration, labour, religion, class, gender, language and state formation shape different experiences?
 4. What distinguishes Black internationalism, Pan-Africanism, African diaspora politics, Black nationalism, anti-colonial internationalism and broader human solidarity?
 5. Under what conditions has solidarity generated practical cooperation, and when has it reproduced hierarchy, exclusion, paternalism or elite capture?
