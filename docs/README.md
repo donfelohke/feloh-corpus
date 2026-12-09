@@ -122,6 +122,10 @@ This decision governs the current public/private service boundary and records th
 
 This is a bounded historical terminology study, not a universal identity taxonomy. It distinguishes archival language from present-day description and does not treat US naming history as a template for all African or diaspora communities. The companion deep dive is a research document, not a claim that every primary census instrument or regional case study has been exhaustively reviewed.
 
+## NAKEBUSEN locality and market intelligence · 9 December 2026
+
+- [NAKEBUSEN — Locality, Language & Market Intelligence](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/LOCALITY-LANGUAGE-AND-MARKET-INTELLIGENCE-2026-12-09.md) — distinguishes Lodwar origin/honour from Eldoret operations; records Turkana lexical evidence, town/county population baselines, local economic context and a validation-led loc-care TAM method. **RESEARCH BASELINE; no numeric local TAM is claimed.**
+
 ## Beauty × Movement ecosystem architecture · 2 December 2026
 
 - [Beauty × Movement — Ecosystem Architecture](BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md) — canonical Beauty/Movement matrix, specialist responsibilities, content and events, commercial boundaries, evidence states and research roadmap.
