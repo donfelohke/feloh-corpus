@@ -10,6 +10,8 @@
 - [Research Programme](BLACK-INTERNATIONAL-SOLIDARITY-RESEARCH-PROGRAMME-2026-12-09.md) — scope, terminology, principles, research pillars, method, institutional analysis and work sequence.
 - [Dossier Register C-01–C-18](BLACK-INTERNATIONAL-SOLIDARITY-DOSSIER-REGISTER-2026-12-09.md) — stable work packages, templates and priorities.
 - [Sources & Claim Register](BLACK-INTERNATIONAL-SOLIDARITY-SOURCES-AND-CLAIM-REGISTER-2026-12-09.md) — initial scholarly and institutional sources, bounded claims and research gaps.
+- [C-01 — Concepts, Definitions & Contested Terms](research/BLACK-INTERNATIONAL-SOLIDARITY-C01-CONCEPTS-DEFINITIONS-AND-CONTESTED-TERMS-2026-12-09.md) — working vocabulary, historical naming, practical tests for solidarity and safeguards against false equivalence.
+- [C-02 — Historiography of Black Internationalism](research/BLACK-INTERNATIONAL-SOLIDARITY-C02-HISTORIOGRAPHY-2026-12-09.md) — scholarly debates, periodisation, gender, labour, geography and research gaps.
 
 
 - [FELOH Research & Documentation Programme Master](FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md) — twelve research domains, Kenya Decolonisation Dossier, comprador/elite analysis, methodology, priorities and principles. **RESEARCH / PROGRAMME ARCHITECTURE.**
