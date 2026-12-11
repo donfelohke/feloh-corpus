@@ -49,6 +49,15 @@ These documents operationalise the History & Human Civilisation and Kenya Decolo
 - [Repository-wide baseline audit](REPOSITORY-WIDE-BASELINE-AUDIT-2026-11-21.md) · [Documentation reconciliation](ECOSYSTEM-DOCUMENTATION-RECONCILIATION-2026-11-18.md).
 - [Research programme: standards, evidence, benchmarks and local solutions](RESEARCH-PROGRAMME-STANDARDS-EVIDENCE-BENCHMARKS-LOCAL-SOLUTIONS-2026-11-24.md).
 
+## 4A. Imported technical/commercial report and specialist reconciliation · 6 December 2026
+
+- [FELOH Technical & Commercial Chat Import](FELOH-TECHNICAL-AND-COMMERCIAL-CHAT-IMPORT-2026-12-06.md) — partial-history source archive; historical tool inventory and unapproved service/pricing proposals.
+- [FELOH Chat Import Reconciliation](FELOH-CHAT-IMPORT-RECONCILIATION-2026-12-06.md) — resolves imported identity, architecture, technical and commercial conflicts against current Corpus and specialist authority.
+- [WARENA Capability & Service Claims Register](WARENA-CAPABILITY-AND-SERVICE-CLAIMS-REGISTER-2026-12-06.md) — evidence gates for technical capabilities and claims; historical prices are not approvals.
+- [FELOH Specialist Repository Reconciliation Audit](FELOH-SPECIALIST-REPOSITORY-RECONCILIATION-AUDIT-2026-12-06.md) — read-only review of WARENA, IKAI, GENJE and NAKEBUSEN source-of-truth documents, imported conflicts, evidence gaps and work programme.
+
+The imported report is historical input, not a current-state or deployment record. Specialist repositories retain their domain authority. **ONLY NAKEBUSEN TRANSACTS.**
+
 ## 5. Current cross-domain research additions · 27 November 2026
 
 - [WARENA — Freedom in machine-learning applications](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-FREEDOM-IN-MACHINE-LEARNING-RESEARCH-2026-11-27.md) — user freedom across code, models, weights, data, training, inference, hardware and governance.
@@ -164,6 +173,15 @@ This is a bounded historical terminology study, not a universal identity taxonom
 
 ## Technology Atlas — 6 December 2026
 - **[FELOH Technology Atlas — Pursuit, Capability and Tool Architecture](FELOH-TECHNOLOGY-ATLAS-2026-12-06.md)** — canonical cross-pursuit map and register schema; FELOH governance, WARENA technical authority and specialist pursuit boundaries. WARENA Stage A–B foundation audit is the first detailed tranche.
+
+
+## Imported technical and commercial report reconciliation · 6 December 2026
+
+- [FELOH Technical & Commercial Chat Import](FELOH-TECHNICAL-AND-COMMERCIAL-CHAT-IMPORT-2026-12-06.md) — provenance-aware archive of the two partial-history assistant reports; tool inventory, proposed services, workflows, historical price ideas and unresolved claims. Not an implementation or commercial approval record.
+- [FELOH Chat Import Reconciliation](FELOH-CHAT-IMPORT-RECONCILIATION-2026-12-06.md) — resolves imported wording against the existing four-domain architecture, specialist ownership, technology policy and **ONLY NAKEBUSEN TRANSACTS** boundary.
+- [WARENA Capability & Service Claims Register](WARENA-CAPABILITY-AND-SERVICE-CLAIMS-REGISTER-2026-12-06.md) — evidence gates for deployment, rollback, savings, offline operation, testimonials and historical service-price proposals. No service offer or price is approved by this register.
+
+The imported report is a partial, assistant-generated account of prior conversations. It is preserved as historical source material; repeated statements are not independent corroboration. The Technology Atlas and Technology & Tooling Execution Register remain the existing cross-pursuit technical references. WARENA and other specialist repositories retain detailed domain authority.
 
 ## Portfolio technology programme · 6 December 2026
 - [FELOH Technology & Tooling Execution Register](FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — cross-pursuit capability/tool register, repository ownership, adoption gates and evidence requirements.
