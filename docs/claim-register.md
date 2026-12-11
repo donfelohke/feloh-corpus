@@ -153,3 +153,50 @@
 - **Editorial status:** VERIFIED AS A STATEMENT IN THE REFERENCED PROJECT DOCUMENT.
 - **Scope/limits:** This records the project's stated uncertainty; it does not verify the proposed etymology.
 - **Next check:** Obtain competent Turkana linguistic review and attributed community testimony before presenting the meaning as established.
+
+
+## The Land Before Kenya — bounded source-page claims · 11 December 2026
+
+### CLM-LBK-20261211-001 — Namorotukunan preserves multiple Pliocene archaeological horizons
+- **Claim:** A 2025 study reports three archaeological horizons at Namorotukunan (FwJj 52) with age estimates around 2.75, 2.58 and 2.44 Ma and Oldowan artefacts.
+- **Source:** Braun et al. (2025), https://doi.org/10.1038/s41467-025-64244-x
+- **Evidence class:** Archaeology; lithic analysis; stratigraphy/tephrochronology.
+- **Editorial status:** CORROBORATED AT THE PUBLISHED STUDY LEVEL.
+- **Scope/limits:** Specific excavated locality and horizons. Does not identify a modern ethnic, linguistic or political community.
+
+### CLM-LBK-20261211-002 — Paleolake Lorenyang had a dynamic margin during the Early Pleistocene
+- **Claim:** A 2026 core-based study reconstructs a dynamic lacustrine margin in the Turkana Basin between approximately 1.9 and 1.4 Ma, with repeated transgression/regression.
+- **Source:** Beck et al. (2026), https://doi.org/10.1016/j.quascirev.2026.110097
+- **Evidence class:** Environmental science; sedimentology; palaeolimnology.
+- **Editorial status:** CORROBORATED AS THE AUTHORS' RECONSTRUCTION.
+- **Scope/limits:** Core-based and model-dependent; not a complete basin-wide shoreline chronology.
+
+### CLM-LBK-20261211-003 — Omo catchment sediment contribution to the Turkana Depression
+- **Claim:** A 2026 source-to-sink study estimates that the Omo catchment supplied approximately 82–100% of sediment accumulated in the Turkana Depression over the modelled 27 Ma interval.
+- **Source:** Poirier et al. (2026), https://doi.org/10.1016/j.jafrearsci.2026.106271
+- **Evidence class:** Geology; sedimentology; geomorphology; landscape modelling.
+- **Editorial status:** INTERPRETATION / MODEL-DEPENDENT ESTIMATE.
+- **Scope/limits:** Refers to sediment contribution, not water balance, and depends on source-to-sink reconstruction assumptions.
+
+### CLM-LBK-20261211-004 — Early Turkana pastoralists retained dietary diversity
+- **Claim:** A 2026 isotopic study reports dietary diversity among the earliest Turkana pastoralists and a later shift towards more specialised diets.
+- **Source:** Chritz et al. (2026), https://doi.org/10.1073/pnas.2532741123
+- **Evidence class:** Bioarchaeology; stable isotopes; environmental and residue proxies.
+- **Editorial status:** CORROBORATED FOR THE SAMPLED INDIVIDUALS AND AUTHORS' ANALYSIS.
+- **Scope/limits:** The study analyses 111 ancient individuals across Kenya and Tanzania; findings do not establish a uniform diet for all early herders.
+
+### CLM-LBK-20261211-005 — Turkwel assemblages show regional variability
+- **Claim:** A 2026 review identifies substantial local variability in Turkwel-associated ceramics, subsistence and sites across Kenya, Uganda, Ethiopia and South Sudan, and proposes revised phases/facies.
+- **Source:** Petek-Sargeant (2026), https://doi.org/10.1007/s10437-026-09658-8
+- **Evidence class:** Archaeology; ceramic analysis; regional synthesis.
+- **Editorial status:** INTERPRETATION / REVIEW SYNTHESIS.
+- **Scope/limits:** The proposed phases, facies and historical relationships are working hypotheses; ceramic style is not an ethnic or linguistic identifier.
+
+### CLM-LBK-20261211-006 — Medieval Swahili coast individuals show intertwined African and Asian ancestry
+- **Claim:** A 2023 ancient-DNA study reports African and Asian ancestry contributions among sampled individuals from six medieval/early modern coastal towns and one inland site.
+- **Source:** Wang et al. (2023), https://doi.org/10.1038/s41586-023-05754-w
+- **Evidence class:** Ancient DNA; archaeology; historical context.
+- **Editorial status:** CORROBORATED FOR THE SAMPLED INDIVIDUALS AND PUBLISHED MODELS.
+- **Scope/limits:** Eighty individuals from specified sites; results do not define all Swahili populations, languages, cultural practices or identities.
+
+These claims are bounded to the cited publications and their stated samples, methods and models. They do not substitute for full-text, supplementary-data or specialist review.
