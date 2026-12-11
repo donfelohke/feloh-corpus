@@ -13,6 +13,12 @@
 
 Governing directive: **EVERYTHING. CONNECTED. DOCUMENTED.** No claim that research is complete or that repositories were restructured.
 
+## 0A. The Land Before Kenya · 11 December 2026
+
+- **[THE LAND BEFORE KENYA — Master Synthesis](THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md)** — comprehensive historical, geographical, commercial and civilisational research framework for the lands now called Kenya, situated within wider African and Indian Ocean systems. Covers deep-time chronology, Turkana–Nile–Kush–Nubia connections, peoples and migrations, Indian Ocean commerce, railway and LAPSSET logistics, heritage sites, evidence methodology and publication architecture. **RESEARCH / WORKING FRAMEWORK.** Does not claim completed research or verified conclusions for every section.
+
+This document operationalises the History & Human Civilisation and Kenya Decolonisation tracks of the master programme. It requires multi-stream evidence (archaeology, aDNA, linguistics, oral history, palaeoenvironment, written records) and explicit status markers before civilisational or identity conclusions are drawn.
+
 ## 1. Current identity and authority
 - [Knowledge, Meaning & Systems Atlas (2026-12-02)](KNOWLEDGE-MEANING-SYSTEMS-ATLAS-2026-12-02.md) — shared interdisciplinary definitions, evidence boundaries, knowledge organisation and computing standards; specialist repositories retain domain authority.
 - [Core Glossary](glossary.md) · [Terminology, Naming & Translation Register](TERMINOLOGY-AND-TRANSLATION-REGISTER.md) · [Knowledge, Meaning Research Sources](KNOWLEDGE-MEANING-RESEARCH-SOURCES.md) — canonical terminology, translation-evidence protocol and curated scholarly/technical sources.
