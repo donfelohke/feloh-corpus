@@ -425,3 +425,43 @@ Recommended research sequence so that we build the evidence base rather than pro
 **Limitation**
 
 This document is a research architecture and working framework. Presence of a section does not prove that the underlying research is complete, that every claim has been verified, or that every primary source has been examined. All substantive historical assertions remain subject to the evidence classification system defined in §9 and to ongoing source work.
+
+
+## 14. Research update — 11 December 2026
+
+### Deep-time and basin chronology
+
+- **Namorotukunan:** Braun et al. (2025) report three archaeological horizons at approximately 2.75, 2.58 and 2.44 Ma, with Oldowan artefacts and butchery-marked fauna. This is a Pliocene locality in the Koobi Fora Formation and is entirely distinct from Namoratunga/Lokori and Kalokol.
+- **Koobi Fora tuff chronology:** Savelkouls et al. (2025) refine ages for key tuffs, including a Lower Koobi Fora Tuff estimate of 1.51561 ± 0.00090 Ma. A tuff date constrains correlated strata; it does not automatically date every fossil or artefact in a formation.
+- **Paleolake Lorenyang:** Beck et al. (2026) reconstruct a dynamic lacustrine margin in the Turkana Basin between approximately 1.9 and 1.4 Ma, with repeated transgression/regression on 1–10 kyr timescales.
+- **Omo–Turkana source-to-sink system:** Poirier et al. (2026) estimate that the Omo catchment supplied approximately 82–100% of sediment accumulated in the Turkana Depression over the modelled 27 Ma interval. This is a source-to-sink sediment estimate, not a measure of lake-water supply.
+
+### Holocene subsistence and later material traditions
+
+- **Phytolith evidence:** Kinyanjui et al. (2026) add a five-site reconstruction of Holocene vegetation dynamics in the Koobi Fora Basin. Phytoliths are vegetation proxies and must not be presented as direct evidence of human dietary intake without additional contextual evidence.
+- **Dietary variability:** Chritz et al. (2026) compare isotopic evidence from 111 ancient foragers and herders from Kenya and Tanzania, dated approximately 9,500–230 BP. Their results indicate that early Turkana pastoralists retained dietary diversity after livestock introduction; more specialised pastoralist diets emerged later. This supports mixed subsistence, not a uniform diet for all communities.
+- **Turkwel tradition:** Petek-Sargeant (2026) reviews first-millennium CE grooved-pottery assemblages across Kenya, Uganda, Ethiopia and South Sudan. The review emphasises local variability and proposes revised phases/facies as working hypotheses. Grooved pottery is not an ethnic or linguistic fossil.
+
+### Swahili coast and Indian Ocean evidence
+
+The 2023 ancient-DNA study *Entwined African and Asian genetic roots of medieval peoples of the Swahili coast* analysed 80 individuals from six coastal/island towns and one inland site, with sampled individuals dating approximately 1250–1800 CE (the inland Makwasinyi sample postdates approximately 1650). It reports substantial African and Asian ancestry contributions in many individuals, with African ancestry predominantly from female ancestors in the study's models. This is evidence about sampled individuals and historical admixture; it does not reduce Swahili identity to genetics or establish a uniform ancestry profile for all coastal communities.
+
+### Methodological corrections and controls
+
+1. Keep Namorotukunan, Namoratunga I/Lokori and Namoratunga II/Kalokol as separate locality records.
+2. Distinguish sediment contribution from water balance and environmental causation.
+3. Distinguish vegetation proxies (phytoliths), dietary proxies (human stable isotopes) and vessel-use proxies (ceramic lipid residues).
+4. Do not treat livestock introduction as immediate replacement of fishing, hunting or gathering.
+5. Treat ceramic traditions and archaeological labels as material classifications, not direct language or ethnic identities.
+6. Preserve source-specific date conventions and model uncertainties.
+
+### New and updated references
+
+- Braun et al. (2025), *Nature Communications* 16, 9401. https://doi.org/10.1038/s41467-025-64244-x
+- Beck et al. (2026), *Quaternary Science Reviews* 389, 110097. https://doi.org/10.1016/j.quascirev.2026.110097
+- Poirier et al. (2026), *Journal of African Earth Sciences* 243, 106271. https://doi.org/10.1016/j.jafrearsci.2026.106271
+- Chritz et al. (2026), *PNAS* 123(22), e2532741123. https://doi.org/10.1073/pnas.2532741123
+- Petek-Sargeant (2026), *African Archaeological Review* 43, 367–402. https://doi.org/10.1007/s10437-026-09658-8
+- Wang et al. (2023), *Nature* 615, 866–873. https://doi.org/10.1038/s41586-023-05754-w
+
+**Status:** RESEARCH UPDATE / SELECTIVE LITERATURE INTEGRATION. Abstracts, publisher records and accessible article text were reviewed for these additions; this does not claim independent reanalysis of every supplementary dataset or complete coverage of all regional scholarship.

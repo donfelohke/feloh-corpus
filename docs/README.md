@@ -19,6 +19,10 @@ Governing directive: **EVERYTHING. CONNECTED. DOCUMENTED.** No claim that resear
 
 This document operationalises the History & Human Civilisation and Kenya Decolonisation tracks of the master programme. It requires multi-stream evidence (archaeology, aDNA, linguistics, oral history, palaeoenvironment, written records) and explicit status markers before civilisational or identity conclusions are drawn.
 
+- [Historical Evidence Atlas — The Land Before Kenya](land-before-kenya/README.md) — programme index and regional scope.
+- [Volume III — Historical Evidence Atlas](land-before-kenya/volume-iii/README.md) — adopted method, chronology and Zone A evidence.
+- [Zone A evidence refresh · 11 December 2026](land-before-kenya/volume-iii/zones/zone-a-turkana-marsabit-northern/overview.md) — new archaeological, palaeoenvironmental, isotope and ceramic-review evidence.
+
 ## 1. Current identity and authority
 - [Knowledge, Meaning & Systems Atlas (2026-12-02)](KNOWLEDGE-MEANING-SYSTEMS-ATLAS-2026-12-02.md) — shared interdisciplinary definitions, evidence boundaries, knowledge organisation and computing standards; specialist repositories retain domain authority.
 - [Core Glossary](glossary.md) · [Terminology, Naming & Translation Register](TERMINOLOGY-AND-TRANSLATION-REGISTER.md) · [Knowledge, Meaning Research Sources](KNOWLEDGE-MEANING-RESEARCH-SOURCES.md) — canonical terminology, translation-evidence protocol and curated scholarly/technical sources.

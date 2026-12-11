@@ -171,3 +171,14 @@ Ownership: FELOH Corpus governs shared pursuit definitions, IDs, provenance and 
 
 ## Portfolio technology coordination · 6 December 2026
 - [FELOH Technology & Tooling Execution Register](docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — shared pursuit/activity/capability/tool method, cross-project technology inventory, ownership boundaries, adoption states and next evidence gates. Specialist repositories retain implementation authority.
+
+
+## Historical Evidence Atlas — The Land Before Kenya · 11 December 2026
+
+- [Programme index](docs/land-before-kenya/README.md) — regional scope, zones and research rules.
+- [Volume III](docs/land-before-kenya/volume-iii/README.md) — method, chronology and regional evidence atlas.
+- [Zone A — Turkana, Marsabit and northern arid lands](docs/land-before-kenya/volume-iii/zones/zone-a-turkana-marsabit-northern/overview.md) — updated evidence synthesis.
+- [Zone A evidence matrix](docs/land-before-kenya/volume-iii/zones/zone-a-turkana-marsabit-northern/evidence-matrix.md) · [Zone A source register](docs/land-before-kenya/volume-iii/zones/zone-a-turkana-marsabit-northern/sources.md).
+- [Master synthesis](docs/THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md) — programme-wide research framework and 2025–2026 literature update.
+
+The atlas remains RESEARCH / INCREMENTAL. It is not a completed national history, a full site inventory or an ethnic/linguistic attribution map.
