@@ -471,3 +471,44 @@ These sources support the bounded statements in the GENJE livecoding research an
 | SRC-DNA-002 | Jakobsson et al. (2026), “Homo sapiens-specific evolution unveiled by ancient southern African genomes,” *Nature* 650:156–163, DOI https://doi.org/10.1038/s41586-025-09811-4 | 28 ancient southern African genomes and population-history analyses | Sample and coverage are uneven; not a census of southern Africa or an ethnic map |
 
 These entries provide stable discovery and citation routes. They do not certify that every full text, dataset, supplementary file or archival record has been acquired and exhaustively reviewed. Research dossiers must continue to state their review depth and limitations.
+
+
+## The Land Before Kenya — evidence refresh · 11 December 2026
+
+### SRC-LBK-20261211-001 — Namorotukunan and early Oldowan technology
+
+Braun, D. R., Palcu Rolier, D. V., Advokaat, E. L., Archer, W., Baraki, N. G., et al. (2025). “Early Oldowan technology thrived during Pliocene environmental change in the Turkana Basin, Kenya.” *Nature Communications*, 16, 9401. DOI: https://doi.org/10.1038/s41467-025-64244-x  
+**Use:** Three archaeological horizons at Namorotukunan (FwJj 52), c. 2.75, 2.58 and 2.44 Ma; Oldowan lithics and faunal evidence.  
+**Limits:** Site-specific; no language, ethnicity or modern continuity inference.
+
+### SRC-LBK-20261211-002 — Pleistocene lacustrine-margin dynamics
+
+Beck, C. C., Feibel, C. S., van der Lubbe, J., Lupien, R., Alexander, E., Campisano, C. J., & Cohen, A. S. (2026). “Pleistocene record of a dynamic, fluctuating lacustrine margin from the Turkana Basin, Kenya.” *Quaternary Science Reviews*, 389, 110097. DOI: https://doi.org/10.1016/j.quascirev.2026.110097  
+**Use:** Core-based reconstruction of Paleolake Lorenyang and lacustrine-margin fluctuation c. 1.9–1.4 Ma.  
+**Limits:** Sampled-core and reconstruction scope; not a complete shoreline map or deterministic behavioural explanation.
+
+### SRC-LBK-20261211-003 — Omo source-to-sink sediment contribution
+
+Poirier, P., Nutz, A., Godard, V., Ragon, T., Gassier, G., & Schuster, M. (2026). “27 million years of sediment production in the Omo River catchment and contribution to the sedimentation in the Turkana Depression (EARS, Kenya/Ethiopia).” *Journal of African Earth Sciences*, 243, 106271. DOI: https://doi.org/10.1016/j.jafrearsci.2026.106271  
+**Use:** Source-to-sink mass-balance and landscape-evolution estimates for sediment production and basin infill.  
+**Limits:** Model-dependent estimates; sediment contribution is not water contribution.
+
+### SRC-LBK-20261211-004 — Early pastoralist dietary variability
+
+Chritz, K. L., Sawchuk, E. A., Prendergast, M. E., et al. (2026). “Isotopic evidence for dietary variability among eastern Africa's first pastoralists.” *Proceedings of the National Academy of Sciences*, 123(22), e2532741123. DOI: https://doi.org/10.1073/pnas.2532741123  
+**Use:** Stable-isotope and contextual proxy study of 111 ancient foragers/herders from Kenya and Tanzania, c. 9,500–230 BP.  
+**Limits:** Sample- and baseline-dependent; do not generalise to all early pastoralists.
+
+### SRC-LBK-20261211-005 — Turkwel tradition review
+
+Petek-Sargeant, N. (2026). “A Review of the Turkwel Tradition: Cultural Variability and Social Change in the First Millennium CE East Africa.” *African Archaeological Review*, 43, 367–402. DOI: https://doi.org/10.1007/s10437-026-09658-8  
+**Use:** Regional synthesis of Turkwel-associated ceramics and sites across Kenya, Uganda, Ethiopia and South Sudan.  
+**Limits:** Review identifies uneven coverage, problematic dates and tentative phase/facies hypotheses; not direct proof of an ethnic or linguistic group.
+
+### SRC-LBK-20261211-006 — Swahili coast ancient DNA
+
+Wang, K., et al. (2023). “Entwined African and Asian genetic roots of medieval peoples of the Swahili coast.” *Nature*, 615, 866–873. DOI: https://doi.org/10.1038/s41586-023-05754-w  
+**Use:** Ancient DNA from 80 individuals at six medieval/early modern coastal towns and one inland site, c. 1250–1800 CE for the coastal samples.  
+**Limits:** Sampled individuals and sites only; genetic ancestry does not define Swahili language, culture, identity or every coastal community.
+
+These records index source identity and bounded relevance. They do not certify full supplementary-data reanalysis or complete literature coverage.
