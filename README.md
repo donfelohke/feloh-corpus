@@ -18,6 +18,7 @@ The FELOH Corpus governs shared identity, terminology, domain relationships, evi
 - [Core Glossary](docs/glossary.md) · [Terminology, Naming & Translation Register](docs/TERMINOLOGY-AND-TRANSLATION-REGISTER.md) · [Knowledge, Meaning Research Sources](docs/KNOWLEDGE-MEANING-RESEARCH-SOURCES.md) — controlled definitions, language-evidence method and curated references.
 
 - [Kenya 50-claim evidence review (2026-11-27)](docs/KENYA-50-CLAIMS-EVIDENCE-REVIEW-2026-11-27.md) — initial claim-level evidence assessment, source limitations and unresolved primary-source requests.
+- [The Land Before Kenya — Historical Evidence Atlas](docs/land-before-kenya/README.md) — regional research framework, Volume III method and chronology, Zone A evidence matrix and source register. **RESEARCH / INCREMENTAL.**
 - [African Civilizations — Knowledge, Science, Technology and Historical Representation (2026-12-02)](docs/AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) — evidence-layered synthesis of African intellectual traditions, medicine and surgery, metallurgy, cities, trade, environmental knowledge, cartography and Kenya/Eastern Africa research priorities.
 
 - [GitHub Repository Security and Branch Governance Audit · 29 November 2026](docs/GITHUB-REPOSITORY-SECURITY-AND-BRANCH-GOVERNANCE-AUDIT-2026-11-29.md) — ten-repository ruleset inventory, branch-protection access limitation and recommended security baseline.
