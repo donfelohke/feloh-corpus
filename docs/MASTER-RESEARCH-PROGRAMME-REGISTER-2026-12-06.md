@@ -33,16 +33,17 @@ This register maps research domains to existing documentation, status and next w
 
 | Subdomain | Existing documentation | Status | Priority notes |
 |-----------|------------------------|--------|----------------|
-| Human origins / archaeology | BLACK HINTERLAND master dossier; continental atlas; deep-time population evidence | RESEARCH | Turkana Basin chronological priority |
+| Human origins / archaeology | BLACK HINTERLAND master dossier; continental atlas; deep-time population evidence; **[The Land Before Kenya master synthesis (2026-12-11)](THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md)** | RESEARCH | Turkana Basin chronological priority; Namoratunga, Koobi Fora |
 | Ancient civilisations & knowledge | African Civilizations dossier (2026-12-02) | RESEARCH | Expand metallurgy, medicine, cities, trade |
-| Historical chronology & contested narratives | Before Africa; BLACK HINTERLAND | RESEARCH | Evidence layers; no uniform continental narrative |
+| Historical chronology & contested narratives | Before Africa; BLACK HINTERLAND; **The Land Before Kenya** | RESEARCH | Evidence layers; no uniform continental narrative; multi-stream method required |
+| Regional historical geography (Kenya & wider systems) | **[The Land Before Kenya master synthesis (2026-12-11)](THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md)** | RESEARCH | Nile–Turkana–Great Lakes–Indian Ocean as connected systems |
 | Colonialism & resistance | #NotYetUhuru; Kenya 50-claims | RESEARCH | Link to Kenya dossier |
 
 ### II. Black Heritage & African Diaspora
 
 | Subdomain | Existing documentation | Status | Priority notes |
 |-----------|------------------------|--------|----------------|
-| Peoples & indigenous identities | BLACK HINTERLAND; Turkana intellectual history | RESEARCH | Consent-first; no identity collapse |
+| Peoples & indigenous identities | BLACK HINTERLAND; Turkana intellectual history; The Land Before Kenya §3 | RESEARCH | Consent-first; no identity collapse; ancestry ≠ language ≠ culture |
 | Diaspora formations | Topic register §01–05 | PROPOSED | Dedicated diaspora register needed |
 | Intellectual, artistic, scientific contributions | African Civilizations; Oruka; Kenyan intellectual traditions | RESEARCH | Women and overlooked contributors |
 
@@ -66,15 +67,15 @@ This register maps research domains to existing documentation, status and next w
 
 | Subdomain | Existing documentation | Status | Priority notes |
 |-----------|------------------------|--------|----------------|
-| Kingdoms, empires, republics | African Civilizations; BLACK HINTERLAND | RESEARCH | Avoid single-civilisation reduction |
+| Kingdoms, empires, republics | African Civilizations; BLACK HINTERLAND; The Land Before Kenya §5–6 | RESEARCH | Avoid single-civilisation reduction |
 | Governance & sovereignty | Kenya constitutional materials; #NotYetUhuru | RESEARCH | |
 
 ### VI. Livelihoods, Economies & Material Life
 
 | Subdomain | Existing documentation | Status | Priority notes |
 |-----------|------------------------|--------|----------------|
-| Agriculture, pastoralism, trade | Turkana intellectual history; livelihoods topics | RESEARCH | |
-| Economic sovereignty & dependency | Comprador programme (below); Kenya political economy | RESEARCH | |
+| Agriculture, pastoralism, trade | Turkana intellectual history; livelihoods topics; The Land Before Kenya §4, §10 | RESEARCH | Cattle, salt, gold, ivory, maritime commodities |
+| Economic sovereignty & dependency | Comprador programme (below); Kenya political economy; LAPSSET & railway studies | RESEARCH | |
 
 ### VII. Religion, Culture & Society
 
@@ -87,7 +88,7 @@ This register maps research domains to existing documentation, status and next w
 
 | Subdomain | Existing documentation | Status | Priority notes |
 |-----------|------------------------|--------|----------------|
-| Colonial state & land | Kenya 50-claims; #NotYetUhuru | RESEARCH | Crown land vs 2010 Constitution |
+| Colonial state & land | Kenya 50-claims; #NotYetUhuru; The Land Before Kenya §5, §10 | RESEARCH | Crown land vs 2010 Constitution; railway & land appropriation |
 | Liberation struggles | #NotYetUhuru; Raila/Second Liberation (planned) | RESEARCH / PROPOSED | |
 | Neo-colonialism & dependency | Comprador programme | RESEARCH | |
 
@@ -104,7 +105,7 @@ This register maps research domains to existing documentation, status and next w
 | Subdomain | Existing documentation | Status | Priority notes |
 |-----------|------------------------|--------|----------------|
 | Eight domains (People…Futures) | Programme master §3B | PROPOSED | 16-division expansion + comparative atlas |
-| Country / regional profiles | Fragmentary | PROPOSED | No continental uniformity assumption |
+| Country / regional profiles | Fragmentary; The Land Before Kenya (modern logistics & LAPSSET) | PROPOSED | No continental uniformity assumption |
 
 ### XI. The World Today
 
@@ -125,6 +126,7 @@ This register maps research domains to existing documentation, status and next w
 | COLONIAL STATE SHALL FALL framework | Programme master §5 | RESEARCH | Seven pillars defined |
 | Kenya 50 claims | [KENYA-50-CLAIMS-EVIDENCE-REVIEW-2026-11-27.md](KENYA-50-CLAIMS-EVIDENCE-REVIEW-2026-11-27.md) | RESEARCH | Primary-source requests open |
 | #NotYetUhuru | [not-yet-uhuru/](not-yet-uhuru/README.md) | RESEARCH | |
+| Regional historical geography & deep time | **[The Land Before Kenya master synthesis (2026-12-11)](THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md)** | RESEARCH | Chronology, geography, commerce, heritage before the modern state |
 | Contemporary politics (2024–2027) | Programme master §5 | RESEARCH | Distinguish contribution, compromise, contradiction |
 | Raila Odinga / Second Liberation | Named in programme master | PROPOSED | Dedicated study |
 
@@ -148,12 +150,12 @@ Beauty × Movement architecture: [BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12
 ## 4. Immediate priorities (from programme master §12)
 
 1. Research governance and master index — **this register + programme master** (in progress).
-2. Black heritage and historical reconstruction — continue African Civilizations, BLACK HINTERLAND, deep-time evidence.
+2. Black heritage and historical reconstruction — continue African Civilizations, BLACK HINTERLAND, deep-time evidence; **execute The Land Before Kenya research sequence**.
 3. Philosophy and intellectual traditions — Oruka, women epistemic authority, Kenyan traditions.
 4. Political formations and material life.
 5. Colonialism, liberation and compradorism — write dedicated comprador dossier; deepen Kenya pillars.
 6. Africa Today and World Today — standing cycle.
-7. Kenya Decolonisation Dossier — expand seven pillars and contemporary track.
+7. Kenya Decolonisation Dossier — expand seven pillars and contemporary track; integrate regional historical geography.
 8. Synthesis and future development.
 
 ---
@@ -162,12 +164,14 @@ Beauty × Movement architecture: [BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12
 
 From prior evidence reviews and programme priorities:
 
-- Namoratung’a / Namoratunga archaeoastronomy (Lynch & Robbins 1978; later reassessments).
+- Namoratung’a / Namoratunga archaeoastronomy (Lynch & Robbins 1978; later reassessments) — now framed inside The Land Before Kenya §8.
 - Mount Kenya geomagnetic anomaly (documented geophysics; not intergalactic claims).
 - Colonial land law → 2010 Constitution Article 61 and National Land Commission jurisprudence.
 - Turkana oral intellectual history under community-governed research design.
 - Cardiac bioelectromagnetism and consciousness research boundaries (physiology ≠ spiritual energy claims).
 - Collective action thresholds (Chenoweth 3.5% rule vs unverified 8% awakening claims).
+- LAPSSET implementation status, expenditure and trade outcomes versus corridor rhetoric.
+- Mombasa–Nairobi SGR operational characteristics (diesel) versus electrification proposals.
 
 ---
 
@@ -176,6 +180,7 @@ From prior evidence reviews and programme priorities:
 | Date | Change |
 |------|--------|
 | 2026-12-06 | Initial Master Research Programme Register created from programme consolidation. |
+| 2026-12-11 | Registered [The Land Before Kenya master synthesis](THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md). Added under History & Human Civilisation and Kenya Decolonisation tracks. Updated open leads and immediate priorities. |
 
 ---
 
