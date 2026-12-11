@@ -69,13 +69,14 @@ This register maps research domains to existing documentation, status and next w
 |-----------|------------------------|--------|----------------|
 | Kingdoms, empires, republics | African Civilizations; BLACK HINTERLAND; Land Before Kenya suite | RESEARCH | Avoid single-civilisation reduction |
 | Governance & sovereignty | Kenya constitutional materials; #NotYetUhuru | RESEARCH | |
+| Contemporary regional realignments | **[Africa’s Emerging Diplomatic Realignment (West Africa / Sahel, 2026-12-11)](AFRICA-EMERGING-DIPLOMATIC-REALIGNMENT-WEST-AFRICA-SAHEL-2026-12-11.md)** | RESEARCH | ECOWAS–AES, Ghana–Burkina, AU chairmanship track |
 
 ### VI. Livelihoods, Economies & Material Life
 
 | Subdomain | Existing documentation | Status | Priority notes |
 |-----------|------------------------|--------|----------------|
 | Agriculture, pastoralism, trade | Turkana intellectual history; Land Before Kenya §5–6, §10 | RESEARCH | Cattle, salt, gold, ivory, maritime commodities |
-| Economic sovereignty & dependency | Comprador programme; Kenya political economy; LAPSSET & railway studies | RESEARCH | |
+| Economic sovereignty & dependency | Comprador programme; Kenya political economy; LAPSSET & railway studies; **Emerging Diplomatic Realignment** | RESEARCH | Ports, railways, resource processing, Accra Reset |
 
 ### VII. Religion, Culture & Society
 
@@ -106,6 +107,7 @@ This register maps research domains to existing documentation, status and next w
 |-----------|------------------------|--------|----------------|
 | Eight domains (People…Futures) | Programme master §3B | PROPOSED | 16-division expansion + comparative atlas |
 | Country / regional profiles | Fragmentary; Land Before Kenya (modern logistics & LAPSSET) | PROPOSED | No continental uniformity assumption |
+| West Africa / Sahel diplomatic realignment | **[Africa’s Emerging Diplomatic Realignment (2026-12-11)](AFRICA-EMERGING-DIPLOMATIC-REALIGNMENT-WEST-AFRICA-SAHEL-2026-12-11.md)** | RESEARCH | Mahama–Traoré–Boko sequence; ECOWAS–AES; Accra Reset; 2027 AU chairmanship |
 
 ### XI. The World Today
 
@@ -154,7 +156,7 @@ Beauty × Movement architecture: [BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12
 3. Philosophy and intellectual traditions — Oruka, women epistemic authority, Kenyan traditions.
 4. Political formations and material life.
 5. Colonialism, liberation and compradorism — write dedicated comprador dossier; deepen Kenya pillars.
-6. Africa Today and World Today — standing cycle.
+6. Africa Today and World Today — standing cycle; monitor West Africa / Sahel diplomatic sequence (Ouagadougou → Abuja → 2027 AU transition).
 7. Kenya Decolonisation Dossier — expand seven pillars and contemporary track; integrate regional historical geography.
 8. Synthesis and future development.
 
@@ -172,6 +174,8 @@ From prior evidence reviews and programme priorities:
 - Mombasa–Nairobi SGR operational characteristics (diesel) versus electrification proposals.
 - Panga ya Saidi burial and coastal Middle/Later Stone Age sequences.
 - Claim-level evidence register implementation for the Land Before Kenya chronology.
+- ECOWAS–AES working-group outcomes and any published cooperation framework.
+- Ghana–Burkina railway / port feasibility and Accra Reset implementation metrics.
 
 ---
 
@@ -182,6 +186,7 @@ From prior evidence reviews and programme priorities:
 | 2026-12-06 | Initial Master Research Programme Register created from programme consolidation. |
 | 2026-12-11 | Registered [The Land Before Kenya master synthesis](THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md). |
 | 2026-12-11 | Registered [The Land Before Kenya in-depth research programme](THE-LAND-BEFORE-KENYA-IN-DEPTH-RESEARCH-PROGRAMME-2026-12-11.md). Added fifteen-volume architecture, five sequential programmes, claim-level evidence register and research-gaps analysis. Updated priorities. |
+| 2026-12-11 | Registered [Africa’s Emerging Diplomatic Realignment (West Africa / Sahel)](AFRICA-EMERGING-DIPLOMATIC-REALIGNMENT-WEST-AFRICA-SAHEL-2026-12-11.md) under Political Formations, Livelihoods/Economic Sovereignty and Africa Today. |
 
 ---
 
