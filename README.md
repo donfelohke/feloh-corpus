@@ -10,6 +10,7 @@ The FELOH Corpus governs shared identity, terminology, domain relationships, evi
 **ONE CORPUS → MANY VIEWS → ONE PRACTICE.**
 
 ## Start here
+- [World & Africa Today — Geopolitics, Diplomacy and Global Africa (2026-12-11)](WORLD-AFRICA-GEOPOLITICS-AND-GLOBAL-AFRICA-RESEARCH-EXPANSION-2026-12-11.md) — cross-cutting research architecture for African country coverage, diplomacy, external powers, multipolarity, North Africa, Red Sea, migration, diaspora, political economy and technology. **RESEARCH / PROGRAMME EXPANSION; not a verified daily news digest.**
 - [FELOH Research & Documentation Programme Master (2026-12-06)](docs/FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md) — consolidated research architecture: twelve domains, Kenya Decolonisation Dossier, comprador/elite analysis, methodology and priorities. **RESEARCH / PROGRAMME ARCHITECTURE.**
 - [Master Research Programme Register (2026-12-06)](docs/MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md)
 - [NAKEBUSEN Locality, Language & Market Intelligence (2026-12-09)](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/LOCALITY-LANGUAGE-AND-MARKET-INTELLIGENCE-2026-12-09.md) — Lodwar origin and honour, Eldoret operations, Turkana naming evidence, local population context and a research-led loc-care TAM method. **RESEARCH BASELINE / TAM NOT YET VERIFIED.** — domain status, documentation map, open leads and execution priorities.
