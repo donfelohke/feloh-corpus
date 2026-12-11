@@ -175,12 +175,27 @@ From prior evidence reviews and programme priorities:
 
 ---
 
-## 6. Change log
+## 6. Land Before Kenya — research update · 11 December 2026
+
+| Record | Update | Status / limitation |
+|---|---|---|
+| Volume III method | Added source-to-sink and proxy-specific inference controls | ADOPTED WORKING STANDARD |
+| Chronological scaffold | Added Namorotukunan horizons, Pleistocene lacustrine margin, updated tuff anchor, Holocene dietary evidence and Turkwel review chronology | WORKING SYNTHESIS |
+| Zone A overview | Added 2025–2026 archaeological, palaeolimnological, sedimentological, isotope and ceramic-review evidence | SELECTIVE |
+| Zone A evidence matrix | Added A-TUR-019–023; corrected phytolith claim so vegetation proxies are not treated as direct dietary evidence | SELECTIVE |
+| Zone A source register | Added S-A13–S-A17 | ANNOTATED / not exhaustive |
+| Corpus source and claim registers | Added SRC-LBK-20261211-001–006 and CLM-LBK-20261211-001–006 | BOUNDED source-page claims |
+| Master synthesis | Added Turkana Basin and Swahili coast research update | RESEARCH |
+
+Key correction: Namorotukunan (Pliocene, FwJj 52) is distinct from Namoratunga I/Lokori and Namoratunga II/Kalokol. Phytolith evidence is not direct dietary evidence; the 2026 isotope study is a separate proxy. Omo sediment contribution is not Omo water contribution. Turkwel ceramic style is not a direct ethnic or linguistic identifier.
+
+## 7. Change log
 
 | Date | Change |
 |------|--------|
 | 2026-12-06 | Initial Master Research Programme Register created from programme consolidation. |
 | 2026-12-11 | Registered [The Land Before Kenya master synthesis](THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md). Added under History & Human Civilisation and Kenya Decolonisation tracks. Updated open leads and immediate priorities. |
+| 2026-12-11 | Extended Volume III Zone A with 2025–2026 evidence; updated method, chronology, overview, matrix, source register, canonical source/claim registers and navigation. |
 
 ---
 
