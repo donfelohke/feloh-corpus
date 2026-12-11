@@ -66,6 +66,8 @@ Ancient/medieval histories; precolonial systems; colonialism; enslavement (trans
 Pan-Africanism; African/Black nationalism and internationalism; anti-colonial movements; self-determination; sovereignty; political/economic/cultural/intellectual liberation; continental integration; liberation philosophies; contemporary movements.  
 **Status:** RESEARCH · **Related:** #NotYetUhuru
 
+**Track C cross-reference:** [Black International Solidarity Research Programme](BLACK-INTERNATIONAL-SOLIDARITY-RESEARCH-PROGRAMME-2026-12-09.md), [C-01–C-18 Dossier Register](BLACK-INTERNATIONAL-SOLIDARITY-DOSSIER-REGISTER-2026-12-09.md). Track C studies Black solidarity and Black internationalism as related but distinct from Pan-Africanism and African continental integration.
+
 ### T-04 · Black ingenuity & knowledge
 Science, mathematics, astronomy, medicine, engineering, architecture, agriculture, metallurgy, navigation, computing; inventions; indigenous technologies; knowledge transmission; inventors, scientists, engineers, entrepreneurs, institutions; contemporary innovation ecosystems.  
 **Status:** RESEARCH

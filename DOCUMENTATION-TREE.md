@@ -75,7 +75,15 @@ Research programmes are not domains
 
 Before Africa, BLACKS: THE DOCS & DATA, Sages & Knowledge Traditions, Peoples, Lands & Civilisations and programme topic taxonomies belong in research indexes. They do not create new practice domains.
 
-## 7. Evidence and maturity
+## 7. Black International Solidarity — Track C
+
+- [Research Programme](docs/BLACK-INTERNATIONAL-SOLIDARITY-RESEARCH-PROGRAMME-2026-12-09.md) — scope, definitions, principles, method and work sequence.
+- [Dossier Register C-01–C-18](docs/BLACK-INTERNATIONAL-SOLIDARITY-DOSSIER-REGISTER-2026-12-09.md) — work packages and completion criteria.
+- [Sources & Claim Register](docs/BLACK-INTERNATIONAL-SOLIDARITY-SOURCES-AND-CLAIM-REGISTER-2026-12-09.md) — initial references, bounded claims and evidence gaps.
+
+Track C is a research programme within the existing Corpus. It does not create a new repository or practice domain.
+
+## 8. Evidence and maturity
 
 ### #NotYetUhuru research programme
 

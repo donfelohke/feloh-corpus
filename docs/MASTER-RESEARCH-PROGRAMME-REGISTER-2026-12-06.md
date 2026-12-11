@@ -1,7 +1,7 @@
 # Master Research Programme Register
 
 **FELOH Research & Documentation Programme · 06 December 2026**  
-**Status:** RESEARCH / WORKING REGISTER  
+**Status:** RESEARCH / WORKING REGISTER · Track C first dossiers drafted  
 **Parent:** [FELOH Research & Documentation Programme Master (2026-12-06)](FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md)  
 **Related:** [Master Topic Register](MASTER-TOPIC-REGISTER.md) · [Documentation Tree](../DOCUMENTATION-TREE.md) · [Reference Index](REFERENCE-INDEX.md)
 
@@ -191,3 +191,16 @@ From prior evidence reviews and programme priorities:
 ---
 
 **Limitation:** This register maps intention and existing records. Presence of a row does not prove completed research, verified sources or implementation. Update through reviewable commits when domains advance.
+
+
+## 10. Track C — Black International Solidarity (09 December 2026)
+
+| Workstream | Canonical record | Status | Next work |
+|---|---|---|---|
+| Programme architecture | [Black International Solidarity Research Programme](BLACK-INTERNATIONAL-SOLIDARITY-RESEARCH-PROGRAMME-2026-12-09.md) | RESEARCH / PROGRAMME ARCHITECTURE | Historiography and source acquisition |
+| Dossier planning | [C-01–C-18 Dossier Register](BLACK-INTERNATIONAL-SOLIDARITY-DOSSIER-REGISTER-2026-12-09.md) | PROPOSED / RESEARCH PLANNING | Build first-tranche dossiers with claim-level evidence |
+| Initial sources and claims | [Sources & Claim Register](BLACK-INTERNATIONAL-SOLIDARITY-SOURCES-AND-CLAIM-REGISTER-2026-12-09.md) | RESEARCH / INITIAL SOURCE SEED | Verify full texts, expand primary sources and regional coverage |
+| C-01 — concepts and definitions | [C-01 — Concepts, Definitions & Contested Terms](research/BLACK-INTERNATIONAL-SOLIDARITY-C01-CONCEPTS-DEFINITIONS-AND-CONTESTED-TERMS-2026-12-09.md) | RESEARCH / INITIAL REVIEW | Regional terminology, original-language sources and community review |
+| C-02 — historiography | [C-02 — Historiography of Black Internationalism](research/BLACK-INTERNATIONAL-SOLIDARITY-C02-HISTORIOGRAPHY-2026-12-09.md) | RESEARCH / INITIAL REVIEW | Expand regional historiographies and primary-source map |
+
+Track C operationalises the existing Human Solidarity cross-cutting domain and connects Black Heritage & African Diaspora, Philosophy & Intellectual History, Colonialism & Liberation, Africa Today, The World Today and Futures & Human Development. It does not create a new practice domain or repository. The dossier register reserves C-01–C-18; these are planned work packages, not completed studies.
