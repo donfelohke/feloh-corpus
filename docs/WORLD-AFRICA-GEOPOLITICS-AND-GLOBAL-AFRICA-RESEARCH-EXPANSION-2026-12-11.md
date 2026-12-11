@@ -3,7 +3,7 @@
 **Research expansion:** 11 December 2026  
 **Status:** RESEARCH / PROGRAMME EXPANSION — NOT A VERIFIED DAILY NEWS DIGEST  
 **Parent authority:** [FELOH Research & Documentation Programme Master](FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md) · [Master Research Programme Register](MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md) · [Master Topic Register](MASTER-TOPIC-REGISTER.md)  
-**Related records:** [Africa’s Emerging Diplomatic Realignment — West Africa and the Sahel](AFRICA-EMERGING-DIPLOMATIC-REALIGNMENT-WEST-AFRICA-SAHEL-2026-12-11.md) · [The World Today / Africa Today baseline atlas](world-africa-today/README.md; proposed work in PR #144)
+**Related records:** [Africa’s Emerging Diplomatic Realignment — West Africa and the Sahel](AFRICA-EMERGING-DIPLOMATIC-REALIGNMENT-WEST-AFRICA-SAHEL-2026-12-11.md) · [The World Today / Africa Today baseline atlas](https://github.com/donfelohke/feloh-corpus/pull/144)
 
 ---
 
