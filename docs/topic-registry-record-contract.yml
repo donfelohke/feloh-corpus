@@ -80,7 +80,6 @@ required_fields:
   - record_type
   - parent_programmes
   - lifecycle_status
-  - evidence_status
   - coverage_state
   - canonical_documents
   - source_requirements
@@ -107,9 +106,6 @@ field_definitions:
     rule: "Set only when a practice has actual responsibility."
   lifecycle_status:
     enum_ref: lifecycle_statuses
-  evidence_status:
-    enum_ref: evidence_statuses
-    rule: "Record claim-level evidence where possible; do not treat as a topic-wide truth score."
   coverage_state:
     enum_ref: coverage_states
   canonical_documents:
@@ -123,6 +119,14 @@ field_definitions:
       inspected_at: "ISO-8601 date or null"
       inspected_commit: "Git commit SHA or null"
     rule: "Empty list means not yet mapped; never fabricate a path."
+  claim_evidence:
+    type: list
+    item_fields:
+      claim_id: "Stable claim identifier from the claim register"
+      evidence_status: "evidence_statuses"
+      source_ids: "Existing source-register IDs"
+      assessment: "Concise claim-level evidence assessment and limitations"
+    rule: "Optional until claims are identified; do not assign one evidence score to an entire topic or dossier."
   source_requirements:
     type: list
     item_fields:
