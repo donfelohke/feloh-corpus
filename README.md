@@ -13,6 +13,8 @@ The FELOH Corpus is the shared source of record for identity, terminology, gover
 - [Master Research Programme Register](docs/MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md) — research ownership, status, source locations and execution priorities.
 - [FELOH Research & Documentation Programme Master](docs/FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md) — twelve-domain research architecture and methodology. **RESEARCH / PROGRAMME ARCHITECTURE**, not a claim of completed research.
 - [Master Topic Register](docs/MASTER-TOPIC-REGISTER.md) — controlled topic and dossier index.
+- [Expanded Cross-Disciplinary Subject Atlas](docs/EXPANDED-CROSS-DISCIPLINARY-SUBJECT-ATLAS-2026-12-12.md) — 77-domain discovery and coverage map spanning history, African development, education, beauty, aesthetics, AI/ML, networks, manufacturing and creative industries. Domain presence is not evidence of completed research.
+- [WARENA GNU Guix Foundation, Security, Configuration and Extensibility Research](docs/research/WARENA-GUIX-FOUNDATION-SECURITY-CONFIGURATION-EXTENSIBILITY-RESEARCH-2026-12-12.md) — current source-backed systems research; research only, with no host installation or deployment claimed.
 - [Core glossary](docs/glossary.md) · [Terminology and Translation Register](docs/TERMINOLOGY-AND-TRANSLATION-REGISTER.md) · [Domain map](docs/domain-map.md).
 
 ## Current research priorities
