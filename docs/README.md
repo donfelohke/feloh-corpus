@@ -171,3 +171,12 @@ This is a bounded historical terminology study, not a universal identity taxonom
 
 ## Portfolio technology and execution · 6 December 2026
 - [FELOH Technology & Tooling Execution Register](FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — pursuit-to-capability mapping, portfolio ownership, shared technology inventory, adoption gates and specialist repository boundaries.
+
+
+## Cross-disciplinary coverage · 12 December 2026
+
+- [Expanded Cross-Disciplinary Subject Atlas](EXPANDED-CROSS-DISCIPLINARY-SUBJECT-ATLAS-2026-12-12.md) — 77-domain discovery and coverage map. Atlas headings are navigation labels, not claims of completed research.
+
+## WARENA GNU Guix foundation research · 12 December 2026
+
+- [WARENA — GNU Guix Foundation, Security, Configuration and Extensibility Research](research/WARENA-GUIX-FOUNDATION-SECURITY-CONFIGURATION-EXTENSIBILITY-RESEARCH-2026-12-12.md) — source-backed research dossier covering the 2026 upstream security, configuration and extension articles; Guix architecture; comparison with Nix/NixOS and conventional distributions; threat model; hardware qualification; and a staged adoption roadmap. **RESEARCH / WORKING DOSSIER; no installation or deployment is claimed.**
