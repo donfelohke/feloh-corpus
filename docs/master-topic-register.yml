@@ -7,7 +7,7 @@ authority:
   programme_master: "docs/FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md"
   programme_register: "docs/MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md"
   constitution: "docs/F3L0H-SOVEREIGN-MASTER-CORPUS-2026-11-20.md"
-  human_readable: "docs/MASTER-TOPIC-REGISTER.md"
+  human_readable: "docs/MASTER-TOPIC-REGISTER.md"\n  operating_model: "docs/MASTER-TOPIC-REGISTRY-OPERATING-MODEL-2026-12-12.md"\n  record_contract: "docs/topic-registry-record-contract.yml"\n  discovery_atlas: "docs/expanded-subject-atlas.yml"
 practice_domains:
   - id: NAKEBUSEN
     role: ROOT
