@@ -1,0 +1,44 @@
+schema_version: 1
+inventory_id: FELOH-WAVE1-REPOSITORY-INVENTORY-2026-12-12
+date: "2026-12-12"
+status: "RESEARCH / DISCOVERY — PHASE A COMPLETE"
+authority:
+  corpus_manifest: "docs/corpus-manifest.yml"
+  master_topic_register: "docs/master-topic-register.yml"
+scope:
+  repositories_inventoried: 10
+  recursive_tree_truncated: false
+  counts_are: "Git tree entries and documentation-like text/configuration files; not counts of reviewed research sources"
+repositories:
+  - { name: "feloh-corpus", tree_entries: 234, documentation_like_files: 201, role: "Shared taxonomy, evidence standards, cross-domain research and programme governance", authority: "CORPUS_SHARED" }
+  - { name: "donfelohke.github.io", tree_entries: 129, documentation_like_files: 111, role: "Public website, public copy and web implementation", authority: "PUBLIC_IMPLEMENTATION" }
+  - { name: "WARENA", tree_entries: 107, documentation_like_files: 100, role: "Engineering, infrastructure and computing research", authority: "SPECIALIST" }
+  - { name: "Ikai", tree_entries: 93, documentation_like_files: 71, role: "Reflective-computing research and privacy boundaries", authority: "SPECIALIST" }
+  - { name: "NAKEBUSEN", tree_entries: 55, documentation_like_files: 51, role: "Specialist loc-care enterprise and operations", authority: "SPECIALIST_COMMERCIAL" }
+  - { name: "Genje", tree_entries: 50, documentation_like_files: 45, role: "Creative authorship, movement, sound and experience", authority: "SPECIALIST_CREATIVE" }
+  - { name: "dwl-guile", tree_entries: 45, documentation_like_files: 13, role: "GNU Guile/dwl source implementation", authority: "IMPLEMENTATION" }
+  - { name: "home-service-dwl-guile", tree_entries: 31, documentation_like_files: 11, role: "Guix Home service and configuration integration", authority: "IMPLEMENTATION" }
+  - { name: "Gallery", tree_entries: 26, documentation_like_files: 22, role: "Asset provenance, curation, rights, consent and publication governance", authority: "ASSET_GOVERNANCE" }
+  - { name: "donfelohke", tree_entries: 16, documentation_like_files: 13, role: "Public authorship and personal identity reference", authority: "IDENTITY_REFERENCE" }
+rules:
+  - "Do not create another repository for this programme."
+  - "feloh-corpus owns shared taxonomy, source/claim identifiers and cross-domain synthesis."
+  - "Specialist repositories own specialist detail and implementation evidence."
+  - "A discovered path is not proof that its contents are correct, current or reviewed."
+  - "Exact case-sensitive paths and inspected commit SHAs are required for verified path records."
+  - "Do not mark topics reviewed or maintained solely because a document exists."
+  - "Do not duplicate an existing source register, knowledge index or evidence method before inspecting it."
+phase_a:
+  complete:
+    - "All ten repositories listed"
+    - "Recursive tree inventory completed; no tree response was truncated"
+    - "Repository roles and ownership boundaries proposed"
+    - "Existing evidence, source-register and quality-system paths identified"
+  pending:
+    - "Full content review of candidate documentation"
+    - "48 topic and 27 dossier exact-path mapping"
+    - "Source-to-claim verification"
+    - "Formal dependencies and conflict register"
+    - "YAML/schema and link validation"
+    - "Independent editorial review"
+next_phase: "Wave 1B — inspect existing registries and map T/D records to exact paths"
