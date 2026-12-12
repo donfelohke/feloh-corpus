@@ -33,17 +33,18 @@ Earlier verb-based relationship wording is superseded. Its appearance in this da
 
 ## 2. Canonical public lockup
 
+**NAKEBUSEN · LOCS · ELDORET, KENYA**  
+**BEAUTIFUL ROOTS. CONSIDERED LOC CARE.**  
 **NAKEBUSEN · WARENA POWERED**  
 **GRACE · GRIT · GLORY | GENJE ZA WARENA**  
-**BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.**  
 **@donfelohke · #HisGenjeness**
 
-“Powered by WARENA” is an audience-facing explanatory gloss for the creative/technical relationship; it is not a literal translation of *za*. The lockup does not imply a corporate merger, subsidiary structure or transfer of ownership.
+“WARENA POWERED” attributes technical infrastructure and capability; it does not make WARENA a second NAKEBUSEN checkout or a public loc-care service category. **Beautiful Roots. Sovereign Systems.** remains a wider ecosystem expression; the NAKEBUSEN commercial promise is **Beautiful Roots. Considered Loc Care.**
 
 ## 3. Name and interpretation safeguards
 
 ### NAKEBUSEN
-NAKEBUSEN is the founder-chosen Turkana-rooted name associated with **“beautiful.”** This is the adopted brand meaning and founder-provided naming context. Exact spelling, pronunciation and morphology remain subject to fluent-speaker validation.
+NAKEBUSEN is the founder-selected Turkana-rooted name associated with **“beautiful.”** The exact written form `nakebusen` is attested in the 2014 African Storybook Ng'aturkana text *Ekapolon Kayanja Ka Nakookeng* (`apese nakebusen`). Ohta (1989) records related forms `abus` and `aberu nakebusyen`; Kinyua (2020) documents related `abusi` / `Nakabusian` forms in Turkana personal naming. Exact derivation among the forms, tone, pronunciation and the story's sentence-level gloss remain open. See the [canonical name evidence record](research-briefs/nakebusen-name-exploration-2026-11.md).
 
 Historical origin: **Kanamkemer / Lodwar, Turkana County, Kenya.**  
 Current loc-care operation: **Eldoret Town, Uasin Gishu County, Kenya.**  
@@ -78,11 +79,11 @@ Current approved public loc-care price presentation:
 
 | Service | Public price | Price type |
 |---|---:|---|
-| Retouch & Styling | **KES 700+** | Starting price |
-| Sisterlocs Retie | **KES 1,500+** | Starting price |
-| Artificial Locs Installation | **KES 3,500** | Fixed published price |
+| Retouch & Styling | **KES 700** | Fixed for listed scope |
+| Sisterlocs Retie | **KES 1,500** | Fixed for listed scope |
+| Artificial Locs Installation | **KES 3,500** | Fixed for listed scope |
 
-Final scope, additional work and any additional costs are agreed directly before work begins. Do not advertise braiding or shaving. **An enquiry does not confirm a booking.** Availability and final terms are agreed directly.
+All three prices are fixed for their listed service scopes. Artificial Locs Installation is mid-back length with materials included. Work outside the agreed scope must be explained and separately approved before proceeding. Braiding and nail care are private/on-demand enquiries, not public headline offers. Do not advertise shaving. **An enquiry does not confirm a booking.** Availability and final terms are agreed directly.
 
 The NAKEBUSEN specialist [service catalogue](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/service-catalogue.md) and the website [Public Facts Register](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/PUBLIC-FACTS-REGISTER.md) own the detailed publication controls. Do not copy operational payment numbers into this Corpus.
 
