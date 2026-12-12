@@ -17,6 +17,10 @@
 
 Governing directive: **EVERYTHING. CONNECTED. DOCUMENTED.** No claim that research is complete or that repositories were restructured.
 
+## African technology sovereignty and industrial capacity · 12 December 2026
+
+- [African Technology Sovereignty & Industrial Capacity Research Programme](AFRICAN-TECHNOLOGY-SOVEREIGNTY-AND-INDUSTRIAL-CAPACITY-PROGRAMME-2026-12-12.md) — country-by-country and sector-by-sector research on local design, manufacturing, software, AI, electronics, communications, robotics, energy, industrial value chains and regional capability. Kenya OSPO, KenStack and Konza are initial case studies. RESEARCH / PROGRAMME ARCHITECTURE.
+
 ## 0A. The Land Before Kenya · 11 December 2026
 
 - **[THE LAND BEFORE KENYA — Master Synthesis](THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md)** — comprehensive historical, geographical, commercial and civilisational research framework for the lands now called Kenya, situated within wider African and Indian Ocean systems. Covers deep-time chronology, Turkana–Nile–Kush–Nubia connections, peoples and migrations, Indian Ocean commerce, railway and LAPSSET logistics, heritage sites, evidence methodology and publication architecture. **RESEARCH / WORKING FRAMEWORK.**
@@ -181,6 +185,17 @@ This is a bounded historical terminology study, not a universal identity taxonom
 ## Cross-disciplinary coverage · 12 December 2026
 
 - [Expanded Cross-Disciplinary Subject Atlas](EXPANDED-CROSS-DISCIPLINARY-SUBJECT-ATLAS-2026-12-12.md) — 77-domain discovery and coverage map. Atlas headings are navigation labels, not claims of completed research.
+
+## Cross-project research work in review · 12 December 2026
+
+- [Corpus PR #164](https://github.com/donfelohke/feloh-corpus/pull/164) — Turkana lexical records and NAKEBUSEN naming evidence.
+- [Corpus PR #160](https://github.com/donfelohke/feloh-corpus/pull/160) — African technology sovereignty and industrial capacity.
+- [WARENA PR #89](https://github.com/donfelohke/WARENA/pull/89) — open AI/ML, decentralised networking and digital payment systems.
+- [NAKEBUSEN PR #66](https://github.com/donfelohke/NAKEBUSEN/pull/66) — loc-care hybrid access research.
+- [GENJE PR #63](https://github.com/donfelohke/Genje/pull/63) — Beauty Content & Experience programme.
+- [IKAI PR #59](https://github.com/donfelohke/Ikai/pull/59) — reflective surfaces, water mirrors and portal metaphors.
+
+These are review branches, not merged or deployed work. Review each specialist repository independently.
 
 ## WARENA GNU Guix foundation research · 12 December 2026
 
