@@ -3,18 +3,18 @@
 **Decision ID:** DEC-2026-11-30-001  
 **Date:** 2026-11-30  
 **Authority:** Founder-approved direction  
-**Status:** ADOPTED — repository implementation in review  
+**Status:** ADOPTED — public loc focus and private extras remain in force; price presentation superseded by 2026-12-02 owner decision  
 **Scope:** NAKEBUSEN service publication, private enquiry handling, website copy and historical advertising records
 
 ## Decision
 
-NAKEBUSEN's public commercial speciality is LOCS. The public service catalogue is limited to:
+NAKEBUSEN's public commercial speciality is LOCS. The public service catalogue is limited to the following three services. The price presentation below has been updated to reflect the later fixed-price owner decision dated 2026-12-02:
 
-- Retouch & Styling — KES 700+ starting price.
-- Sisterlocs Retie — KES 1,500+ starting price.
-- Artificial Locs Installation — KES 3,500 fixed published price.
+- Retouch & Styling — **KES 700 fixed** for the listed scope.
+- Sisterlocs Retie — **KES 1,500 fixed** for the listed scope.
+- Artificial Locs Installation — **KES 3,500 fixed** for the listed scope.
 
-The website may display the first two amounts without a plus sign only when the adjacent copy clearly states that they start at the prices shown. The Artificial Locs Installation price remains fixed at KES 3,500. No price change is authorised by this decision.
+All three prices are fixed for their listed service scopes. Do not use a plus sign, “from”, “starting at” or “kuanzia”. Work outside a listed scope must be explained and separately agreed before proceeding. The 2026-12-02 price decision supersedes the earlier starting-price presentation.
 
 ## Private beauty extras
 
@@ -23,7 +23,7 @@ The website may display the first two amounts without a plus sign only when the 
 - Facials: private enquiry only; acceptance requires confirmation of practitioner competence, products, contraindications, hygiene and suitability.
 - General hair care: private enquiry only; acceptance requires scope-specific confirmation of competence, tools, products, hygiene and availability.
 
-These capabilities do not become public service cards, website navigation, public price lines, campaign claims or footnotes. No historical nail price becomes current without separate owner approval. Private enquiry does not guarantee availability.
+These capabilities do not become public service cards, website navigation, public price lines, campaign claims or footnotes. No historical nail price becomes current without separate owner approval. Private enquiry does not guarantee availability. NAKEBUSEN remains a specialist loc-care enterprise; WARENA's technical capability is a distinct engineering/infrastructure practice, not a second NAKEBUSEN public service menu.
 
 ## Publication and editorial rules
 
