@@ -247,6 +247,47 @@ pull_requests_as_of_2026_12_12:
     title: "Reconcile corpus manifest, documentation register and map"
     state: "OPEN"
     handling: "Current-main reconciliation of the recursive inventory, audit register, map and research routes."
+pull_requests_current_as_of_2026_12_12:
+  - repository: "donfelohke/feloh-corpus"
+    number: 142
+    title: "Restore ecosystem programme on current main"
+    state: "OPEN_DRAFT"
+    handling: "Reconcile legacy ecosystem programme and cross-repository links with current practice boundaries."
+  - repository: "donfelohke/feloh-corpus"
+    number: 143
+    title: "Establish The Land Before Kenya historical evidence atlas"
+    state: "OPEN_DRAFT"
+    handling: "Older evidence-atlas branch; compare with #154 before deciding to close or rebase."
+  - repository: "donfelohke/feloh-corpus"
+    number: 144
+    title: "Establish World Today and Africa Today baseline atlas"
+    state: "OPEN_DRAFT"
+    handling: "Country and regional baseline; source and coverage review remains required."
+  - repository: "donfelohke/feloh-corpus"
+    number: 145
+    title: "Establish World History and African Heritage programme charter"
+    state: "OPEN_DRAFT"
+    handling: "Historical research programme; evidence and scope review remains required."
+  - repository: "donfelohke/feloh-corpus"
+    number: 147
+    title: "Document and reconcile imported FELOH technical-services report"
+    state: "OPEN"
+    handling: "Historical source archive and reconciliation; not a canonical implementation or service offer."
+  - repository: "donfelohke/feloh-corpus"
+    number: 148
+    title: "Reconcile FELOH identity, status and portfolio navigation"
+    state: "OPEN"
+    handling: "Older portfolio consolidation; reconcile against current README, manifest and specialist records before merge."
+  - repository: "donfelohke/feloh-corpus"
+    number: 153
+    title: "Establish Black International Solidarity Track C"
+    state: "OPEN"
+    handling: "Substantive research programme; source, claim and historiography review remains required."
+  - repository: "donfelohke/feloh-corpus"
+    number: 154
+    title: "Refresh The Land Before Kenya evidence atlas"
+    state: "OPEN_DRAFT"
+    handling: "Substantive zone-level research and source register; reconcile against current master synthesis before merge."
 ecosystem_alignment:
   last_updated: "2026-12-12"
   canonical_brand_platform: "docs/NAKEBUSEN-WARENA-BRAND-PLATFORM-2026-11-24.md"
