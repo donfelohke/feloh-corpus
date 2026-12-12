@@ -374,7 +374,7 @@ Reasons:
 
 ### Independent security reporting
 
-- LWN — [Four vulnerabilities in Guix (3 July 2026)](https://lwn.net/Articles/), reporting on the upstream advisory. Use the upstream advisory as the canonical security source.
+No independent secondary article is cited in this working edition. The upstream Guix security advisory remains the canonical source; add secondary reporting only when an exact article URL and its independent contribution have been verified.
 
 **Source discipline:** upstream blog posts and manuals establish documented project behaviour at their publication or revision. They do not establish current host state, successful WARENA deployment, or that a candidate extension is secure. Recheck live documentation and release notes before implementation.
 
