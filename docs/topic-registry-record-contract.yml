@@ -35,7 +35,6 @@ evidence_statuses:
   - OPINION
   - TESTIMONY
   - PROPOSAL
-  - UNKNOWN
 coverage_states:
   - UNASSESSED
   - DISCOVERED
