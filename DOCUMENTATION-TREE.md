@@ -171,3 +171,11 @@ Ownership: FELOH Corpus governs shared pursuit definitions, IDs, provenance and 
 
 ## Portfolio technology coordination · 6 December 2026
 - [FELOH Technology & Tooling Execution Register](docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — shared pursuit/activity/capability/tool method, cross-project technology inventory, ownership boundaries, adoption states and next evidence gates. Specialist repositories retain implementation authority.
+
+
+## AES / Sahel research records — 12 December 2026
+
+- `docs/AES-CONFEDERATION-RESEARCH-DOSSIER-2026-12-12.md` — AES confederal legal, institutional, security, governance and political-economy research.
+- `docs/AFRICA-EMERGING-DIPLOMATIC-REALIGNMENT-WEST-AFRICA-SAHEL-2026-12-11.md` — West Africa / Sahel diplomatic chronology.
+- `docs/WORLD-AFRICA-GEOPOLITICS-AND-GLOBAL-AFRICA-RESEARCH-EXPANSION-2026-12-11.md` — cross-cutting World & Africa Today research architecture.
+- `docs/source-register.md` and `docs/claim-register.md` — canonical AES source and bounded-claim records.
