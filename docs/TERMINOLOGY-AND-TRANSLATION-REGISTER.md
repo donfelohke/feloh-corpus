@@ -127,7 +127,7 @@ These examples demonstrate record separation; they do not replace the detailed s
 | WARENA | Authored interpretation + technical name | Authored English interpretation: **THE POWERFUL**. Technical expansion: **Warena Architecture Re Network/ed Artefact**. This expansion is not the etymology of the Sheng word. |
 | GENJE ZA WARENA | Brand / creative expression | Preferred creative identity. Do not assert a literal translation or collapse the separate GENJE and WARENA meanings. |
 | IKAI | Founder-provided proper-name interpretation | Recorded as a Turkana female name meaning **home**, attributed to the founder; independent linguistic/community validation is not claimed unless separately documented. |
-| NAKEBUSEN | Proper-name / naming research | Preserve the name and founder context. Do not publish an independently verified linguistic meaning until supporting language evidence is recorded. |
+| NAKEBUSEN | Proper-name / naming research + authored brand expression | Founder-selected Turkana-rooted name associated with beauty. Exact `nakebusen` is attested in contemporary Ng'aturkana text; Ohta (1989) and Kinyua (2020) document related forms. Preserve original spellings and source context; exact morphology, tone, pronunciation and sentence-level gloss remain open. See [canonical name evidence record](research-briefs/nakebusen-name-exploration-2026-11.md). |
 
 ## 8. Review and change control
 
