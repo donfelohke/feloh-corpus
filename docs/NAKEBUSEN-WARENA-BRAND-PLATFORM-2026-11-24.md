@@ -20,7 +20,7 @@ The current business-facing identity is **NAKEBUSEN · LOCS · ELDORET, KENYA**.
 
 The phrase **Beautiful Roots. Sovereign Systems.** remains a wider ecosystem expression; it is not the current NAKEBUSEN loc-care commercial headline. Older references below to NAKEBUSEN delivering practical digital services or operating a LOCS · DIGITAL dual practice are historical and superseded by this amendment. WARENA's technical capability and research belong to the WARENA repository.
 
-The name evidence status is also updated: Ohta (1989) documents related Turkana beauty forms; African Storybook (2014) contains the exact contemporary spelling `nakebusen`; Kinyua (2020) documents related forms in Turkana personal naming. Exact morphology, tone, pronunciation and sentence-level gloss remain open. See the [canonical NAKEBUSEN name evidence record](research-briefs/nakebusen-name-exploration-2026-11.md).
+The name evidence status is also updated: Ohta (1989) documents related Turkana beauty forms; African Storybook (2014) contains the exact contemporary spelling `nakebusen`; Kinyua (2020) documents related forms in Turkana personal naming. Exact morphology, tone, pronunciation and sentence-level gloss remain open. See the [canonical NAKEBUSEN name evidence record](research/TURKANA-LANGUAGE-LEXICAL-AND-NAKEBUSEN-NAMING-EVIDENCE-2026-12-12.md).
 
 ---
 
@@ -91,7 +91,7 @@ NAKEBUSEN is a specialist loc-care enterprise grounded in Turkana cultural prove
 
 NAKEBUSEN is grounded in the belief that beauty, dignity, knowledge and self-determination belong together.
 
-The enterprise began in Kanamkemer, Lodwar, Turkana County, and its loc-care practice now operates in Eldoret Town, Kenya. The founder-selected name is associated with beauty. Historical Turkana vocabulary, a contemporary Ng'aturkana text and academic personal-name research document related forms; the exact derivation, tone, pronunciation and sentence-level gloss remain open. See the [canonical name evidence record](research-briefs/nakebusen-name-exploration-2026-11.md).
+The enterprise began in Kanamkemer, Lodwar, Turkana County, and its loc-care practice now operates in Eldoret Town, Kenya. The founder-selected name is associated with beauty. Historical Turkana vocabulary, a contemporary Ng'aturkana text and academic personal-name research document related forms; the exact derivation, tone, pronunciation and sentence-level gloss remain open. See the [canonical name evidence record](research/TURKANA-LANGUAGE-LEXICAL-AND-NAKEBUSEN-NAMING-EVIDENCE-2026-12-12.md).
 
 NAKEBUSEN focuses on professional loc care, personal expression, craftsmanship and respectful customer relationships. It values the person, the work and the knowledge carried through the practice.
 
@@ -239,7 +239,7 @@ Wider ecosystem expression: GRACE · GRIT · GLORY | GENJE ZA WARENA · BEAUTIFU
 
 ## 11. Naming, etymology and cultural evidence policy
 
-- **NAKEBUSEN:** the founder-selected Turkana-rooted name is associated with beauty. Ohta (1989) records `abus` (“to be beautiful/pretty”, entry 75-87) and `aberu nakebusyen` (“beautiful woman”, entry 75-88). African Storybook's 2014 Ng'aturkana text *Ekapolon Kayanja Ka Nakookeng* contains the exact written form `nakebusen` in `apese nakebusen`. Kinyua (2020) documents related `abusi` / `Nakabusian` forms in Turkana personal naming. Exact morphology, tone, pronunciation, sentence-level gloss and the derivational relationship among these forms remain open. Do not invent a root breakdown or treat similar forms as interchangeable. See the [canonical evidence record](research-briefs/nakebusen-name-exploration-2026-11.md).
+- **NAKEBUSEN:** the founder-selected Turkana-rooted name is associated with beauty. Ohta (1989) records `abus` (“to be beautiful/pretty”, entry 75-87) and `aberu nakebusyen` (“beautiful woman”, entry 75-88). African Storybook's 2014 Ng'aturkana text *Ekapolon Kayanja Ka Nakookeng* contains the exact written form `nakebusen` in `apese nakebusen`. Kinyua (2020) documents related `abusi` / `Nakabusian` forms in Turkana personal naming. Exact morphology, tone, pronunciation, sentence-level gloss and the derivational relationship among these forms remain open. Do not invent a root breakdown or treat similar forms as interchangeable. See the [canonical evidence record](research/TURKANA-LANGUAGE-LEXICAL-AND-NAKEBUSEN-NAMING-EVIDENCE-2026-12-12.md).
 - **WARENA:** distinguish Kenyan Sheng usage and cultural associations from the owner-defined technical identity. Shared spelling or resonance does not prove historical etymology.
 - **GENJE:** treat as a living, context-sensitive Sheng expression. Attribute artist or community explanations to their speakers; do not collapse varied usage into one universal definition.
 - **GENJE ZA WARENA:** an authored creative signature expressing a relationship, not a literal corporate or linguistic claim.
