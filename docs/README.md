@@ -4,11 +4,9 @@
 
 **Authority rule:** the Corpus governs shared identity, cross-project relationships, evidence, provenance and navigation. Each specialist repository remains authoritative for its own business, engineering, research, creative and asset records.
 
-## African technology sovereignty and industrial capacity · 12 December 2026
-
-- [African Technology Sovereignty & Industrial Capacity Research Programme](AFRICAN-TECHNOLOGY-SOVEREIGNTY-AND-INDUSTRIAL-CAPACITY-PROGRAMME-2026-12-12.md) — country-by-country and sector-by-sector research on local design, manufacturing, software, AI, electronics, communications, robotics, energy, industrial value chains and regional capability. Kenya OSPO, KenStack and Konza are initial case studies. RESEARCH / PROGRAMME ARCHITECTURE.
-
 ## 0. Research programme master · 6 December 2026
+
+- [World & Africa Today — Geopolitics, Diplomacy and Global Africa (2026-12-11)](WORLD-AFRICA-GEOPOLITICS-AND-GLOBAL-AFRICA-RESEARCH-EXPANSION-2026-12-11.md) — cross-cutting research architecture for African country coverage, diplomacy, external powers, multipolarity, North Africa, Red Sea, migration, diaspora, political economy and technology. **RESEARCH / PROGRAMME EXPANSION; not a verified daily news digest.**
 
 - [FELOH Research & Documentation Programme Master](FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md) — twelve research domains, Kenya Decolonisation Dossier, comprador/elite analysis, methodology, priorities and principles. **RESEARCH / PROGRAMME ARCHITECTURE.**
 - [Master Research Programme Register](MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md) — domain status, existing documentation map, open leads and execution priorities.
@@ -32,6 +30,7 @@ These documents operationalise the History & Human Civilisation and Kenya Decolo
 ## 1. Current identity and authority
 - [Knowledge, Meaning & Systems Atlas (2026-12-02)](KNOWLEDGE-MEANING-SYSTEMS-ATLAS-2026-12-02.md) — shared interdisciplinary definitions, evidence boundaries, knowledge organisation and computing standards; specialist repositories retain domain authority.
 - [Core Glossary](glossary.md) · [Terminology, Naming & Translation Register](TERMINOLOGY-AND-TRANSLATION-REGISTER.md) · [Knowledge, Meaning Research Sources](KNOWLEDGE-MEANING-RESEARCH-SOURCES.md) — canonical terminology, translation-evidence protocol and curated scholarly/technical sources.
+- [NAKEBUSEN — Name, Meaning & Turkana Evidence](research-briefs/nakebusen-name-exploration-2026-11.md) — Ohta (1989), contemporary Ng'aturkana attestation, Kinyua (2020), morphology limits and speaker-validation programme.
 
 - [FELOH Canonical Research Synthesis · 27 November 2026](FELOH-CANONICAL-RESEARCH-SYNTHESIS-2026-11-27.md) — current shared identity, practice architecture, public boundaries and evidence vocabulary.
 - [Current identity clarification · 26 November 2026](IDENTITY-CANONICAL-CLARIFICATION-2026-11-26.md) — GRACE / GRIT / GLORY and the separate human-authorship role.

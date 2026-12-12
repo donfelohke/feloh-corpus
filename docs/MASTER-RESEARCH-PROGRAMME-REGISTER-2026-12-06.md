@@ -193,6 +193,19 @@ From prior evidence reviews and programme priorities:
 **Limitation:** This register maps intention and existing records. Presence of a row does not prove completed research, verified sources or implementation. Update through reviewable commits when domains advance.
 
 
+## 7. World & Africa Today — geopolitical expansion · 11 December 2026
+
+- [World & Africa Today — Geopolitics, Diplomacy and Global Africa](WORLD-AFRICA-GEOPOLITICS-AND-GLOBAL-AFRICA-RESEARCH-EXPANSION-2026-12-11.md) — cross-cutting research architecture for country-by-country coverage, AU/RECs/UNON, African diplomatic realignment, external powers, multipolarity, North Africa, Red Sea and Middle East, migration, Black diaspora, political economy, infrastructure and technology.
+- Governing links: T-13 The World Today; T-14 Africa Today; T-16 UN and global governance; T-03 Black internationalism; T-17 political economy; T-21 environment and materials; T-22/T-25 digital sovereignty and AI/ML.
+- Status: RESEARCH / PROGRAMME EXPANSION. The 100-subject index is a coverage checklist, not a completed research inventory. Country and event claims require dated primary-source verification.
+
+## 8. Change log addition · 11 December 2026
+
+| Date | Change |
+|---|---|
+| 2026-12-11 | Added cross-cutting World & Africa Today geopolitical research expansion; linked T-13/T-14/T-16 and related cross-cutting topics. Preserved the separate West Africa/Sahel diplomatic brief and the country-baseline atlas workstream. |
+
+
 ## 7. African technology sovereignty and industrial capacity · 12 December 2026
 
 | Programme | Authority | Status | Next work |

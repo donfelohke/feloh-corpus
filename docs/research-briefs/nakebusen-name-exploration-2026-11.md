@@ -1,106 +1,159 @@
-# NAKEBUSEN — Name Exploration
+# NAKEBUSEN — Name, Meaning & Turkana Evidence
 
-**FELOH Sovereign Corpus · Research brief**  
-**Date:** 11 November 2026  
-**Status:** RESEARCH · ARCHITECTURE APPROVED  
-**Related:** Brand Constitution · Glossary · Before Africa research programme
+**FELOH Sovereign Corpus · Canonical research record**  
+**Record ID:** FELOH-NAME-NAKEBUSEN-2026-12-12  
+**Updated:** 12 December 2026  
+**Status:** RESEARCH / DOCUMENTED HISTORICAL AND CONTEMPORARY ATTESTATIONS / MORPHOLOGY OPEN  
+**Shared evidence authority:** FELOH Corpus  
+**Commercial authority:** NAKEBUSEN repository
 
-## Approval record
+## 1. Canonical identity and scope
 
-This brief and its supporting documentation architecture were acknowledged and approved on 11 November 2026.
+**NAKEBUSEN** is the founder-selected name of the specialist loc-care enterprise and the sole commercial transaction interface.
 
-**Architecture confirmed:**
+- **Primary business identity:** NAKEBUSEN · LOCS · ELDORET, KENYA.
+- **Commercial promise:** Beautiful Roots. Considered Loc Care.
+- **Infrastructure attribution:** NAKEBUSEN · WARENA POWERED.
+- **Cultural/business provenance:** Kanamkemer, Lodwar, Turkana County, Kenya.
+- **Current and sole commercial operating base:** Eldoret Town, Uasin Gishu County, Kenya.
 
-- `feloh-corpus` — authoritative analysis, evidence and research status.
-- `NAKEBUSEN` — concise reference to the authoritative record.
-- `glossary.md` — discoverability and consistent terminology.
-- `DOCUMENTATION-TREE.md` — corpus navigation and document registration.
+Lodwar is provenance, not a current branch. WARENA is a distinct engineering and infrastructure practice, not a second NAKEBUSEN checkout or public salon service category. This research record addresses the name and its language evidence; the specialist repository owns service scope, prices, customer operations and publication.
 
-**Evidence boundary confirmed:** Turkana-rooted cultural association, community-reported meaning, unverified etymology.
+## 2. Research question
 
-**Standing distinction (to remain explicit in all future revisions):** the founder’s aesthetic interpretation of the name is **not** linguistic or morphological evidence.
+What do historical Turkana vocabulary, contemporary written Ng'aturkana and academic work on Turkana personal naming establish about the form **NAKEBUSEN** and its association with beauty? Which parts remain unverified?
 
-**Next research milestone (recommended):** obtain a primary-source or community-verified Turkana pronunciation and lexical analysis, with speaker attribution and permission to document it.
+The method separates:
+- exact written attestation;
+- related historical lexical forms;
+- academic analysis of related forms;
+- founder-selected brand meaning;
+- sentence-level translation;
+- pronunciation, tone and morphology;
+- the founder's personal naming account.
 
-No further repository changes are implied by the 11 November 2026 acknowledgement beyond the recording of this approval.
+These are connected evidence layers, not interchangeable proof.
+
+## 3. Evidence register
+
+### 3.1 Historical Turkana vocabulary — Ohta (1989)
+
+Itaru Ohta's *A Classified Vocabulary of the Turkana in Northwestern Kenya* records:
+
+| Entry | Recorded form | English gloss in source |
+|---|---|---|
+| 75-87 | `abus` | to be beautiful / pretty |
+| 75-88 | `aberu nakebusyen` | beautiful woman |
+
+The source also records the relevant woman-form vocabulary in its entry context. Preserve Ohta's original spelling and classification; do not silently modernise `nakebusyen` to `nakebusen`.
+
+**What this establishes:** historical documentation of Turkana beauty vocabulary and a related phrase form.
+
+**What it does not establish:** by itself, that the exact contemporary brand spelling `NAKEBUSEN` is the same historical headword or a one-to-one derivation.
+
+Source: Ohta, Itaru (1989), *A Classified Vocabulary of the Turkana in Northwestern Kenya*, *African Study Monographs*, Supplementary Issue 10, pp. 1–104. [Kyoto University repository record](https://doi.org/10.14989/68350) · [original PDF](https://repository.kulib.kyoto-u.ac.jp/bitstream/2433/68350/1/ASM_S_10_1.pdf).
+
+### 3.2 Contemporary written Ng'aturkana — African Storybook (2014)
+
+The Ng'aturkana edition of *Ekapolon Kayanja Ka Nakookeng* contains the exact written sequence:
+
+`apese nakebusen`
+
+Bibliographic attribution:
+- Author: Amana Yunus.
+- Translator: Simon Ipoo.
+- Illustrator: Natalie Propa.
+- Language: Ng'aturkana.
+- Publisher/platform: African Storybook.
+- Edition date: 2014.
+- Edition licence: Creative Commons Attribution 4.0, as credited by the source edition.
+- [Story edition](https://www.africanstorybook.org/newviewer/index.php?bt=3&dual=false&id=12922) · [downloadable booklet](https://www.africanstorybook.org/read/downloadbooklet.php?a=1&d=0&id=12922&layout=booklet).
+
+**What this establishes:** the exact spelling `nakebusen` occurs in a published contemporary Ng'aturkana text. This is a primary written attestation of the form, not merely an informal social-media claim.
+
+**Translation boundary:** the phrase is used in a context understood in the working research record as “beautiful girl”. The credited translator is the first attribution route for confirming the exact sentence-level gloss. Do not present the contextual gloss as independently checked against a parallel English edition until that check is completed.
+
+### 3.3 Academic Turkana anthroponymy — Kinyua (2020)
+
+Susan Wanjiku Kinyua's University of Nairobi MA research project, *A Morpho-semantic Study of Anthroponymy: Turkana Personal Names*, provides related academic evidence.
+
+The thesis:
+- discusses `abusi` as an infinitive meaning “to be beautiful”;
+- analyses the personal-name form `Na-ka-busi-an` as F-DM-beautiful-V (printed p. 30, example 14(c));
+- discusses `Nakabusian` as a beauty-related personal name (printed p. 30);
+- reviews nominal and locative gender marking and tone distinctions (printed pp. 23–24).
+
+Source: Kinyua, Susan Wanjiku (2020), *A Morpho-semantic Study of Anthroponymy: Turkana Personal Names*, MA Research Project, Department of Linguistics and Languages, University of Nairobi. [University of Nairobi repository PDF](https://erepository.uonbi.ac.ke/bitstream/handle/11295/154361/Kinyua%20S_A%20Morpho-semantic%20Study%20of%20Anthroponymy-%20Turkana%20Personal%20Names.pdf?sequence=1).
+
+**What this establishes:** independent academic documentation of related Turkana beauty vocabulary and naming forms.
+
+**What it does not establish:** that `Nakabusian`, `nakebusyen` and `nakebusen` are interchangeable spellings or one fully demonstrated derivational chain.
+
+### 3.4 Reference grammar — Dimmendaal (1983)
+
+Gerrit Jan Dimmendaal's *The Turkana Language* is the foundational reference grammar relevant to nominal gender, locative gender, number, tone and inflection. Kinyua (2020) draws on this analysis.
+
+A key caution: Kinyua distinguishes ordinary nominal gender marking from locative gender marking. The thesis summarises ordinary nominal feminine singular marking as `a-` and feminine plural as `na-`; the locative feminine form is tone-sensitive (`nà-` singular versus `na-` plural in the cited analysis). It is therefore inaccurate to claim that `na-` universally means “feminine singular”.
+
+Do not segment `nakebusen` from spelling alone. Analyse the exact construction, tone and form with a qualified Turkana linguist.
+
+## 4. Evidence assessment
+
+| Claim | Status | Reason |
+|---|---|---|
+| Turkana has documented vocabulary associated with being beautiful/pretty | DOCUMENTED | Ohta (1989), entry 75-87 |
+| Historical Turkana phrase `aberu nakebusyen` is glossed “beautiful woman” | DOCUMENTED | Ohta (1989), entry 75-88 |
+| Exact spelling `nakebusen` occurs in published Ng'aturkana text | DOCUMENTED | African Storybook (2014), *Ekapolon Kayanja Ka Nakookeng* |
+| `abusi` and `Nakabusian` are beauty-related forms in academic Turkana naming research | DOCUMENTED | Kinyua (2020), printed p. 30 |
+| NAKEBUSEN is founder-selected and associated with “beautiful” | FOUNDER-DEFINED / CORROBORATED ASSOCIATION | Founder naming context plus historical, contemporary and academic related evidence |
+| Exact morphology connecting `nakebusen`, `nakebusyen` and `Nakabusian` | OPEN | Requires specialist analysis of form, tone and derivation |
+| Exact spoken pronunciation and regional variation | OPEN | Requires attributed speaker checks |
+| Exact sentence-level gloss of the African Storybook occurrence | OPEN | Translator/speaker confirmation pending |
+| Founder’s personal Kanamkemer naming story | OPEN | First-person record not yet captured in founder-approved words |
+
+## 5. Defensible public wording
+
+> NAKEBUSEN is a founder-selected, Turkana-rooted name associated with beauty. The exact spelling `nakebusen` is attested in contemporary published Ng'aturkana text; historical and academic sources document related forms in Turkana beauty vocabulary and personal naming.
+
+This wording is stronger than “a possible association” but does not overclaim a settled morphology or historical derivation.
+
+Do not say:
+- that `nakebusen`, `nakebusyen` and `Nakabusian` are identical forms;
+- that the prefix `na-` always means feminine singular;
+- that Ohta's 1989 source contains the exact modern spelling `nakebusen`;
+- that the African Storybook phrase has a verified English gloss without translator/speaker confirmation;
+- that one speaker represents all Turkana dialects or communities;
+- that the name is an ancient pan-African term or a recovered ethnonym.
+
+## 6. Validation programme
+
+1. **Translator check:** where possible, ask Simon Ipoo to confirm the intended sentence-level meaning of `apese nakebusen` in the 2014 story.
+2. **Speaker checks:** seek consented readings and interpretations from 3–5 fluent Turkana speakers, including speakers familiar with Lodwar usage. Ask independently about `nakebusen`, `nakebusyen`, `Nakabusian` and `abusi`.
+3. **Phonology:** record pronunciation, vowel quality, tone and any recognised variants. Do not infer pronunciation from English spelling.
+4. **Morphology:** ask a qualified linguist to assess segmentation and derivation against Ohta (1989), Dimmendaal (1983) and Kinyua (2020).
+5. **Founder provenance:** record the founder's Kanamkemer naming account separately as first-person testimony, in the founder's approved words.
+6. **Rights and consent:** obtain permission before recording, quoting or publishing any speaker testimony. Record locality, date, language variety, context and preferred attribution.
+
+A small convenience sample is qualitative validation, not proof of consensus across Turkana speakers.
+
+## 7. Change control and repository relationship
+
+- This Corpus record owns the shared evidence assessment and source provenance.
+- [NAKEBUSEN's enterprise-facing name note](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/NAKEBUSEN-NAME-NOTE.md) is a concise derivative.
+- [NAKEBUSEN's Brand Foundation Dossier](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/NAKEBUSEN-BRAND-FOUNDATION-DOSSIER-2026-12-09.md) records the current business application.
+- Service names, fixed prices, public copy and operations remain controlled by the [NAKEBUSEN Service Catalogue](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/service-catalogue.md) and its dated owner decisions.
+
+Preserve prior versions and source attributions. New evidence should update this record with a dated change note rather than silently replacing historical forms.
+
+## 8. References
+
+1. Ohta, Itaru (1989). “A Classified Vocabulary of the Turkana in Northwestern Kenya.” *African Study Monographs*, Supplementary Issue 10, pp. 1–104. https://doi.org/10.14989/68350. Original PDF: https://repository.kulib.kyoto-u.ac.jp/bitstream/2433/68350/1/ASM_S_10_1.pdf.
+2. African Storybook (2014). *Ekapolon Kayanja Ka Nakookeng*. Amana Yunus (author), Simon Ipoo (translator), Natalie Propa (illustrator), Ng'aturkana. https://www.africanstorybook.org/newviewer/index.php?bt=3&dual=false&id=12922.
+3. Kinyua, Susan Wanjiku (2020). *A Morpho-semantic Study of Anthroponymy: Turkana Personal Names*. MA Research Project, University of Nairobi. https://erepository.uonbi.ac.ke/bitstream/handle/11295/154361/Kinyua%20S_A%20Morpho-semantic%20Study%20of%20Anthroponymy-%20Turkana%20Personal%20Names.pdf?sequence=1.
+4. Dimmendaal, Gerrit Jan (1983). *The Turkana Language*. Foris Publications.
 
 ---
 
-## 1. Canonical definition
-
-**NAKEBUSEN** is the parent enterprise and only commercial interface of the ecosystem. It brings beauty craft (LOCS · CROWN) and practical digital services (DIGITAL · WARENA) under one public identity.
-
-Current customer-facing proposition (recorded 31 October 2026):
-
-> **Beautiful Roots. Sovereign Systems.**  
-> *Craft, technology and culture rooted in African ingenuity.*
-
-It is mapped to the **GRACE** pillar (beauty, heritage, craft, human dignity) within the constitutional signature **GRACE · GRIT · GLORY**.
-
-## 2. Claimed linguistic association
-
-A secondary community source (Fazee’s World, Facebook, 3 February 2022) states:
-
-> “‘Nakebusen’ meaning beautiful in Turkana language. True to the word, Turkana women are beautiful, and so is the culture.”
-
-This claim is consistent with:
-- the brand’s emphasis on beauty and locs (“Beautiful Roots”)
-- the historical grounding in Lodwar / Kanamkemer, Turkana County
-- the continued acknowledgment of Turkana roots alongside the current Eldoret campaign location
-
-**Evidence status:** SECONDARY / UNVERIFIED against a published Turkana lexicon or formal linguistic analysis. No primary dictionary entry or specialist linguistic paper is currently recorded in the corpus. The claim is retained as a community association that the brand has operationalised, not as settled etymology.
-
-**Standing rule:** Founder aesthetic interpretation of the name is not linguistic or morphological evidence.
-
-## 3. Morphological and brand character
-
-The name is multisyllabic, rhythmic and phonetically accessible in Kenyan English and Swahili-influenced registers. It functions as a proprietary mark while remaining pronounceable in local contexts.
-
-Within the ecosystem name set it occupies a distinct register:
-
-| Name | Character | Primary domain |
-|------|-----------|----------------|
-| NAKEBUSEN | Warm, rooted, human-facing | Commerce + beauty craft |
-| WARENA | Sharp, technical, systemic | Infrastructure |
-| GENJE | Energetic, cultural, embodied | Creative practice |
-| IKAI | Quiet, reflective, precise | Research |
-| FELOH | Personal, generative, authored | Human practice |
-
-## 4. Brand versus historical naming discipline
-
-The Before Africa research programme (corpus master dossier) requires clear separation between:
-
-- verified historical and linguistic evidence about continental or regional names, and
-- brand interpretation and campaign language.
-
-NAKEBUSEN is treated as an **authored brand name** with deliberate cultural grounding in Turkana practice. It is **not** presented as a recovered pre-colonial continental or regional ethnonym. This position is consistent with the research commitments: celebrate specific living cultures with attribution; refuse generic or unsupported origin claims.
-
-## 5. Geographic and operational life of the name
-
-- Historical presence: “Nakebusen 023 Beauty Lounge” (Facebook), associated with Lodwar / Kanamkemer.
-- Current public campaign location: Eldoret Town / Karibu Mdosi.
-- Turkana roots remain explicitly acknowledged in documentation and public messaging.
-- Dual practice under one commercial face: LOCS · CROWN and DIGITAL · WARENA.
-
-## 6. Working position
-
-**NAKEBUSEN** is a constructed yet culturally situated name. Its strongest available claim links it to the Turkana language with the meaning “beautiful.” The brand has fully operationalised that association through the proposition “Beautiful Roots. Sovereign Systems.” and through its dual practice of loc craft and sovereign digital systems.
-
-It is neither presented as an ancient universal name nor as a purely abstract invention. It sits between: an authored identity that draws legitimacy from a specific place (Turkana/Lodwar), a claimed linguistic association (beautiful), and a clear operational role (the only commercial face of the ecosystem).
-
-## 7. Open questions and next milestone
-
-1. Formal linguistic confirmation or refinement from a Turkana speaker or specialist source (primary-source or community-verified pronunciation and lexical analysis, with speaker attribution and permission to document it).
-2. Explicit founder record of the coining process and intention (if available and distinct from aesthetic interpretation).
-3. Decision whether the secondary “beautiful” claim should be elevated, further qualified, or left as community association in public materials.
-
-## Evidence labels
-
-- Brand definition and commercial role: **VERIFIED** (corpus glossary + Brand Constitution).
-- Turkana “beautiful” association: **SECONDARY / UNVERIFIED** (community source, 2022).
-- Geographic roots: **CORROBORATED** (public presence + documentation).
-- Documentation architecture: **APPROVED** (11 November 2026).
-- Overall status of this note: **RESEARCH**.
-
----
-**Maintainer:** FELOH Sovereign Corpus · **Author context:** Felix Lwova / Don Feloh · **Date:** 11 November 2026 · **Approval recorded:** 11 November 2026
+**Maintainer:** FELOH Sovereign Corpus  
+**Human authorship:** Felix Lwova · Don Feloh · @donfelohke  
+**Last evidence update:** 12 December 2026
