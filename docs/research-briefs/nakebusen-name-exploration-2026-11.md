@@ -66,6 +66,7 @@ Bibliographic attribution:
 - Language: Ng'aturkana.
 - Publisher/platform: African Storybook.
 - Edition date: 2014.
+- Edition licence: Creative Commons Attribution 4.0, as credited by the source edition.
 - [Story edition](https://www.africanstorybook.org/newviewer/index.php?bt=3&dual=false&id=12922) · [downloadable booklet](https://www.africanstorybook.org/read/downloadbooklet.php?a=1&d=0&id=12922&layout=booklet).
 
 **What this establishes:** the exact spelling `nakebusen` occurs in a published contemporary Ng'aturkana text. This is a primary written attestation of the form, not merely an informal social-media claim.
