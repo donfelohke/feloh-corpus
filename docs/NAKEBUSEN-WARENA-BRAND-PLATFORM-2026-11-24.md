@@ -81,7 +81,7 @@ Use the hierarchy in this order. Do not give WARENA or GENJE equal commercial pr
 **Positioning statement:**  
 NAKEBUSEN is a specialist loc-care enterprise grounded in Turkana cultural provenance, beauty, craftsmanship and dignity. It operates in Eldoret, Kenya, with Kanamkemer/Lodwar as its origin and provenance. WARENA provides distinct engineering and infrastructure capability; it does not turn NAKEBUSEN into a general technology-services marketplace.
 
-**Differentiation:** NAKEBUSEN connects physical craft and practical technology without treating either as decoration. Its commercial identity remains clear, its technical capability is attributable, and its creative and research practices retain their own boundaries.
+**Differentiation:** NAKEBUSEN concentrates on loc-care craft, transparent scope, fixed public prices and respectful customer relationships. WARENA supplies a distinct engineering/infrastructure capability; its technical work is not a second NAKEBUSEN service category.
 
 **Brand promise:** To honour the individual, respect the craft, communicate honestly and build with intention.
 
@@ -91,7 +91,7 @@ NAKEBUSEN is a specialist loc-care enterprise grounded in Turkana cultural prove
 
 NAKEBUSEN is grounded in the belief that beauty, dignity, knowledge and self-determination belong together.
 
-The enterprise began in Kanamkemer, Lodwar, Turkana County, and its loc-care practice now has an operating presence in Eldoret Town, Kenya. Its name is understood by its founder as “Beautiful”; that founder-provided interpretation is part of the brand's identity and should not be presented as a fully verified dictionary definition until supported by appropriate Turkana linguistic evidence.
+The enterprise began in Kanamkemer, Lodwar, Turkana County, and its loc-care practice now operates in Eldoret Town, Kenya. The founder-selected name is associated with beauty. Historical Turkana vocabulary, a contemporary Ng'aturkana text and academic personal-name research document related forms; the exact derivation, tone, pronunciation and sentence-level gloss remain open. See the [canonical name evidence record](research-briefs/nakebusen-name-exploration-2026-11.md).
 
 NAKEBUSEN focuses on professional loc care, personal expression, craftsmanship and respectful customer relationships. It values the person, the work and the knowledge carried through the practice.
 
@@ -101,7 +101,7 @@ GENJE ZA WARENA expresses the creative energy around sound, movement, code and e
 
 The work is connected by one conviction: people should be able to honour where they come from while developing the freedom and capability to shape what comes next.
 
-**Beautiful Roots. Sovereign Systems.**
+**Beautiful Roots. Sovereign Systems.** remains a wider ecosystem expression. NAKEBUSEN's current commercial promise is **Beautiful Roots. Considered Loc Care.**
 
 ## 5. Purpose, vision, mission and promise
 
@@ -164,7 +164,7 @@ The practice rejects involuntary profiling, face identification, beauty scoring,
 
 ## 8. Audience and relationships
 
-NAKEBUSEN serves people seeking thoughtful loc care and practical digital services. Public communication should remain welcoming and accessible, without assuming that heritage, gender, age, technical expertise or cultural identity determines a person's needs.
+NAKEBUSEN serves people seeking thoughtful loc care. Public communication should remain welcoming and accessible, without assuming that heritage, gender, age, profession or cultural identity determines a person's needs.
 
 Community is not a decorative marketing term. It refers to real relationships, fair dealing, knowledge exchange, responsible service and contribution. Do not publish impact numbers, testimonials, partnerships or community outcomes unless they are documented and approved.
 
@@ -190,19 +190,17 @@ Community is not a decorative marketing term. It refers to real relationships, f
 
 ### About NAKEBUSEN
 
-**Beautiful Roots. Sovereign Systems.**
+**Beautiful Roots. Considered Loc Care.**
 
-NAKEBUSEN is a contemporary African enterprise grounded in beauty, heritage, craftsmanship and practical technology.
+NAKEBUSEN is a specialist loc-care enterprise in Eldoret, Kenya, with cultural and business provenance in Kanamkemer, Lodwar, Turkana County. It provides focused loc maintenance, retie and installation services through clear fixed prices, agreed scope and respectful customer care.
 
-Beginning in Kanamkemer, Lodwar, Turkana County, and operating in Eldoret Town, NAKEBUSEN brings together professional loc care and practical digital services. It values individuality, cultural identity, thoughtful craftsmanship and meaningful relationships.
-
-Powered by WARENA, its digital practice extends into libre-first, local-first and understandable systems. NAKEBUSEN exists to serve people, honour their roots and create opportunities through craft and technology.
+The name is founder-selected and Turkana-rooted, with documented contemporary written use of `nakebusen` and related historical and academic beauty vocabulary. Exact morphology and pronunciation remain under linguistic verification. NAKEBUSEN values dignity, craft, clarity, consistency and integrity.
 
 ### About WARENA
 
 **Freedom Is a System.**
 
-WARENA is the technical capability and systems-engineering practice behind NAKEBUSEN DIGITAL. Its work explores GNU/Linux, free software, infrastructure, networking, reproducible computing and practical technical enablement.
+WARENA is a distinct engineering and infrastructure practice. Its work explores GNU/Linux, free software, infrastructure, networking, reproducible computing and practical technical enablement. WARENA is not a public NAKEBUSEN salon service category or second checkout.
 
 WARENA believes technology should be understandable, maintainable, recoverable and accessible to the people who depend upon it. It develops capability with a preference for libre software, open standards, local control and human decision-making.
 
@@ -228,14 +226,16 @@ His work is guided by human authorship, technological freedom, cultural continui
 
 ### Short enterprise description
 
-NAKEBUSEN is an African-rooted enterprise connecting beauty, heritage, craftsmanship and practical technology. Loc care and digital services. WARENA POWERED.
+NAKEBUSEN is a specialist loc-care enterprise in Eldoret, Kenya. Beautiful Roots. Considered Loc Care. NAKEBUSEN · WARENA POWERED.
 
 ### Social signature
 
+NAKEBUSEN · LOCS · ELDORET, KENYA  
+BEAUTIFUL ROOTS. CONSIDERED LOC CARE.  
 NAKEBUSEN · WARENA POWERED  
-GRACE · GRIT · GLORY | GENJE ZA WARENA  
-BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.  
 @donfelohke · #HisGenjeness
+
+Wider ecosystem expression: GRACE · GRIT · GLORY | GENJE ZA WARENA · BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.
 
 ## 11. Naming, etymology and cultural evidence policy
 
