@@ -8,7 +8,8 @@ repository:
   name: "donfelohke/feloh-corpus"
   default_branch: "main"
   role: "Canonical governance, shared terminology, architecture, and decision provenance"
-  inventory_status: "PARTIAL: README inspected; full tree and workflows not yet audited"
+  inventory_status: "PARTIAL: all ten repository front doors and selected workflows/PRs reviewed 2026-12-12; full recursive tree and branch-protection audit pending"
+  last_audited: "2026-12-12"
 canonical_rules:
   - "Do not replace a canonical document without inspecting its current content and authority."
   - "A claim is not an implementation."
@@ -80,6 +81,13 @@ topic_registers:
     Master Topic Register v2.0 assigns unique IDs T-01–T-48 and dossiers D-49–D-75,
     maps to the 12 research programme domains, and preserves the four practice domains.
     The 2026-12-06 source-taxonomy reconciliation is recorded at docs/MASTER-TAXONOMY-RECONCILIATION-2026-12-06.md. Full topic-by-topic source coverage remains incomplete. Do not maintain competing master taxonomies.
+current_research_records:
+  expanded_subject_atlas: "docs/EXPANDED-CROSS-DISCIPLINARY-SUBJECT-ATLAS-2026-12-12.md"
+  warena_guix_foundation_research: "docs/research/WARENA-GUIX-FOUNDATION-SECURITY-CONFIGURATION-EXTENSIBILITY-RESEARCH-2026-12-12.md"
+  world_africa_geopolitics: "docs/WORLD-AFRICA-GEOPOLITICS-AND-GLOBAL-AFRICA-RESEARCH-EXPANSION-2026-12-11.md"
+  nakebusen_name_evidence: "docs/research-briefs/nakebusen-name-exploration-2026-11.md"
+  african_economic_sovereignty: "docs/research/african-economic-sovereignty/AFRICAN-ECONOMIC-SOVEREIGNTY-COMPARATIVE-ASSESSMENT-2026-12-06.md"
+  land_before_kenya_master_synthesis: "docs/THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md"
 evidence_policy:
   evidence_statuses:
     - VERIFIED
@@ -126,7 +134,7 @@ open_questions:
   - "Confirm licensing and attribution rules for each content class."
   - "Choose a static-site and search implementation only after inspecting existing Pages configuration."
 ecosystem_alignment:
-  last_updated: "2026-12-06"
+  last_updated: "2026-12-12"
   canonical_brand_platform: "docs/NAKEBUSEN-WARENA-BRAND-PLATFORM-2026-11-24.md"
   nakebusen_name_evidence_record: "docs/research-briefs/nakebusen-name-exploration-2026-11.md"
   nakebusen_name_evidence_last_updated: "2026-12-12"
