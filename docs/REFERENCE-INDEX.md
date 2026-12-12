@@ -9,6 +9,7 @@ This is the comprehensive inventory of research, governance and specialist recor
 - [WARENA GNU Guix Foundation, Security, Configuration and Extensibility Research](research/WARENA-GUIX-FOUNDATION-SECURITY-CONFIGURATION-EXTENSIBILITY-RESEARCH-2026-12-12.md) — working systems research and comparative evaluation.
 - [World & Africa Today — Geopolitics, Diplomacy and Global Africa](WORLD-AFRICA-GEOPOLITICS-AND-GLOBAL-AFRICA-RESEARCH-EXPANSION-2026-12-11.md) — cross-cutting geopolitical programme, not a live news digest.
 - [NAKEBUSEN Name, Meaning and Turkana Evidence](research-briefs/nakebusen-name-exploration-2026-11.md) — written attestations, historical context and unresolved linguistic questions.
+- [Turkana Language, Lexical Records and NAKEBUSEN Naming Evidence](research/TURKANA-LANGUAGE-LEXICAL-AND-NAKEBUSEN-NAMING-EVIDENCE-2026-12-12.md) — source-by-source comparison; written occurrence is not a definitive dictionary gloss or etymology.
 - [African Economic Sovereignty Comparative Assessment](research/african-economic-sovereignty/AFRICAN-ECONOMIC-SOVEREIGNTY-COMPARATIVE-ASSESSMENT-2026-12-06.md) — comparative research baseline.
 - [The Land Before Kenya — Master Synthesis](THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md) — living historical research framework; not a completed account.
 - [NAKEBUSEN Brand Foundation and Research Quality Overhaul](https://github.com/donfelohke/NAKEBUSEN/tree/main/docs) — specialist business and evidence records.
