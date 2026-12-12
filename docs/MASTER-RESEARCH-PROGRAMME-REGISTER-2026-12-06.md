@@ -193,7 +193,7 @@ From prior evidence reviews and programme priorities:
 **Limitation:** This register maps intention and existing records. Presence of a row does not prove completed research, verified sources or implementation. Update through reviewable commits when domains advance.
 
 
-## 13. African technology sovereignty and industrial capacity · 12 December 2026
+## 7. African technology sovereignty and industrial capacity · 12 December 2026
 
 | Programme | Authority | Status | Next work |
 |---|---|---|---|
