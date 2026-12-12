@@ -183,3 +183,10 @@ This is a bounded historical terminology study, not a universal identity taxonom
 ## WARENA GNU Guix foundation research · 12 December 2026
 
 - [WARENA — GNU Guix Foundation, Security, Configuration and Extensibility Research](research/WARENA-GUIX-FOUNDATION-SECURITY-CONFIGURATION-EXTENSIBILITY-RESEARCH-2026-12-12.md) — source-backed research dossier covering the 2026 upstream security, configuration and extension articles; Guix architecture; comparison with Nix/NixOS and conventional distributions; threat model; hardware qualification; and a staged adoption roadmap. **RESEARCH / WORKING DOSSIER; no installation or deployment is claimed.**
+
+
+## 0B. Alliance of Sahel States (AES) · 12 December 2026
+
+- **[AES Confederation, Sovereignty and Regional Integration Research Dossier](AES-CONFEDERATION-RESEARCH-DOSSIER-2026-12-12.md)** — dedicated evidence synthesis on the Burkina Faso–Mali–Niger confederation, its treaty and legal implementation, ECOWAS/WAEMU relationships, security and human security, political governance, public finance, monetary claims, minerals, food, energy, trade corridors and external partnerships. **RESEARCH / INITIAL EVIDENCE SYNTHESIS; no overall performance verdict.**
+- [Africa’s Emerging Diplomatic Realignment](AFRICA-EMERGING-DIPLOMATIC-REALIGNMENT-WEST-AFRICA-SAHEL-2026-12-11.md) — focused West Africa/Sahel diplomatic chronology and Ghana–Burkina Faso–Botswana context.
+- AES source records: [source register](source-register.md) · [bounded claim register](claim-register.md).
