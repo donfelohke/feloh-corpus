@@ -187,6 +187,16 @@ pull_requests_as_of_2026_12_03:
     state: "OPEN"
 pull_requests_as_of_2026_12_12:
   - repository: "donfelohke/feloh-corpus"
+    number: 141
+    title: "Establish FELOH documentation register and audit baseline"
+    state: "OPEN_DRAFT"
+    handling: "Superseded by the current-main register/manifest reconciliation in #165; close after #165 merges."
+  - repository: "donfelohke/feloh-corpus"
+    number: 162
+    title: "Refresh corpus map and manifest for December research"
+    state: "OPEN"
+    handling: "Superseded by the fuller register/manifest reconciliation in #165; close after #165 merges."
+  - repository: "donfelohke/feloh-corpus"
     number: 142
     title: "Restore ecosystem programme on current main"
     state: "OPEN_DRAFT"
@@ -227,10 +237,10 @@ pull_requests_as_of_2026_12_12:
     state: "OPEN_DRAFT"
     handling: "Substantive zone-level research and source register; reconcile against current master synthesis before merge."
   - repository: "donfelohke/feloh-corpus"
-    number: 163
-    title: "Refresh corpus map and manifest for December research"
+    number: 165
+    title: "Reconcile corpus manifest, documentation register and map"
     state: "OPEN"
-    handling: "Current documentation-map, manifest and audit-register reconciliation."
+    handling: "Current-main reconciliation of the recursive inventory, audit register, map and research routes."
 ecosystem_alignment:
   last_updated: "2026-12-12"
   canonical_brand_platform: "docs/NAKEBUSEN-WARENA-BRAND-PLATFORM-2026-11-24.md"
