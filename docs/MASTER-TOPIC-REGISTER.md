@@ -287,7 +287,7 @@ These stay **individually identifiable**; they are not extra disciplines.
 
 | ID | Programme / dossier | Status |
 |----|---------------------|--------|
-| D-49 | Turkana Basin: human origins & chronology | RESEARCH — distinguish deep-time archaeology from living-community ancestry |
+| D-49 | Turkana Basin: human origins & chronology | RESEARCH |
 | D-50 | Missing pages of world history & Black heritage | RESEARCH |
 | D-51 | Black intellectual genealogies | PROPOSED |
 | D-52 | Comprador mentalities & Black elite | PROPOSED |
@@ -318,6 +318,8 @@ These stay **individually identifiable**; they are not extra disciplines.
 ---
 
 ## PART XI — Cross-cutting governance registers
+
+**D-49 methodological boundary:** Archaeological evidence from the Turkana Basin documents deep-time environments, hominins and material culture. It does not by itself establish the direct ancestry of contemporary Turkana communities. Keep archaeology, population history, language affiliation, oral traditions and present-day identity as distinct evidence classes; see the [Turkana lexical and naming evidence dossier](research/TURKANA-LANGUAGE-LEXICAL-AND-NAKEBUSEN-NAMING-EVIDENCE-2026-12-12.md).
 
 Maintain as systems, not topics: Master Topic · Subtopic · Research Programme · Project · Document · Repository · Source · Evidence · Citation · Terminology · Definitions · People/Biography · Institutions · Geography · Chronology · Events · Dataset · Software/Tooling · Hardware · Standards · Licensing · IP · Decision · Proposal · Conflict · Risk · Gap · Roadmap · Change · Preservation.
 
