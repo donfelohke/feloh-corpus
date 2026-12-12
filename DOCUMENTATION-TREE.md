@@ -184,3 +184,11 @@ The following current records extend the research map. Their status is stated in
 - [NAKEBUSEN Brand Foundation Dossier](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/NAKEBUSEN-BRAND-FOUNDATION-DOSSIER-2026-12-09.md) — business identity, evidence and verification register.
 - [NAKEBUSEN Research and Quality Overhaul](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/NAKEBUSEN-RESEARCH-AND-QUALITY-OVERHAUL-2026-12-12.md) — research and implementation specification; not an operational deployment claim.
 
+
+
+## 16. AES Confederation and regional sovereignty research · 12 December 2026
+
+- [AES Confederation, Sovereignty and Regional Integration Research Dossier](docs/AES-CONFEDERATION-RESEARCH-DOSSIER-2026-12-12.md) — legal formation, treaty, ECOWAS/WAEMU relations, security and human security, governance, public finance, minerals, agriculture, energy, trade corridors and external partnerships.
+- Related chronology: [Africa’s Emerging Diplomatic Realignment](docs/AFRICA-EMERGING-DIPLOMATIC-REALIGNMENT-WEST-AFRICA-SAHEL-2026-12-11.md).
+- Evidence: source IDs SRC-AES-20261212-001–009 and bounded claims CLM-AES-20261212-001–007.
+- Status: RESEARCH / INITIAL EVIDENCE SYNTHESIS. Do not infer implementation or overall performance from treaty text, official statements or a single independent assessment.
