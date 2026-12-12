@@ -173,3 +173,11 @@ This is a bounded historical terminology study, not a universal identity taxonom
 
 ## Portfolio technology and execution · 6 December 2026
 - [FELOH Technology & Tooling Execution Register](FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — pursuit-to-capability mapping, portfolio ownership, shared technology inventory, adoption gates and specialist repository boundaries.
+
+
+## 0B. Alliance of Sahel States (AES) · 12 December 2026
+
+- **[AES Confederation, Sovereignty and Regional Integration Research Dossier](AES-CONFEDERATION-RESEARCH-DOSSIER-2026-12-12.md)** — dedicated evidence synthesis on the Burkina Faso–Mali–Niger confederation, its treaty and legal implementation, ECOWAS/WAEMU relationships, security and human security, political governance, public finance, monetary claims, minerals, food, energy, trade corridors and external partnerships. **RESEARCH / INITIAL EVIDENCE SYNTHESIS; no overall performance verdict.**
+- [Africa’s Emerging Diplomatic Realignment](AFRICA-EMERGING-DIPLOMATIC-REALIGNMENT-WEST-AFRICA-SAHEL-2026-12-11.md) — focused West Africa/Sahel diplomatic chronology and Ghana–Burkina Faso–Botswana context.
+- AES source records: [source register](source-register.md) · [bounded claim register](claim-register.md).
+
