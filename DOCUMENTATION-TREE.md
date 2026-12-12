@@ -71,8 +71,6 @@ Native-first, libre-first, local-first. JavaScript and web technologies are proh
 
 The [Twelve Research Areas programme](research/PROGRAMME-12-RESEARCH-AREAS-2026-10-30.md) is a source-discovery and work-planning taxonomy. It is not an organizational hierarchy and does not alter the four practice domains.
 
-Research programmes are not domains
-
 Before Africa, BLACKS: THE DOCS & DATA, Sages & Knowledge Traditions, Peoples, Lands & Civilisations and programme topic taxonomies belong in research indexes. They do not create new practice domains.
 
 ## 7. Evidence and maturity
@@ -151,11 +149,6 @@ All material remains RESEARCH unless a specific claim or deliverable has its own
 - Status: literature synthesis / RESEARCH. No new fieldwork, interviews, community archive, genomic analysis or deployment is claimed.
 
 - Canonical source of record: FELOH Corpus research dossiers under `docs/research/`.
-- Oruka Sage Philosophy: primary texts, project method, critical debates, gender representation and translation.
-- Turkana intellectual history: oral memory, pastoral reasoning, ecological knowledge, language, social institutions and community-governed research.
-- African deep-time population evidence: Takarkori and southern African ancient genomes, with sample limits and strict separation of genetic ancestry from present-day identity.
-- Specialist interpretation: IKAI links participant authority and knowledge governance; GENJE links oral/cultural memory to contemporary creative provenance. WARENA is not assigned ownership of this historical research.
-- Status: literature synthesis / RESEARCH. No new fieldwork, interviews, community archive, genomic analysis or deployment is claimed.
 
 ## 8. Technology Atlas and pursuit-to-capability architecture — 2026-12-06
 
@@ -173,7 +166,7 @@ Ownership: FELOH Corpus governs shared pursuit definitions, IDs, provenance and 
 - [FELOH Technology & Tooling Execution Register](docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — shared pursuit/activity/capability/tool method, cross-project technology inventory, ownership boundaries, adoption states and next evidence gates. Specialist repositories retain implementation authority.
 
 
-## 13. Research and programme additions · 12 December 2026
+## 15. Research and programme additions · 12 December 2026
 
 The following current records extend the research map. Their status is stated in each document; a link or programme entry is not evidence that the work is complete.
 
