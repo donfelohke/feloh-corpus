@@ -6,6 +6,8 @@
 
 ## 0. Research programme master · 6 December 2026
 
+- [World & Africa Today — Geopolitics, Diplomacy and Global Africa (2026-12-11)](WORLD-AFRICA-GEOPOLITICS-AND-GLOBAL-AFRICA-RESEARCH-EXPANSION-2026-12-11.md) — cross-cutting research architecture for African country coverage, diplomacy, external powers, multipolarity, North Africa, Red Sea, migration, diaspora, political economy and technology. **RESEARCH / PROGRAMME EXPANSION; not a verified daily news digest.**
+
 - [FELOH Research & Documentation Programme Master](FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md) — twelve research domains, Kenya Decolonisation Dossier, comprador/elite analysis, methodology, priorities and principles. **RESEARCH / PROGRAMME ARCHITECTURE.**
 - [Master Research Programme Register](MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md) — domain status, existing documentation map, open leads and execution priorities.
 - [Research programme update note](RESEARCH-PROGRAMME-UPDATE-2026-12-06.md) — what changed / what did not.
