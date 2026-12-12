@@ -4,6 +4,8 @@
 **Status:** LIVE working index · RESEARCH taxonomy  
 **Authority:** [FELOH Research & Documentation Programme Master](FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md) · [Master Research Programme Register](MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md) · [F3L0H Sovereign Master Corpus](F3L0H-SOVEREIGN-MASTER-CORPUS-2026-11-20.md)  
 **Machine-readable companion:** [master-topic-register.yml](master-topic-register.yml)  
+**Registry operating model:** [Master Topic Registry Operating Model](MASTER-TOPIC-REGISTRY-OPERATING-MODEL-2026-12-12.md) · [Record contract](topic-registry-record-contract.yml)  
+**Discovery atlas:** [Expanded Cross-Disciplinary Subject Atlas](EXPANDED-CROSS-DISCIPLINARY-SUBJECT-ATLAS-2026-12-12.md)
 **Taxonomy reconciliation:** [Master Taxonomy Reconciliation — 6 December 2026](MASTER-TAXONOMY-RECONCILIATION-2026-12-06.md)  
 **Archived source taxonomy:** [Full 48-topic / 27-dossier source snapshot](archive/MASTER-TOPIC-TAXONOMY-SOURCE-2026-12-06.md)  
 **Evidence rule:** [EVIDENCE-AND-EDITORIAL-STANDARDS.md](../EVIDENCE-AND-EDITORIAL-STANDARDS.md)
@@ -34,20 +36,20 @@ This is the **canonical subject index** for FELOH research and documentation. It
 
 | Programme domain | Primary topic IDs |
 |------------------|-------------------|
-| I History & Human Civilisation | T-01, T-02, T-49 |
-| II Black Heritage & African Diaspora | T-01–T-06, T-50 |
-| III Philosophy & Intellectual History | T-07, T-51 |
-| IV Great Men and Women | T-06, T-53 |
-| V Political Formations & Principalities | T-11 |
-| VI Livelihoods, Economies & Material Life | T-17, T-21, T-33 |
-| VII Religion, Culture & Society | T-05, T-19, T-20 |
-| VIII Colonialism, Imperialism & Liberation | T-02, T-03, T-58 |
-| IX Comprador Mentalities & Black Elites | T-09, T-52 |
-| X Africa Today | T-14, T-55 |
-| XI The World Today | T-13, T-16, T-55 |
-| XII Futures & Human Development | T-18, T-25 |
-| Kenya Decolonisation (cross-cut) | T-15, programme Kenya dossier |
-| Practice / tech / culture / enterprise | T-22–T-42 |
+| I History & Human Civilisation | T-01, T-02, T-04 |
+| II Black Heritage & African Diaspora | T-01, T-04, T-05 |
+| III Philosophy & Intellectual History | T-07, T-08, T-12 |
+| IV Great Men and Women | T-06 |
+| V Political Formations & Principalities | T-10, T-11, T-12 |
+| VI Livelihoods, Economies & Material Life | T-17, T-21 |
+| VII Religion, Culture & Society | T-05, T-18, T-19 |
+| VIII Colonialism, Imperialism & Liberation | T-02, T-03, T-15 |
+| IX Comprador Mentalities & Black Elites | T-09, T-10 |
+| X Africa Today | T-14, T-15, T-21 |
+| XI The World Today | T-13, T-16 |
+| XII Futures & Human Development | T-08, T-18, T-20 |
+| Kenya Decolonisation (cross-cut) | T-15, with relevant Kenya dossiers |
+| Practice / technology / culture / enterprise | T-22–T-42 |
 | Meta research systems | T-43–T-48 |
 
 ---
