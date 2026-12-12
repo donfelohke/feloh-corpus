@@ -213,3 +213,19 @@ From prior evidence reviews and programme priorities:
 | African Technology Sovereignty & Industrial Capacity | [Programme dossier](AFRICAN-TECHNOLOGY-SOVEREIGNTY-AND-INDUSTRIAL-CAPACITY-PROGRAMME-2026-12-12.md); WARENA owns technical qualification | RESEARCH / PROGRAMME ARCHITECTURE | Kenya OSPO, KenStack and Konza primary-source audit; country template; regional and sector capability profiles |
 
 The programme is technology-first and does not rank weapons or infer domestic manufacturing from announcements, hubs or assembly claims. Country and sector records require dated primary evidence.
+
+
+## 8. Cross-project research work in review · 12 December 2026
+
+The following specialist updates are review branches, not merged programme facts. Their presence here is navigation and portfolio status only.
+
+| Workstream | Authority | Review record | Scope / status |
+|---|---|---|---|
+| Turkana lexical records and NAKEBUSEN naming evidence | FELOH Corpus / NAKEBUSEN | [Corpus PR #164](https://github.com/donfelohke/feloh-corpus/pull/164) | Ohta (1989), African Storybook (2014), Kinyua (2020), Dimmendaal (1983); founder testimony and living-speaker validation remain separate. RESEARCH. |
+| African technology sovereignty and industrial capacity | FELOH Corpus / WARENA | [Corpus PR #160](https://github.com/donfelohke/feloh-corpus/pull/160) | Country/sector research architecture; Kenya OSPO, KenStack and Konza initial case studies. RESEARCH. |
+| Open AI/ML, decentralised networking and payment systems | WARENA | [WARENA PR #89](https://github.com/donfelohke/WARENA/pull/89) | Full-system AI freedom, local qualification, GNUnet maturity and payment-model comparisons. RESEARCH. |
+| Loc-care hybrid access | NAKEBUSEN | [NAKEBUSEN PR #66](https://github.com/donfelohke/NAKEBUSEN/pull/66) | Practitioner-led care, self-service education and human-confirmed access; no service or payment changes. RESEARCH. |
+| Beauty Content & Experience | GENJE | [GENJE PR #63](https://github.com/donfelohke/Genje/pull/63) | Content formats, production, tools, spaces, events and sustainability hypotheses. RESEARCH. |
+| Reflective surfaces, water mirrors and portal metaphors | IKAI | [IKAI PR #59](https://github.com/donfelohke/Ikai/pull/59) | Optics, displays, cultural knowledge and speculative-claim boundaries. RESEARCH. |
+
+Do not treat any linked pull request as merged, deployed, launched or approved for commercial operation. Review and merge each repository independently after source, quality and ownership checks.
