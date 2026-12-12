@@ -471,3 +471,81 @@ These sources support the bounded statements in the GENJE livecoding research an
 | SRC-DNA-002 | Jakobsson et al. (2026), “Homo sapiens-specific evolution unveiled by ancient southern African genomes,” *Nature* 650:156–163, DOI https://doi.org/10.1038/s41586-025-09811-4 | 28 ancient southern African genomes and population-history analyses | Sample and coverage are uneven; not a census of southern Africa or an ethnic map |
 
 These entries provide stable discovery and citation routes. They do not certify that every full text, dataset, supplementary file or archival record has been acquired and exhaustively reviewed. Research dossiers must continue to state their review depth and limitations.
+
+## AES confederation and regional sovereignty sources — 2026-12-12
+
+### SRC-AES-20261212-001 — Treaty establishing the Confederation of Sahel States
+- **Date/adoption:** 6 July 2024, Niamey.
+- **Issuing parties:** Burkina Faso, Mali and Niger.
+- **Type:** Primary legal instrument; official PDF hosted by Burkina Faso's national broadcaster.
+- **URL:** https://www.rtb.bf/wp-content/uploads/2024/07/Traite-portant-creation-de-la-Confederation-AES-1.pdf
+- **Use:** Membership, principles, organs, competencies, dispute settlement, ratification and entry-into-force provisions.
+- **Limitations:** Legal interpretation requires full article-level review, authenticated ratification/depositary records and all additional protocols. Treaty text does not prove implementation.
+- **Review status:** PRIMARY SOURCE IDENTIFIED; full legal review pending.
+
+### SRC-AES-20261212-002 — Presidency of Faso, adoption statement
+- **Title:** “Consolidation de l’AES : les Chefs d’Etat adoptent le traité portant création de la confédération”.
+- **Date:** 7 July 2024.
+- **Type:** Official presidential communication.
+- **URL:** https://www.presidencedufaso.bf/consolidation-de-laes-les-chefs-detat-adoptent-le-traite-portant-creation-de-la-confederation/
+- **Use:** Contemporaneous official account of the Niamey summit and confederal treaty adoption.
+- **Limitations:** Government account; not independent implementation assessment.
+- **Review status:** SOURCE PAGE REVIEWED.
+
+### SRC-AES-20261212-003 — Burkina Faso Transitional Legislative Assembly treaty approval
+- **Date:** 27 March 2025.
+- **Type:** Official legislative institutional report.
+- **URL:** https://www.assembleenationale.bf/144
+- **Use:** Burkina Faso's approval process and the institution's explanation of treaty Article 25 and ratification.
+- **Limitations:** One member state's legislative record; does not replace depositary confirmation for all three states.
+- **Review status:** SOURCE PAGE REVIEWED.
+
+### SRC-AES-20261212-004 — ECOWAS withdrawal statement
+- **Date:** 29 January 2025.
+- **Type:** Official regional institutional statement.
+- **URL:** https://www.ecowas.int/press-statement-2/
+- **Use:** Effective date of withdrawal and ECOWAS-requested transitional treatment of identity documents, trade and visa-free movement.
+- **Limitations:** Records ECOWAS's stated measures at publication; subsequent practice and legal changes require fresh verification.
+- **Review status:** SOURCE PAGE REVIEWED.
+
+### SRC-AES-20261212-005 — ECOWAS chief negotiator appointment
+- **Date:** 29 March 2026; appointment dated 23 March 2026.
+- **Type:** Official ECOWAS institutional statement.
+- **URL:** https://www.ecowas.int/ecowas-appoints-h-e-dr-lansana-kouyate-as-chief-negotiator-to-lead-negotiations-with-the-countries-of-the-sahel-states-alliance-aes/
+- **Use:** Evidence of an ECOWAS negotiation channel with AES states.
+- **Limitations:** Appointment and mandate do not establish a concluded agreement or restored membership.
+- **Review status:** SOURCE PAGE REVIEWED.
+
+### SRC-AES-20261212-006 — ISS analysis of the AES Unified Force
+- **Authors:** Leylatou Saïdou Daoura and Rahinatou Leïla Salia.
+- **Title:** “Will the AES Unified Force succeed where the G5 Sahel failed?”
+- **Date:** 4 March 2026.
+- **Type:** Independent policy analysis, Institute for Security Studies.
+- **URL:** https://issafrica.org/iss-today/will-the-aes-unified-force-succeed-where-the-g5-sahel-failed
+- **Use:** Institutional context and external analysis of the Unified Force; the reported 6,000-person figure is date-bound and attributed to the article.
+- **Limitations:** Not an official force register, independently audited operational assessment or current order of battle.
+- **Review status:** SOURCE PAGE REVIEWED.
+
+### SRC-AES-20261212-007 — IMF Burkina Faso 2026 Article IV / programme review
+- **Type:** IMF country report and programme review.
+- **URL:** https://www.elibrary.imf.org/view/journals/002/2026/207/article-A001-en.xml
+- **Use:** Burkina Faso-specific macroeconomic, fiscal, security, humanitarian and political-transition context reported by IMF staff and authorities.
+- **Limitations:** Country-specific; projections, staff assessments and authorities' targets must remain separately attributed. Does not represent Mali or Niger.
+- **Review status:** REPORT PAGE AND EXTRACTED PASSAGES REVIEWED; full annex and table audit pending.
+
+### SRC-AES-20261212-008 — African Peer Review Mechanism, Burkina Faso Country Review Report No. 9
+- **Type:** African Union / APRM country review report.
+- **URL:** https://pap.laws.africa/akn/aa-au/doc/report/2008-05-31/aprm-country-review-report-no-9-burkina-faso/eng@2008-05-31/source.pdf
+- **Use:** Historical chronology distinguishing the 11 December 1958 proclamation of the Republic of Upper Volta from independence on 5 August 1960.
+- **Limitations:** Historical report, not current country-status evidence.
+- **Review status:** SOURCE PAGE AND CHRONOLOGY EXTRACT REVIEWED.
+
+### SRC-AES-20261212-009 — United Nations Treaty Series, Upper Volta independence declaration
+- **Date:** 1960.
+- **Type:** Contemporaneous international treaty-series record.
+- **URL:** https://treaties.un.org/doc/Publication/UNTS/Volume%20375/v375.pdf
+- **Use:** Upper Volta's declaration that it acceded to full independence on 5 August 1960.
+- **Limitations:** Historical legal record; does not explain all domestic political developments surrounding independence.
+- **Review status:** SOURCE PAGE REVIEWED.
+
+These sources support an initial legal, institutional, regional and historical baseline. They do not establish the confederation's overall performance or the full implementation of its treaty.
