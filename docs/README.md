@@ -9,6 +9,7 @@
 - [FELOH Documentation Register — FELOH-MANIFEST-001](FELOH-DOCUMENTATION-REGISTER-2026-12-03.md) — ten-repository recursive inventory baseline, ownership, audit boundaries and 12 December portfolio/research update.
 
 - [World & Africa Today — Geopolitics, Diplomacy and Global Africa (2026-12-11)](WORLD-AFRICA-GEOPOLITICS-AND-GLOBAL-AFRICA-RESEARCH-EXPANSION-2026-12-11.md) — cross-cutting research architecture for African country coverage, diplomacy, external powers, multipolarity, North Africa, Red Sea, migration, diaspora, political economy and technology. **RESEARCH / PROGRAMME EXPANSION; not a verified daily news digest.**
+- [AES Confederation, Sovereignty and Regional Integration Research Dossier (2026-12-12)](AES-CONFEDERATION-RESEARCH-DOSSIER-2026-12-12.md) — evidence-led study of treaty and ratification, institutions, ECOWAS/WAEMU relations, security, governance, economic sovereignty and public outcomes. RESEARCH / INITIAL EVIDENCE SYNTHESIS; not an endorsement or performance verdict.
 
 - [FELOH Research & Documentation Programme Master](FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md) — twelve research domains, Kenya Decolonisation Dossier, comprador/elite analysis, methodology, priorities and principles. **RESEARCH / PROGRAMME ARCHITECTURE.**
 - [Master Research Programme Register](MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md) — domain status, existing documentation map, open leads and execution priorities.
