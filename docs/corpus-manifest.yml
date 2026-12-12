@@ -128,6 +128,8 @@ open_questions:
 ecosystem_alignment:
   last_updated: "2026-12-06"
   canonical_brand_platform: "docs/NAKEBUSEN-WARENA-BRAND-PLATFORM-2026-11-24.md"
+  nakebusen_name_evidence_record: "docs/research-briefs/nakebusen-name-exploration-2026-11.md"
+  nakebusen_name_evidence_last_updated: "2026-12-12"
   alignment_record: "docs/ECOSYSTEM-ALIGNMENT-2026-11-24.md"
   master_topic_register: "docs/MASTER-TOPIC-REGISTER.md"
   website_change_policy: "Public website changes require separate authorisation; taxonomy updates do not modify index.html."
