@@ -178,3 +178,11 @@ The linked documents are proposed research/validation work. They do not claim th
 - [Cooperative, Federated Computing and Embodied Interaction — Cross-Domain Synthesis](research/COOPERATIVE-FEDERATED-COMPUTING-AND-EMBODIED-INTERACTION-SYNTHESIS-2026-11-27.md) — integrated research map for operating-system service composition, GNU/Hurd, Guix, agentic permissions, real-time I/O, IKAI reflective interfaces, GENJE livecoding, federation and worker-owned cooperative infrastructure. Specialist repositories retain detailed technical authority.
 
 - [NAKEBUSEN loc-care health and salon technology addendum (2026-11-27)](../research/nakebusen-beauty/LOC-CARE-HEALTH-AND-TECHNOLOGY-ADDENDUM-2026-11-27.md) — care safeguards, salon workflow and Kenya market-statistics limits.
+
+
+## AES, Sahel and regional integration
+
+- [AES Confederation, Sovereignty and Regional Integration Research Dossier (2026-12-12)](AES-CONFEDERATION-RESEARCH-DOSSIER-2026-12-12.md) — treaty, institutional architecture, security, political governance, ECOWAS/WAEMU, economic sovereignty and population outcomes; initial evidence synthesis.
+- [Africa’s Emerging Diplomatic Realignment (West Africa / Sahel, 2026-12-11)](AFRICA-EMERGING-DIPLOMATIC-REALIGNMENT-WEST-AFRICA-SAHEL-2026-12-11.md) — diplomatic chronology, coastal–Sahel engagement and regional integration questions.
+- [World & Africa Today geopolitical expansion (2026-12-11)](WORLD-AFRICA-GEOPOLITICS-AND-GLOBAL-AFRICA-RESEARCH-EXPANSION-2026-12-11.md) — wider country, continental and global research architecture.
+- Canonical records: [source register](source-register.md) · [claim register](claim-register.md) · [Master Topic Register](MASTER-TOPIC-REGISTER.md).
