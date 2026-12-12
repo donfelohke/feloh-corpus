@@ -13,7 +13,7 @@
 - [FELOH Research & Documentation Programme Master](FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md) — twelve research domains, Kenya Decolonisation Dossier, comprador/elite analysis, methodology, priorities and principles. **RESEARCH / PROGRAMME ARCHITECTURE.**
 - [Master Research Programme Register](MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md) — domain status, existing documentation map, open leads and execution priorities.
 - [Research programme update note](RESEARCH-PROGRAMME-UPDATE-2026-12-06.md) — what changed / what did not.
-- [Master Topic Register](MASTER-TOPIC-REGISTER.md) — detailed topic inventory linked to the programme.
+- [Master Topic Register](MASTER-TOPIC-REGISTER.md) — canonical T-01–T-48 and D-49–D-75 subject index.\n- [Master Topic Registry Operating Model](MASTER-TOPIC-REGISTRY-OPERATING-MODEL-2026-12-12.md) and [machine-readable record contract](topic-registry-record-contract.yml) — required fields, status separation, exact-path rules, source classes, dependencies, cross-references and staged enrichment. This defines the record standard; it does not claim every record is already enriched.
 
 Governing directive: **EVERYTHING. CONNECTED. DOCUMENTED.** No claim that research is complete or that repositories were restructured.
 
