@@ -184,6 +184,17 @@ This is a bounded historical terminology study, not a universal identity taxonom
 
 - [Expanded Cross-Disciplinary Subject Atlas](EXPANDED-CROSS-DISCIPLINARY-SUBJECT-ATLAS-2026-12-12.md) — 77-domain discovery and coverage map. Atlas headings are navigation labels, not claims of completed research.
 
+## Cross-project research work in review · 12 December 2026
+
+- [Corpus PR #164](https://github.com/donfelohke/feloh-corpus/pull/164) — Turkana lexical records and NAKEBUSEN naming evidence.
+- [Corpus PR #160](https://github.com/donfelohke/feloh-corpus/pull/160) — African technology sovereignty and industrial capacity.
+- [WARENA PR #89](https://github.com/donfelohke/WARENA/pull/89) — open AI/ML, decentralised networking and digital payment systems.
+- [NAKEBUSEN PR #66](https://github.com/donfelohke/NAKEBUSEN/pull/66) — loc-care hybrid access research.
+- [GENJE PR #63](https://github.com/donfelohke/Genje/pull/63) — Beauty Content & Experience programme.
+- [IKAI PR #59](https://github.com/donfelohke/Ikai/pull/59) — reflective surfaces, water mirrors and portal metaphors.
+
+These are review branches, not merged or deployed work. Review each specialist repository independently.
+
 ## WARENA GNU Guix foundation research · 12 December 2026
 
 - [WARENA — GNU Guix Foundation, Security, Configuration and Extensibility Research](research/WARENA-GUIX-FOUNDATION-SECURITY-CONFIGURATION-EXTENSIBILITY-RESEARCH-2026-12-12.md) — source-backed research dossier covering the 2026 upstream security, configuration and extension articles; Guix architecture; comparison with Nix/NixOS and conventional distributions; threat model; hardware qualification; and a staged adoption roadmap. **RESEARCH / WORKING DOSSIER; no installation or deployment is claimed.**
