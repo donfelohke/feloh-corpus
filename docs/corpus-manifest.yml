@@ -73,6 +73,10 @@ repositories:
 topic_registers:
   status: "LOCATED_AND_UPDATED"
   primary_path: "docs/MASTER-TOPIC-REGISTER.md"
+  operating_model: "docs/MASTER-TOPIC-REGISTRY-OPERATING-MODEL-2026-12-12.md"
+  record_contract: "docs/topic-registry-record-contract.yml"
+  discovery_atlas: "docs/expanded-subject-atlas.yml"
+  enrichment_state: "CONTRACT_DEFINED_RECORD_LEVEL_ENRICHMENT_PENDING"
   notes: "The master topic register is located and includes ecosystem and cooperative-infrastructure records. Full topic-by-topic source coverage remains incomplete."
 source_registry:
   status: "INVENTORIED_NOT_FULLY_VERIFIED"
