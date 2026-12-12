@@ -11,6 +11,7 @@ The FELOH Corpus is the shared source of record for identity, terminology, gover
 - [World & Africa Today — Geopolitics, Diplomacy and Global Africa (2026-12-11)](docs/WORLD-AFRICA-GEOPOLITICS-AND-GLOBAL-AFRICA-RESEARCH-EXPANSION-2026-12-11.md) — cross-cutting research architecture for African country coverage, diplomacy, external powers, multipolarity, North Africa, Red Sea, migration, diaspora, political economy and technology. **RESEARCH / PROGRAMME EXPANSION; not a verified daily news digest.**
 
 - [Documentation index](docs/README.md) — detailed navigation, current workstreams and specialist destinations.
+- [FELOH Documentation Register](docs/FELOH-DOCUMENTATION-REGISTER-2026-12-03.md) — ten-repository inventory baseline, ownership, audit boundaries and dated updates.
 - [Master Research Programme Register](docs/MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md) — research ownership, status, source locations and execution priorities.
 - [FELOH Research & Documentation Programme Master](docs/FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md) — twelve-domain research architecture and methodology. **RESEARCH / PROGRAMME ARCHITECTURE**, not a claim of completed research.
 - [Master Topic Register](docs/MASTER-TOPIC-REGISTER.md) — controlled topic and dossier index.

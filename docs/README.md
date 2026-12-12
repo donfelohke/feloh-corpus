@@ -6,6 +6,8 @@
 
 ## 0. Research programme master · 6 December 2026
 
+- [FELOH Documentation Register — FELOH-MANIFEST-001](FELOH-DOCUMENTATION-REGISTER-2026-12-03.md) — ten-repository recursive inventory baseline, ownership, audit boundaries and 12 December portfolio/research update.
+
 - [World & Africa Today — Geopolitics, Diplomacy and Global Africa (2026-12-11)](WORLD-AFRICA-GEOPOLITICS-AND-GLOBAL-AFRICA-RESEARCH-EXPANSION-2026-12-11.md) — cross-cutting research architecture for African country coverage, diplomacy, external powers, multipolarity, North Africa, Red Sea, migration, diaspora, political economy and technology. **RESEARCH / PROGRAMME EXPANSION; not a verified daily news digest.**
 
 - [FELOH Research & Documentation Programme Master](FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md) — twelve research domains, Kenya Decolonisation Dossier, comprador/elite analysis, methodology, priorities and principles. **RESEARCH / PROGRAMME ARCHITECTURE.**
