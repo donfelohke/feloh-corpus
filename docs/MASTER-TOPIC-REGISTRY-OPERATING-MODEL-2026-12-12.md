@@ -28,7 +28,7 @@ The current canonical identifiers remain:
 | Practice domains | NAKEBUSEN, WARENA, IKAI, GENJE | 4 | Corpus constitution and practice records |
 | Discovery domains | 01–77 | 77 | Subject Atlas; navigation labels only |
 
-The 77 atlas numbers are not topic IDs. They must never be cited as canonical T/D identifiers. The atlas provides many-to-many discovery routes into existing T/D records.
+The 77 atlas numbers are not topic IDs. They must never be cited as canonical T/D identifiers. The atlas provides many-to-many discovery routes into existing T/D records. The current machine-readable topic register is the source for the 48 topic titles, 27 dossier titles, programme assignments and current lifecycle values; the human-readable index and atlas must be checked against it.
 
 **Authorship is not a practice domain.** FELOH / F3L0H is the authorial identity. The four practice domains remain distinct. **ONLY NAKEBUSEN TRANSACTS.**
 
@@ -71,7 +71,7 @@ Every T/D record should progressively carry the following fields. The field cont
 
 Do not collapse these fields:
 
-- **Lifecycle:** LIVE, PROTOTYPE, RESEARCH, PROPOSED, CONCEPT, HISTORICAL, SUPERSEDED, DEPRECATED, UNKNOWN.
+- **Lifecycle:** preserve the canonical register's current values: LIVE, RESEARCH, PROPOSED, PLANNED, PROTOTYPE, HISTORICAL, DEPRECATED, UNKNOWN and DISPUTED. Do not add or silently substitute values. If the Atlas or a specialist register uses additional values (for example CONCEPT or SUPERSEDED), record an explicit crosswalk rather than changing the canonical register.
 - **Evidence:** VERIFIED, CORROBORATED, DISPUTED, UNVERIFIED, INTERPRETATION, OPINION, TESTIMONY, PROPOSAL.
 - **Coverage:** UNASSESSED, DISCOVERED, MAPPED, IN_RESEARCH, REVIEWED, MAINTAINED.
 
@@ -217,7 +217,7 @@ Implementation order:
 
 ## 11. Known limitations and non-claims
 
-At creation, the existing register and atlas are present on the inspected `main` branch. The atlas has 77 discovery headings and T/D routes. The full topic-by-topic exact-path audit, complete per-record dependency graph, evidence assessment for every claim, specialist-repository source audit and recurring owner/cadence assignment are **not yet complete**.
+At the Wave 0 reconciliation pass, the canonical machine-readable register contains 48 topics (T-01–T-48), 27 dossiers (D-49–D-75), twelve programme domains and four practice domains. The atlas contains 77 discovery headings. Initial comparison found stale programme-map references in the human-readable register and four topics without atlas routes (T-38, T-39, T-40 and T-42); these are recorded for correction in the Wave 0 reconciliation. The full topic-by-topic exact-path audit, complete per-record dependency graph, evidence assessment for every claim, specialist-repository source audit and recurring owner/cadence assignment are **not yet complete**.
 
 This operating model does not assert:
 - that all topics have been researched;
