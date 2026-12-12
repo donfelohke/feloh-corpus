@@ -73,6 +73,12 @@ repositories:
 topic_registers:
   status: "LOCATED_AND_UPDATED"
   primary_path: "docs/MASTER-TOPIC-REGISTER.md"
+  registry_operating_model: "docs/MASTER-TOPIC-REGISTRY-OPERATING-MODEL-2026-12-12.md"
+  record_contract: "docs/topic-registry-record-contract.yml"
+  subject_atlas_human: "docs/EXPANDED-CROSS-DISCIPLINARY-SUBJECT-ATLAS-2026-12-12.md"
+  subject_atlas_machine: "docs/expanded-subject-atlas.yml"
+  wave0_reconciliation: "docs/TOPIC-ATLAS-RECONCILIATION-2026-12-12.md"
+  enrichment_state: "CANONICAL_COUNTS_AND_ATLAS_ROUTES_RECONCILED; RECORD_LEVEL_PATH_AND_EVIDENCE_AUDIT_PENDING"
   notes: "The master topic register is located and includes ecosystem and cooperative-infrastructure records. Full topic-by-topic source coverage remains incomplete."
 source_registry:
   status: "INVENTORIED_NOT_FULLY_VERIFIED"
