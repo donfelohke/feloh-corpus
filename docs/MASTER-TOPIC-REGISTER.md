@@ -365,3 +365,15 @@ FELOH SOVEREIGN CORPUS
 | 2026-12-06 | Added source-taxonomy reconciliation crosswalk; corrected T-34 to fixed public prices and bounded service scope |
 
 **Limitation:** Broad reconstructed index. Not every historical sub-bullet or previously numbered “312 entries” is individually recovered. Prefer progressive enrichment of T/D records over parallel taxonomies.
+
+
+## 2026-12-11 — World & Africa Today geopolitical coverage expansion
+
+The cross-cutting research architecture is documented in [World & Africa Today — Geopolitics, Diplomacy and Global Africa](WORLD-AFRICA-GEOPOLITICS-AND-GLOBAL-AFRICA-RESEARCH-EXPANSION-2026-12-11.md).
+
+- **T-13 The World Today:** major-power relations, multipolarity/multilateralism, sanctions, migration, Middle East and Red Sea security, global finance, technology and AI geopolitics.
+- **T-14 Africa Today:** country-by-country profiles, AU and RECs, diplomatic chronology, regional systems, external partnerships and African agency.
+- **T-16 UN and global governance:** UNON/Nairobi, Security Council reform, international law and multilateral institutions.
+- **Cross-cutting:** T-03 Black internationalism and diaspora; T-17 political economy; T-21 climate, water and resources; T-22/T-25 digital sovereignty and AI/ML.
+
+The 100-subject geopolitical index is a coverage checklist, not a claim of completed research. Country profiles and event claims require dated source verification.
