@@ -204,3 +204,12 @@ From prior evidence reviews and programme priorities:
 | Date | Change |
 |---|---|
 | 2026-12-11 | Added cross-cutting World & Africa Today geopolitical research expansion; linked T-13/T-14/T-16 and related cross-cutting topics. Preserved the separate West Africa/Sahel diplomatic brief and the country-baseline atlas workstream. |
+
+
+## 9. AES Confederation research — 12 December 2026
+
+- [AES Confederation, Sovereignty and Regional Integration Research Dossier](AES-CONFEDERATION-RESEARCH-DOSSIER-2026-12-12.md) — dedicated T-14 / D-57 evidence synthesis covering the 2023 alliance charter, 2024 confederation treaty, legal implementation, ECOWAS/WAEMU relations, security and human security, national governance, public finance, currency claims, mining, agriculture, energy, trade corridors and external partnerships.
+- Canonical evidence: [source-register.md](source-register.md) records SRC-AES-20261212-001–009; [claim-register.md](claim-register.md) records CLM-AES-20261212-001–007.
+- Related diplomatic chronology: [Africa’s Emerging Diplomatic Realignment](AFRICA-EMERGING-DIPLOMATIC-REALIGNMENT-WEST-AFRICA-SAHEL-2026-12-11.md).
+- Status: RESEARCH / INITIAL EVIDENCE SYNTHESIS. Treaty wording, government announcements, independent analysis and interpretation remain distinct. No overall AES performance verdict, currency-launch claim or operational-capability claim is made.
+- Next gates: authenticated charter and ratification records; full confederal decisions/budgets; comparable country baselines; independently reviewable security, human-rights, trade and public-service outcomes.
