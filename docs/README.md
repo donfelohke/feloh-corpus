@@ -16,6 +16,7 @@
 - [Master Topic Register](MASTER-TOPIC-REGISTER.md) — detailed topic inventory linked to the programme.
 - [Master Topic Registry Operating Model](MASTER-TOPIC-REGISTRY-OPERATING-MODEL-2026-12-12.md) and [machine-readable record contract](topic-registry-record-contract.yml) — field definitions, independent status dimensions, evidence requirements, exact-path rules and staged enrichment.
 - [Expanded Cross-Disciplinary Subject Atlas](EXPANDED-CROSS-DISCIPLINARY-SUBJECT-ATLAS-2026-12-12.md) — 77 discovery headings routed to the canonical topic and dossier IDs.
+- [Topic and Subject Atlas Reconciliation — Wave 0](TOPIC-ATLAS-RECONCILIATION-2026-12-12.md) — canonical counts, stale-ID correction and four missing Atlas routes reconciled; deeper record-level research remains pending.
 
 Governing directive: **EVERYTHING. CONNECTED. DOCUMENTED.** No claim that research is complete or that repositories were restructured.
 
