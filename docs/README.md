@@ -14,6 +14,8 @@
 - [Master Research Programme Register](MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md) — domain status, existing documentation map, open leads and execution priorities.
 - [Research programme update note](RESEARCH-PROGRAMME-UPDATE-2026-12-06.md) — what changed / what did not.
 - [Master Topic Register](MASTER-TOPIC-REGISTER.md) — detailed topic inventory linked to the programme.
+- [Master Topic Registry Operating Model](MASTER-TOPIC-REGISTRY-OPERATING-MODEL-2026-12-12.md) and [machine-readable record contract](topic-registry-record-contract.yml) — record fields, status separation, source requirements, exact-path rules and staged enrichment.
+- [Topic and Subject Atlas Reconciliation — Wave 0](TOPIC-ATLAS-RECONCILIATION-2026-12-12.md) — canonical counts, stale-ID correction and four missing Atlas routes reconciled; record-level evidence and path audits remain pending.
 
 Governing directive: **EVERYTHING. CONNECTED. DOCUMENTED.** No claim that research is complete or that repositories were restructured.
 
