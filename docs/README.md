@@ -96,6 +96,8 @@ The new dossier expands the master programme; it does not replace it. Historical
 
 ## 7B. Kenyan intellectual history and Turkana knowledge — 2 December 2026
 
+- [Turkana Language, Lexical Records and NAKEBUSEN Naming Evidence](research/TURKANA-LANGUAGE-LEXICAL-AND-NAKEBUSEN-NAMING-EVIDENCE-2026-12-12.md) — source comparison of Ohta (1989), African Storybook (2014), Kinyua (2020) and Dimmendaal (1983); separates founder testimony, written evidence and living-speaker validation. RESEARCH / VALIDATION OUTSTANDING.
+
 - [Henry Odera Oruka and Sage Philosophy — Primary Texts, Method and Critical Debates](research/ORUKA-SAGE-PHILOSOPHY-PRIMARY-TEXTS-AND-CRITICAL-DEBATES-2026-12-02.md) — primary-text reading path, philosophic-sagacity method, debate map, gender critique, translation and community-governed research agenda.
 - [Women, Epistemic Authority and Sage Philosophy](research/WOMEN-EPISTEMIC-AUTHORITY-AND-SAGE-PHILOSOPHY-2026-12-02.md) — gendered recognition, feminist philosophy, archival omissions and research design.
 - [Kenyan Intellectual Traditions — Philosophical History, Institutions and Debates](research/KENYAN-INTELLECTUAL-TRADITIONS-AND-PHILOSOPHICAL-HISTORY-2026-12-02.md) — Kenyan scholarly and community traditions beyond a single thinker or school.

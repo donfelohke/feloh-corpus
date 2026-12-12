@@ -139,7 +139,7 @@ African and indigenous education systems; formal/informal/higher/technical educa
 **Status:** RESEARCH
 
 ### T-19 · Language, meaning & living memory
-African languages; Turkana; Swahili; English; semantics; oral history; naming systems; language politics; GENJE/WARENA terminology.  
+African languages; Turkana; Swahili; English; semantics; oral history; naming systems; language politics; GENJE/WARENA terminology. Evidence dossier: [Turkana lexical records and NAKEBUSEN naming evidence](research/TURKANA-LANGUAGE-LEXICAL-AND-NAKEBUSEN-NAMING-EVIDENCE-2026-12-12.md).  
 **Status:** RESEARCH
 
 ### T-20 · Health, care & human wellbeing
@@ -287,7 +287,7 @@ These stay **individually identifiable**; they are not extra disciplines.
 
 | ID | Programme / dossier | Status |
 |----|---------------------|--------|
-| D-49 | Turkana Basin: human origins & chronology | RESEARCH |
+| D-49 | Turkana Basin: human origins & chronology | RESEARCH — distinguish deep-time archaeology from living-community ancestry |
 | D-50 | Missing pages of world history & Black heritage | RESEARCH |
 | D-51 | Black intellectual genealogies | PROPOSED |
 | D-52 | Comprador mentalities & Black elite | PROPOSED |

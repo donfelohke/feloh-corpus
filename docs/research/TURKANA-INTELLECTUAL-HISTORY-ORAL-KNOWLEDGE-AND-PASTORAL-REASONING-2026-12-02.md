@@ -27,6 +27,12 @@ Every entry should identify:
 
 Use the Corpus evidence labels: VERIFIED, CORROBORATED, DISPUTED, UNVERIFIED, INTERPRETATION, OPINION, TESTIMONY and PROPOSAL. A published ethnography is evidence about the researcher's encounters and analysis; it is not a timeless statement of what every Turkana person believes.
 
+### Archaeological deep time and living-community ancestry
+
+The Turkana Basin's hominin fossils and archaeological sites are evidence for ancient populations and behaviours in this landscape. They are not, by themselves, genealogical evidence that contemporary Turkana people descend directly from a named fossil individual, hominin taxon or stone-tool-making group. Keep archaeological chronology, population history, language affiliation, oral tradition and present-day community identity as distinct evidence classes. For example, the Lomekwi 3 assemblage is dated to approximately 3.3 million years ago; that finding does not establish a direct ancestry chain to a modern ethnic community. See Harmand et al. (2015): https://doi.org/10.1038/nature14464.
+
+For Turkana language and naming evidence, see the dedicated [Turkana Language, Lexical Records and NAKEBUSEN Naming Evidence dossier](TURKANA-LANGUAGE-LEXICAL-AND-NAKEBUSEN-NAMING-EVIDENCE-2026-12-12.md). It preserves source spellings and distinguishes published lexical records, literary usage, academic onomastic analysis, founder testimony and living-speaker validation.
+
 ## 3. Historical memory, origins and migration
 
 John Lamphear's “The People of the Grey Bull: The Origin and Expansion of the Turkana” argues that Turkana oral traditions can preserve complex accounts of origin, migration and the development of pastoralism. His central methodological insight is that Turkana origins should not be reduced to one simple, monolithic migration story: traditions may encode a sequence of social formations and historical processes.
