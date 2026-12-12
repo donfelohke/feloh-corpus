@@ -239,7 +239,7 @@ BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.
 
 ## 11. Naming, etymology and cultural evidence policy
 
-- **NAKEBUSEN:** the founder's stated interpretation is “Beautiful”. Record this as founder-provided meaning pending validation through reliable Turkana language sources and community review. Do not invent a root breakdown, pronunciation or historical derivation.
+- **NAKEBUSEN:** the founder-selected Turkana-rooted name is associated with beauty. Ohta (1989) records `abus` (“to be beautiful/pretty”, entry 75-87) and `aberu nakebusyen` (“beautiful woman”, entry 75-88). African Storybook's 2014 Ng'aturkana text *Ekapolon Kayanja Ka Nakookeng* contains the exact written form `nakebusen` in `apese nakebusen`. Kinyua (2020) documents related `abusi` / `Nakabusian` forms in Turkana personal naming. Exact morphology, tone, pronunciation, sentence-level gloss and the derivational relationship among these forms remain open. Do not invent a root breakdown or treat similar forms as interchangeable. See the [canonical evidence record](research-briefs/nakebusen-name-exploration-2026-11.md).
 - **WARENA:** distinguish Kenyan Sheng usage and cultural associations from the owner-defined technical identity. Shared spelling or resonance does not prove historical etymology.
 - **GENJE:** treat as a living, context-sensitive Sheng expression. Attribute artist or community explanations to their speakers; do not collapse varied usage into one universal definition.
 - **GENJE ZA WARENA:** an authored creative signature expressing a relationship, not a literal corporate or linguistic claim.
@@ -290,7 +290,8 @@ Before publishing brand copy, confirm:
 - [ ] GRACE · GRIT · GLORY is presented as the shared ethos.
 - [ ] GENJE ZA WARENA is creative expression, not a commercial subsidiary.
 - [ ] @donfelohke · #HisGenjeness identifies the human author.
-- [ ] The tagline is exactly “BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.”
+- [ ] NAKEBUSEN's commercial promise is exactly “BEAUTIFUL ROOTS. CONSIDERED LOC CARE.”
+- [ ] “BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.” is used only as a wider ecosystem expression, not as the NAKEBUSEN loc-care headline.
 - [ ] Only NAKEBUSEN is presented as transacting.
 - [ ] Founder interpretation is not misrepresented as verified etymology.
 - [ ] Research, prototype, live service and aspiration are distinguished.
