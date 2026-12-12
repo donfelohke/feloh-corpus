@@ -192,7 +192,7 @@
 - **Scope/limits:** Not an official current personnel return, independently audited force register or evidence of operational effectiveness. Do not repeat the figure as a current total without newer corroboration.
 
 ### CLM-AES-20261212-006 — Burkina Faso's 11 December commemoration is distinct from its independence date
-- **Claim:** The Republic of Upper Volta was proclaimed on 11 December 1958; independence was attained on 5 August 1960. Therefore the 66th anniversary in 2026 refers to the 1958 republic proclamation, not the 1960 independence anniversary.
+- **Claim:** The Republic of Upper Volta was proclaimed on 11 December 1958; independence was attained on 5 August 1960. The 66th anniversary of the republic proclamation fell on 11 December 2024; its 68th fell on 11 December 2026. The 66th anniversary of independence fell on 5 August 2026. Thus, describing 11 December 2026 as the 66th anniversary of independence conflates the date and milestone.
 - **Sources:** [APRM Burkina Faso Country Review Report](https://pap.laws.africa/akn/aa-au/doc/report/2008-05-31/aprm-country-review-report-no-9-burkina-faso/eng@2008-05-31/source.pdf); [UN Treaty Series, Upper Volta declaration](https://treaties.un.org/doc/Publication/UNTS/Volume%20375/v375.pdf).
 - **Source type:** African Union peer-review report and contemporaneous international record.
 - **Editorial status:** CORROBORATED HISTORICAL CHRONOLOGY.
