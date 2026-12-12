@@ -69,3 +69,6 @@ The Corpus governs shared definitions and cross-project records. Specialist repo
 No new repository is required. Resolve cross-project conflicts through dated, traceable decisions; do not create parallel masters.
 
 **Evidence discipline:** a file on `main` proves its presence on that branch only. A commit is not a deployment; a successful build is not runtime validation; a proposal is not an operational capability. Keep unknowns visible.
+
+
+- [AES Confederation, Sovereignty and Regional Integration Research Dossier (2026-12-12)](docs/AES-CONFEDERATION-RESEARCH-DOSSIER-2026-12-12.md) — evidence-led study of the Burkina Faso–Mali–Niger confederation: treaty and ratification, institutions, ECOWAS/WAEMU relations, security, governance, economic sovereignty, productive capacity and public outcomes. **RESEARCH / INITIAL EVIDENCE SYNTHESIS; not an endorsement or performance verdict.**
