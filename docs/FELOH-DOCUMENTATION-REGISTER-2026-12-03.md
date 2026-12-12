@@ -346,7 +346,7 @@ These are research, documentation and qualification records at their stated matu
 
 ### 12.4 Open pull requests at the 12 December snapshot
 
-The current open Corpus review queue is recorded in `docs/corpus-manifest.yml` under `pull_requests_as_of_2026_12_12`. It contains older research and consolidation branches that require individual review, rebase or supersession decisions. An open PR is not an approved change; a green documentation workflow is not evidence of substantive research validity.
+The initial 12 December open-PR snapshot is preserved in `docs/corpus-manifest.yml` under `pull_requests_as_of_2026_12_12`. After the portfolio consolidation merges, the current eight-item Corpus research/consolidation queue is recorded under `pull_requests_current_as_of_2026_12_12`. Each branch requires individual review, rebase or supersession decisions. An open PR is not an approved change; a green documentation workflow is not evidence of substantive research validity.
 
 ### 12.5 Remaining audit boundary
 
