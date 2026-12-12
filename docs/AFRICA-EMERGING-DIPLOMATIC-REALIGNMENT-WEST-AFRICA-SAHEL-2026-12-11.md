@@ -248,3 +248,10 @@ Maintain the historical lens: Africa before colonial borders, during colonial re
 **Limitation**
 
 This document records diplomatic developments and research questions as of 11 December 2026. It does not assert that announced agendas have been converted into binding agreements or operational infrastructure. All substantive claims remain subject to the evidence hierarchy stated in the methodological premise.
+
+
+## AES confederation and sovereignty research update — 12 December 2026
+
+The dedicated [AES Confederation, Sovereignty and Regional Integration Research Dossier](AES-CONFEDERATION-RESEARCH-DOSSIER-2026-12-12.md) now supplies the legal and institutional baseline for the AES track. It distinguishes the Liptako-Gourma Charter, the 6 July 2024 Confederation Treaty, ECOWAS withdrawal and transitional arrangements, the Unified Force, national political transitions, economic sovereignty and population-level outcomes. It also corrects the 11 December historical distinction: Republic of Upper Volta proclaimed 11 December 1958; independence attained 5 August 1960.
+
+The dossier is an initial evidence synthesis, not a verdict on AES performance. Its source and claim records are registered in the canonical Corpus registers. ECOWAS's published 2026 negotiator appointment confirms a diplomatic channel, not a concluded settlement. Country-level claims remain separate and date-bounded.
