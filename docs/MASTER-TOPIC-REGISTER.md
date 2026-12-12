@@ -3,7 +3,7 @@
 **Version:** 2.0 · 06 December 2026  
 **Status:** LIVE working index · RESEARCH taxonomy  
 **Authority:** [FELOH Research & Documentation Programme Master](FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md) · [Master Research Programme Register](MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md) · [F3L0H Sovereign Master Corpus](F3L0H-SOVEREIGN-MASTER-CORPUS-2026-11-20.md)  
-**Machine-readable companion:** [master-topic-register.yml](master-topic-register.yml)  
+**Machine-readable companion:** [master-topic-register.yml](master-topic-register.yml)  \n**Registry operating model:** [Master Topic Registry Operating Model (12 December 2026)](MASTER-TOPIC-REGISTRY-OPERATING-MODEL-2026-12-12.md) · [Machine-readable record contract](topic-registry-record-contract.yml)  \n**Discovery atlas:** [Expanded Cross-Disciplinary Subject Atlas (77 domains)](EXPANDED-CROSS-DISCIPLINARY-SUBJECT-ATLAS-2026-12-12.md)  
 **Taxonomy reconciliation:** [Master Taxonomy Reconciliation — 6 December 2026](MASTER-TAXONOMY-RECONCILIATION-2026-12-06.md)  
 **Archived source taxonomy:** [Full 48-topic / 27-dossier source snapshot](archive/MASTER-TOPIC-TAXONOMY-SOURCE-2026-12-06.md)  
 **Evidence rule:** [EVIDENCE-AND-EDITORIAL-STANDARDS.md](../EVIDENCE-AND-EDITORIAL-STANDARDS.md)
