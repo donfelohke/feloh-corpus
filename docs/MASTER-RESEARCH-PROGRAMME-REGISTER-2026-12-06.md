@@ -191,3 +191,12 @@ From prior evidence reviews and programme priorities:
 ---
 
 **Limitation:** This register maps intention and existing records. Presence of a row does not prove completed research, verified sources or implementation. Update through reviewable commits when domains advance.
+
+
+## 13. African technology sovereignty and industrial capacity · 12 December 2026
+
+| Programme | Authority | Status | Next work |
+|---|---|---|---|
+| African Technology Sovereignty & Industrial Capacity | [Programme dossier](AFRICAN-TECHNOLOGY-SOVEREIGNTY-AND-INDUSTRIAL-CAPACITY-PROGRAMME-2026-12-12.md); WARENA owns technical qualification | RESEARCH / PROGRAMME ARCHITECTURE | Kenya OSPO, KenStack and Konza primary-source audit; country template; regional and sector capability profiles |
+
+The programme is technology-first and does not rank weapons or infer domestic manufacturing from announcements, hubs or assembly claims. Country and sector records require dated primary evidence.

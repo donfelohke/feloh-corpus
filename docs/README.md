@@ -4,6 +4,10 @@
 
 **Authority rule:** the Corpus governs shared identity, cross-project relationships, evidence, provenance and navigation. Each specialist repository remains authoritative for its own business, engineering, research, creative and asset records.
 
+## African technology sovereignty and industrial capacity · 12 December 2026
+
+- [African Technology Sovereignty & Industrial Capacity Research Programme](AFRICAN-TECHNOLOGY-SOVEREIGNTY-AND-INDUSTRIAL-CAPACITY-PROGRAMME-2026-12-12.md) — country-by-country and sector-by-sector research on local design, manufacturing, software, AI, electronics, communications, robotics, energy, industrial value chains and regional capability. Kenya OSPO, KenStack and Konza are initial case studies. RESEARCH / PROGRAMME ARCHITECTURE.
+
 ## 0. Research programme master · 6 December 2026
 
 - [FELOH Research & Documentation Programme Master](FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md) — twelve research domains, Kenya Decolonisation Dossier, comprador/elite analysis, methodology, priorities and principles. **RESEARCH / PROGRAMME ARCHITECTURE.**
