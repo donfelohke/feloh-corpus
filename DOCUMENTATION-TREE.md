@@ -1,7 +1,7 @@
-# F3L0H Sovereign Corpus — Documentation and Repository Map
+# FELOH Corpus — Documentation and Repository Map
 
-**Status:** Current constitutional map · updated 2026-11-27  
-**Authority:** [F3L0H — The Sovereign Master Corpus](docs/FELOH-SOVEREIGN-MASTER-CORPUS-2026-11-20.md)  
+**Status:** Current documentation and repository map · reviewed 2026-12-12  
+**Authority:** [FELOH Canonical Research Synthesis](docs/FELOH-CANONICAL-RESEARCH-SYNTHESIS-2026-11-27.md)  
 **Rule:** One source of truth per fact · ONE CORPUS · MANY VIEWS · ONE PRACTICE.
 
 ## 1. Architecture
@@ -21,7 +21,7 @@ GENJE is a distinct EXPRESSION practice. “GENJE ZA WARENA” denotes creative/
 
 - **Documentation entry points:** `docs/README.md` is the concise start page; `docs/REFERENCE-INDEX.md` is the comprehensive research/document inventory.
 
-- **Master identity, domain relationships, constitutional principles:** `docs/FELOH-SOVEREIGN-MASTER-CORPUS-2026-11-20.md`.
+- **Master identity, domain relationships, constitutional principles:** `docs/FELOH-CANONICAL-RESEARCH-SYNTHESIS-2026-11-27.md` and `docs/README.md`.
 - **Technology policy:** `docs/technology-policy-2026-11-17.md`; specialist technical decisions remain in WARENA.
 - **Shared terminology and routing:** `docs/glossary.md`, `docs/domain-map.md`.
 - **Research programme classification:** `docs/MASTER-TOPIC-REGISTER.md` and programme-specific research documents.
@@ -61,7 +61,7 @@ GENJE is a distinct EXPRESSION practice. “GENJE ZA WARENA” denotes creative/
 | Asset rights and approval | Gallery asset manifest and workflow |
 | Public rendered copy and deployment status | Website repository and verification records |
 
-Current approved Eldoret public prices: Retouch & Styling KES 700; Sisterlocs Retie KES 1,500; Artificial Locs Installation KES 3,500. The approved public prices have no plus signs. Any additional scope or materials must be discussed and agreed directly. Enquiry is not booking. Do not duplicate payment numbers in the Corpus.
+NAKEBUSEN is a specialist loc-care enterprise, not a general-purpose umbrella or a public DIGITAL marketplace. WARENA is a distinct engineering/infrastructure practice. Current approved Eldoret public prices: Retouch & Styling KES 700; Sisterlocs Retie KES 1,500; Artificial Locs Installation KES 3,500. All are fixed for their listed scopes. Any additional scope must be discussed and agreed directly. Enquiry is not booking. Do not duplicate payment identifiers in the Corpus; no unverified Till or merchant ID may be published.
 
 ## 5. Technology policy summary
 
@@ -70,8 +70,6 @@ Native-first, libre-first, local-first. JavaScript and web technologies are proh
 ## 6. Research programmes are not practice domains
 
 The [Twelve Research Areas programme](research/PROGRAMME-12-RESEARCH-AREAS-2026-10-30.md) is a source-discovery and work-planning taxonomy. It is not an organizational hierarchy and does not alter the four practice domains.
-
-Research programmes are not domains
 
 Before Africa, BLACKS: THE DOCS & DATA, Sages & Knowledge Traditions, Peoples, Lands & Civilisations and programme topic taxonomies belong in research indexes. They do not create new practice domains.
 
@@ -96,7 +94,7 @@ Update shared constitutional records first, then dependent summaries. Preserve h
 
 ## 9. Audit limitations
 
-This map is a routing and ownership register, not a complete line-by-line audit or release certification. PR diffs, internal links, browser accessibility, deployed state, hardware and physical prototypes require separate verification. Unverified claims remain UNKNOWN.
+This map is a routing and ownership register, not a complete line-by-line audit or release certification. On 12 December 2026, the ten-repository portfolio front doors, selected documentation workflows and open-PR state were reviewed. Full recursive file inventories, branch protections, all workflow internals, browser accessibility, deployed state, hardware and physical prototypes still require separate verification. Unverified claims remain UNKNOWN.
 
 
 ## 10. Spatial/XR/AI research records — 2026-11-20
@@ -151,11 +149,6 @@ All material remains RESEARCH unless a specific claim or deliverable has its own
 - Status: literature synthesis / RESEARCH. No new fieldwork, interviews, community archive, genomic analysis or deployment is claimed.
 
 - Canonical source of record: FELOH Corpus research dossiers under `docs/research/`.
-- Oruka Sage Philosophy: primary texts, project method, critical debates, gender representation and translation.
-- Turkana intellectual history: oral memory, pastoral reasoning, ecological knowledge, language, social institutions and community-governed research.
-- African deep-time population evidence: Takarkori and southern African ancient genomes, with sample limits and strict separation of genetic ancestry from present-day identity.
-- Specialist interpretation: IKAI links participant authority and knowledge governance; GENJE links oral/cultural memory to contemporary creative provenance. WARENA is not assigned ownership of this historical research.
-- Status: literature synthesis / RESEARCH. No new fieldwork, interviews, community archive, genomic analysis or deployment is claimed.
 
 ## 8. Technology Atlas and pursuit-to-capability architecture — 2026-12-06
 
@@ -171,3 +164,23 @@ Ownership: FELOH Corpus governs shared pursuit definitions, IDs, provenance and 
 
 ## Portfolio technology coordination · 6 December 2026
 - [FELOH Technology & Tooling Execution Register](docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — shared pursuit/activity/capability/tool method, cross-project technology inventory, ownership boundaries, adoption states and next evidence gates. Specialist repositories retain implementation authority.
+
+
+## 15. Research and programme additions · 12 December 2026
+
+The following current records extend the research map. Their status is stated in each document; a link or programme entry is not evidence that the work is complete.
+
+### Shared FELOH Corpus
+- [Expanded Cross-Disciplinary Subject Atlas](docs/EXPANDED-CROSS-DISCIPLINARY-SUBJECT-ATLAS-2026-12-12.md) — 77-domain discovery and coverage map.
+- [WARENA GNU Guix Foundation, Security, Configuration and Extensibility Research](docs/research/WARENA-GUIX-FOUNDATION-SECURITY-CONFIGURATION-EXTENSIBILITY-RESEARCH-2026-12-12.md) — source-backed working research; no host migration or deployment claimed.
+- [World & Africa Today — Geopolitics, Diplomacy and Global Africa](docs/WORLD-AFRICA-GEOPOLITICS-AND-GLOBAL-AFRICA-RESEARCH-EXPANSION-2026-12-11.md) — cross-cutting programme expansion, not a verified daily news digest.
+- [NAKEBUSEN — Name, Meaning & Turkana Evidence](docs/research-briefs/nakebusen-name-exploration-2026-11.md) — historical and contemporary written attestations; exact morphology, pronunciation and speaker validation remain open.
+- [African Economic Sovereignty Comparative Assessment](docs/research/african-economic-sovereignty/AFRICAN-ECONOMIC-SOVEREIGNTY-COMPARATIVE-ASSESSMENT-2026-12-06.md) — comparative research baseline, not a completed continent-wide implementation assessment.
+- [The Land Before Kenya — Master Synthesis](docs/THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md) — living historical research framework; evidence gaps and source validation remain explicit.
+
+### Specialist repositories
+- [WARENA Technology Qualification Matrix](https://github.com/donfelohke/WARENA/blob/main/docs/WARENA-TECHNOLOGY-QUALIFICATION-MATRIX-2026-12-06.md) — workload-based qualification and decision support; not an adoption record.
+- [WARENA NeXTSTEP, GNUstep, DEVA3, GNU/MAVERIK and Native Spatial Computing Research](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-NEXT-GNUSTEP-DEVA-MAVERIK-DESKTOP-AND-SPATIAL-ARCHITECTURE-RESEARCH-2026-12-03.md) — historical and current architecture research.
+- [NAKEBUSEN Brand Foundation Dossier](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/NAKEBUSEN-BRAND-FOUNDATION-DOSSIER-2026-12-09.md) — business identity, evidence and verification register.
+- [NAKEBUSEN Research and Quality Overhaul](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/NAKEBUSEN-RESEARCH-AND-QUALITY-OVERHAUL-2026-12-12.md) — research and implementation specification; not an operational deployment claim.
+
