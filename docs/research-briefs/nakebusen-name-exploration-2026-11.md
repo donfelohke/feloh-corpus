@@ -157,3 +157,8 @@ Preserve prior versions and source attributions. New evidence should update this
 **Maintainer:** FELOH Sovereign Corpus  
 **Human authorship:** Felix Lwova · Don Feloh · @donfelohke  
 **Last evidence update:** 12 December 2026
+
+
+## Detailed lexical evidence record
+
+For the source-by-source comparison of Ohta (1989), the 2014 African Storybook Ng’aturkana literary occurrence, Kinyua (2020), Dimmendaal (1983), founder testimony and living-speaker validation, see the [Turkana Language, Lexical Records and NAKEBUSEN Naming Evidence dossier](../research/TURKANA-LANGUAGE-LEXICAL-AND-NAKEBUSEN-NAMING-EVIDENCE-2026-12-12.md). The exact morphology, pronunciation and relationship between the brand spelling and attested forms remain under review; do not claim a definitive literal translation.

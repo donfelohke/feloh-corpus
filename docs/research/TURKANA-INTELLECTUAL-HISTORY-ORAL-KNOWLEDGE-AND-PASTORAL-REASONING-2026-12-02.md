@@ -185,3 +185,8 @@ Community consultation is not a one-off permission slip. Consent must be informe
 - Turkana Indigenous People Development Organization (TIPD), research and documentation programme. Institutional description, not an independent evaluation: https://tipdkenya.org/research-and-documentation-2/
 
 **Working conclusion:** Turkana intellectual history is not a relic to be rescued by outsiders. It is a living, internally diverse body of reasoning and practice whose documentation must preserve language, authorship, disagreement, community authority and the changing conditions of life.
+
+
+## Turkana lexical evidence and NAKEBUSEN naming
+
+The detailed source comparison is maintained in [Turkana Language, Lexical Records and NAKEBUSEN Naming Evidence](TURKANA-LANGUAGE-LEXICAL-AND-NAKEBUSEN-NAMING-EVIDENCE-2026-12-12.md). It separates Ohta's historical vocabulary record, the 2014 African Storybook literary occurrence, later linguistic literature, founder testimony and living-speaker validation. A written occurrence is not by itself a dictionary gloss or definitive etymology.
