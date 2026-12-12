@@ -8,6 +8,10 @@ authority:
   programme_register: "docs/MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md"
   constitution: "docs/F3L0H-SOVEREIGN-MASTER-CORPUS-2026-11-20.md"
   human_readable: "docs/MASTER-TOPIC-REGISTER.md"
+  registry_operating_model: "docs/MASTER-TOPIC-REGISTRY-OPERATING-MODEL-2026-12-12.md"
+  record_contract: "docs/topic-registry-record-contract.yml"
+  discovery_atlas: "docs/expanded-subject-atlas.yml"
+  wave0_reconciliation: "docs/TOPIC-ATLAS-RECONCILIATION-2026-12-12.md"
 practice_domains:
   - id: NAKEBUSEN
     role: ROOT
