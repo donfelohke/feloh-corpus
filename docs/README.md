@@ -21,6 +21,10 @@ Governing directive: **EVERYTHING. CONNECTED. DOCUMENTED.** No claim that resear
 
 - [African Technology Sovereignty & Industrial Capacity Research Programme](AFRICAN-TECHNOLOGY-SOVEREIGNTY-AND-INDUSTRIAL-CAPACITY-PROGRAMME-2026-12-12.md) — country-by-country and sector-by-sector research on local design, manufacturing, software, AI, electronics, communications, robotics, energy, industrial value chains and regional capability. Kenya OSPO, KenStack and Konza are initial case studies. RESEARCH / PROGRAMME ARCHITECTURE.
 
+## 0B. Turkana lexical records and NAKEBUSEN naming evidence · 12 December 2026
+
+- [Turkana Language, Lexical Records and NAKEBUSEN Naming Evidence](research/TURKANA-LANGUAGE-LEXICAL-AND-NAKEBUSEN-NAMING-EVIDENCE-2026-12-12.md) — compares Ohta (1989), African Storybook (2014), Kinyua (2020) and Dimmendaal (1983); separates written evidence, founder testimony and living-speaker validation. RESEARCH / VALIDATION OUTSTANDING.
+
 ## 0A. The Land Before Kenya · 11 December 2026
 
 - **[THE LAND BEFORE KENYA — Master Synthesis](THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md)** — comprehensive historical, geographical, commercial and civilisational research framework for the lands now called Kenya, situated within wider African and Indian Ocean systems. Covers deep-time chronology, Turkana–Nile–Kush–Nubia connections, peoples and migrations, Indian Ocean commerce, railway and LAPSSET logistics, heritage sites, evidence methodology and publication architecture. **RESEARCH / WORKING FRAMEWORK.**
