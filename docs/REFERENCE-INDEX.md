@@ -2,6 +2,19 @@
 
 This is the comprehensive inventory of research, governance and specialist records. For the concise current entry point, use [Documentation Start](README.md). This index is navigational, not a second canonical source.
 
+## Current entry points and December research additions · 12 December 2026
+
+- [FELOH Documentation Register](FELOH-DOCUMENTATION-REGISTER-2026-12-03.md) — ten-repository inventory baseline and dated 12 December audit update.
+- [Expanded Cross-Disciplinary Subject Atlas](EXPANDED-CROSS-DISCIPLINARY-SUBJECT-ATLAS-2026-12-12.md) — 77-domain research discovery and coverage map; not a completion claim.
+- [WARENA GNU Guix Foundation, Security, Configuration and Extensibility Research](research/WARENA-GUIX-FOUNDATION-SECURITY-CONFIGURATION-EXTENSIBILITY-RESEARCH-2026-12-12.md) — working systems research and comparative evaluation.
+- [World & Africa Today — Geopolitics, Diplomacy and Global Africa](WORLD-AFRICA-GEOPOLITICS-AND-GLOBAL-AFRICA-RESEARCH-EXPANSION-2026-12-11.md) — cross-cutting geopolitical programme, not a live news digest.
+- [NAKEBUSEN Name, Meaning and Turkana Evidence](research-briefs/nakebusen-name-exploration-2026-11.md) — written attestations, historical context and unresolved linguistic questions.
+- [African Economic Sovereignty Comparative Assessment](research/african-economic-sovereignty/AFRICAN-ECONOMIC-SOVEREIGNTY-COMPARATIVE-ASSESSMENT-2026-12-06.md) — comparative research baseline.
+- [The Land Before Kenya — Master Synthesis](THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md) — living historical research framework; not a completed account.
+- [NAKEBUSEN Brand Foundation and Research Quality Overhaul](https://github.com/donfelohke/NAKEBUSEN/tree/main/docs) — specialist business and evidence records.
+- [WARENA Technology Qualification and Desktop Research](https://github.com/donfelohke/WARENA/tree/main/docs) — specialist engineering qualification records; not deployment evidence.
+
+
 ## Constitutional authority
 
 - [Current identity clarification (2026-11-26)](IDENTITY-CANONICAL-CLARIFICATION-2026-11-26.md) — current GRACE / GRIT / GLORY mapping and the separate FELOH authorship role.
