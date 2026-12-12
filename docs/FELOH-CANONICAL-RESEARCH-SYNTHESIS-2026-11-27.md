@@ -3,7 +3,8 @@
 **Status:** CURRENT CROSS-PROJECT SYNTHESIS / GOVERNANCE REFERENCE  
 **Human author and decision authority:** Felix Lwova · Don Feloh · @donfelohke · #HisGenjeness  
 **Repository authority:** FELOH Corpus  
-**Specialist authority:** each project repository owns its detailed technical, commercial, creative, research and asset records.
+**Specialist authority:** each project repository owns its detailed technical, commercial, creative, research and asset records.  
+**Amended:** 12 December 2026 — current NAKEBUSEN commercial promise, fixed-price baseline and Turkana name evidence reconciled.
 
 This document consolidates the current founder-approved identity architecture and the evidence boundaries that govern public presentation. It is a navigation and synthesis layer, not a replacement for specialist source documents.
 
