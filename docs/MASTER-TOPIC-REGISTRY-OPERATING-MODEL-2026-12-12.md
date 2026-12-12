@@ -152,6 +152,7 @@ The first implementation pass must reconcile against these known records before 
 | Source snapshot | `docs/archive/MASTER-TOPIC-TAXONOMY-SOURCE-2026-12-06.md` | Preserved source taxonomy |
 | Subject Atlas | `docs/EXPANDED-CROSS-DISCIPLINARY-SUBJECT-ATLAS-2026-12-12.md` | 77 discovery domains and coverage criteria |
 | Atlas data | `docs/expanded-subject-atlas.yml` | Machine-readable 77-domain routing |
+| Wave 0 reconciliation | `docs/TOPIC-ATLAS-RECONCILIATION-2026-12-12.md` | Recorded count, programme-map and route-set reconciliation |
 | Corpus manifest | `docs/corpus-manifest.yml` | Repository inventory and governance metadata |
 | Documentation index | `docs/README.md` | Navigation, not a competing authority |
 
