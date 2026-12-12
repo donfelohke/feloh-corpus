@@ -343,3 +343,10 @@ Do not publish an event as established without a dated source. Do not turn a dip
 
 **Status:** RESEARCH / PROGRAMME EXPANSION · 11 DECEMBER 2026  
 **Next review:** after the first country-register and diplomatic-chronology tranche.
+
+
+## 12 December 2026 — AES research tranche
+
+The [AES Confederation, Sovereignty and Regional Integration Research Dossier](AES-CONFEDERATION-RESEARCH-DOSSIER-2026-12-12.md) is the dedicated T-14 / D-57 research record for the Alliance of Sahel States. It connects legal formation, institutional implementation, ECOWAS and WAEMU relations, security and human security, political governance, public finance, monetary arrangements, mining, food, energy, trade corridors, external partnerships and measurable population outcomes.
+
+The dossier extends rather than replaces the focused [Africa’s Emerging Diplomatic Realignment brief](AFRICA-EMERGING-DIPLOMATIC-REALIGNMENT-WEST-AFRICA-SAHEL-2026-12-11.md). The 100-subject index remains a coverage checklist; this AES dossier is an initial synthesis with an explicit acquisition queue, not an exhaustive country study or overall performance assessment.
