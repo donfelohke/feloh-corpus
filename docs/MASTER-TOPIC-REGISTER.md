@@ -377,3 +377,17 @@ The cross-cutting research architecture is documented in [World & Africa Today �
 - **Cross-cutting:** T-03 Black internationalism and diaspora; T-17 political economy; T-21 climate, water and resources; T-22/T-25 digital sovereignty and AI/ML.
 
 The 100-subject geopolitical index is a coverage checklist, not a claim of completed research. Country profiles and event claims require dated source verification.
+
+
+## 2026-12-12 — AES confederation research tranche
+
+The [AES Confederation, Sovereignty and Regional Integration Research Dossier](AES-CONFEDERATION-RESEARCH-DOSSIER-2026-12-12.md) is registered under existing topic authorities, without creating a new topic taxonomy:
+
+- **T-14 — Africa Today / D-57 — African sovereignty & continental integration:** AES legal formation, confederal institutions, sovereignty, regional integration and public outcomes.
+- **T-17 — Political economy and development:** fiscal capacity, finance, minerals, productive transformation, food, energy and trade corridors.
+- **T-03 — Black internationalism and African solidarity:** diplomatic narratives and solidarity, distinguished from institutional performance.
+- **T-16 — UN and global governance:** treaty registration, regional legal relationships and multilateral engagement.
+- **T-21 — Environment, land and materials:** water, climate, extractives and ecological effects.
+- **T-22/T-25 — Digital sovereignty and AI/ML:** telecommunications, satellite and digital infrastructure only where primary evidence is acquired.
+
+The dossier is an initial evidence synthesis, not a completed country study or an overall judgement of the AES. See the canonical source and claim registers for bounded records.

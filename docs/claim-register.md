@@ -153,3 +153,57 @@
 - **Editorial status:** VERIFIED AS A STATEMENT IN THE REFERENCED PROJECT DOCUMENT.
 - **Scope/limits:** This records the project's stated uncertainty; it does not verify the proposed etymology.
 - **Next check:** Obtain competent Turkana linguistic review and attributed community testimony before presenting the meaning as established.
+
+
+## AES bounded claims — 2026-12-12
+
+### CLM-AES-20261212-001 — The AES Confederation Treaty names three member states
+- **Claim:** Article 2 of the Treaty adopted on 6 July 2024 creates the Confederation of Sahel States between Burkina Faso, the Republic of Mali and the Republic of Niger.
+- **Source:** [Confederation Treaty](https://www.rtb.bf/wp-content/uploads/2024/07/Traite-portant-creation-de-la-Confederation-AES-1.pdf), Article 2; [Presidency of Faso adoption statement](https://www.presidencedufaso.bf/consolidation-de-laes-les-chefs-detat-adoptent-le-traite-portant-creation-de-la-confederation/).
+- **Source type:** Primary legal instrument and official government communication.
+- **Editorial status:** VERIFIED AT SOURCE-TEXT LEVEL.
+- **Scope/limits:** Establishes treaty wording and named parties; it is not evidence of all subsequent implementation or performance.
+
+### CLM-AES-20261212-002 — Treaty principles include sovereignty, solidarity and protection of populations
+- **Claim:** Article 3 lists respect for sovereignty and territorial integrity, non-aggression, prohibition of coercive measures, solidarity and protection of populations' interests among the confederation's principles.
+- **Source:** [Confederation Treaty](https://www.rtb.bf/wp-content/uploads/2024/07/Traite-portant-creation-de-la-Confederation-AES-1.pdf), Article 3.
+- **Source type:** Primary legal instrument.
+- **Editorial status:** VERIFIED AT SOURCE-TEXT LEVEL.
+- **Scope/limits:** A statement of treaty principles does not demonstrate that member governments or confederal institutions have fulfilled them in practice.
+
+### CLM-AES-20261212-003 — ECOWAS declared the withdrawal effective on 29 January 2025 and set out transitional measures
+- **Claim:** ECOWAS's 29 January 2025 statement says the withdrawal of Burkina Faso, Mali and Niger became effective that day and requests continued recognition of ECOWAS-branded national documents, ETLS treatment of goods and services, and visa-free movement, residence and establishment until further notice.
+- **Source:** [ECOWAS Press Statement](https://www.ecowas.int/press-statement-2/).
+- **Source type:** Official regional institutional statement.
+- **Editorial status:** VERIFIED AS ECOWAS'S PUBLISHED POSITION.
+- **Scope/limits:** Does not independently verify how every state or border authority applied the measures, or what later changes occurred.
+
+### CLM-AES-20261212-004 — ECOWAS appointed Lansana Kouyaté to lead negotiations with AES states
+- **Claim:** ECOWAS reported on 29 March 2026 that it had appointed former Guinean prime minister Lansana Kouyaté as chief negotiator, following an appointment approved on 23 March 2026.
+- **Source:** [ECOWAS appointment statement](https://www.ecowas.int/ecowas-appoints-h-e-dr-lansana-kouyate-as-chief-negotiator-to-lead-negotiations-with-the-countries-of-the-sahel-states-alliance-aes/).
+- **Source type:** Official regional institutional statement.
+- **Editorial status:** VERIFIED AS AN OFFICIAL APPOINTMENT ANNOUNCEMENT.
+- **Scope/limits:** Does not establish the conclusion, content or implementation of negotiations.
+
+### CLM-AES-20261212-005 — An ISS analysis described the Unified Force as 6,000-strong in March 2026
+- **Claim:** An ISS analysis dated 4 March 2026 described the AES Unified Force as 6,000-strong and headquartered in Niamey.
+- **Source:** [ISS, “Will the AES Unified Force succeed where the G5 Sahel failed?”](https://issafrica.org/iss-today/will-the-aes-unified-force-succeed-where-the-g5-sahel-failed).
+- **Source type:** Independent policy analysis.
+- **Editorial status:** ATTRIBUTED / DATE-BOUNDED REPORT.
+- **Scope/limits:** Not an official current personnel return, independently audited force register or evidence of operational effectiveness. Do not repeat the figure as a current total without newer corroboration.
+
+### CLM-AES-20261212-006 — Burkina Faso's 11 December commemoration is distinct from its independence date
+- **Claim:** The Republic of Upper Volta was proclaimed on 11 December 1958; independence was attained on 5 August 1960. The 66th anniversary of the republic proclamation fell on 11 December 2024; its 68th fell on 11 December 2026. The 66th anniversary of independence fell on 5 August 2026. Thus, describing 11 December 2026 as the 66th anniversary of independence conflates the date and milestone.
+- **Sources:** [APRM Burkina Faso Country Review Report](https://pap.laws.africa/akn/aa-au/doc/report/2008-05-31/aprm-country-review-report-no-9-burkina-faso/eng@2008-05-31/source.pdf); [UN Treaty Series, Upper Volta declaration](https://treaties.un.org/doc/Publication/UNTS/Volume%20375/v375.pdf).
+- **Source type:** African Union peer-review report and contemporaneous international record.
+- **Editorial status:** CORROBORATED HISTORICAL CHRONOLOGY.
+- **Scope/limits:** Distinguishes two milestones; the historical interpretation of the wider decolonisation process requires additional primary and scholarly sources.
+
+### CLM-AES-20261212-007 — IMF's 2026 Burkina Faso assessment is country-specific
+- **Claim:** The IMF's 2026 Burkina Faso report discusses the country's macroeconomic outlook, security and humanitarian constraints, public finance and transition-related policy changes.
+- **Source:** [IMF Burkina Faso 2026 Article IV / programme review](https://www.elibrary.imf.org/view/journals/002/2026/207/article-A001-en.xml).
+- **Source type:** International financial institution country report.
+- **Editorial status:** VERIFIED AS REPORT CONTENT; individual figures require table- and passage-level extraction.
+- **Scope/limits:** Applies to Burkina Faso and the report's stated review period; must not be generalised to Mali or Niger or treated as an independent political verdict.
+
+The AES claim set is deliberately narrow. It records legal text, institutional announcements and attributed assessments, not a comprehensive judgement of the confederation's success or failure.
