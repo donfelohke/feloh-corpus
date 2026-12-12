@@ -24,6 +24,7 @@ These documents operationalise the History & Human Civilisation and Kenya Decolo
 ## 1. Current identity and authority
 - [Knowledge, Meaning & Systems Atlas (2026-12-02)](KNOWLEDGE-MEANING-SYSTEMS-ATLAS-2026-12-02.md) — shared interdisciplinary definitions, evidence boundaries, knowledge organisation and computing standards; specialist repositories retain domain authority.
 - [Core Glossary](glossary.md) · [Terminology, Naming & Translation Register](TERMINOLOGY-AND-TRANSLATION-REGISTER.md) · [Knowledge, Meaning Research Sources](KNOWLEDGE-MEANING-RESEARCH-SOURCES.md) — canonical terminology, translation-evidence protocol and curated scholarly/technical sources.
+- [NAKEBUSEN — Name, Meaning & Turkana Evidence](research-briefs/nakebusen-name-exploration-2026-11.md) — Ohta (1989), contemporary Ng'aturkana attestation, Kinyua (2020), morphology limits and speaker-validation programme.
 
 - [FELOH Canonical Research Synthesis · 27 November 2026](FELOH-CANONICAL-RESEARCH-SYNTHESIS-2026-11-27.md) — current shared identity, practice architecture, public boundaries and evidence vocabulary.
 - [Current identity clarification · 26 November 2026](IDENTITY-CANONICAL-CLARIFICATION-2026-11-26.md) — GRACE / GRIT / GLORY and the separate human-authorship role.
