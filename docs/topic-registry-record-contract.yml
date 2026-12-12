@@ -21,11 +21,11 @@ lifecycle_statuses:
   - PROTOTYPE
   - RESEARCH
   - PROPOSED
-  - CONCEPT
+  - PLANNED
   - HISTORICAL
-  - SUPERSEDED
   - DEPRECATED
   - UNKNOWN
+  - DISPUTED
 evidence_statuses:
   - VERIFIED
   - CORROBORATED
