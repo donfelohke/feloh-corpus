@@ -43,7 +43,12 @@ Research claims must retain sources, dates, methods, confidence and limitations.
 
 **ONLY NAKEBUSEN TRANSACTS.** Commercial enquiries, agreements and payments belong to NAKEBUSEN. WARENA provides engineering capability; IKAI remains research; GENJE is creative authorship. The Corpus is not a booking, checkout or payment interface.
 
-NAKEBUSEN's specialist service catalogue is authoritative for current service scope and customer-facing terms. The Corpus should not duplicate operational payment details or imply that an enquiry confirms a booking.
+For canonical public-price context, the approved service scopes are:
+- Retouch & Styling — **KES 700** (fixed price for the listed scope)
+- Sisterlocs Retie — **KES 1,500** (fixed price for the listed scope)
+- Artificial Locs Installation — **KES 3,500** (fixed price for the listed scope)
+
+All three published prices are fixed for their listed service scopes. NAKEBUSEN's specialist service catalogue is authoritative for current service scope and customer-facing terms. The Corpus should not duplicate operational payment details or imply that an enquiry confirms a booking.
 
 ## Governance and assurance
 
