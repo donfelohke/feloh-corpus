@@ -1,0 +1,169 @@
+schema_version: 1
+record_contract_id: FELOH-TOPIC-REGISTRY-CONTRACT-2026-12-12
+title: "FELOH Topic and Dossier Registry Record Contract"
+status: PROPOSED_SCHEMA
+authority:
+  master_topic_register: docs/MASTER-TOPIC-REGISTER.md
+  machine_readable_register: docs/master-topic-register.yml
+  operating_model: docs/MASTER-TOPIC-REGISTRY-OPERATING-MODEL-2026-12-12.md
+  subject_atlas: docs/expanded-subject-atlas.yml
+rules:
+  - "This file defines the enrichment contract; it does not create or replace topic/dossier records."
+  - "Canonical identifiers remain T-01 through T-48 and D-49 through D-75."
+  - "Atlas identifiers 01 through 77 are discovery labels, not canonical topic IDs."
+  - "Unknown values must remain explicitly unknown; do not infer exact paths, evidence or dependencies."
+  - "Lifecycle, evidence and coverage are independent status dimensions."
+record_types:
+  - TOPIC
+  - DOSSIER
+lifecycle_statuses:
+  - LIVE
+  - PROTOTYPE
+  - RESEARCH
+  - PROPOSED
+  - PLANNED
+  - HISTORICAL
+  - DEPRECATED
+  - UNKNOWN
+  - DISPUTED
+evidence_statuses:
+  - VERIFIED
+  - CORROBORATED
+  - DISPUTED
+  - UNVERIFIED
+  - INTERPRETATION
+  - OPINION
+  - TESTIMONY
+  - PROPOSAL
+coverage_states:
+  - UNASSESSED
+  - DISCOVERED
+  - MAPPED
+  - IN_RESEARCH
+  - REVIEWED
+  - MAINTAINED
+path_states:
+  - VERIFIED_PATH
+  - PATH_REPORTED
+  - UNMAPPED
+  - SUPERSEDED_PATH
+document_roles:
+  - CANONICAL
+  - SUPPORTING
+  - HISTORICAL
+  - SPECIALIST
+  - ARCHIVE
+source_classes:
+  - { id: P1, name: "Primary records, original datasets, legislation, standards, source code, artefacts, direct measurements and first-hand testimony" }
+  - { id: P2, name: "Peer-reviewed research, critical editions, scholarly books and systematic reviews" }
+  - { id: P3, name: "Official statistics, public institutions, regulators, intergovernmental bodies and standards organisations" }
+  - { id: P4, name: "Community archives, practitioner records and oral testimony, subject to consent and attribution" }
+  - { id: P5, name: "Technical/vendor documentation, release notes, specifications and company disclosures" }
+  - { id: P6, name: "Journalism, commentary and secondary media; corroborate material claims where possible" }
+dependency_types:
+  - DEFINITIONS
+  - EVIDENCE
+  - METHOD
+  - TECHNICAL
+  - RIGHTS
+  - GOVERNANCE
+cross_reference_relations:
+  - SUPPORTS
+  - OVERLAPS
+  - CONTRASTS
+  - IMPLEMENTS
+  - PROVIDES_CONTEXT_FOR
+  - DEPENDS_ON
+required_fields:
+  - id
+  - title
+  - record_type
+  - parent_programmes
+  - lifecycle_status
+  - coverage_state
+  - canonical_documents
+  - source_requirements
+  - dependencies
+  - cross_references
+  - owner_repository
+  - review
+  - change_history
+field_definitions:
+  id:
+    type: string
+    rule: "Existing immutable T-## or D-## identifier."
+  title:
+    type: string
+    rule: "Canonical display title; aliases are stored separately."
+  record_type:
+    enum: [TOPIC, DOSSIER]
+  parent_programmes:
+    type: list
+    items: "Existing programme IDs I through XII."
+    rule: "Use one or more existing programme domains; do not create a new programme."
+  practice_owner:
+    type: "NAKEBUSEN | WARENA | IKAI | GENJE | null"
+    rule: "Set only when a practice has actual responsibility."
+  lifecycle_status:
+    enum_ref: lifecycle_statuses
+  coverage_state:
+    enum_ref: coverage_states
+  canonical_documents:
+    type: list
+    item_fields:
+      repository: "owner/name"
+      path: "Exact case-sensitive repository path"
+      role: "document_roles"
+      path_state: "path_states"
+      lifecycle_status: "lifecycle_statuses"
+      inspected_at: "ISO-8601 date or null"
+      inspected_commit: "Git commit SHA or null"
+    rule: "Empty list means not yet mapped; never fabricate a path."
+  claim_evidence:
+    type: list
+    item_fields:
+      claim_id: "Stable claim identifier from the claim register"
+      evidence_status: "evidence_statuses"
+      source_ids: "Existing source-register IDs"
+      assessment: "Concise claim-level evidence assessment and limitations"
+    rule: "Optional until claims are identified; do not assign one evidence score to an entire topic or dossier."
+  source_requirements:
+    type: list
+    item_fields:
+      source_class: "P1 through P6"
+      purpose: "What question or claim the source family can support"
+      limitations: "Known coverage, method, bias or access limitations"
+  dependencies:
+    type: list
+    item_fields:
+      record_id: "Existing T/D ID or separately governed dependency ID"
+      dependency_type: "dependency_types"
+      rationale: "Why this is a prerequisite"
+  cross_references:
+    type: list
+    item_fields:
+      record_id: "Existing T/D ID or atlas heading ID"
+      relation: "cross_reference_relations"
+      rationale: "Why the records are related"
+  owner_repository:
+    type: "owner/name or null"
+    rule: "Corpus is shared taxonomy authority; specialist repositories own specialist detail."
+  review:
+    item_fields:
+      reviewer: "Name/role or null"
+      reviewed_at: "ISO-8601 date or null"
+      cadence: "Interval or null"
+      outcome: "NOT_REVIEWED | ACCEPTED | ACTION_REQUIRED | DISPUTED"
+  change_history:
+    type: list
+    item_fields:
+      date: "ISO-8601 date"
+      change: "Concise change description"
+      authority: "Decision or PR reference"
+      supersedes: "Prior record/version or null"
+priority_classes:
+  - P0_GOVERNANCE_BLOCKER
+  - P1_FOUNDATIONAL_DEPENDENCY
+  - P2_HIGH_VALUE_RESEARCH
+  - P3_EXPLORATORY
+  - P4_MAINTENANCE
