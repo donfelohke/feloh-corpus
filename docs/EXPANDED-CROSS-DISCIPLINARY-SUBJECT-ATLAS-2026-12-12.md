@@ -183,7 +183,7 @@ Each entry provides: **scope** (the subject perimeter); **questions** (discovery
 - **Scope:** Customs; oral traditions; folklore; proverbs; ceremonies; foodways; dress; craft; cultural memory; heritage policy and cultural change.
 - **Questions:** Who has authority to share or interpret a practice? What may be public, restricted or sacred? How does a tradition change without losing provenance?
 - **Evidence:** Community-led records; oral testimony; ethnography; cultural archives; artefacts; heritage policies.
-- **Routes:** T-05, T-19, T-32, T-37; D-60.
+- **Routes:** T-05, T-19, T-32, T-37, T-39; D-60.
 
 #### 21 · Arts, literature and performance
 - **Scope:** Music; dance; theatre; poetry; fiction; film; photography; visual arts; criticism; performance studies and cultural authorship.
@@ -450,7 +450,7 @@ Each entry provides: **scope** (the subject perimeter); **questions** (discovery
 - **Scope:** Rhetoric; public opinion; strategic communication; political communication; propaganda; misinformation; media literacy and multilingual public discourse.
 - **Questions:** What audience and effect are claimed? What is evidence versus persuasion? How do platform incentives and language shape reach?
 - **Evidence:** Communication studies; media archives; surveys; platform transparency reports; content analysis with reproducible methods.
-- **Routes:** T-10, T-12, T-13, T-47.
+- **Routes:** T-10, T-12, T-13, T-38, T-39, T-47.
 
 #### 63 · Social media, fediverse and digital communities
 - **Scope:** Social platforms; federated protocols; ActivityPub; community moderation; digital identity; network effects; creator economies and platform governance.
@@ -486,7 +486,7 @@ Each entry provides: **scope** (the subject perimeter); **questions** (discovery
 - **Scope:** Production pipelines; studios; livecoding; animation; sound; film; photography; events; exhibitions; creative labour and cultural rights.
 - **Questions:** Who owns source files and final outputs? Are collaborators credited and paid? Can production be repeated and migrated? What is the audience and revenue evidence?
 - **Evidence:** Production records; rights and consent forms; budgets; event records; contracts; audience research; technical project files.
-- **Routes:** T-05, T-29–T-32, T-33, T-47; D-68, D-71, D-72.
+- **Routes:** T-05, T-29–T-33, T-42, T-47; D-68, D-71, D-72.
 
 ### I. Institutions, human development and futures
 
@@ -500,7 +500,7 @@ Each entry provides: **scope** (the subject perimeter); **questions** (discovery
 - **Scope:** Public bodies; companies; cooperatives; universities; NGOs; foundations; religious institutions; professional associations and governance models.
 - **Questions:** Who owns, appoints, funds and oversees the institution? What does its charter require? What is documented performance versus stated mission?
 - **Evidence:** Charters; statutes; annual reports; audited accounts; board records; regulatory filings; performance audits.
-- **Routes:** T-11, T-14, T-16, T-33, T-36, T-37, T-45.
+- **Routes:** T-11, T-14, T-16, T-33, T-36, T-37, T-40, T-45.
 
 #### 71 · International and regional organisations
 - **Scope:** UN system; AU; EAC; IGAD; ECOWAS; SADC; COMESA; development banks; international courts; treaty bodies and multilateral institutions.
@@ -518,7 +518,7 @@ Each entry provides: **scope** (the subject perimeter); **questions** (discovery
 - **Scope:** Automation; digital public infrastructure; platform economies; access; technological dependence; labour impacts; surveillance; technological change and social inclusion.
 - **Questions:** Who gains control and capability? What labour and environmental effects follow? Are systems contestable, repairable and accessible?
 - **Evidence:** Technology assessments; labour studies; procurement; public digital-service audits; user research; lifecycle analyses.
-- **Routes:** T-22–T-28, T-33, T-36, T-47, T-48; D-62–D-73.
+- **Routes:** T-22–T-28, T-33, T-36, T-38, T-40, T-42, T-47, T-48; D-62–D-73.
 
 #### 74 · Ethics and governance of technology
 - **Scope:** AI governance; algorithmic accountability; consent; privacy; safety; accessibility; data ownership; surveillance; intellectual property and human oversight.
@@ -645,13 +645,13 @@ The following routing is intentionally many-to-many. It is a discovery aid, not 
 |---|---|
 | 01–08 · History and civilisation | T-01–T-06, T-11, T-19, T-43–T-44; D-49–D-51, D-60–D-61 |
 | 09–15 · Philosophy and knowledge | T-04, T-06–T-08, T-18–T-19, T-43–T-48; D-51, D-60 |
-| 16–23 · Society and culture | T-05–T-10, T-18–T-21, T-29–T-32, T-34–T-35, T-37 |
+| 16–23 · Society and culture | T-05–T-10, T-18–T-21, T-29–T-32, T-34–T-35, T-37, T-39 |
 | 24–32 · Politics and power | T-03, T-07, T-09–T-17, T-36; D-52, D-54–D-58, D-61 |
 | 33–40 · Economics and enterprise | T-14–T-17, T-21, T-32–T-37; D-54, D-57–D-59, D-68 |
 | 41–48 · Geography and material systems | T-01, T-04, T-14–T-15, T-17, T-21, T-23, T-26–T-27; D-49, D-62, D-67, D-73 |
 | 49–59 · Science and technology | T-04, T-20–T-28, T-36, T-43–T-45; D-62–D-67, D-70, D-73 |
-| 60–68 · Information and creative industries | T-05, T-22–T-32, T-45–T-48; D-68–D-73 |
-| 69–77 · Institutions and futures | T-08, T-10–T-18, T-20–T-28, T-33, T-36–T-37, T-43–T-48; D-55–D-57, D-62, D-67, D-74–D-75 |
+| 60–68 · Information and creative industries | T-05, T-22–T-32, T-38, T-40, T-42, T-45–T-48; D-68–D-73 |
+| 69–77 · Institutions and futures | T-08, T-10–T-18, T-20–T-28, T-33, T-36–T-42, T-43–T-48; D-55–D-57, D-62, D-67, D-74–D-75 |
 
 ### Known expansion gaps to investigate
 

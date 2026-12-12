@@ -64,7 +64,7 @@ domains:
   - { id: "17", name: "Anthropology and ethnography", routes: [T-01, T-08, T-19, T-20, T-21, D-49, D-60], coverage: UNASSESSED }
   - { id: "18", name: "Psychology, cognition and human behaviour", routes: [T-08, T-10, T-20, T-28], coverage: UNASSESSED }
   - { id: "19", name: "Gender, generations and life course", routes: [T-06, T-08, T-18, T-20, T-37], coverage: UNASSESSED }
-  - { id: "20", name: "Culture, folklore and living heritage", routes: [T-05, T-19, T-32, T-37, D-60], coverage: UNASSESSED }
+  - { id: "20", name: "Culture, folklore and living heritage", routes: [T-05, T-19, T-32, T-37, T-39, D-60], coverage: UNASSESSED }
   - { id: "21", name: "Arts, literature and performance", routes: [T-05, T-29, T-30, T-31, T-32, T-47, D-71, D-72], coverage: UNASSESSED }
   - { id: "22", name: "Beauty, aesthetics and personal care", routes: [T-05, T-20, T-32, T-33, T-34, T-35, T-41], coverage: UNASSESSED }
   - { id: "23", name: "Sport, movement and embodied culture", routes: [T-20, T-29, T-30, T-32, D-69, D-72], coverage: UNASSESSED }
@@ -106,18 +106,18 @@ domains:
   - { id: "59", name: "Open technology and digital sovereignty", routes: [T-22, T-23, T-24, T-25, T-26, T-27, T-36, T-45, D-62, D-63, D-64, D-65, D-66, D-73], coverage: UNASSESSED }
   - { id: "60", name: "Information science and knowledge organisation", routes: [T-43, T-44, T-45, T-46, T-47, T-48, D-74, D-75], coverage: UNASSESSED }
   - { id: "61", name: "Journalism, publishing and documentary media", routes: [T-05, T-13, T-14, T-44, T-47], coverage: UNASSESSED }
-  - { id: "62", name: "Communication, rhetoric and public discourse", routes: [T-10, T-12, T-13, T-47], coverage: UNASSESSED }
+  - { id: "62", name: "Communication, rhetoric and public discourse", routes: [T-10, T-12, T-13, T-38, T-39, T-47], coverage: UNASSESSED }
   - { id: "63", name: "Social media, fediverse and digital communities", routes: [T-22, T-26, T-29, T-32, T-47], coverage: UNASSESSED }
   - { id: "64", name: "Generative media and synthetic content", routes: [T-05, T-25, T-29, T-31, T-47, D-71, D-73], coverage: UNASSESSED }
   - { id: "65", name: "Design, architecture and experience", routes: [T-28, T-29, T-30, T-34, T-35, T-41, T-47], coverage: UNASSESSED }
   - { id: "66", name: "Games, simulation and interactive worlds", routes: [T-24, T-25, T-28, T-29, T-47, D-70, D-71, D-73], coverage: UNASSESSED }
   - { id: "67", name: "XR, spatial computing and digital twins", routes: [T-25, T-27, T-28, T-29, T-30, D-70, D-71, D-73], coverage: UNASSESSED }
-  - { id: "68", name: "Creative production and cultural industries", routes: [T-05, T-29, T-30, T-31, T-32, T-33, T-47, D-68, D-71, D-72], coverage: UNASSESSED }
+  - { id: "68", name: "Creative production and cultural industries", routes: [T-05, T-29, T-30, T-31, T-32, T-33, T-42, T-47, D-68, D-71, D-72], coverage: UNASSESSED }
   - { id: "69", name: "Family, care and community systems", routes: [T-08, T-18, T-20, T-37], coverage: UNASSESSED }
-  - { id: "70", name: "Institutions and organisational systems", routes: [T-11, T-14, T-16, T-33, T-36, T-37, T-45], coverage: UNASSESSED }
+  - { id: "70", name: "Institutions and organisational systems", routes: [T-11, T-14, T-16, T-33, T-36, T-37, T-40, T-45], coverage: UNASSESSED }
   - { id: "71", name: "International and regional organisations", routes: [T-13, T-14, T-15, T-16, D-55, D-56, D-57], coverage: UNASSESSED }
   - { id: "72", name: "Human development and wellbeing", routes: [T-14, T-15, T-18, T-20, T-21, T-37], coverage: UNASSESSED }
-  - { id: "73", name: "Technology and society", routes: [T-22, T-23, T-24, T-25, T-26, T-27, T-28, T-33, T-36, T-47, T-48, D-62, D-63, D-64, D-65, D-66, D-67, D-70, D-73], coverage: UNASSESSED }
+  - { id: "73", name: "Technology and society", routes: [T-22, T-23, T-24, T-25, T-26, T-27, T-28, T-33, T-36, T-38, T-40, T-42, T-47, T-48, D-62, D-63, D-64, D-65, D-66, D-67, D-70, D-73], coverage: UNASSESSED }
   - { id: "74", name: "Ethics and governance of technology", routes: [T-22, T-25, T-28, T-36, T-43, T-44, T-48], coverage: UNASSESSED }
   - { id: "75", name: "Disaster risk, humanitarian systems and resilience", routes: [T-10, T-14, T-15, T-20, T-21, T-26, T-36], coverage: UNASSESSED }
   - { id: "76", name: "Migration, mobility and citizenship", routes: [T-01, T-03, T-14, T-15, T-19, T-36, D-49, D-57], coverage: UNASSESSED }
