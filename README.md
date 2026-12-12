@@ -35,7 +35,7 @@ Research claims must retain sources, dates, methods, confidence and limitations.
 
 **FELOH** is the human author and founder, not an additional practice domain. **IKAI** is reflective-computing research integrating NAKEBUSEN and WARENA; it remains R&D / work in progress, not a separate enterprise or released product. **Gallery** governs asset provenance, rights and approval.
 
-**NAKEBUSEN · WARENA POWERED**  
+**NAKEBUSEN · Powered by WARENA**  
 **GRACE · GRIT · GLORY · GENJE ZA WARENA**  
 **ROOTED · SOVEREIGN · OPEN**
 
