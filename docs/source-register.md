@@ -613,3 +613,12 @@ The following source records support the dated research baseline at [Africa: Jus
 - **Use:** Confirms the 6 July 2024 Niamey summit and adoption of the confederation treaty by the three heads of state.
 - **Limitations:** Official government account; treaty wording and entry-into-force conditions must be taken from the treaty text.
 - **Review status:** Official page screened.
+
+
+### SRC-AFR-20261213-030 — United Nations Security Council document S/2023/695, Liptako-Gourma Charter
+- **Date:** 2023.
+- **Type:** UN document reproducing the charter establishing the Alliance of Sahel States between Burkina Faso, Mali and Niger.
+- **URL:** https://digitallibrary.un.org/record/4023359/files/S_2023_695-EN.pdf
+- **Use:** Primary documentary record for the charter and the three contracting parties.
+- **Limitations:** Charter text establishes the founding agreement and stated purposes, not subsequent performance or current security outcomes.
+- **Review status:** DOCUMENT AND ENCLOSURE SCREENED.
