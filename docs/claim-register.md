@@ -316,3 +316,11 @@ The AES claim set is deliberately narrow. It records legal text, institutional a
 - **Editorial status:** CORROBORATED WITH ATTRIBUTED ANALYSIS.
 - **Scope/limits:** Use official revised drafts and chair/committee reports for the exact status of each article; do not present stakeholder characterisations as agreed text.
 
+
+
+### CLM-AFR-20261213-016 — AES confederation treaty adoption is distinct from entry into force
+- **Claim:** The three heads of state adopted the Treaty establishing the Confederation of Sahel States at Niamey on 6 July 2024; Article 25 provides that it enters into force on the day the last instrument of ratification is deposited.
+- **Sources:** SRC-AFR-20261213-028; SRC-AFR-20261213-029.
+- **Source type:** Treaty text and official presidential announcement.
+- **Editorial status:** VERIFIED AT TREATY-TEXT AND OFFICIAL-ANNOUNCEMENT LEVEL.
+- **Scope/limits:** This record does not establish the current deposit date or complete ratification status of all three states. Do not describe the treaty as in force without depositary evidence.
