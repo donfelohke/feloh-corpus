@@ -246,7 +246,7 @@ Measure actual preference utilisation, border clearance time, freight cost, corr
 
 ### 7.1 Food insecurity
 
-The FAO's 2026 SOFI reporting estimates that **309 million people in Africa were undernourished in 2025**, representing **20.0%** of the population. It reports a decline from 20.3% in 2024, while noting that more than half of Africa's population (56.6%) experienced moderate or severe food insecurity in 2025.
+The FAO's [State of Food Security and Nutrition in the World 2026](https://www.fao.org/publications/fao-flagship-publications/the-state-of-food-security-and-nutrition-in-the-world/2026/en) and its [SDG 2.1.1 prevalence-of-undernourishment data](https://www.fao.org/sustainable-development-goals-data-portal/data/indicators/2.1.1-prevalence-of-undernourishment/en) estimate that **309 million people in Africa were undernourished in 2025**, representing **20.0%** of the population. The FAO reports a decline from 20.3% in 2024, while noting that more than half of Africa's population (56.6%) experienced moderate or severe food insecurity in 2025.
 
 The modest decline is not evidence that food insecurity has been resolved. Undernourishment and moderate/severe food insecurity are different indicators and must not be conflated.
 
@@ -266,7 +266,7 @@ A complete programme must include customary tenure, pastoral mobility, communal 
 
 ## 8. Energy sovereignty
 
-The 2026 Tracking SDG 7 report, using the latest 2023–2024 data, reports that more than **560 million people in sub-Saharan Africa lacked electricity access** and approximately **970 million lacked access to clean cooking**. These are sub-Saharan Africa figures, not all-Africa figures.
+The [2026 Tracking SDG 7: The Energy Progress Report](https://trackingsdg7.esmap.org/downloads), using the latest 2023–2024 data, and the [joint agency release of 24 June 2026](https://www.who.int/news/item/24-06-2026-655-million-people-still-living-without-electricity-underscore-urgent-need-to-deliver-on-universal-energy-access-target) report that more than **560 million people in sub-Saharan Africa lacked electricity access** and approximately **970 million lacked access to clean cooking**. These are sub-Saharan Africa figures, not all-Africa figures.
 
 Source: [WHO joint release on Tracking SDG 7, 24 June 2026](https://www.who.int/news/item/24-06-2026-655-million-people-still-living-without-electricity-underscore-urgent-need-to-deliver-on-universal-energy-access-target).
 
@@ -522,8 +522,8 @@ All URLs below were checked for this research update on **13 December 2026**. So
 | AFR-JUS-013 | AU, AfCFTA Agreement (adopted 2018; in force 2019) | Primary treaty and status list | https://au.int/en/treaties/agreement-establishing-african-continental-free-trade-area |
 | AFR-JUS-014 | tralac, AfCFTA ratification snapshot (7 September 2026) | Secondary dated ratification count | https://www.tralac.org/resources/infographic/13795-status-of-afcfta-ratification.html |
 | AFR-JUS-015 | World Bank, Integrating Africa: From Threads to Hubs (August 2026) | Institutional report; scenario and trade-cost analysis | https://www.worldbank.org/en/news/press-release/2026/08/28/whats-next-for-africas-integration-agenda |
-| AFR-JUS-016 | FAO, SOFI 2026 statistics | Official statistical reporting; 2025 food-security estimates | https://www.fao.org/hunger/en |
-| AFR-JUS-017 | Tracking SDG 7 joint release (24 June 2026) | Institutional statistical release; sub-Saharan Africa access figures | https://www.who.int/news/item/24-06-2026-655-million-people-still-living-without-electricity-underscore-urgent-need-to-deliver-on-universal-energy-access-target |
+| AFR-JUS-016 | FAO, The State of Food Security and Nutrition in the World 2026 | Official report and SDG 2.1.1 indicator data; 2025 food-security estimates | https://www.fao.org/publications/fao-flagship-publications/the-state-of-food-security-and-nutrition-in-the-world/2026/en |
+| AFR-JUS-017 | Tracking SDG 7: The Energy Progress Report 2026 and joint agency release (24 June 2026) | Joint institutional report and statistical release; sub-Saharan Africa access figures | https://trackingsdg7.esmap.org/downloads |
 | AFR-JUS-018 | AU Continental AI Strategy (endorsed July 2024; published 9 August 2024) | Official policy framework | https://au.int/en/documents/20240809/continental-artificial-intelligence-strategy |
 | AFR-JUS-019 | AU Data Policy Framework (July 2022) | Official policy framework | https://au.int/en/documents/20220728/au-data-policy-framework |
 | AFR-JUS-020 | AU Agenda 2063 Second Ten-Year Implementation Plan (2024–2033) | Official plan | https://a2063.africa/publications/second-ten-year-implementation-plan-2024-to-2033 |
