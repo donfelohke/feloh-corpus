@@ -63,11 +63,11 @@ Human origins; African archaeological record; Turkana Basin; regional civilisati
 
 ### T-02 · Black history & historical justice
 Ancient/medieval histories; precolonial systems; colonialism; enslavement (transatlantic and Indian Ocean); resistance; independence; neocolonialism; borders; dispossession; land; cultural appropriation; reparations; restitution; archives; suppressed histories.  
-**Status:** RESEARCH
+**Status:** RESEARCH · **Research route:** [Africa justice, sovereignty and self-determination baseline](research/africa-justice-sovereignty/AFRICA-JUSTICE-SOVEREIGNTY-RESEARCH-BASELINE-2026-12-13.md)
 
 ### T-03 · Black nationalism & liberation
 Pan-Africanism; African/Black nationalism and internationalism; anti-colonial movements; self-determination; sovereignty; political/economic/cultural/intellectual liberation; continental integration; liberation philosophies; contemporary movements.  
-**Status:** RESEARCH · **Related:** #NotYetUhuru
+**Status:** RESEARCH · **Related:** #NotYetUhuru · **Research route:** [Africa justice, sovereignty and self-determination baseline](research/africa-justice-sovereignty/AFRICA-JUSTICE-SOVEREIGNTY-RESEARCH-BASELINE-2026-12-13.md)
 
 ### T-04 · Black ingenuity & knowledge
 Science, mathematics, astronomy, medicine, engineering, architecture, agriculture, metallurgy, navigation, computing; inventions; indigenous technologies; knowledge transmission; inventors, scientists, engineers, entrepreneurs, institutions; contemporary innovation ecosystems.  
@@ -119,7 +119,7 @@ Geopolitics; multipolarity; trade and finance; energy; food; technology and AI c
 
 ### T-14 · Africa today
 AU and RECs (EAC, IGAD, ECOWAS, SADC, COMESA); political economy; industrialisation; infrastructure; energy; agriculture; mining; debt; monetary sovereignty; education; health; digital sovereignty; youth; urbanisation; land; security; democracy; diaspora; African futures.  
-**Status:** PROPOSED · Eight-domain frame in programme master
+**Status:** PROPOSED · Eight-domain frame in programme master · **Research route:** [Africa justice, sovereignty and self-determination baseline](research/africa-justice-sovereignty/AFRICA-JUSTICE-SOVEREIGNTY-RESEARCH-BASELINE-2026-12-13.md)
 
 ### T-15 · Kenya & East Africa
 Kenyan history (precolonial–present); constitution and devolution; political economy; land; public finance; debt; accountability; elections; Turkana, Lodwar/Kanamkemer, Eldoret/Uasin Gishu; regional trade; international relations.  
@@ -127,11 +127,11 @@ Kenyan history (precolonial–present); constitution and devolution; political e
 
 ### T-16 · United Nations & global governance
 UN system; Security Council and veto; ICJ/ICC; agencies; peacekeeping; Global South representation; reform proposals; multilateralism and alternatives.  
-**Status:** PROPOSED
+**Status:** PROPOSED · **Research route:** [Africa justice, sovereignty and self-determination baseline](research/africa-justice-sovereignty/AFRICA-JUSTICE-SOVEREIGNTY-RESEARCH-BASELINE-2026-12-13.md)
 
 ### T-17 · Political economy & development
 Capital, class, labour, production, distribution; industrial and trade policy; public finance; debt; FDI; dependency theory; economic sovereignty; cooperatives; informal economies; entrepreneurship.  
-**Status:** RESEARCH
+**Status:** RESEARCH · **Research route:** [Africa justice, sovereignty and self-determination baseline](research/africa-justice-sovereignty/AFRICA-JUSTICE-SOVEREIGNTY-RESEARCH-BASELINE-2026-12-13.md)
 
 ---
 
@@ -298,11 +298,11 @@ These stay **individually identifiable**; they are not extra disciplines.
 | D-54 | African political economy | RESEARCH |
 | D-55 | Africa Today & the World Today | PROPOSED |
 | D-56 | United Nations reform | PROPOSED |
-| D-57 | African sovereignty & continental integration | RESEARCH |
+| D-57 | African sovereignty & continental integration | RESEARCH · [baseline](research/africa-justice-sovereignty/AFRICA-JUSTICE-SOVEREIGNTY-RESEARCH-BASELINE-2026-12-13.md) |
 | D-58 | Neocolonialism & institutional dependency | RESEARCH |
 | D-59 | Black wealth, capital & enterprise | RESEARCH |
 | D-60 | Indigenous knowledge & intellectual sovereignty | RESEARCH |
-| D-61 | Historical justice, restitution & reparations | RESEARCH |
+| D-61 | Historical justice, restitution & reparations | RESEARCH · [baseline](research/africa-justice-sovereignty/AFRICA-JUSTICE-SOVEREIGNTY-RESEARCH-BASELINE-2026-12-13.md) |
 | D-62 | African technological development | RESEARCH |
 | D-63 | Digital sovereignty & libre infrastructure | RESEARCH |
 | D-64 | Distributed filesystems & computing alternatives | RESEARCH |
