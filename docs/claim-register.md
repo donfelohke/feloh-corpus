@@ -318,9 +318,9 @@ The AES claim set is deliberately narrow. It records legal text, institutional a
 
 
 
-### CLM-AFR-20261213-016 — AES confederation treaty adoption is distinct from entry into force
-- **Claim:** The three heads of state adopted the Treaty establishing the Confederation of Sahel States at Niamey on 6 July 2024; Article 25 provides that it enters into force on the day the last instrument of ratification is deposited.
-- **Sources:** SRC-AFR-20261213-028; SRC-AFR-20261213-029.
+### CLM-AFR-20261213-016 — AES founding charter and confederation treaty have distinct legal milestones
+- **Claim:** UN document S/2023/695 reproduces the Liptako-Gourma Charter establishing the Alliance of Sahel States between Burkina Faso, Mali and Niger. The three heads of state subsequently adopted the Treaty establishing the Confederation of Sahel States at Niamey on 6 July 2024; Article 25 provides that it enters into force on the day the last instrument of ratification is deposited.
+- **Sources:** SRC-AFR-20261213-028; SRC-AFR-20261213-029; SRC-AFR-20261213-030.
 - **Source type:** Treaty text and official presidential announcement.
 - **Editorial status:** VERIFIED AT TREATY-TEXT AND OFFICIAL-ANNOUNCEMENT LEVEL.
 - **Scope/limits:** This record does not establish the current deposit date or complete ratification status of all three states. Do not describe the treaty as in force without depositary evidence.
