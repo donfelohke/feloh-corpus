@@ -598,3 +598,18 @@ The following source records support the dated research baseline at [Africa: Jus
 - **Use:** Lists entry into force as 30 May 2019.
 - **Limitations:** WTO notification record; not the AU depositary's original notice.
 - **Review status:** SOURCE-PAGE METADATA SCREENED.
+
+
+### SRC-AFR-20261213-028 — Treaty establishing the Confederation of Sahel States (AES), adopted at Niamey 6 July 2024
+- **Type:** Treaty text, hosted by Radiodiffusion Télévision du Burkina (RTB).
+- **URL:** https://www.rtb.bf/wp-content/uploads/2024/07/Traite-portant-creation-de-la-Confederation-AES-1.pdf
+- **Use:** Article 2 establishes the confederation between Burkina Faso, Mali and Niger; Article 25 provides that the treaty enters into force on deposit of the last instrument of ratification; signature page records adoption at Niamey on 6 July 2024.
+- **Limitations:** Treaty text is not itself proof that all ratification instruments were deposited. Verify depositary notices and each state's constitutional process.
+- **Review status:** PDF source text screened; Article 2, Article 25 and signature page checked.
+
+### SRC-AFR-20261213-029 — Presidency of Faso, “Consolidation de l’AES : les Chefs d’Etat adoptent le traité portant création de la confédération” (7 July 2024)
+- **Type:** Official presidential announcement.
+- **URL:** https://www.presidencedufaso.bf/consolidation-de-laes-les-chefs-detat-adoptent-le-traite-portant-creation-de-la-confederation/
+- **Use:** Confirms the 6 July 2024 Niamey summit and adoption of the confederation treaty by the three heads of state.
+- **Limitations:** Official government account; treaty wording and entry-into-force conditions must be taken from the treaty text.
+- **Review status:** Official page screened.
