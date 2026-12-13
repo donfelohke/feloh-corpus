@@ -166,7 +166,5 @@ Organise by evidentiary role, not by preferred conclusion.
 | MB-AFR-023 | ECOWAS, withdrawal statement (29 January 2025), https://www.ecowas.int/press-statement-2/ | Withdrawal effective date and transitional arrangements | Official ECOWAS statement; not a complete AES evaluation. |
 | MB-AFR-024 | United Nations, INC sixth session (30 November–10 December 2026), https://indico.un.org/event/1026153/overview | UN tax convention negotiation chronology | Session portal; check official text and outcome records. |
 | MB-AFR-025 | Center for Economic and Social Rights, *Tracking the UN Tax Convention: updates from the sixth negotiating session* (December 2026), https://www.cesr.org/tracking-the-un-tax-convention-updates-from-the-sixth-negotiating-session/ | Civil-society perspective on negotiating issues | Stakeholder analysis; not an official agreed outcome. |
-
-
 | MB-AFR-026 | African Union Assembly, Decision on the Launch of the Operational Phase of the AfCFTA (July 2019), https://au.int/sites/default/files/decisions/37553-ext_assembly_au_dec_1-3_xii_e.pdf | Records the 22nd deposit on 29 April 2019 and states entry into force on 30 May 2019 | Primary AU decision; compare against current AU treaty metadata page, which displays 22 May 2019. |
 | MB-AFR-027 | World Trade Organization, Regional Trade Agreements database — AfCFTA, https://rtais.wto.org/UI/PublicShowRTAIDCard.aspx?rtaid=1086 | WTO-notified agreement record listing 30 May 2019 as entry into force | Notification database; retain the AU metadata discrepancy in the claim register. |
