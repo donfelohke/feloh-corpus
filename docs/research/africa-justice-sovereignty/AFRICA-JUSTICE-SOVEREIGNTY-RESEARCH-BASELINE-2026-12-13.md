@@ -220,9 +220,9 @@ Avoid the simplistic assumption that every mineral should be fully processed in 
 
 ### 6.1 AfCFTA: legal status and delivery
 
-The Agreement Establishing the African Continental Free Trade Area was adopted on 21 March 2018 and entered into force on 30 May 2019. Trading commenced in January 2021.
+The Agreement Establishing the African Continental Free Trade Area was adopted on 21 March 2018. The operational entry-into-force date is **30 May 2019**, with trading commencing on 1 January 2021. There is a source-metadata discrepancy: the current AU treaty metadata page displays 22 May 2019, while the AU Assembly's 2019 decision on launching the operational phase, the AU's archived treaty page and the WTO RTA database identify 30 May 2019. Article 23 provides for entry into force 30 days after the twenty-second instrument of ratification; the AU Assembly decision records the twenty-second deposit on 29 April 2019. This dossier preserves the discrepancy rather than silently harmonising the metadata.
 
-The African Union treaty page provides the primary treaty text and status list: [AfCFTA Agreement](https://au.int/en/treaties/agreement-establishing-african-continental-free-trade-area).
+Primary and corroborating records: [AU AfCFTA Agreement and status list](https://au.int/en/treaties/agreement-establishing-african-continental-free-trade-area) · [AU Assembly decision launching the operational phase](https://au.int/sites/default/files/decisions/37553-ext_assembly_au_dec_1-3_xii_e.pdf) · [WTO RTA database](https://rtais.wto.org/UI/PublicShowRTAIDCard.aspx?rtaid=1086) · [AU archived treaty page](https://static.au.int/sw/node/34270).
 
 A dated secondary-source snapshot by tralac reported **50 signatories had deposited instruments of ratification as of 4 September 2026**. This is a ratification count, not a measure of how many firms use preferences or whether all protocols and customs systems are operational in practice.
 
@@ -532,6 +532,8 @@ All URLs below were checked for this research update on **13 December 2026**. So
 | AFR-JUS-023 | AU UN Security Council reform position (11 May 2026) | Official institutional position | https://au.int/en/pressreleases/20260511/auc-chairperson-reaffirmed-africas-position-un-security-council-reform |
 | AFR-JUS-024 | ECOWAS withdrawal statement (29 January 2025) | Official regional organisation statement | https://www.ecowas.int/press-statement-2/ |
 | AFR-JUS-025 | CESR, sixth UN tax session tracker (December 2026) | Civil-society analysis; stakeholder positions, not official agreed outcome | https://www.cesr.org/tracking-the-un-tax-convention-updates-from-the-sixth-negotiating-session/ |
+| AFR-JUS-026 | AU Assembly Decision on launch of AfCFTA operational phase (July 2019) | Primary AU decision; records 22nd deposit on 29 April and entry into force 30 May 2019 | https://au.int/sites/default/files/decisions/37553-ext_assembly_au_dec_1-3_xii_e.pdf |
+| AFR-JUS-027 | WTO Regional Trade Agreements database — AfCFTA record | WTO notification record; lists entry into force 30 May 2019 | https://rtais.wto.org/UI/PublicShowRTAIDCard.aspx?rtaid=1086 |
 
 ### Retrieval and review note
 
