@@ -90,7 +90,7 @@ source_registry:
   correction_in_pr: 142
   master_bibliography: "research/bibliography/master-bibliography.md"
   annotated_external_entries: 8
-  latest_appendix: "SRC-AFR-20261213-001–025 added 2026-12-13; claim records CLM-AFR-20261213-001–015; full-text and claim-level verification remains in progress"
+  latest_appendix: "SRC-AFR-20261213-001–027 added 2026-12-13; claim records CLM-AFR-20261213-001–015; full-text and claim-level verification remains in progress"
   note: "The 127 distinct-source / 133 unique-URL figures are the prior inventory snapshot, not a refreshed total after the 13 December Africa source appendix. Counts are not proof that sources were read, verified, or fully mapped to claims."
 current_research_records:
   expanded_subject_atlas: "docs/EXPANDED-CROSS-DISCIPLINARY-SUBJECT-ATLAS-2026-12-12.md"
