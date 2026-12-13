@@ -9,6 +9,7 @@ This workstream consolidates the recent research on international tax governance
 
 ## Documents
 
+- [Africa: Justice, Sovereignty and Self-Determination — Research Baseline (13 December 2026)](../africa-justice-sovereignty/AFRICA-JUSTICE-SOVEREIGNTY-RESEARCH-BASELINE-2026-12-13.md) — expanded source-backed synthesis covering legal self-determination, reparations, debt, tax, industrialisation, resources, trade, food, energy, technology, governance and global representation. Working synthesis; country-level audit remains incomplete.
 - [Comparative assessment](AFRICAN-ECONOMIC-SOVEREIGNTY-COMPARATIVE-ASSESSMENT-2026-12-06.md) — initiatives, achieved outcomes, limitations, recurring constraints, indicators and research propositions.
 - [Country case-study framework](AFRICAN-ECONOMIC-SOVEREIGNTY-COUNTRY-CASE-STUDY-FRAMEWORK-2026-12-06.md) — common method and initial country sample for comparative work.
 
