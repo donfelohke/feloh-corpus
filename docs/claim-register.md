@@ -253,12 +253,12 @@ The AES claim set is deliberately narrow. It records legal text, institutional a
 - **Editorial status:** VERIFIED AT REPORT-SUMMARY LEVEL.
 - **Scope/limits:** Inspect underlying methodology and country tables before country-level comparison; value added growth does not establish broad-based industrial transformation.
 
-### CLM-AFR-20261213-007 — AfCFTA entered into force in 2019; 50 ratification deposits were reported in September 2026
-- **Claim:** The AU treaty record gives 30 May 2019 as entry-into-force date; tralac's 7 September 2026 tracker reported 50 deposits as at 4 September 2026.
-- **Sources:** SRC-AFR-20261213-013; SRC-AFR-20261213-014.
-- **Source type:** Primary treaty record plus dated secondary tracker.
-- **Editorial status:** CORROBORATED WITH SOURCE-TYPE DISTINCTION.
-- **Scope/limits:** Ratification is not implementation, preference utilisation or demonstrated impact.
+### CLM-AFR-20261213-007 — AfCFTA entry-into-force metadata contains a date discrepancy; 50 ratification deposits were reported in September 2026
+- **Claim:** The AU Assembly's 2019 operational-phase decision and WTO RTA database identify 30 May 2019 as the entry-into-force date; the current AU treaty metadata page displays 22 May 2019. The treaty provides for entry into force 30 days after the twenty-second instrument of ratification. tralac's 7 September 2026 tracker reported 50 deposits as at 4 September 2026.
+- **Sources:** SRC-AFR-20261213-013; SRC-AFR-20261213-014; SRC-AFR-20261213-026; SRC-AFR-20261213-027.
+- **Source type:** Primary AU treaty and Assembly decision, WTO notification record, and dated secondary tracker.
+- **Editorial status:** VERIFIED DATE CONFLICT; 30 MAY 2019 SUPPORTED BY AU ASSEMBLY DECISION AND WTO RECORD.
+- **Scope/limits:** Keep the AU metadata discrepancy visible until the depositary record is independently reconciled. Ratification is not implementation, preference utilisation or demonstrated impact.
 
 ### CLM-AFR-20261213-008 — World Bank's 60–64% services-trade figure is a modelled scenario
 - **Claim:** The World Bank report estimates deeper services liberalisation could raise intra-AfCFTA services trade by approximately 60–64% by 2035.
