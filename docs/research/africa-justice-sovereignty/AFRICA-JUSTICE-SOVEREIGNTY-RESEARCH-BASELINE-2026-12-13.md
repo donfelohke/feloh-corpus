@@ -326,9 +326,9 @@ Security performance must include civilian deaths and displacement, access to se
 
 ### 10.3 Sahel and AES
 
-Burkina Faso, Mali and Niger established the Alliance of Sahel States and signed a confederation treaty in July 2024. Their withdrawal from ECOWAS became effective on 29 January 2025. ECOWAS nevertheless announced transitional arrangements concerning travel documents, trade treatment and free movement while future relations were being determined.
+Burkina Faso, Mali and Niger signed the Liptako-Gourma Charter establishing the Alliance of Sahel States in September 2023. At the first AES summit in Niamey on 6 July 2024, the three heads of state adopted the treaty establishing the Confederation of Sahel States. Article 25 of that treaty states that it enters into force on the day the last instrument of ratification is deposited; adoption and signature alone therefore do not prove entry into force. This baseline does not assert a fully verified current ratification/deposit status for all three states. Their withdrawal from ECOWAS became effective on 29 January 2025. ECOWAS announced transitional arrangements concerning travel documents, trade treatment and free movement while future relations were being determined.
 
-Source for the withdrawal and transitional arrangements: [ECOWAS Press Statement, 29 January 2025](https://www.ecowas.int/press-statement-2/).
+Sources: [Presidency of Faso — adoption of the confederation treaty, 7 July 2024](https://www.presidencedufaso.bf/consolidation-de-laes-les-chefs-detat-adoptent-le-traite-portant-creation-de-la-confederation/) · [Treaty text hosted by RTB, including Article 25 and signatures](https://www.rtb.bf/wp-content/uploads/2024/07/Traite-portant-creation-de-la-Confederation-AES-1.pdf) · [ECOWAS Press Statement, 29 January 2025](https://www.ecowas.int/press-statement-2/).
 
 The AES is a case study, not proof by itself of successful sovereignty or failure. Assess security, trade, public finance, diplomatic autonomy, institutional delivery, civil liberties and relations with neighbouring states using comparable evidence and a stated period.
 
@@ -534,6 +534,8 @@ All URLs below were checked for this research update on **13 December 2026**. So
 | AFR-JUS-025 | CESR, sixth UN tax session tracker (December 2026) | Civil-society analysis; stakeholder positions, not official agreed outcome | https://www.cesr.org/tracking-the-un-tax-convention-updates-from-the-sixth-negotiating-session/ |
 | AFR-JUS-026 | AU Assembly Decision on launch of AfCFTA operational phase (July 2019) | Primary AU decision; records 22nd deposit on 29 April and entry into force 30 May 2019 | https://au.int/sites/default/files/decisions/37553-ext_assembly_au_dec_1-3_xii_e.pdf |
 | AFR-JUS-027 | WTO Regional Trade Agreements database — AfCFTA record | WTO notification record; lists entry into force 30 May 2019 | https://rtais.wto.org/UI/PublicShowRTAIDCard.aspx?rtaid=1086 |
+| AFR-JUS-028 | Treaty establishing the Confederation of Sahel States (AES), adopted at Niamey 6 July 2024, https://www.rtb.bf/wp-content/uploads/2024/07/Traite-portant-creation-de-la-Confederation-AES-1.pdf | Treaty text; Article 25 requires deposit of the last instrument of ratification for entry into force | Signature/adoption is not proof of entry into force; verify all depositary records. |
+| AFR-JUS-029 | Presidency of Faso, “Consolidation de l’AES : les Chefs d’Etat adoptent le traité portant création de la confédération” (7 July 2024), https://www.presidencedufaso.bf/consolidation-de-laes-les-chefs-detat-adoptent-le-traite-portant-creation-de-la-confederation/ | Official presidential announcement of the 6 July 2024 summit and treaty adoption | Official government account; corroborate treaty wording against the signed treaty text. |
 
 ### Retrieval and review note
 
