@@ -83,15 +83,15 @@ topic_registers:
 source_registry:
   status: "INVENTORIED_NOT_FULLY_VERIFIED"
   source_register: "docs/source-register.md"
-  distinct_source_ids: 127
-  unique_urls: 133
+  distinct_source_ids: 165
+  unique_urls: 163
   claim_register: "docs/claim-register.md"
-  claim_headings_on_main: 15
+  claim_headings_on_main: 23
   correction_in_pr: 142
   master_bibliography: "research/bibliography/master-bibliography.md"
   annotated_external_entries: 8
   latest_appendix: "SRC-AFR-20261213-001–030 added 2026-12-13; claim records CLM-AFR-20261213-001–016; full-text and claim-level verification remains in progress"
-  note: "The 127 distinct-source / 133 unique-URL figures are the prior inventory snapshot, not a refreshed total after the 13 December Africa source appendix. Counts are not proof that sources were read, verified, or fully mapped to claims."
+  note: "Current source-register inventory counts: 165 distinct source IDs and 163 unique source URLs; 23 claim headings in the claim register. These are inventory counts, not proof that every source was fully read, verified, or completely mapped to claims."
 current_research_records:
   expanded_subject_atlas: "docs/EXPANDED-CROSS-DISCIPLINARY-SUBJECT-ATLAS-2026-12-12.md"
   warena_guix_foundation_research: "docs/research/WARENA-GUIX-FOUNDATION-SECURITY-CONFIGURATION-EXTENSIBILITY-RESEARCH-2026-12-12.md"
