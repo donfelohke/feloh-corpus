@@ -90,11 +90,13 @@ source_registry:
   correction_in_pr: 142
   master_bibliography: "research/bibliography/master-bibliography.md"
   annotated_external_entries: 8
-  note: "These are inventory counts, not proof that sources were read, verified, or fully mapped to claims."
+  latest_appendix: "SRC-AFR-20261213-001–025 added 2026-12-13; claim records CLM-AFR-20261213-001–015; full-text and claim-level verification remains in progress"
+  note: "The 127 distinct-source / 133 unique-URL figures are the prior inventory snapshot, not a refreshed total after the 13 December Africa source appendix. Counts are not proof that sources were read, verified, or fully mapped to claims."
 current_research_records:
   expanded_subject_atlas: "docs/EXPANDED-CROSS-DISCIPLINARY-SUBJECT-ATLAS-2026-12-12.md"
   warena_guix_foundation_research: "docs/research/WARENA-GUIX-FOUNDATION-SECURITY-CONFIGURATION-EXTENSIBILITY-RESEARCH-2026-12-12.md"
   world_africa_geopolitics: "docs/WORLD-AFRICA-GEOPOLITICS-AND-GLOBAL-AFRICA-RESEARCH-EXPANSION-2026-12-11.md"
+  africa_justice_sovereignty: "docs/research/africa-justice-sovereignty/AFRICA-JUSTICE-SOVEREIGNTY-RESEARCH-BASELINE-2026-12-13.md"
   nakebusen_name_evidence: "docs/research-briefs/nakebusen-name-exploration-2026-11.md"
   african_economic_sovereignty: "docs/research/african-economic-sovereignty/AFRICAN-ECONOMIC-SOVEREIGNTY-COMPARATIVE-ASSESSMENT-2026-12-06.md"
   land_before_kenya_master_synthesis: "docs/THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md"
