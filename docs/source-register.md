@@ -585,5 +585,16 @@ The following source records support the dated research baseline at [Africa: Jus
 | SRC-AFR-20261213-025 | CESR sixth UN tax session tracker (December 2026), https://www.cesr.org/tracking-the-un-tax-convention-updates-from-the-sixth-negotiating-session/ | Civil-society analysis | Stakeholder and negotiation analysis; not an official agreed outcome. |
 
 
-| SRC-AFR-20261213-026 | AU Assembly Decision on launch of AfCFTA operational phase (July 2019), https://au.int/sites/default/files/decisions/37553-ext_assembly_au_dec_1-3_xii_e.pdf | Primary AU Assembly decision | Records the 22nd instrument deposit on 29 April 2019 and states that the Agreement entered into force on 30 May 2019. |
-| SRC-AFR-20261213-027 | WTO Regional Trade Agreements database — AfCFTA, https://rtais.wto.org/UI/PublicShowRTAIDCard.aspx?rtaid=1086 | WTO notification record | Lists entry into force as 30 May 2019; cross-check against AU treaty metadata discrepancy. |
+### SRC-AFR-20261213-026 — African Union Assembly, Decision on launch of AfCFTA operational phase (July 2019)
+- **Type:** Primary AU Assembly decision.
+- **URL:** https://au.int/sites/default/files/decisions/37553-ext_assembly_au_dec_1-3_xii_e.pdf
+- **Use:** Records the twenty-second instrument deposit on 29 April 2019 and states that the Agreement entered into force on 30 May 2019.
+- **Limitations:** Official decision; retain the conflicting date displayed on the current AU treaty metadata page as a source-metadata discrepancy.
+- **Review status:** OFFICIAL DECISION PAGE SCREENED; exact paragraph 2–3 checked.
+
+### SRC-AFR-20261213-027 — World Trade Organization, Regional Trade Agreements database — AfCFTA
+- **Type:** WTO notification record.
+- **URL:** https://rtais.wto.org/UI/PublicShowRTAIDCard.aspx?rtaid=1086
+- **Use:** Lists entry into force as 30 May 2019.
+- **Limitations:** WTO notification record; not the AU depositary's original notice.
+- **Review status:** SOURCE-PAGE METADATA SCREENED.
