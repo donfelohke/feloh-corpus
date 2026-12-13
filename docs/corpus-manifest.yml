@@ -89,9 +89,9 @@ source_registry:
   claim_headings_on_main: 23
   correction_in_pr: 142
   master_bibliography: "research/bibliography/master-bibliography.md"
-  annotated_external_entries: 8
+  annotated_external_entries: 47
   latest_appendix: "SRC-AFR-20261213-001–030 added 2026-12-13; claim records CLM-AFR-20261213-001–016; full-text and claim-level verification remains in progress"
-  note: "Current source-register inventory counts: 165 distinct source IDs and 163 unique source URLs; 23 claim headings in the claim register. These are inventory counts, not proof that every source was fully read, verified, or completely mapped to claims."
+  note: "Current source-register inventory counts: 165 distinct source IDs and 164 unique source URLs; 23 claim headings in the claim register; 47 unique annotated bibliography entry IDs. These are inventory counts, not proof that every source was fully read, verified, or completely mapped to claims."
 current_research_records:
   expanded_subject_atlas: "docs/EXPANDED-CROSS-DISCIPLINARY-SUBJECT-ATLAS-2026-12-12.md"
   warena_guix_foundation_research: "docs/research/WARENA-GUIX-FOUNDATION-SECURITY-CONFIGURATION-EXTENSIBILITY-RESEARCH-2026-12-12.md"
