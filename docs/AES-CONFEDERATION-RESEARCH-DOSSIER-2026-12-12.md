@@ -1,6 +1,8 @@
 # Alliance of Sahel States (AES) — Confederation, Sovereignty and Regional Integration Research Dossier
 
 **Research update:** 12 December 2026  
+**Related continental synthesis:** [Africa: Justice, Sovereignty and Self-Determination — Research Baseline (13 December 2026)](research/africa-justice-sovereignty/AFRICA-JUSTICE-SOVEREIGNTY-RESEARCH-BASELINE-2026-12-13.md). The AES dossier remains the specialist case study; the continental synthesis does not substitute for its country-level evidence.
+
 **Status:** RESEARCH / INITIAL EVIDENCE SYNTHESIS — NOT A PERFORMANCE VERDICT  
 **Parent programme:** [World & Africa Today — Geopolitics, Diplomacy and Global Africa](WORLD-AFRICA-GEOPOLITICS-AND-GLOBAL-AFRICA-RESEARCH-EXPANSION-2026-12-11.md)  
 **Related:** [Africa’s Emerging Diplomatic Realignment](AFRICA-EMERGING-DIPLOMATIC-REALIGNMENT-WEST-AFRICA-SAHEL-2026-12-11.md) · [Master Research Programme Register](MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md) · [Master Topic Register](MASTER-TOPIC-REGISTER.md)
