@@ -550,3 +550,37 @@ These entries provide stable discovery and citation routes. They do not certify 
 - **Review status:** SOURCE PAGE REVIEWED.
 
 These sources support an initial legal, institutional, regional and historical baseline. They do not establish the confederation's overall performance or the full implementation of its treaty.
+
+
+## Africa: justice, sovereignty and self-determination — 13 December 2026
+
+The following source records support the dated research baseline at [Africa: Justice, Sovereignty and Self-Determination](research/africa-justice-sovereignty/AFRICA-JUSTICE-SOVEREIGNTY-RESEARCH-BASELINE-2026-12-13.md). Retrieval date for this batch: 13 December 2026. Page screening is not equivalent to full-text extraction or claim verification.
+
+| Source ID | Source / date | Type | Use and limitation |
+|---|---|---|---|
+| SRC-AFR-20261213-001 | African Charter on Human and Peoples' Rights (1981; in force 1986), https://achpr.au.int/index.php/en/charter/african-charter-human-and-peoples-rights | Primary regional treaty | Articles 19–24; interpret with treaty status and jurisprudence. |
+| SRC-AFR-20261213-002 | ICCPR, https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights | Primary UN treaty | Article 1 self-determination; not a case-specific legal opinion. |
+| SRC-AFR-20261213-003 | ICESCR, https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-economic-social-and-cultural-rights | Primary UN treaty | Article 1 and resource/development language. |
+| SRC-AFR-20261213-004 | UNGA A/RES/80/250 (25 March 2026), https://digitallibrary.un.org/record/4107547 | Primary resolution / vote record | Resolution and 123–3–52 vote; not a court judgment or quantified award. |
+| SRC-AFR-20261213-005 | CERD General Recommendation No. 40, CERD/C/GC/40 (August 2026), https://www.ohchr.org/en/documents/general-comments-and-recommendations/general-recommendation-no40-reparatory-justice-harms | UN treaty-body guidance | Reparatory justice interpretation; advance unedited version and not a court judgment. |
+| SRC-AFR-20261213-006 | AU AUCER/AULER Fourth Joint Meeting (10–11 December 2026), https://au.int/en/newsevents/20261210/fourth-joint-meeting-african-union-committee-experts-reparations-aucer-and | Official AU event record | Institutional process and next steps; does not prove final CAP or remedy delivery. |
+| SRC-AFR-20261213-007 | AUC/OECD, Africa's Development Dynamics 2026, https://www.oecd.org/en/publications/2026/11/africa-s-development-dynamics-2026_9d129033/full-report/overview_1ff5513b.html | Institutional report | Debt and fiscal aggregates; country variation and methods must be retained. |
+| SRC-AFR-20261213-008 | UNCTAD Policy Brief No. 82 (28 September 2020), https://unctad.org/publication/curbing-illicit-financial-flows-finance-sustainable-development-africa | Institutional policy brief | US$88.6bn capital-flight estimate for 2013–2015; not a 2026 IFF total. |
+| SRC-AFR-20261213-009 | UN INC sixth session (30 November–10 December 2026), https://indico.un.org/event/1026153/overview | Official UN session record | Negotiation schedule and session materials; not proof of a final convention. |
+| SRC-AFR-20261213-010 | AfDB, Africa Industrialisation Index 2025 (24 May 2026), https://www.afdb.org/en/documents/africa-industrialisation-index-2025 | Institutional report | Manufacturing value-added and global-share indicators; inspect methodology and country tables. |
+| SRC-AFR-20261213-011 | AU, Africa Mining Vision, https://www.au.int/en/ti/amv/about | Official policy framework | Developmental mining approach; adoption is not implementation evidence. |
+| SRC-AFR-20261213-012 | AU, Africa's Green Minerals Strategy (18 March 2025), https://www.au.int/en/documents/20250318/africas-green-minerals-strategy-agms | Official policy framework | Value addition and regional industrialisation objectives; outcomes remain to be measured. |
+| SRC-AFR-20261213-013 | AU AfCFTA Agreement, https://au.int/en/treaties/agreement-establishing-african-continental-free-trade-area | Primary treaty / status list | Adoption, entry into force and treaty text. |
+| SRC-AFR-20261213-014 | tralac AfCFTA ratification snapshot (7 September 2026), https://www.tralac.org/resources/infographic/13795-status-of-afcfta-ratification.html | Secondary dated legal-status tracker | 50 deposits reported as at 4 September 2026; not preference utilisation. |
+| SRC-AFR-20261213-015 | World Bank, Integrating Africa: From Threads to Hubs (August 2026), https://www.worldbank.org/en/news/press-release/2026/08/28/whats-next-for-africas-integration-agenda | Institutional report | Regional production and modelled services-trade scenario; scenario is not observed impact. |
+| SRC-AFR-20261213-016 | FAO SOFI 2026 statistics, https://www.fao.org/hunger/en | Official statistical reporting | 2025 hunger and food-insecurity estimates; distinguish indicators. |
+| SRC-AFR-20261213-017 | Tracking SDG 7 joint release (24 June 2026), https://www.who.int/news/item/24-06-2026-655-million-people-still-living-without-electricity-underscore-urgent-need-to-deliver-on-universal-energy-access-target | Institutional statistical release | Sub-Saharan Africa electricity and clean-cooking access; not all-Africa figures. |
+| SRC-AFR-20261213-018 | AU Continental AI Strategy (published 9 August 2024), https://au.int/en/documents/20240809/continental-artificial-intelligence-strategy | Official policy framework | Strategy and policy intent; not evidence of national capability. |
+| SRC-AFR-20261213-019 | AU Data Policy Framework (28 July 2022), https://au.int/en/documents/20220728/au-data-policy-framework | Official policy framework | Data governance and shared data-space objectives; not proof of control of digital infrastructure. |
+| SRC-AFR-20261213-020 | AU Agenda 2063 Second Ten-Year Implementation Plan (2024–2033), https://a2063.africa/publications/second-ten-year-implementation-plan-2024-to-2033 | Official plan | Seven Moonshots and delivery framework. |
+| SRC-AFR-20261213-021 | AU Commission Agenda 2063 progress readout (18 June 2026), https://www.au.int/pt/node/46540 | Official institutional readout | 53% reported programme performance; not a sovereignty or development score. |
+| SRC-AFR-20261213-022 | AU Executive Council Decision EX.CL/Dec.1360(XLIX) (29 July 2026), https://africanlii.org/en/akn/aa-au/doc/decision/2026-07-29/1360/eng%402026-07-29 | Official decision reproduced by AfricanLII | First biennial progress report decision; verify against AU source archive where available. |
+| SRC-AFR-20261213-023 | AU Security Council reform readout (11 May 2026), https://au.int/en/pressreleases/20260511/auc-chairperson-reaffirmed-africas-position-un-security-council-reform | Official AU position | Ezulwini/Sirte common position; does not establish UN reform adoption. |
+| SRC-AFR-20261213-024 | ECOWAS withdrawal statement (29 January 2025), https://www.ecowas.int/press-statement-2/ | Official regional organisation statement | Withdrawal effective date and transitional arrangements. |
+| SRC-AFR-20261213-025 | CESR sixth UN tax session tracker (December 2026), https://www.cesr.org/tracking-the-un-tax-convention-updates-from-the-sixth-negotiating-session/ | Civil-society analysis | Stakeholder and negotiation analysis; not an official agreed outcome. |
+
