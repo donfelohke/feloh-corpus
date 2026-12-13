@@ -10,6 +10,7 @@ The FELOH Corpus is the shared source of record for identity, terminology, gover
 ## Start here
 - [World & Africa Today — Geopolitics, Diplomacy and Global Africa (2026-12-11)](docs/WORLD-AFRICA-GEOPOLITICS-AND-GLOBAL-AFRICA-RESEARCH-EXPANSION-2026-12-11.md) — cross-cutting research architecture for African country coverage, diplomacy, external powers, multipolarity, North Africa, Red Sea, migration, diaspora, political economy and technology. **RESEARCH / PROGRAMME EXPANSION; not a verified daily news digest.**
 - [AES Confederation, Sovereignty and Regional Integration Research Dossier](docs/AES-CONFEDERATION-RESEARCH-DOSSIER-2026-12-12.md) — initial evidence synthesis, not an endorsement or performance verdict.
+- [Africa: Justice, Sovereignty and Self-Determination — Research Baseline (13 December 2026)](docs/research/africa-justice-sovereignty/AFRICA-JUSTICE-SOVEREIGNTY-RESEARCH-BASELINE-2026-12-13.md) — source-backed synthesis of legal, historical, economic, industrial, food, energy, technology, governance and continental-integration evidence.
 
 - [Documentation index](docs/README.md) — detailed navigation, current workstreams and specialist destinations.
 - [FELOH Documentation Register](docs/FELOH-DOCUMENTATION-REGISTER-2026-12-03.md) — ten-repository inventory baseline, ownership, audit boundaries and dated updates.
