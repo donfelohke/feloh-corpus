@@ -394,3 +394,14 @@ The [AES Confederation, Sovereignty and Regional Integration Research Dossier](A
 - **T-22/T-25 — Digital sovereignty and AI/ML:** telecommunications, satellite and digital infrastructure only where primary evidence is acquired.
 
 The dossier is an initial evidence synthesis, not a completed country study or an overall judgement of the AES. See the canonical source and claim registers for bounded records.
+
+
+## 2026-12-14 — Kenya local, regional and continental geopolitical atlas
+
+The [Kenya Local–Regional–Continental Geopolitical Atlas](research/KENYA-LOCAL-REGIONAL-CONTINENTAL-GEOPOLITICAL-ATLAS-2026-12-14.md) extends existing T-13 (World Today), T-14 (Africa Today), T-16 (UN/global governance), T-17 (political economy), T-21 (environment/resources) and T-22/T-25 (digital sovereignty/AI) coverage. It does not create a new topic or dossier taxonomy.
+
+- **Local:** 47 county coverage register; devolution; GCP; budgets; public services; land, water, labour and community impacts.
+- **Regional:** EAC, IGAD, COMESA; Horn, Great Lakes, Nile, Indian Ocean; cross-border trade, energy and security.
+- **Continental:** AU, AfCFTA, African industrialisation, financial and technological sovereignty.
+- **Global:** external powers, trade dependencies, finance, technology, infrastructure ownership and strategic bargaining.
+- **Evidence:** 12 sources and 11 bounded claims appended to the existing canonical registers. Data vintages, unresolved legal-status questions and research gaps remain explicit.
