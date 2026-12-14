@@ -215,3 +215,10 @@ These are review branches, not merged or deployed work. Review each specialist r
 ## WARENA GNU Guix foundation research · 12 December 2026
 
 - [WARENA — GNU Guix Foundation, Security, Configuration and Extensibility Research](research/WARENA-GUIX-FOUNDATION-SECURITY-CONFIGURATION-EXTENSIBILITY-RESEARCH-2026-12-12.md) — source-backed research dossier covering the 2026 upstream security, configuration and extension articles; Guix architecture; comparison with Nix/NixOS and conventional distributions; threat model; hardware qualification; and a staged adoption roadmap. **RESEARCH / WORKING DOSSIER; no installation or deployment is claimed.**
+
+
+## Kenya local–regional–continental geopolitical atlas · 14 December 2026
+
+- [Kenya Local–Regional–Continental Geopolitical Atlas](research/KENYA-LOCAL-REGIONAL-CONTINENTAL-GEOPOLITICAL-ATLAS-2026-12-14.md) — connects the 47 counties to EAC, IGAD, COMESA, AU, trade, ports, corridors, energy interdependence, external partnerships and people-level outcomes. **INITIAL EVIDENCE-BASED ATLAS / RESEARCH.**
+- [47-county atlas coverage register](data/kenya-county-atlas-2026-12-14.csv) — machine-readable county coverage index; analytical clusters are not administrative regions and all profiles remain pending.
+- Canonical evidence: source-register.md records SRC-KRCLA-20261214-001–012; claim-register.md records CLM-KRCLA-20261214-001–011.
