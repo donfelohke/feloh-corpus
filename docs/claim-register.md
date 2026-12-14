@@ -207,3 +207,72 @@
 - **Scope/limits:** Applies to Burkina Faso and the report's stated review period; must not be generalised to Mali or Niger or treated as an independent political verdict.
 
 The AES claim set is deliberately narrow. It records legal text, institutional announcements and attributed assessments, not a comprehensive judgement of the confederation's success or failure.
+
+
+## Kenya local–regional–continental geopolitical atlas — 2026-12-14
+
+### CLM-KRCLA-20261214-001 — Kenya's Constitution assigns distinct functions to national and county governments
+- Claim: The Constitution assigns foreign affairs, foreign policy, international trade, national economic policy and defence to the national government, while county functions include agriculture, county health services and local trade development. Articles 186–189 provide for allocation, transfer and intergovernmental cooperation.
+- Source: Constitution of Kenya, 2010, https://kenyalaw.org/akn/ke/act/2010/constitution
+- Editorial status: VERIFIED AT SOURCE-TEXT LEVEL.
+- Limits: Legal allocation is not evidence of actual funding, capacity or performance.
+
+### CLM-KRCLA-20261214-002 — Nairobi accounted for 27.4% of national gross value added in 2024
+- Claim: KNBS estimates Nairobi City County's contribution at 27.4% of national gross value added in 2024, with nominal GCP of KSh 4,105.6 billion.
+- Source: KNBS, Gross County Product 2025, https://www.knbs.or.ke/wp-content/uploads/2025/12/2025-Gross-County-Product.pdf
+- Editorial status: VERIFIED AS KNBS PUBLISHED ESTIMATE.
+- Limits: GCP is not household welfare, county revenue, poverty or income distribution; series covers 2020–2024.
+
+### CLM-KRCLA-20261214-003 — Kenya's 2025 merchandise trade deficit was KSh 1,653.5 billion
+- Claim: KNBS reports 2025 merchandise exports of KSh 967.9 billion and imports of KSh 2,772.9 billion, producing a deficit of KSh 1,653.5 billion and export/import coverage of 40.4%.
+- Source: KNBS, Economic Survey 2026, https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+- Editorial status: VERIFIED AS KNBS PUBLISHED FIGURES.
+- Limits: Merchandise trade only; not the full current account or domestic value-added balance.
+
+### CLM-KRCLA-20261214-004 — China was Kenya's largest listed merchandise import source in the 2025 KNBS partner table
+- Claim: KNBS reports imports from China of KSh 671.2 billion in 2025, compared with KSh 324.1 billion from the UAE and KSh 293.0 billion from India.
+- Source: KNBS, Economic Survey 2026, https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+- Editorial status: VERIFIED AS KNBS PUBLISHED FIGURES.
+- Limits: Does not identify beneficial ownership, re-export content or county-level value retention.
+
+### CLM-KRCLA-20261214-005 — The EAC comprises eight Partner States
+- Claim: The EAC page lists Burundi, DRC, Kenya, Rwanda, Somalia, South Sudan, Uganda and Tanzania; the EAC states Somalia became a full member on 4 March 2024.
+- Source: https://www.eac.int/eac-partner-states/
+- Editorial status: VERIFIED AS EAC PUBLISHED MEMBERSHIP LIST AT ACCESS DATE.
+- Limits: Use accession instruments for legal disputes.
+
+### CLM-KRCLA-20261214-006 — The EAC reported intra-community trade at approximately 15% of total trade in February 2026
+- Claim: The EAC's 19 February 2026 statement says intra-EAC trade remained approximately 15% of total trade for more than a decade and estimates potential at 30–50% or higher.
+- Source: https://www.eac.int/press-releases/157-trade/3461-eac-convenes-regional-high-level-dialogue-to-address-trade-barriers-and-advance-regional-growth
+- Editorial status: VERIFIED AS ATTRIBUTED EAC STATEMENT.
+- Limits: Potential range is an institutional estimate, not an observed share or guaranteed forecast.
+
+### CLM-KRCLA-20261214-007 — Mombasa handled approximately 45.488 million tonnes of cargo in 2025
+- Claim: KNBS's Economic Survey 2026, using KPA data, reports provisional 2025 total port throughput of approximately 45.488 million metric tonnes and transit throughput of 15.8799 million tonnes; Uganda accounted for 68.7% of transit traffic.
+- Source: KNBS, Economic Survey 2026, https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+- Editorial status: VERIFIED AS KNBS/KPA PUBLISHED PROVISIONAL DATA.
+- Limits: Throughput and declared destination do not measure local value capture or household benefit.
+
+### CLM-KRCLA-20261214-008 — Electricity imports supplied 12.19% of Kenya's total energy supplied in FY2025/26
+- Claim: EPRA reports 1,931.72 GWh of electricity imports in FY2025/26, equal to 12.19% of total energy supplied. Ethiopia Electric Power supplied 1,577.66 GWh (82.45% of electricity imports), Uganda 322.06 GWh (16.83%) and Tanzania 6.53 GWh.
+- Source: EPRA, Energy & Petroleum Statistics Report 2026, https://epra.go.ke/sites/default/files/2026-09/Energy%20%26%20Petroleum%20Statistics%20Report%202026.pdf
+- Editorial status: VERIFIED AS EPRA PUBLISHED STATISTICS.
+- Limits: Distinguish share of total energy supplied from share of electricity imports. Cross-border supply is interdependence, not automatically vulnerability.
+
+### CLM-KRCLA-20261214-009 — IGAD's 2026 institutional records require membership-status reconciliation
+- Claim: An IGAD March 2026 strategy describes eight member states, while the September 2026 74th Extraordinary Council communiqué refers to seven member states, records Sudan's resumption of full membership in February 2026 and states five states had deposited ratifications of the 2023 Treaty, meeting the two-thirds threshold.
+- Sources: https://igad.int/wp-content/uploads/2026/03/IGAD-SEP-for-AF-March-2026-Final.pdf ; https://igad.int/communique-of-the-74th-extraordinary-session-of-the-igad-council-of-ministers/ ; https://igad.int/treaty/
+- Editorial status: VERIFIED THAT PUBLISHED RECORDS DIFFER; LEGAL RECONCILIATION PENDING.
+- Limits: Do not choose a roster or infer effective date without authenticated treaty/depositary notice and subsequent membership instruments.
+
+### CLM-KRCLA-20261214-010 — The African Union publishes a 55-member-state roster
+- Claim: The AU's official Member States page lists 55 Member States.
+- Source: https://au.int/en/AU_Member_States
+- Editorial status: VERIFIED AS AU PUBLISHED MEMBERSHIP LIST AT ACCESS DATE.
+- Limits: Membership, suspension, participation and recognition are distinct.
+
+### CLM-KRCLA-20261214-011 — COMESA's 2025 Annual Report lists 21 member states
+- Claim: COMESA's 2025 Annual Report describes the organisation as comprising 21 member states.
+- Source: https://www.comesa.int/wp-content/uploads/2026/10/annual-report-2025-final_PRINTEC.pdf
+- Editorial status: VERIFIED AS COMESA PUBLISHED ROSTER.
+- Limits: Membership does not prove implementation or preference utilisation.
