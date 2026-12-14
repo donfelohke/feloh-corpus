@@ -254,7 +254,7 @@ The AES claim set is deliberately narrow. It records legal text, institutional a
 - Limits: Throughput and declared destination do not measure local value capture or household benefit.
 
 ### CLM-KRCLA-20261214-008 — Electricity imports supplied 12.19% of Kenya's total energy supplied in FY2025/26
-- Claim: EPRA reports 1,931.72 GWh of electricity imports in FY2025/26, equal to 12.19% of total energy supplied. Ethiopia Electric Power supplied 1,577.66 GWh (82.45% of electricity imports), Uganda 322.06 GWh (16.83%) and Tanzania 6.53 GWh.
+- Claim: EPRA's Chapter 2 reports 1,913.66 GWh of electricity imports in FY2025/26 and gives components of 1,577.66 GWh from Ethiopia Electric Power, 322.06 GWh from Uganda, 6.53 GWh from Tanzania and 7.4 GWh from Ethiopian Electric Utility to Moyale (approximately 1,913.65 GWh combined). Chapter 4 of the same report instead states 1,931.72 GWh. Both passages report 12.19% of total energy supplied. The numerical discrepancy is unresolved; 1,913.66 GWh is consistent with the component breakdown, but neither figure should be treated as definitively reconciled without EPRA clarification.
 - Source: EPRA, Energy & Petroleum Statistics Report 2026, https://epra.go.ke/sites/default/files/2026-09/Energy%20%26%20Petroleum%20Statistics%20Report%202026.pdf
 - Editorial status: VERIFIED AS EPRA PUBLISHED STATISTICS.
 - Limits: Distinguish share of total energy supplied from share of electricity imports. Cross-border supply is interdependence, not automatically vulnerability.
