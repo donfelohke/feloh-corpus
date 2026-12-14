@@ -193,7 +193,7 @@ KNBS's July 2026 Leading Economic Indicators report provides a separate monthly 
 
 ## 7. Energy interdependence
 
-EPRA's Energy and Petroleum Statistics Report for the year ended 30 June 2026 records 1,931.72 GWh of electricity imports, representing 12.19% of total energy supplied. It attributes 1,577.66 GWh (82.45% of electricity imports) to Ethiopia through the Ethiopian Electric Power interconnection, 322.06 GWh (16.83%) to Uganda and 6.53 GWh to Tanzania; a further 7.4 GWh was supplied by Ethiopian Electric Utility to Moyale.
+EPRA's FY2025/26 report contains an internal numerical inconsistency: its electricity-import discussion in Chapter 2 reports 1,913.66 GWh, with 1,577.66 GWh from Ethiopia Electric Power, 322.06 GWh from Uganda, 6.53 GWh from Tanzania and 7.4 GWh from Ethiopian Electric Utility to Moyale (components sum to approximately 1,913.65 GWh); Chapter 4 reports 1,931.72 GWh. Both passages report imports as 12.19% of total energy supplied. The atlas records the discrepancy rather than silently selecting a figure; 1,913.66 GWh is arithmetically consistent with the component breakdown, pending EPRA clarification.
 
 This is regional interdependence, not automatically a loss of sovereignty. Cross-border electricity can improve reliability and lower costs. The strategic questions are contract terms, transmission capacity, grid resilience, dispatch arrangements, price exposure, domestic generation investment and the ability to manage disruption.
 
