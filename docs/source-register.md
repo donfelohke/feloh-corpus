@@ -647,7 +647,7 @@ These sources support an initial legal, institutional, regional and historical b
 - URL: https://epra.go.ke/sites/default/files/2026-09/Energy%20%26%20Petroleum%20Statistics%20Report%202026.pdf
 - Accessed: 2026-12-14.
 - Use: Electricity imports, source-country breakdown and share of total energy supplied.
-- Limits: Preserve GWh, fiscal-year period and denominator. Imports alone do not establish vulnerability.
+- Limits: Preserve GWh, fiscal-year period and denominator. The report contains an internal discrepancy: Chapter 2 states 1,913.66 GWh and provides source-country components summing to approximately that total; Chapter 4 states 1,931.72 GWh. Both passages report 12.19% of total energy supplied. Reconcile with EPRA before using one total as definitive. Imports alone do not establish vulnerability.
 - Review: Published extract reviewed; tariff and contract analysis pending.
 
 These sources establish an initial legal, statistical and institutional baseline. They do not constitute a complete county panel, corridor audit, bilateral-agreement inventory, GIS layer or community-impact study.
