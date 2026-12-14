@@ -1,10 +1,10 @@
-## Spatial XR and reflective computing cross-project update · 14 December 2026
-
-- [Spatial XR and Reflective Computing Cross-Project Update](SPATIAL-XR-REFLECTIVE-COMPUTING-CROSS-PROJECT-UPDATE-2026-12-14.md) — routes specialist WARENA, IKAI and GENJE records; preserves project authority, evidence maturity, participant privacy, cultural provenance and the NAKEBUSEN transaction boundary. RESEARCH / CROSS-PROJECT SYNTHESIS.
-
 # FELOH Corpus — Documentation Start
 
 **Purpose:** a concise entry point to the shared constitution, programme status, evidence rules and specialist work. This page is navigation, not a second canonical source.
+
+## Spatial XR and reflective computing cross-project update · 14 December 2026
+
+- [Spatial XR and Reflective Computing Cross-Project Update](SPATIAL-XR-REFLECTIVE-COMPUTING-CROSS-PROJECT-UPDATE-2026-12-14.md) — routes specialist WARENA, IKAI and GENJE records; preserves project authority, evidence maturity, participant privacy, cultural provenance and the NAKEBUSEN transaction boundary. RESEARCH / CROSS-PROJECT SYNTHESIS.
 
 **Authority rule:** the Corpus governs shared identity, cross-project relationships, evidence, provenance and navigation. Each specialist repository remains authoritative for its own business, engineering, research, creative and asset records.
 
