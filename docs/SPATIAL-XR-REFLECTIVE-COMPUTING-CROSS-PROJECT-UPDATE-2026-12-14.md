@@ -18,9 +18,9 @@ This record reconciles WARENA XR research, IKAI reflective-computing work and GE
 
 | Repository | Record | Specialist scope |
 |---|---|---|
-| [WARENA](https://github.com/donfelohke/WARENA) | [XR, Spatial Computing and RSI Research Update](https://github.com/donfelohke/WARENA/pull/90) | Open standards, runtime, Linux compatibility, MAVERIK recovery, Guix feasibility and proposed RSI services |
-| [IKAI](https://github.com/donfelohke/Ikai) | [Reflective Spatial Interface Architecture](https://github.com/donfelohke/Ikai/pull/60) | Optical classes, coordinate frames, reflection geometry, participant authority, privacy and validation |
-| [GENJE](https://github.com/donfelohke/Genje) | [Spatial Movement, Choreography and Performance Interoperability](https://github.com/donfelohke/Genje/pull/64) | Movement data layers, notation, timebases, creative provenance, cultural governance and human authorship |
+| [WARENA](https://github.com/donfelohke/WARENA) | [XR, Spatial Computing and RSI Research Update](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-XR-SPATIAL-COMPUTING-AND-RSI-UPDATE-2026-12-14.md) | Open standards, runtime, Linux compatibility, MAVERIK recovery, Guix feasibility and proposed RSI services |
+| [IKAI](https://github.com/donfelohke/Ikai) | [Reflective Spatial Interface Architecture](https://github.com/donfelohke/Ikai/blob/main/docs/IKAI-REFLECTIVE-SPATIAL-INTERFACE-ARCHITECTURE-2026-12-14.md) | Optical classes, coordinate frames, reflection geometry, participant authority, privacy and validation |
+| [GENJE](https://github.com/donfelohke/Genje) | [Spatial Movement, Choreography and Performance Interoperability](https://github.com/donfelohke/Genje/blob/main/docs/GENJE-SPATIAL-MOVEMENT-AND-PERFORMANCE-INTEROPERABILITY-2026-12-14.md) | Movement data layers, notation, timebases, creative provenance, cultural governance and human authorship |
 
 These records are proposed on specialist branches. They are not merged, implemented or deployed by virtue of being listed here.
 
