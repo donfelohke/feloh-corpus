@@ -2,6 +2,10 @@
 
 **Purpose:** a concise entry point to the shared constitution, programme status, evidence rules and specialist work. This page is navigation, not a second canonical source.
 
+## Active execution control · 16 December 2026
+
+- [FELOH Master Execution Register](FELOH-MASTER-EXECUTION-REGISTER-2026-12-16.md) — dated priority queue for all ten repositories, current open PR dispositions, human/technical gates, evidence requirements and December execution cadence. **PROPOSED CONTROL DOCUMENT; programme issue #78 remains the coordination index.**
+
 ## Portfolio architecture
 
 - [FELOH GitHub Ecosystem Map](FELOH-GITHUB-ECOSYSTEM-MAP-2026-12-14.md) — ten-repository responsibility matrix, authority boundaries, change routing and polyrepo coordination rules.
