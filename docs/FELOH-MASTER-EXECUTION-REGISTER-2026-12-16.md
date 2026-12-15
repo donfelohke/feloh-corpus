@@ -46,9 +46,9 @@ No new repository is required. The account has administrative/push access to the
 ### Confirmed recent changes
 
 - Profile PR #44 is **MERGED**. Do not recreate its portfolio overhaul.
-- Website PR #256 is **OPEN** and reported mergeable. Its head is `ef1f6b3b2ee9c1e4987cefb61c4cbc0ddc708d6a`.
+- Website PR #256 is **OPEN** and reported mergeable. Its current head is `b973201fe734fe8dc572a94b5c4faeb16678eccc`.
 - Three workflow runs for PR #256's head were returned as completed/successful: Site checks, GitHub Pages and Static site validation. This is branch workflow evidence, not proof of merged publication or live-site QA.
-- Website PR #253 is **OPEN** but reported not mergeable. It overlaps the newer #256; do not merge it independently. Compare unique changes, retain any still-needed improvements in the current release branch, then close or supersede #253 only after that reconciliation.
+- Website PR #253 is **CLOSED — SUPERSEDED**, not merged. Its unique mobile-navigation, language-target, navigation-documentation and QA-record improvements were reconciled into #256. Its proposed CI workflow consolidation was deliberately deferred for separate review; its branch and commit history remain available.
 - NAKEBUSEN PR #67 is **OPEN**, documentation-focused, and establishes the cross-channel Brand Standards & Operating Manual. It is the companion brand authority for website PR #256.
 - The master execution register and programme issue #78 already exist. Maintain them; do not create a parallel programme master.
 
@@ -69,14 +69,17 @@ No new repository is required. The account has administrative/push access to the
 - PR #67 now documents one canonical five-colour palette, the three-font role system, and measured reference contrast ratios.
 - PR #256 now applies the canonical palette throughout its stylesheet, restores the complete brand promise in metadata and supporting copy, and keeps the shorter hero headline as a channel-specific expression.
 - The Black Pearl remains a subordinate editorial signature. NAKEBUSEN remains the masterbrand and sole transaction owner.
-- Both PRs remain open. No merge or deployment was performed. Source-level alignment is not a substitute for human visual and accessibility QA.
+- PR #256 remains open and mergeable; PR #67 remains open as the brand authority. Website PR #253 is closed as superseded, not merged.
+- The mobile dock now exposes Services, Process, Visit and Enquire; language controls use 44px-class targets. Tests, navigation documentation, release checklist and QA record were updated.
+- Latest PR #256 checks pass: Site checks, Static site validation and GitHub Pages validation. The Pages deployment job is skipped on pull requests.
+- No merge or production deployment was performed. Human Kiswahili, device, keyboard and screen-reader QA remain pending.
 
 ## 3. Immediate execution priorities
 
 | ID | Priority | Action | Owner | Status | Acceptance evidence |
 |---|---|---|---|---|---|
 | FE-001 | P0 | Complete review of merged profile PR #44 and verify the current profile front door | donfelohke | IN PROGRESS | Current main files, links and profile presentation inspected |
-| FE-002 | P0 | Finish website PR #256 source review and reconcile any unique work from #253 | Website | IN PROGRESS | Complete diff review, no unresolved conflict, current branch checks |
+| FE-002 | P0 | Complete website PR #256 source reconciliation; retain workflow changes for separate review | Website | SOURCE RECONCILED | Four-item mobile dock, 44px language controls, docs/tests updated, current branch checks pass |
 | FE-003 | P0 | Complete human website QA | Website / owner | BLOCKED — HUMAN | Kiswahili review; mobile/browser, keyboard and screen-reader results |
 | FE-004 | P0 | Review NAKEBUSEN brand manual PR #67 and align derivative copy | NAKEBUSEN | IN PROGRESS | Relative links, terminology, source precedence and editorial hierarchy reviewed |
 | FE-005 | P0 | Refresh issue #78 and this register with live PR dispositions | Corpus | IN PROGRESS | Dated status, owner, dependencies and acceptance gate for every open PR |
@@ -94,7 +97,7 @@ GitHub search on 16 December 2026 returned thirteen open PRs authored by the acc
 |---|---:|---|---|
 | donfelohke.github.io | #256 | NAKEBUSEN · The Black Pearl identity | Primary current website release candidate; review and complete human QA |
 | NAKEBUSEN | #67 | Brand Standards & Operating Manual | Review as cross-channel brand authority; align website derivatives |
-| donfelohke.github.io | #253 | NAKEBUSEN page and The Black Pearl identity | Conflict reported; reconcile unique work into #256 before superseding |
+| donfelohke.github.io | #253 | NAKEBUSEN page and The Black Pearl identity | CLOSED — SUPERSEDED by #256; workflow consolidation deferred |
 | feloh-corpus | #179 | Kenya local–regional–continental geopolitical atlas | Continue source/claim review; preserve EPRA discrepancy and county-data limits |
 | feloh-corpus | #176 | Africa justice, sovereignty and self-determination | Review evidence, source diversity, claim boundaries and overlap |
 | feloh-corpus | #154 | The Land Before Kenya evidence atlas refresh | Compare against master synthesis and source register |
@@ -112,7 +115,7 @@ Do not merge, close or rebase a PR solely from its title or age. Inspect its com
 
 | Repository | Immediate deliverable | Next evidence gate |
 |---|---|---|
-| Website | Complete #256; reconcile #253; preserve existing static bilingual architecture | Conflict-free source, CI, human language/accessibility QA, Pages deployment and live URL check |
+| Website | Complete source reconciliation in #256; review workflow consolidation separately | Human language/accessibility QA, merge approval, Pages deployment and live URL check |
 | NAKEBUSEN | Review #67; validate service facts and customer journey | Catalogue alignment, owner-confirmed location and real enquiry test |
 | WARENA | Select one reproducible technical demonstration | Exact hardware/environment, pinned inputs/toolchain, logs, repeatability and rollback |
 | Corpus | Maintain manifest, programme register and PR dispositions | Source/claim mapping, current ownership and dated decisions |
