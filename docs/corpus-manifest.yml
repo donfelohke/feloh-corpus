@@ -261,3 +261,81 @@ ecosystem_alignment:
     - "https://github.com/donfelohke/Genje/blob/main/docs/research/GENJE-COOPERATIVE-NETWORKS-AND-EMBODIED-MEDIA-2026-11-23.md"
   website_change_policy: "Public website is a publication surface and is audited separately; this Corpus register does not authorise website changes."
   audit_limit: "Repository metadata, all ten README files, recursive trees, documentation path counts, ten workflow files, selected workflow runs and repository rulesets were inspected. Full content-level review of 493 documentation/research files, complete workflow histories, legacy branch protection (endpoint returned 403), security, runtime, deployment and external-source verification remains pending."
+
+portfolio_execution_register:
+  path: "docs/FELOH-MASTER-EXECUTION-REGISTER-2026-12-16.md"
+  status: "PROPOSED_CONTROL_DOCUMENT"
+  last_refreshed: "2026-12-16"
+  scope: "Ten existing repositories, public website, portfolio presentation, research, engineering, creative practice and governance"
+  note: "Execution view only; FELOH-MANIFEST-001 remains the shared governance manifest and specialist repositories remain authoritative for their own work."
+pull_requests_as_of_2026_12_16:
+  - repository: "donfelohke/donfelohke"
+    number: 44
+    title: "Establish 10-repository portfolio overhaul map"
+    state: "MERGED"
+    handling: "Verify current profile front door; do not recreate the merged change."
+  - repository: "donfelohke/donfelohke.github.io"
+    number: 256
+    title: "Clarify NAKEBUSEN and The Black Pearl identity"
+    state: "OPEN_MERGEABLE_CI_SUCCESS_HUMAN_QA_PENDING"
+    handling: "Primary current website release candidate; reconcile unique work from #253 and complete human QA before publication."
+  - repository: "donfelohke/NAKEBUSEN"
+    number: 67
+    title: "Establish NAKEBUSEN brand standards and operating manual"
+    state: "OPEN"
+    handling: "Cross-channel brand authority under review; align website application and preserve service catalogue precedence."
+  - repository: "donfelohke/donfelohke.github.io"
+    number: 253
+    title: "NAKEBUSEN page and The Black Pearl identity"
+    state: "OPEN_CONFLICTED_OVERLAP"
+    handling: "Do not merge independently; compare unique changes against #256, preserve useful improvements, then supersede only after reconciliation."
+  - repository: "donfelohke/feloh-corpus"
+    number: 179
+    title: "Kenya local-regional-continental geopolitical atlas"
+    state: "OPEN_DRAFT"
+    handling: "Continue source and claim review; preserve EPRA discrepancy and county-data limitations."
+  - repository: "donfelohke/feloh-corpus"
+    number: 176
+    title: "Africa justice, sovereignty and self-determination"
+    state: "OPEN_DRAFT"
+    handling: "Review source diversity, claim boundaries and overlap."
+  - repository: "donfelohke/feloh-corpus"
+    number: 154
+    title: "The Land Before Kenya evidence atlas refresh"
+    state: "OPEN_DRAFT"
+    handling: "Compare against current master synthesis and source register."
+  - repository: "donfelohke/feloh-corpus"
+    number: 153
+    title: "Black International Solidarity Track C"
+    state: "OPEN"
+    handling: "Continue substantive source and historiography review."
+  - repository: "donfelohke/feloh-corpus"
+    number: 148
+    title: "Identity, status and portfolio navigation"
+    state: "OPEN"
+    handling: "Reconcile against merged profile #44 and current ecosystem map."
+  - repository: "donfelohke/feloh-corpus"
+    number: 147
+    title: "Imported FELOH technical-services report"
+    state: "OPEN"
+    handling: "Preserve as historical source; do not imply current service capability."
+  - repository: "donfelohke/feloh-corpus"
+    number: 145
+    title: "World History and African Heritage charter"
+    state: "OPEN_DRAFT"
+    handling: "Review scope, evidence standards and overlap with programme master."
+  - repository: "donfelohke/feloh-corpus"
+    number: 144
+    title: "World Today and Africa Today baseline atlas"
+    state: "OPEN_DRAFT"
+    handling: "Review country coverage, date boundaries and source freshness."
+  - repository: "donfelohke/feloh-corpus"
+    number: 143
+    title: "The Land Before Kenya historical evidence atlas"
+    state: "OPEN_DRAFT"
+    handling: "Compare with #154 and master synthesis; avoid duplicate parallel masters."
+  - repository: "donfelohke/feloh-corpus"
+    number: 142
+    title: "Restore ecosystem programme on current main"
+    state: "OPEN_DRAFT"
+    handling: "Reconcile against merged ecosystem map and current governance records."

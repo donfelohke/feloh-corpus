@@ -9,6 +9,7 @@ The FELOH Corpus is the shared source of record for identity, terminology, gover
 
 ## Start here
 
+- [FELOH Master Execution Register](docs/FELOH-MASTER-EXECUTION-REGISTER-2026-12-16.md) — current ten-repository execution queue, live PR dispositions, release gates and acceptance evidence. Status is updated from the 16 December 2026 GitHub review.
 - [FELOH GitHub Ecosystem Map](docs/FELOH-GITHUB-ECOSYSTEM-MAP-2026-12-14.md) — repository roles, authority boundaries, cross-project routing and polyrepo coordination policy.
 - [World & Africa Today — Geopolitics, Diplomacy and Global Africa (2026-12-11)](docs/WORLD-AFRICA-GEOPOLITICS-AND-GLOBAL-AFRICA-RESEARCH-EXPANSION-2026-12-11.md) — cross-cutting research architecture for African country coverage, diplomacy, external powers, multipolarity, North Africa, Red Sea, migration, diaspora, political economy and technology. **RESEARCH / PROGRAMME EXPANSION; not a verified daily news digest.**
 - [AES Confederation, Sovereignty and Regional Integration Research Dossier](docs/AES-CONFEDERATION-RESEARCH-DOSSIER-2026-12-12.md) — initial evidence synthesis, not an endorsement or performance verdict.
