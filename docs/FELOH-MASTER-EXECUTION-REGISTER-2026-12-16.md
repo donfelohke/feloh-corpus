@@ -56,11 +56,20 @@ No new repository is required. The account has administrative/push access to the
 
 - **NAKEBUSEN** remains the commercial masterbrand.
 - **THE BLACK PEARL / #TheBlackPearl** is the editorial and campaign signature, not a second business or service.
-- Website PR #256 uses **Beautiful Roots.** as the hero headline and **Loc care, rooted in skill, individuality and respect.** as the supporting lead.
-- The NAKEBUSEN brand manual PR #67 retains **Beautiful Roots. Considered Loc Care.** as the core commercial promise. Treat these as a channel-specific headline and the wider brand promise respectively unless the owner explicitly changes the canonical promise.
+- Website PR #256 uses **Beautiful Roots.** as the hero headline and **Considered loc care, rooted in skill, individuality and respect.** as the supporting lead. The complete promise remains **Beautiful Roots. Considered Loc Care.**
+- NAKEBUSEN brand manual PR #67 is the single cross-channel authority for the canonical palette and type hierarchy. The website implementation now maps its CSS tokens to charcoal `#171A18`, forest `#284638`, warm ivory `#E9E4D8`, clay `#A66F4E` and muted ochre `#B8A17B`; the same roles govern the site and editorial materials.
+- Typography is consolidated as Cormorant Garamond for editorial/display, Inter for body/navigation/service information, and JetBrains Mono for prices/labels/metadata. Locally hosted licensed files only; otherwise system fallbacks. No remote font/CDN.
+- The manual records contrast ratios and disallows clay/ochre text on forest surfaces. The site source has been aligned; real-device/browser/keyboard/screen-reader QA remains a separate human release gate.
 - **NAKEBUSEN · WARENA POWERED** remains technical attribution, not the primary customer-facing lock-up.
 - Lodwar/Kanamkemer is provenance; Eldoret is the sole current operating base.
 - The three approved fixed-price services and the human-confirmed enquiry journey remain unchanged. An enquiry is not a booking.
+
+### Brand-system reconciliation update — 16 December 2026
+
+- PR #67 now documents one canonical five-colour palette, the three-font role system, and measured reference contrast ratios.
+- PR #256 now applies the canonical palette throughout its stylesheet, restores the complete brand promise in metadata and supporting copy, and keeps the shorter hero headline as a channel-specific expression.
+- The Black Pearl remains a subordinate editorial signature. NAKEBUSEN remains the masterbrand and sole transaction owner.
+- Both PRs remain open. No merge or deployment was performed. Source-level alignment is not a substitute for human visual and accessibility QA.
 
 ## 3. Immediate execution priorities
 
