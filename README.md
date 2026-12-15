@@ -19,9 +19,9 @@ The FELOH Corpus is the shared source of record for identity, terminology, gover
 - [Master Research Programme Register](docs/MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md) — research ownership, status, source locations and execution priorities.
 - [FELOH Research & Documentation Programme Master](docs/FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md) — twelve-domain research architecture and methodology. **RESEARCH / PROGRAMME ARCHITECTURE**, not a claim of completed research.
 - [Master Topic Register](docs/MASTER-TOPIC-REGISTER.md) — controlled topic and dossier index.
-- [African Technology Sovereignty & Industrial Capacity Research Programme](docs/AFRICAN-TECHNOLOGY-SOVEREIGNTY-AND-INDUSTRIAL-CAPACITY-PROGRAMME-2026-12-12.md) — country-by-country research on African computing, AI, electronics, communications, robotics, energy, manufacturing and industrial capability.
-- [Expanded Cross-Disciplinary Subject Atlas](docs/EXPANDED-CROSS-DISCIPLINARY-SUBJECT-ATLAS-2026-12-12.md) — 77-domain discovery and coverage map. Domain presence is not evidence of completed research.
-- [WARENA GNU Guix Foundation, Security, Configuration and Extensibility Research](docs/research/WARENA-GUIX-FOUNDATION-SECURITY-CONFIGURATION-EXTENSIBILITY-RESEARCH-2026-12-12.md) — source-backed systems research; no host installation or deployment is claimed.
+- [African Technology Sovereignty & Industrial Capacity Research Programme](docs/AFRICAN-TECHNOLOGY-SOVEREIGNTY-AND-INDUSTRIAL-CAPACITY-PROGRAMME-2026-12-12.md) — country-by-country research on African computing, AI, electronics, communications, robotics, energy, manufacturing and industrial capability; Kenya OSPO, KenStack and Konza are initial case studies. RESEARCH / PROGRAMME ARCHITECTURE.
+- [Expanded Cross-Disciplinary Subject Atlas](docs/EXPANDED-CROSS-DISCIPLINARY-SUBJECT-ATLAS-2026-12-12.md) — 77-domain discovery and coverage map spanning history, African development, education, beauty, aesthetics, AI/ML, networks, manufacturing and creative industries. Domain presence is not evidence of completed research.
+- [WARENA GNU Guix Foundation, Security, Configuration and Extensibility Research](docs/research/WARENA-GUIX-FOUNDATION-SECURITY-CONFIGURATION-EXTENSIBILITY-RESEARCH-2026-12-12.md) — current source-backed systems research; research only, with no host installation or deployment claimed.
 - [Core glossary](docs/glossary.md) · [Terminology and Translation Register](docs/TERMINOLOGY-AND-TRANSLATION-REGISTER.md) · [Domain map](docs/domain-map.md).
 
 ## Current research priorities
@@ -57,7 +57,7 @@ For canonical public-price context, the approved service scopes are:
 - Sisterlocs Retie — **KES 1,500** (fixed price for the listed scope)
 - Artificial Locs Installation — **KES 3,500** (fixed price for the listed scope)
 
-NAKEBUSEN's specialist service catalogue is authoritative for current service scope and customer-facing terms. The Corpus should not duplicate operational payment details or imply that an enquiry confirms a booking.
+All three published prices are fixed for their listed service scopes. NAKEBUSEN's specialist service catalogue is authoritative for current service scope and customer-facing terms. The Corpus should not duplicate operational payment details or imply that an enquiry confirms a booking.
 
 ## Governance and assurance
 
@@ -66,12 +66,12 @@ NAKEBUSEN's specialist service catalogue is authoritative for current service sc
 - [Software Freedom and GPL Governance Decision](docs/decisions/DEC-2026-11-29-002-GPL-SOFTWARE-FREEDOM-GOVERNANCE.md).
 - [Repository Security and Branch Governance Audit](docs/GITHUB-REPOSITORY-SECURITY-AND-BRANCH-GOVERNANCE-AUDIT-2026-11-29.md).
 - [Portfolio Experience, Documentation and Assurance Standard](docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md).
-- [Corpus manifest](docs/corpus-manifest.yml) — repository inventory and governance metadata; read declared scope and completeness status.
+- [Corpus manifest](docs/corpus-manifest.yml) — repository inventory and governance metadata; its declared scope and completeness status must be read as written.
 
 ## Repository ownership
 
 The Corpus governs shared definitions and cross-project records. Specialist repositories own their detailed work: [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN), [WARENA](https://github.com/donfelohke/WARENA), [IKAI](https://github.com/donfelohke/Ikai), [GENJE](https://github.com/donfelohke/Genje), [Gallery](https://github.com/donfelohke/Gallery), the [public website](https://github.com/donfelohke/donfelohke.github.io), and the [profile](https://github.com/donfelohke/donfelohke). Supporting engineering repositories: [dwl-guile](https://github.com/donfelohke/dwl-guile) and [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile).
 
-No new repository is required. Resolve cross-repository conflicts through dated, traceable decisions; do not create parallel masters.
+No new repository is required. Resolve cross-project conflicts through dated, traceable decisions; do not create parallel masters.
 
 **Evidence discipline:** a file on `main` proves its presence on that branch only. A commit is not a deployment; a successful build is not runtime validation; a proposal is not an operational capability. Keep unknowns visible.
