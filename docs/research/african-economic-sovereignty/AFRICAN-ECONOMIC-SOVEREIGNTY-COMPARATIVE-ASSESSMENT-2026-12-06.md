@@ -4,6 +4,8 @@
 **Status:** RESEARCH / WORKING SYNTHESIS  
 **Evidence boundary:** Source-page and published-report review; not a complete treaty-text, country-budget or programme-impact audit.  
 **Parent index:** [African Economic Sovereignty workstream](README.md)  
+
+> **Research update — 13 December 2026:** This 6 December comparative assessment remains the dated baseline for its original scope. The expanded [Africa: Justice, Sovereignty and Self-Determination research baseline](../africa-justice-sovereignty/AFRICA-JUSTICE-SOVEREIGNTY-RESEARCH-BASELINE-2026-12-13.md) adds primary legal sources and updates reparations, debt, industrialisation, food, energy, AI, Agenda 2063 and regional-integration evidence. Where time-sensitive claims differ, use the dated 13 December supplement and its explicit scope/limitations; do not silently rewrite the historical snapshot.
 **Canonical taxonomy:** T-14, T-16, T-17, T-21, T-22; related dossiers D-54–D-63 as cross-referenced in the workstream index.
 
 ---

@@ -238,3 +238,13 @@ Do not treat any linked pull request as merged, deployed, launched or approved f
 - Related diplomatic chronology: [Africa’s Emerging Diplomatic Realignment](AFRICA-EMERGING-DIPLOMATIC-REALIGNMENT-WEST-AFRICA-SAHEL-2026-12-11.md).
 - Status: RESEARCH / INITIAL EVIDENCE SYNTHESIS. Treaty wording, government announcements, independent analysis and interpretation remain distinct. No overall AES performance verdict, currency-launch claim or operational-capability claim is made.
 - Next gates: authenticated charter and ratification records; full confederal decisions/budgets; comparable country baselines; independently reviewable security, human-rights, trade and public-service outcomes.
+
+
+## 10. Africa: justice, sovereignty and self-determination — 13 December 2026
+
+- [Africa: Justice, Sovereignty and Self-Determination — Research Baseline](research/africa-justice-sovereignty/AFRICA-JUSTICE-SOVEREIGNTY-RESEARCH-BASELINE-2026-12-13.md) — source-backed continental synthesis covering African and international legal foundations, reparations, fiscal and tax sovereignty, industrialisation, mineral value chains, AfCFTA, food, land, water, energy, AI/data, political accountability and global governance.
+- **Existing taxonomy only:** T-02, T-03, T-11, T-13–T-17, T-18–T-19, T-21–T-22; D-54–D-63 as applicable. The document creates no new topic, dossier or practice domain.
+- **Source and claim controls:** [source-register.md](source-register.md) records SRC-AFR-20261213-001–030; [claim-register.md](claim-register.md) records CLM-AFR-20261213-001–016; [master bibliography](../research/bibliography/master-bibliography.md) adds MB-AFR-001–030.
+- **Status:** RESEARCH / WORKING SYNTHESIS. Source pages and accessible report summaries screened; full-text, country-level, treaty-jurisprudence, national budget, project-outcome and counterevidence reviews remain outstanding.
+- **Next gates:** extract source passages/tables; verify country data; compare primary records and independent analysis; build country dossiers; record competing explanations; update the evidence register without converting policy commitments into impact claims.
+

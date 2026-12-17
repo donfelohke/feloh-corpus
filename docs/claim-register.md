@@ -207,3 +207,120 @@
 - **Scope/limits:** Applies to Burkina Faso and the report's stated review period; must not be generalised to Mali or Niger or treated as an independent political verdict.
 
 The AES claim set is deliberately narrow. It records legal text, institutional announcements and attributed assessments, not a comprehensive judgement of the confederation's success or failure.
+
+
+## Africa: justice, sovereignty and self-determination — claim set (13 December 2026)
+
+### CLM-AFR-20261213-001 — African Charter Articles 19–24 provide a peoples-centred rights framework
+- **Claim:** The African Charter addresses equality of peoples, self-determination, free disposal of wealth and natural resources, development, peace/security and a satisfactory environment in Articles 19–24.
+- **Sources:** SRC-AFR-20261213-001.
+- **Source type:** Primary regional treaty.
+- **Editorial status:** VERIFIED AT TREATY-TEXT LEVEL.
+- **Scope/limits:** Legal application requires interpretation, state-specific status and relevant jurisprudence; this is not legal advice.
+
+### CLM-AFR-20261213-002 — UNGA adopted A/RES/80/250 by 123–3–52 on 25 March 2026
+- **Claim:** The UN Digital Library records adoption of A/RES/80/250 by 123 votes in favour, 3 against and 52 abstentions.
+- **Sources:** SRC-AFR-20261213-004.
+- **Source type:** Primary UN resolution and vote record.
+- **Editorial status:** VERIFIED AT OFFICIAL RECORD LEVEL.
+- **Scope/limits:** The resolution is not an international court judgment, treaty or quantified compensation award.
+
+### CLM-AFR-20261213-003 — AU reparations decade and expert machinery are active, but a final common position is still in process
+- **Claim:** The AU identifies 2026–2035 as the Decade of Justice for Africans and People of African Descent through Reparations; its December 2026 joint expert meeting was working towards a Common African Position and Programme of Action.
+- **Sources:** SRC-AFR-20261213-006.
+- **Source type:** Official AU event record.
+- **Editorial status:** VERIFIED AS AU-REPORTED INSTITUTIONAL PROCESS.
+- **Scope/limits:** Do not claim a completed global fund, compensation settlement or delivered restitution programme without separate evidence.
+
+### CLM-AFR-20261213-004 — African sovereign interest payments absorbed 24.9% of government revenue in 2024
+- **Claim:** AUC/OECD reports interest payments on total sovereign debt absorbed 24.9% of African government revenue in 2024, compared with about 9.2% in 2010.
+- **Sources:** SRC-AFR-20261213-007.
+- **Source type:** Institutional statistical analysis.
+- **Editorial status:** VERIFIED AT REPORT-SUMMARY LEVEL.
+- **Scope/limits:** Continental aggregate; use country-level debt profiles for country conclusions.
+
+### CLM-AFR-20261213-005 — UNCTAD's US$88.6bn estimate refers to capital flight in 2013–2015
+- **Claim:** UNCTAD's 2020 policy brief estimated capital flight from Africa at US$88.6bn per year over 2013–2015, equivalent to 3.7% of continental GDP.
+- **Sources:** SRC-AFR-20261213-008.
+- **Source type:** Institutional policy brief.
+- **Editorial status:** VERIFIED AS A HISTORICAL ESTIMATE.
+- **Scope/limits:** It is not a measured 2026 annual illicit-financial-flow total; capital flight and IFF are not interchangeable in every context.
+
+### CLM-AFR-20261213-006 — Africa manufacturing value added rose to US$351bn in 2025 while global shares remained small
+- **Claim:** AfDB's Africa Industrialisation Index 2025 reports manufacturing value added of US$351bn in 2025, less than 2% of global manufacturing output and 1.4% of global manufacturing exports.
+- **Sources:** SRC-AFR-20261213-010.
+- **Source type:** Institutional report.
+- **Editorial status:** VERIFIED AT REPORT-SUMMARY LEVEL.
+- **Scope/limits:** Inspect underlying methodology and country tables before country-level comparison; value added growth does not establish broad-based industrial transformation.
+
+### CLM-AFR-20261213-007 — AfCFTA entry-into-force metadata contains a date discrepancy; 50 ratification deposits were reported in September 2026
+- **Claim:** The AU Assembly's 2019 operational-phase decision and WTO RTA database identify 30 May 2019 as the entry-into-force date; the current AU treaty metadata page displays 22 May 2019. The treaty provides for entry into force 30 days after the twenty-second instrument of ratification. tralac's 7 September 2026 tracker reported 50 deposits as at 4 September 2026.
+- **Sources:** SRC-AFR-20261213-013; SRC-AFR-20261213-014; SRC-AFR-20261213-026; SRC-AFR-20261213-027.
+- **Source type:** Primary AU treaty and Assembly decision, WTO notification record, and dated secondary tracker.
+- **Editorial status:** VERIFIED DATE CONFLICT; 30 MAY 2019 SUPPORTED BY AU ASSEMBLY DECISION AND WTO RECORD.
+- **Scope/limits:** Keep the AU metadata discrepancy visible until the depositary record is independently reconciled. Ratification is not implementation, preference utilisation or demonstrated impact.
+
+### CLM-AFR-20261213-008 — World Bank's 60–64% services-trade figure is a modelled scenario
+- **Claim:** The World Bank report estimates deeper services liberalisation could raise intra-AfCFTA services trade by approximately 60–64% by 2035.
+- **Sources:** SRC-AFR-20261213-015.
+- **Source type:** Institutional modelling and policy report.
+- **Editorial status:** VERIFIED AS A MODELLED ESTIMATE.
+- **Scope/limits:** Not an observed increase or guaranteed forecast; retain assumptions and model limits.
+
+### CLM-AFR-20261213-009 — FAO estimates 309 million undernourished people in Africa in 2025
+- **Claim:** FAO's SOFI 2026 statistics report 309 million undernourished people in Africa in 2025, approximately 20.0% of the population.
+- **Sources:** SRC-AFR-20261213-016.
+- **Source type:** Official statistical reporting.
+- **Editorial status:** VERIFIED AT OFFICIAL STATISTICS SUMMARY LEVEL.
+- **Scope/limits:** Undernourishment is distinct from moderate/severe food insecurity; retain the relevant indicator definition.
+
+### CLM-AFR-20261213-010 — More than 560 million people in sub-Saharan Africa lacked electricity access in the 2026 SDG7 reporting
+- **Claim:** The 2026 Tracking SDG 7 joint release reports more than 560 million people in sub-Saharan Africa without electricity and 970 million without clean cooking.
+- **Sources:** SRC-AFR-20261213-017.
+- **Source type:** Joint institutional statistical release.
+- **Editorial status:** VERIFIED AT RELEASE LEVEL.
+- **Scope/limits:** Sub-Saharan Africa scope; do not label these as all-Africa figures or conflate electricity with clean cooking.
+
+### CLM-AFR-20261213-011 — AU AI and Data Policy frameworks establish policy direction, not proof of capability
+- **Claim:** The AU published a Continental AI Strategy in August 2024 and a Data Policy Framework in July 2022.
+- **Sources:** SRC-AFR-20261213-018; SRC-AFR-20261213-019.
+- **Source type:** Official policy frameworks.
+- **Editorial status:** VERIFIED AS POLICY PUBLICATION.
+- **Scope/limits:** Publication does not establish domestic compute, data control, AI model ownership or operational capability.
+
+### CLM-AFR-20261213-012 — Agenda 2063's 53% figure is a programme performance measure
+- **Claim:** The AU Commission reported continental performance of 53% on the first Biennial Progress Report of the Second Ten-Year Implementation Plan in June 2026.
+- **Sources:** SRC-AFR-20261213-020; SRC-AFR-20261213-021; SRC-AFR-20261213-022.
+- **Source type:** Official plan, readout and decision record.
+- **Editorial status:** VERIFIED AS AU-REPORTED PROGRAMME PERFORMANCE.
+- **Scope/limits:** Not a score of sovereignty, democracy or overall development; inspect indicator definitions and country coverage.
+
+### CLM-AFR-20261213-013 — AU's Security Council reform position calls for at least two permanent and five non-permanent African seats
+- **Claim:** The AU continues to affirm the Ezulwini/Sirte Common African Position, including at least two permanent seats and five non-permanent seats.
+- **Sources:** SRC-AFR-20261213-023.
+- **Source type:** Official AU institutional position.
+- **Editorial status:** VERIFIED AS POLICY POSITION.
+- **Scope/limits:** A common position is not an adopted UN Charter amendment or a current permanent African seat.
+
+### CLM-AFR-20261213-014 — Burkina Faso, Mali and Niger's ECOWAS withdrawal became effective on 29 January 2025
+- **Claim:** ECOWAS stated that withdrawal took effect on 29 January 2025 and announced transitional arrangements for travel, trade and movement.
+- **Sources:** SRC-AFR-20261213-024.
+- **Source type:** Official regional organisation statement.
+- **Editorial status:** VERIFIED AS ECOWAS-REPORTED LEGAL/ADMINISTRATIVE POSITION.
+- **Scope/limits:** Does not by itself evaluate AES performance, the full legal consequences or subsequent bilateral/regional arrangements.
+
+### CLM-AFR-20261213-015 — UN tax convention negotiations remained in progress after the Nairobi sixth session
+- **Claim:** The sixth session ran from 30 November to 10 December 2026; stakeholder reporting records unresolved differences on selected provisions and no final convention adoption at that session.
+- **Sources:** SRC-AFR-20261213-009; SRC-AFR-20261213-025.
+- **Source type:** Official UN session record plus civil-society analysis.
+- **Editorial status:** CORROBORATED WITH ATTRIBUTED ANALYSIS.
+- **Scope/limits:** Use official revised drafts and chair/committee reports for the exact status of each article; do not present stakeholder characterisations as agreed text.
+
+
+
+### CLM-AFR-20261213-016 — AES founding charter and confederation treaty have distinct legal milestones
+- **Claim:** UN document S/2023/695 reproduces the Liptako-Gourma Charter establishing the Alliance of Sahel States between Burkina Faso, Mali and Niger. The three heads of state subsequently adopted the Treaty establishing the Confederation of Sahel States at Niamey on 6 July 2024; Article 25 provides that it enters into force on the day the last instrument of ratification is deposited.
+- **Sources:** SRC-AFR-20261213-028; SRC-AFR-20261213-029; SRC-AFR-20261213-030.
+- **Source type:** Treaty text and official presidential announcement.
+- **Editorial status:** VERIFIED AT TREATY-TEXT AND OFFICIAL-ANNOUNCEMENT LEVEL.
+- **Scope/limits:** This record does not establish the current deposit date or complete ratification status of all three states. Do not describe the treaty as in force without depositary evidence.

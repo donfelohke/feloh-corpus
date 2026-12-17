@@ -83,18 +83,20 @@ topic_registers:
 source_registry:
   status: "INVENTORIED_NOT_FULLY_VERIFIED"
   source_register: "docs/source-register.md"
-  distinct_source_ids: 127
-  unique_urls: 133
+  distinct_source_ids: 165
+  unique_urls: 164
   claim_register: "docs/claim-register.md"
-  claim_headings_on_main: 15
+  claim_headings_on_main: 23
   correction_in_pr: 142
   master_bibliography: "research/bibliography/master-bibliography.md"
-  annotated_external_entries: 8
-  note: "These are inventory counts, not proof that sources were read, verified, or fully mapped to claims."
+  annotated_external_entries: 47
+  latest_appendix: "SRC-AFR-20261213-001–030 added 2026-12-13; claim records CLM-AFR-20261213-001–016; full-text and claim-level verification remains in progress"
+  note: "Current source-register inventory counts: 165 distinct source IDs and 164 unique source URLs; 23 claim headings in the claim register; 47 unique annotated bibliography entry IDs. These are inventory counts, not proof that every source was fully read, verified, or completely mapped to claims."
 current_research_records:
   expanded_subject_atlas: "docs/EXPANDED-CROSS-DISCIPLINARY-SUBJECT-ATLAS-2026-12-12.md"
   warena_guix_foundation_research: "docs/research/WARENA-GUIX-FOUNDATION-SECURITY-CONFIGURATION-EXTENSIBILITY-RESEARCH-2026-12-12.md"
   world_africa_geopolitics: "docs/WORLD-AFRICA-GEOPOLITICS-AND-GLOBAL-AFRICA-RESEARCH-EXPANSION-2026-12-11.md"
+  africa_justice_sovereignty: "docs/research/africa-justice-sovereignty/AFRICA-JUSTICE-SOVEREIGNTY-RESEARCH-BASELINE-2026-12-13.md"
   nakebusen_name_evidence: "docs/research-briefs/nakebusen-name-exploration-2026-11.md"
   african_economic_sovereignty: "docs/research/african-economic-sovereignty/AFRICAN-ECONOMIC-SOVEREIGNTY-COMPARATIVE-ASSESSMENT-2026-12-06.md"
   land_before_kenya_master_synthesis: "docs/THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md"
@@ -251,6 +253,52 @@ pull_requests_as_of_2026_12_12:
     title: "Reconcile corpus manifest, documentation register and map"
     state: "OPEN"
     handling: "Current-main reconciliation of the recursive inventory, audit register, map and research routes."
+pull_requests_current_as_of_2026_12_13:
+  - repository: "donfelohke/feloh-corpus"
+    number: 142
+    title: "Restore ecosystem programme on current main"
+    state: "OPEN_DRAFT"
+    handling: "Reconcile legacy ecosystem programme and cross-repository links with current practice boundaries."
+  - repository: "donfelohke/feloh-corpus"
+    number: 143
+    title: "Establish The Land Before Kenya historical evidence atlas"
+    state: "OPEN_DRAFT"
+    handling: "Older evidence-atlas branch; compare with #154 before deciding to close or rebase."
+  - repository: "donfelohke/feloh-corpus"
+    number: 144
+    title: "Establish World Today and Africa Today baseline atlas"
+    state: "OPEN_DRAFT"
+    handling: "Country and regional baseline; source and coverage review remains required."
+  - repository: "donfelohke/feloh-corpus"
+    number: 145
+    title: "Establish World History and African Heritage programme charter"
+    state: "OPEN_DRAFT"
+    handling: "Historical research programme; source and historiography review remains required."
+  - repository: "donfelohke/feloh-corpus"
+    number: 147
+    title: "Document and reconcile imported FELOH technical-services report"
+    state: "OPEN"
+    handling: "Historical source archive and reconciliation; not a canonical implementation or service offer."
+  - repository: "donfelohke/feloh-corpus"
+    number: 148
+    title: "Reconcile FELOH identity, status and portfolio navigation"
+    state: "OPEN"
+    handling: "Older portfolio consolidation; reconcile against current README, manifest and specialist records."
+  - repository: "donfelohke/feloh-corpus"
+    number: 153
+    title: "Establish Black International Solidarity Track C"
+    state: "OPEN"
+    handling: "Substantive research programme; source, claim and historiography review remains required."
+  - repository: "donfelohke/feloh-corpus"
+    number: 154
+    title: "Refresh The Land Before Kenya evidence atlas"
+    state: "OPEN_DRAFT"
+    handling: "Substantive zone-level research and source register; reconcile against current master synthesis before merge."
+  - repository: "donfelohke/feloh-corpus"
+    number: 176
+    title: "Expand Africa justice, sovereignty and self-determination with sourced evidence"
+    state: "OPEN_DRAFT"
+    handling: "New dated research baseline; source, claim, link and country-level review remains required."
 ecosystem_alignment:
   last_updated: "2026-12-12"
   canonical_brand_platform: "docs/NAKEBUSEN-WARENA-BRAND-PLATFORM-2026-11-24.md"
