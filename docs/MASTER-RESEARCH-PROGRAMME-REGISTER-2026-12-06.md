@@ -238,3 +238,12 @@ Do not treat any linked pull request as merged, deployed, launched or approved f
 - Related diplomatic chronology: [Africa’s Emerging Diplomatic Realignment](AFRICA-EMERGING-DIPLOMATIC-REALIGNMENT-WEST-AFRICA-SAHEL-2026-12-11.md).
 - Status: RESEARCH / INITIAL EVIDENCE SYNTHESIS. Treaty wording, government announcements, independent analysis and interpretation remain distinct. No overall AES performance verdict, currency-launch claim or operational-capability claim is made.
 - Next gates: authenticated charter and ratification records; full confederal decisions/budgets; comparable country baselines; independently reviewable security, human-rights, trade and public-service outcomes.
+
+
+## 2026-12-14 — Kenya local–regional–continental geopolitical atlas
+
+| Programme | Authority | Status | Next work |
+|---|---|---|---|
+| Kenya Local–Regional–Continental Geopolitical Atlas | [Atlas dossier](research/KENYA-LOCAL-REGIONAL-CONTINENTAL-GEOPOLITICAL-ATLAS-2026-12-14.md); 47-county coverage register at [CSV](data/kenya-county-atlas-2026-12-14.csv) | INITIAL EVIDENCE-BASED ATLAS / RESEARCH | Complete county statistical/budget panels; reconcile regional treaty status; audit corridor components and ownership; build trade/energy datasets; collect consent-based community evidence |
+
+The atlas extends T-13/T-14 and existing political-economy, environment, UN/global-governance and digital-sovereignty topics. It is not a completed 47-county survey, GIS product, project audit or community consultation. Canonical source and claim registers contain SRC-KRCLA-20261214-001–012 and CLM-KRCLA-20261214-001–011.

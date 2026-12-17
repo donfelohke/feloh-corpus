@@ -1,0 +1,48 @@
+county,analytical_cluster,cluster_status,initial_local_systems,profile_status
+Mombasa,Coast and lower Tana,Analytical grouping; not administrative,Port maritime economy tourism fisheries urban services,BASELINE_PENDING
+Kwale,Coast and lower Tana,Analytical grouping; not administrative,Coastal livelihoods agriculture tourism minerals land and water,BASELINE_PENDING
+Kilifi,Coast and lower Tana,Analytical grouping; not administrative,Coastal livelihoods agriculture tourism land and water,BASELINE_PENDING
+Tana River,Coast and lower Tana,Analytical grouping; not administrative,Tana basin irrigation pastoralism flood and drought resilience,BASELINE_PENDING
+Lamu,Coast and lower Tana,Analytical grouping; not administrative,Port corridor fisheries coastal ecology land and community impacts,BASELINE_PENDING
+Taita-Taveta,Coast and lower Tana,Analytical grouping; not administrative,Transport corridor conservation minerals agriculture,BASELINE_PENDING
+Turkana,Northern and arid frontier,Analytical grouping; not administrative,Pastoralism cross-border trade water energy extractives security,BASELINE_PENDING
+West Pokot,Northern and arid frontier,Analytical grouping; not administrative,Pastoralism agriculture border trade water and mobility,BASELINE_PENDING
+Samburu,Northern and arid frontier,Analytical grouping; not administrative,Pastoralism tourism land water and climate resilience,BASELINE_PENDING
+Marsabit,Northern and arid frontier,Analytical grouping; not administrative,Pastoralism Ethiopia border trade energy water and mobility,BASELINE_PENDING
+Isiolo,Northern and arid frontier,Analytical grouping; not administrative,Regional logistics pastoralism water and corridor planning,BASELINE_PENDING
+Garissa,Northern and arid frontier,Analytical grouping; not administrative,Tana basin pastoralism border trade security and water,BASELINE_PENDING
+Wajir,Northern and arid frontier,Analytical grouping; not administrative,Pastoralism water climate resilience and border trade,BASELINE_PENDING
+Mandera,Northern and arid frontier,Analytical grouping; not administrative,Somalia Ethiopia borderlands pastoralism trade and security,BASELINE_PENDING
+Trans Nzoia,Rift Valley and western highlands,Analytical grouping; not administrative,Agriculture logistics land and water,BASELINE_PENDING
+Uasin Gishu,Rift Valley and western highlands,Analytical grouping; not administrative,Agriculture logistics urban services and regional markets,BASELINE_PENDING
+Elgeyo-Marakwet,Rift Valley and western highlands,Analytical grouping; not administrative,Agriculture water catchments land and transport,BASELINE_PENDING
+Nandi,Rift Valley and western highlands,Analytical grouping; not administrative,Tea agriculture water catchments and local enterprise,BASELINE_PENDING
+Baringo,Rift Valley and western highlands,Analytical grouping; not administrative,Livestock geothermal water and climate resilience,BASELINE_PENDING
+Nakuru,Rift Valley and western highlands,Analytical grouping; not administrative,Urban growth agriculture geothermal transport and water,BASELINE_PENDING
+Narok,Rift Valley and western highlands,Analytical grouping; not administrative,Livestock tourism land and water,BASELINE_PENDING
+Kajiado,Rift Valley and western highlands,Analytical grouping; not administrative,Pastoralism urban expansion land and water,BASELINE_PENDING
+Kericho,Rift Valley and western highlands,Analytical grouping; not administrative,Tea agriculture land and water,BASELINE_PENDING
+Bomet,Rift Valley and western highlands,Analytical grouping; not administrative,Agriculture livestock water and local enterprise,BASELINE_PENDING
+Laikipia,Rift Valley and western highlands,Analytical grouping; not administrative,Livestock conservation land water and tourism,BASELINE_PENDING
+Nyandarua,Central highlands and Mt Kenya,Analytical grouping; not administrative,Agriculture water catchments land and local markets,BASELINE_PENDING
+Nyeri,Central highlands and Mt Kenya,Analytical grouping; not administrative,Coffee tea horticulture water and services,BASELINE_PENDING
+Kirinyaga,Central highlands and Mt Kenya,Analytical grouping; not administrative,Rice irrigation horticulture water and markets,BASELINE_PENDING
+Murang'a,Central highlands and Mt Kenya,Analytical grouping; not administrative,Agriculture water catchments and peri-urban markets,BASELINE_PENDING
+Kiambu,Central highlands and Mt Kenya,Analytical grouping; not administrative,Peri-urban growth manufacturing agriculture and water,BASELINE_PENDING
+Embu,Eastern and lower eastern,Analytical grouping; not administrative,Agriculture water catchments horticulture and trade,BASELINE_PENDING
+Tharaka-Nithi,Eastern and lower eastern,Analytical grouping; not administrative,Agriculture livestock water and local markets,BASELINE_PENDING
+Meru,Eastern and lower eastern,Analytical grouping; not administrative,Horticulture tea livestock water and regional markets,BASELINE_PENDING
+Kitui,Eastern and lower eastern,Analytical grouping; not administrative,Dryland agriculture livestock water and energy,BASELINE_PENDING
+Machakos,Eastern and lower eastern,Analytical grouping; not administrative,Manufacturing logistics peri-urban growth and agriculture,BASELINE_PENDING
+Makueni,Eastern and lower eastern,Analytical grouping; not administrative,Dryland agriculture horticulture water and logistics,BASELINE_PENDING
+Kakamega,Western and Lake Victoria,Analytical grouping; not administrative,Agriculture services local markets and minerals research,BASELINE_PENDING
+Vihiga,Western and Lake Victoria,Analytical grouping; not administrative,Smallholder agriculture settlement and local services,BASELINE_PENDING
+Bungoma,Western and Lake Victoria,Analytical grouping; not administrative,Agriculture manufacturing border trade and logistics,BASELINE_PENDING
+Busia,Western and Lake Victoria,Analytical grouping; not administrative,Uganda border trade fisheries and transport,BASELINE_PENDING
+Siaya,Western and Lake Victoria,Analytical grouping; not administrative,Lake Victoria fisheries agriculture and cross-border trade,BASELINE_PENDING
+Kisumu,Western and Lake Victoria,Analytical grouping; not administrative,Lake port logistics services fisheries and regional trade,BASELINE_PENDING
+Homa Bay,Western and Lake Victoria,Analytical grouping; not administrative,Fisheries lake economy agriculture and public services,BASELINE_PENDING
+Migori,Western and Lake Victoria,Analytical grouping; not administrative,Border trade fisheries agriculture and extractives research,BASELINE_PENDING
+Kisii,Western and Lake Victoria,Analytical grouping; not administrative,Agriculture trade services and dense settlement,BASELINE_PENDING
+Nyamira,Western and Lake Victoria,Analytical grouping; not administrative,Agriculture land and local services,BASELINE_PENDING
+Nairobi,Nairobi metropolitan,Analytical grouping; not administrative,National administration finance services technology and diplomacy,BASELINE_PENDING

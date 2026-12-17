@@ -550,3 +550,104 @@ These entries provide stable discovery and citation routes. They do not certify 
 - **Review status:** SOURCE PAGE REVIEWED.
 
 These sources support an initial legal, institutional, regional and historical baseline. They do not establish the confederation's overall performance or the full implementation of its treaty.
+
+
+## Kenya local–regional–continental geopolitical atlas — 2026-12-14
+
+### SRC-KRCLA-20261214-001 — Constitution of Kenya, 2010
+- Institution: Republic of Kenya; primary legal instrument.
+- URL: https://kenyalaw.org/akn/ke/act/2010/constitution
+- Accessed: 2026-12-14.
+- Use: Articles 6, 174–189 and Fourth Schedule; devolution, allocation of national/county functions and intergovernmental cooperation.
+- Limits: Legal allocation does not prove adequate funding or implementation.
+- Review: Official legal text identified; detailed article-level review remains open.
+
+### SRC-KRCLA-20261214-002 — KNBS, Gross County Product 2025
+- Institution: Kenya National Bureau of Statistics; official statistical publication; reference period 2020–2024.
+- URL: https://www.knbs.or.ke/wp-content/uploads/2025/12/2025-Gross-County-Product.pdf
+- Accessed: 2026-12-14.
+- Use: County economic output, sector structure and geographic concentration.
+- Limits: GCP is not household welfare, county revenue, distribution or a complete measure of informal activity.
+- Review: Published summary reviewed; full 47-county table extraction pending.
+
+### SRC-KRCLA-20261214-003 — KNBS, Economic Survey 2026
+- Institution: Kenya National Bureau of Statistics; official statistical publication; principally 2025 data.
+- URL: https://www.knbs.or.ke/wp-content/uploads/2026/04/2026-Economic-Survey.pdf
+- Accessed: 2026-12-14.
+- Use: National merchandise trade, partner-country trade and KPA port/transit statistics.
+- Limits: National totals do not identify county origin, ownership or domestic value retained; port figures may be provisional.
+- Review: Published table extracts reviewed; complete workbook reconciliation pending.
+
+### SRC-KRCLA-20261214-004 — KNBS, Leading Economic Indicators, July 2026
+- Institution: Kenya National Bureau of Statistics; official monthly statistical release.
+- URL: https://www.knbs.or.ke/wp-content/uploads/2026/09/Kenya-Leading-Economic-Indicators-July-2026.pdf
+- Accessed: 2026-12-14.
+- Use: Monthly merchandise trade and partner-country snapshot.
+- Limits: A single month is not an annual trend.
+- Review: Summary extract reviewed.
+
+### SRC-KRCLA-20261214-005 — EAC Partner States
+- Institution: East African Community; official membership page.
+- URL: https://www.eac.int/eac-partner-states/
+- Accessed: 2026-12-14.
+- Use: Published list of eight Partner States.
+- Limits: Mutable webpage; verify legal status against Treaty/accession instruments when required.
+- Review: Official page reviewed.
+
+### SRC-KRCLA-20261214-006 — EAC Regional High-Level Dialogue on Trade Barriers
+- Institution: East African Community; 19 February 2026; official institutional statement.
+- URL: https://www.eac.int/press-releases/157-trade/3461-eac-convenes-regional-high-level-dialogue-to-address-trade-barriers-and-advance-regional-growth
+- Accessed: 2026-12-14.
+- Use: EAC statement that intra-EAC trade remained approximately 15% of total trade and estimated potential was 30–50% or higher.
+- Limits: Potential range is an institutional estimate, not an observed share or guaranteed forecast.
+- Review: Official statement reviewed.
+
+### SRC-KRCLA-20261214-007 — Seventh EAC Development Strategy, 2026/27–2030/31
+- Institution: East African Community; official regional strategy.
+- URL: https://www.eac.int/documents?Itemid=297&controller=download&file=7df2702b-e3bd-4a6f-8418-8974a3f5a76b&name=7th+EAC+Development+Strategy+300326+Abridged+Version+e-1.pdf.pdf&task=download.file
+- Accessed: 2026-12-14.
+- Use: Current five-year strategy, integration pillars and development priorities.
+- Limits: Targets are planning statements, not completed outcomes.
+- Review: Abridged strategy identified; full indicator extraction pending.
+
+### SRC-KRCLA-20261214-008 — IGAD 74th Extraordinary Council of Ministers communiqué
+- Institution: Intergovernmental Authority on Development; September 2026; official communiqué.
+- URL: https://igad.int/communique-of-the-74th-extraordinary-session-of-the-igad-council-of-ministers/
+- Accessed: 2026-12-14.
+- Use: Sudan's resumption of full membership in February 2026; communiqué references seven member states; records five 2023 Treaty ratification/deposit states and the two-thirds threshold.
+- Limits: Read with treaty text, depositary notices and subsequent membership decisions. Do not silently reconcile seven-state wording with older eight-state publications.
+- Review: Official communiqué reviewed; legal status and effective-date notice require separate verification.
+
+### SRC-KRCLA-20261214-009 — IGAD Treaty, 2023
+- Institution: Intergovernmental Authority on Development; official treaty explainer.
+- URL: https://igad.int/treaty/
+- Accessed: 2026-12-14.
+- Use: Treaty areas of cooperation, ratification threshold and published entry-into-force explanation.
+- Limits: Explainer is not a substitute for authenticated treaty text and depositary instruments.
+- Review: Official explainer reviewed.
+
+### SRC-KRCLA-20261214-010 — African Union Member States
+- Institution: African Union; official membership page.
+- URL: https://au.int/en/AU_Member_States
+- Accessed: 2026-12-14.
+- Use: AU's published list of 55 Member States and accession chronology.
+- Limits: Membership, participation, suspension and recognition are distinct.
+- Review: Official page reviewed.
+
+### SRC-KRCLA-20261214-011 — COMESA Annual Report 2025
+- Institution: Common Market for Eastern and Southern Africa; official annual report.
+- URL: https://www.comesa.int/wp-content/uploads/2026/10/annual-report-2025-final_PRINTEC.pdf
+- Accessed: 2026-12-14.
+- Use: Published 21-member-state roster and institutional activity.
+- Limits: Membership does not prove uniform implementation or preference utilisation.
+- Review: Summary reviewed; programme/performance tables require extraction.
+
+### SRC-KRCLA-20261214-012 — EPRA Energy and Petroleum Statistics Report, year ended 30 June 2026
+- Institution: Energy and Petroleum Regulatory Authority, Kenya; official regulatory statistical report.
+- URL: https://epra.go.ke/sites/default/files/2026-09/Energy%20%26%20Petroleum%20Statistics%20Report%202026.pdf
+- Accessed: 2026-12-14.
+- Use: Electricity imports, source-country breakdown and share of total energy supplied.
+- Limits: Preserve GWh, fiscal-year period and denominator. The report contains an internal discrepancy: Chapter 2 states 1,913.66 GWh and provides source-country components summing to approximately that total; Chapter 4 states 1,931.72 GWh. Both passages report 12.19% of total energy supplied. Reconcile with EPRA before using one total as definitive. Imports alone do not establish vulnerability.
+- Review: Published extract reviewed; tariff and contract analysis pending.
+
+These sources establish an initial legal, statistical and institutional baseline. They do not constitute a complete county panel, corridor audit, bilateral-agreement inventory, GIS layer or community-impact study.
