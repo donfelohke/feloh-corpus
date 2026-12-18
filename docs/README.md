@@ -6,6 +6,10 @@
 
 - [FELOH Master Execution Register](FELOH-MASTER-EXECUTION-REGISTER-2026-12-16.md) — dated priority queue for all ten repositories, current open PR dispositions, human/technical gates, evidence requirements and December execution cadence. **PROPOSED CONTROL DOCUMENT; programme issue #78 remains the coordination index.**
 
+## Public platform · 19 December 2026
+
+- [FELOH public website](https://donfelohke.github.io/) — primary public front door for the author/worldview, three practices, ideas, research, projects and participation. The website also preserves the NAKEBUSEN customer journey; specialist repositories remain authoritative for their own records.
+
 ## Portfolio architecture
 
 - [FELOH GitHub Ecosystem Map](FELOH-GITHUB-ECOSYSTEM-MAP-2026-12-14.md) — ten-repository responsibility matrix, authority boundaries, change routing and polyrepo coordination rules.

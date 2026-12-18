@@ -7,6 +7,10 @@ The FELOH Corpus is the shared source of record for identity, terminology, gover
 **Founder and author:** Don Feloh · [@donfelohke](https://github.com/donfelohke)  
 **Public entry:** [donfelohke.github.io](https://donfelohke.github.io/) · [GitHub portfolio](https://github.com/donfelohke?tab=repositories)
 
+## Public platform
+
+[FELOH public website](https://donfelohke.github.io/) is the primary audience-facing front door for the FELOH ecosystem. This Corpus remains the shared source of record for identity, terminology, governance, evidence, provenance and cross-project navigation; it is not the public website's content-management system and does not replace specialist repositories.
+
 ## Start here
 
 - [FELOH Master Execution Register](docs/FELOH-MASTER-EXECUTION-REGISTER-2026-12-16.md) — current ten-repository execution queue, live PR dispositions, release gates and acceptance evidence. Status is updated from the 16 December 2026 GitHub review.
