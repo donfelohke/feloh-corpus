@@ -1,6 +1,6 @@
 # FELOH GitHub Ecosystem Map
 
-**Status:** CURRENT PORTFOLIO ARCHITECTURE · 14 December 2026  
+**Status:** CURRENT PORTFOLIO ARCHITECTURE · updated 19 December 2026  
 **Authority:** This map describes repository responsibilities and routing. It does not supersede specialist repository records, licences, governance files or the Corpus manifest.
 
 ## Operating model
@@ -14,7 +14,7 @@ FELOH is a deliberately separated polyrepo ecosystem. Repositories are split by 
 - **IKAI** is a research programme at the intersection of NAKEBUSEN and WARENA; it is not a released product or business.
 - **feloh-corpus** governs shared identity, terminology, cross-project relationships, evidence, provenance and navigation.
 - **Gallery** governs creative-asset provenance, rights, consent and publication approval.
-- The public website is the NAKEBUSEN-first public entry point.
+- The public website is the primary FELOH public front door: author/worldview, practice orientation, editorial ideas, research, projects and participation. It also carries the NAKEBUSEN customer journey; it does not replace specialist sources of truth.
 - The profile repository is the portfolio discovery surface.
 - `dwl-guile` and `home-service-dwl-guile` are supporting WARENA engineering repositories with upstream-derived histories.
 
@@ -22,8 +22,8 @@ FELOH is a deliberately separated polyrepo ecosystem. Repositories are split by 
 
 | Repository | Primary responsibility | Authority boundary |
 |---|---|---|
-| [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | Public static website; NAKEBUSEN-first customer information | Public copy and website implementation; not the master service catalogue |
-| [donfelohke](https://github.com/donfelohke/donfelohke) | GitHub profile and portfolio navigation | Discovery and presentation; not a canonical policy source |
+| [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | Primary FELOH public front door; public storytelling, orientation, discovery, participation and NAKEBUSEN customer conversion | Audience-facing publication and navigation; not the canonical authority for specialist research, engineering, creative assets or NAKEBUSEN service operations |
+| [donfelohke](https://github.com/donfelohke/donfelohke) | Secondary GitHub profile and developer/repository discovery surface | Profile presentation and navigation; not the primary public front door or a canonical policy source |
 | [feloh-corpus](https://github.com/donfelohke/feloh-corpus) | Shared identity, governance, evidence, provenance and cross-project index | Shared cross-project records; not a replacement for specialist records |
 | [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) | Loc-care enterprise, service catalogue and operations | Sole commercial and transactional authority |
 | [WARENA](https://github.com/donfelohke/WARENA) | Libre-first systems engineering and infrastructure | Engineering capability; no separate checkout or commercial transaction |
@@ -54,7 +54,8 @@ FELOH is a deliberately separated polyrepo ecosystem. Repositories are split by 
 | Reflective-computing experiment, participant data or prototype evidence | IKAI | WARENA / NAKEBUSEN as relevant; Corpus for shared policy |
 | Creative work, notation, performance or collaborator credits | GENJE | Gallery for asset clearance; Corpus for cross-project context |
 | Asset rights, consent, provenance or publication approval | Gallery | Intended publishing repository |
-| Public customer-facing presentation | Website repository | NAKEBUSEN as service authority |
+| Public ecosystem storytelling, orientation, discovery and participation | Website repository | Corpus for shared identity/governance; specialist repositories for their own authoritative records |
+| Public NAKEBUSEN service details, prices and customer safeguards | NAKEBUSEN | Website for presentation; Corpus for cross-project navigation |
 | Portfolio presentation | Profile repository | Link to canonical specialist records |
 | Upstream-derived compositor or Guix Home integration | Relevant supporting fork | WARENA for engineering context; retain upstream history |
 
