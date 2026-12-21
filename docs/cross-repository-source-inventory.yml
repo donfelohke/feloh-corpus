@@ -12,16 +12,16 @@ scope:
   recursive_tree_truncated: false
   counts_are: "Historical 2026-12-12 Git tree entries and documentation-like text/configuration files; not counts of reviewed research sources or proof of ownership"
 repositories:
-  - { name: "feloh-corpus", tree_entries: 234, documentation_like_files: 201, role: "Shared taxonomy, evidence standards, cross-domain research and programme governance", authority: "CORPUS_SHARED" }
-  - { name: "donfelohke.github.io", tree_entries: 129, documentation_like_files: 111, role: "Public website, public copy and web implementation", authority: "PUBLIC_IMPLEMENTATION" }
-  - { name: "WARENA", tree_entries: 107, documentation_like_files: 100, role: "Engineering, infrastructure and computing research", authority: "SPECIALIST" }
-  - { name: "Ikai", tree_entries: 93, documentation_like_files: 71, role: "Reflective-computing research and privacy boundaries", authority: "SPECIALIST" }
-  - { name: "NAKEBUSEN", tree_entries: 55, documentation_like_files: 51, role: "Specialist loc-care enterprise and operations", authority: "SPECIALIST_COMMERCIAL" }
-  - { name: "Genje", tree_entries: 50, documentation_like_files: 45, role: "Creative authorship, movement, sound and experience", authority: "SPECIALIST_CREATIVE" }
+  - { name: "feloh-corpus", full_name: "donfelohke/feloh-corpus", owner: "donfelohke", ownership: "OWNED", tree_entries: 234, documentation_like_files: 201, role: "Shared taxonomy, evidence standards, cross-domain research and programme governance", authority: "CORPUS_SHARED" }
+  - { name: "donfelohke.github.io", full_name: "donfelohke/donfelohke.github.io", owner: "donfelohke", ownership: "OWNED", tree_entries: 129, documentation_like_files: 111, role: "Public website, public copy and web implementation", authority: "PUBLIC_IMPLEMENTATION" }
+  - { name: "WARENA", full_name: "donfelohke/WARENA", owner: "donfelohke", ownership: "OWNED", tree_entries: 107, documentation_like_files: 100, role: "Engineering, infrastructure and computing research", authority: "SPECIALIST" }
+  - { name: "Ikai", full_name: "donfelohke/Ikai", owner: "donfelohke", ownership: "OWNED", tree_entries: 93, documentation_like_files: 71, role: "Reflective-computing research and privacy boundaries", authority: "SPECIALIST" }
+  - { name: "NAKEBUSEN", full_name: "donfelohke/NAKEBUSEN", owner: "donfelohke", ownership: "OWNED", tree_entries: 55, documentation_like_files: 51, role: "Specialist loc-care enterprise and operations", authority: "SPECIALIST_COMMERCIAL" }
+  - { name: "Genje", full_name: "donfelohke/Genje", owner: "donfelohke", ownership: "OWNED", tree_entries: 50, documentation_like_files: 45, role: "Creative authorship, movement, sound and experience", authority: "SPECIALIST_CREATIVE" }
   - { name: "dwl-guile", full_name: "engstrand-config/dwl-guile", owner: "engstrand-config", ownership: "EXTERNAL", tree_entries: 45, documentation_like_files: 13, role: "External fork of djpohly/dwl; reference for compositor engineering", authority: "EXTERNAL_REFERENCE" }
   - { name: "home-service-dwl-guile", full_name: "engstrand-config/home-service-dwl-guile", owner: "engstrand-config", ownership: "EXTERNAL", tree_entries: 31, documentation_like_files: 11, role: "Externally maintained Guix Home service and configuration integration", authority: "EXTERNAL_REFERENCE" }
-  - { name: "Gallery", tree_entries: 26, documentation_like_files: 22, role: "Asset provenance, curation, rights, consent and publication governance", authority: "ASSET_GOVERNANCE" }
-  - { name: "donfelohke", tree_entries: 16, documentation_like_files: 13, role: "Public authorship and personal identity reference", authority: "IDENTITY_REFERENCE" }
+  - { name: "Gallery", full_name: "donfelohke/Gallery", owner: "donfelohke", ownership: "OWNED", tree_entries: 26, documentation_like_files: 22, role: "Asset provenance, curation, rights, consent and publication governance", authority: "ASSET_GOVERNANCE" }
+  - { name: "donfelohke", full_name: "donfelohke/donfelohke", owner: "donfelohke", ownership: "OWNED", tree_entries: 16, documentation_like_files: 13, role: "Public authorship and personal identity reference", authority: "IDENTITY_REFERENCE" }
 rules:
   - "Do not create another repository for this programme."
   - "feloh-corpus owns shared taxonomy, source/claim identifiers and cross-domain synthesis."
