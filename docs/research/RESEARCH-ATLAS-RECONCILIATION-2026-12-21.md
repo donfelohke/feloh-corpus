@@ -1,6 +1,6 @@
 # Research atlas reconciliation — 21 December 2026
 
-**Status:** READY FOR MERGE · CURRENT-HEAD CI PASSED · NOT YET MERGED  
+**Status:** INTEGRATION COMPLETE · FINAL CURRENT-HEAD CI RERUN REQUIRED · NOT YET MERGED  
 **Base:** current `main` at branch creation  
 **Purpose:** preserve substantive research from conflicting research PRs while avoiding stale index, manifest and snapshot overwrites.
 
@@ -90,7 +90,7 @@
 
 - Knowledge base documentation validation: **PASSED** on head `82eab5e48d9da5d64e37ebb91e50bb1c74c18759`.
 - Ecosystem link integrity baseline: **PASSED** on the same head after correcting all broken relative links and the missing evidence-standards target.
-- PR #189 is mergeable; no unresolved review threads were found.
+- PR #189 was mergeable at the last check; no unresolved review threads were found. The final documentation-index edits require a fresh workflow run before merge.
 
 ## Pre-merge gates
 
