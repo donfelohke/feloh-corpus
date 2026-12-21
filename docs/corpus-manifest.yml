@@ -168,7 +168,7 @@ pull_requests_as_of_2026_12_03:
     number: 142
     title: "Restore ecosystem programme on current main"
     state: "OPEN_DRAFT"
-    handling: "Replacement for #136; includes all-ten-repository local link workflow correction"
+    handling: "Replacement for #136; historical attempt at a ten-source link workflow; not merged and superseded by PR #186's eight-owned-repository integrity workflow"
   - repository: "donfelohke/donfelohke.github.io"
     number: 247
     title: "Remove superseded Eldoret Plus Code directions"
@@ -179,12 +179,12 @@ pull_requests_as_of_2026_12_03:
     title: "Validate profile documentation links"
     state: "OPEN_DRAFT"
     handling: "Documentation-only local link validation workflow"
-  - repository: "UNRESOLVED (historical reference: donfelohke/dwl-guile)"
+  - repository: "UNRESOLVED historical @donfelohke/dwl-guile attribution; current project is external engstrand-config/dwl-guile"
     number: 20
     title: "Validate dwl-guile documentation links"
     state: "UNVERIFIED_STALE_REFERENCE"
     handling: "Historical inventory entry; repository and PR cannot be resolved at the claimed owner. Do not treat as an active PR or reattribute it to engstrand-config."
-  - repository: "UNRESOLVED (historical reference: donfelohke/home-service-dwl-guile)"
+  - repository: "UNRESOLVED historical @donfelohke/home-service-dwl-guile attribution; current project is external engstrand-config/home-service-dwl-guile"
     number: 21
     title: "Validate Guix Home service documentation links"
     state: "UNVERIFIED_STALE_REFERENCE"
