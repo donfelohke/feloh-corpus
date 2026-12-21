@@ -88,7 +88,7 @@
 
 ## Pre-merge gates
 
-- Confirm the source/claim register audit on the final head: 11 new source definitions and 28 new claim definitions relative to the integration base; no new duplicate definitions found. Complete claim-to-source referential-integrity validation.
+- Confirm the source/claim register audit on the final head: 45 new source definitions and 28 new claim definitions relative to the integration base; no new duplicate definitions found. Complete claim-to-source referential-integrity validation.
 - Review additive updates to `docs/corpus-manifest.yml`, `DOCUMENTATION-TREE.md`, `docs/MASTER-TOPIC-REGISTER.md` and `docs/MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md` for path and taxonomy accuracy.
 - Run documentation validation and ecosystem-link integrity checks; investigate rather than ignore cancelled or failed checks.
 - Review all evidence claims whose underlying sources are summaries, access-limited pages, trackers or modelled estimates.
