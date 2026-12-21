@@ -1,13 +1,17 @@
 # FELOH GitHub Portfolio Quality — Release Record
 
 **Date:** 2 December 2026  
-**Scope:** Ten public repositories, the public website, cross-project documentation navigation and GitHub account-settings guidance  
+**Scope:** Historical ten-source tranche (eight portfolio-owned repositories plus two external engineering references), the public website, cross-project documentation navigation and GitHub account-settings guidance  
 **Release branch:** `portfolio/quality-navigation-2026-12-02`  
-**Release state:** Merged to the ten repositories; public website Pages deployment workflow passed
+**Release state:** Historical report recorded ten PR entries; current ownership reconciliation verifies eight owned repositories and leaves two external PR attributions unresolved. The recorded website Pages workflow passed.
+
+## Ownership correction · 21 December 2026
+
+The ten-source release scope included eight @donfelohke-owned repositories and two external projects now verified under engstrand-config. Historical PR #18 and #19 references below cannot be resolved under the former owner and are not reassigned to the external repositories. Preserve the original report as history, not as current ownership or PR proof.
 
 ## 1. Outcome
 
-The ten-repository portfolio tranche was merged. It establishes a shared experience, documentation and assurance standard; links that standard from the repository READMEs and documentation indexes; reconciles current NAKEBUSEN service facts; and updates the public website's loc-care FAQ and CSS design-token structure.
+The historical tranche was recorded as a ten-repository portfolio merge. The 21 December ownership reconciliation establishes that its scope should be read as eight owned repositories plus two external references; the two external PR attributions are not verified. It establishes a shared experience, documentation and assurance standard; links that standard from the repository READMEs and documentation indexes; reconciles current NAKEBUSEN service facts; and updates the public website's loc-care FAQ and CSS design-token structure.
 
 **Commercial and identity boundaries preserved:**
 
@@ -21,7 +25,7 @@ The ten-repository portfolio tranche was merged. It establishes a shared experie
 
 ## 2. Repositories merged
 
-All ten pull requests below were merged using squash merges with expected-head-SHA checks.
+The historical release record listed ten PR entries. Eight rows belong to the current owned portfolio; the two external project rows are preserved as unverified historical references and are not counted as verified owned-repository merges.
 
 | Repository | PR | Merge commit |
 |---|---:|---|
@@ -33,8 +37,8 @@ All ten pull requests below were merged using squash merges with expected-head-S
 | [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) | [#52](https://github.com/donfelohke/NAKEBUSEN/pull/52) | `432d750eec59ee8ab93b32a39ec67f3ae467b59f` |
 | [Gallery](https://github.com/donfelohke/Gallery) | [#36](https://github.com/donfelohke/Gallery/pull/36) | `7e57ff12bc1f7ba92d191b1759d677df4eeb6f4f` |
 | [Profile README](https://github.com/donfelohke/donfelohke) | [#36](https://github.com/donfelohke/donfelohke/pull/36) | `5457f1cf6627804a2dd23329b4ceb3d7f1c3cc10` |
-| [dwl-guile](https://github.com/donfelohke/dwl-guile) | [#18](https://github.com/donfelohke/dwl-guile/pull/18) | `68807034fbcea0d073e016333050f7406f871179` |
-| [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) | [#19](https://github.com/donfelohke/home-service-dwl-guile/pull/19) | `0b86ce9b46c0a4fe5448baaef1a9c7ee580c82a9` |
+| [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) (external) | Historical PR #18 — UNVERIFIED under former owner | SHA recorded in the 2 December report; commit ownership not independently verified |
+| [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) (external) | Historical PR #19 — UNVERIFIED under former owner | SHA recorded in the 2 December report; commit ownership not independently verified |
 
 ## 3. Public website changes
 
@@ -93,11 +97,11 @@ These contrast figures apply to the sampled token pairs, not every component, gr
 | dwl-guile | No configured workflow run returned |
 | home-service-dwl-guile | No configured workflow run returned |
 
-The three repositories without reported workflow runs received documentation/navigation-only changes. No CI pass is claimed for them.
+The profile README and two external references had no reported workflow runs. No CI pass is claimed; the external references are not part of the owned portfolio.
 
 ### Cross-repository link audit
 
-The ten-repository Lychee workflow is explicitly configured as a **non-blocking baseline** (`continue-on-error: true`, `fail: false`, 20-minute job timeout). Run 94 was still in progress when this release record was prepared. Its report must be reviewed and genuine broken links separated from network false positives before the workflow is promoted to a required gate. This does not invalidate the successful repository validation runs above. A direct main-branch file check also confirmed the shared standard link in **10/10 root READMEs** and **9/9 documentation indexes**.
+The 2 December historical Lychee workflow was explicitly configured as a **non-blocking baseline** (`continue-on-error: true`, `fail: false`, 20-minute job timeout). Run 94 was still in progress when this release record was prepared. Its report must be reviewed and genuine broken links separated from network false positives before the workflow is promoted to a required gate. This does not invalidate the successful repository validation runs above. A direct main-branch file check at that time reported the shared standard link in **10/10 root READMEs** and **9/9 documentation indexes** across the ten-source scope; this is not a count of ten owned repositories.
 
 ## 5. GitHub account settings — manual work remains
 
