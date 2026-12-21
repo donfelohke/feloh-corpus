@@ -15,7 +15,12 @@ on:
       - main
     paths:
       - ".github/workflows/ecosystem-link-integrity.yml"
+      - "README.md"
+      - "docs/**"
       - "lychee.toml"
+      - "**/*.md"
+      - "**/*.html"
+      - "**/*.org"
   workflow_dispatch:
   schedule:
     - cron: "17 4 * * 1"
@@ -29,7 +34,7 @@ concurrency:
 
 jobs:
   ecosystem-links:
-    name: Check links across the ten public repositories
+    name: Check links across eight owned repositories
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -40,7 +45,6 @@ jobs:
           persist-credentials: false
 
       - name: Check out public website
-        if: ${{ github.event_name != 'pull_request' }}
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/donfelohke.github.io
@@ -49,7 +53,6 @@ jobs:
           persist-credentials: false
 
       - name: Check out NAKEBUSEN
-        if: ${{ github.event_name != 'pull_request' }}
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/NAKEBUSEN
@@ -58,7 +61,6 @@ jobs:
           persist-credentials: false
 
       - name: Check out WARENA
-        if: ${{ github.event_name != 'pull_request' }}
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/WARENA
@@ -67,7 +69,6 @@ jobs:
           persist-credentials: false
 
       - name: Check out IKAI
-        if: ${{ github.event_name != 'pull_request' }}
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/Ikai
@@ -76,14 +77,12 @@ jobs:
           persist-credentials: false
 
       - name: Build IKAI portal for link inspection
-        if: ${{ github.event_name != 'pull_request' }}
         uses: actions/jekyll-build-pages@v1
         with:
           source: repositories/Ikai
-          destination: repositories/Ikai/_site
+          destination: repositories/site-root/Ikai
 
       - name: Check out GENJE
-        if: ${{ github.event_name != 'pull_request' }}
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/Genje
@@ -92,7 +91,6 @@ jobs:
           persist-credentials: false
 
       - name: Check out Gallery
-        if: ${{ github.event_name != 'pull_request' }}
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/Gallery
@@ -101,7 +99,6 @@ jobs:
           persist-credentials: false
 
       - name: Check out profile README
-        if: ${{ github.event_name != 'pull_request' }}
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/donfelohke
@@ -109,39 +106,55 @@ jobs:
           path: repositories/donfelohke
           persist-credentials: false
 
-      - name: Check out dwl-guile
-        if: ${{ github.event_name != 'pull_request' }}
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          repository: donfelohke/dwl-guile
-          ref: main
-          path: repositories/dwl-guile
-          persist-credentials: false
 
-      - name: Check out home-service-dwl-guile
-        if: ${{ github.event_name != 'pull_request' }}
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          repository: donfelohke/home-service-dwl-guile
-          ref: main
-          path: repositories/home-service-dwl-guile
-          persist-credentials: false
+
+
 
       - name: Verify audit configuration path
-        run: test -f repositories/feloh-corpus/lychee.toml
+        run: |
+          test -f repositories/feloh-corpus/lychee.toml
+          test -d repositories/site-root/Ikai
 
-      - name: Check Markdown, HTML and Org links
+      - name: Reject obsolete repository-owner URLs
+        shell: bash
+        run: |
+          # On pull requests, validate the proposed Corpus tree without failing
+          # on still-unmerged fixes in other repositories' default branches.
+          if [[ "${{ github.event_name }}" == "pull_request" ]]; then
+            audit_roots="repositories/feloh-corpus"
+          else
+            audit_roots="repositories"
+          fi
+
+          if grep -RInE 'https://github\.com/donfelohke/(dwl-guile|home-service-dwl-guile)(/|$)' $audit_roots --exclude-dir=.git; then
+            echo "::error::Use the verified engstrand-config external repository URLs."
+            exit 1
+          fi
+
+      - name: Check Markdown, HTML and Org links across all owned repositories
         id: lychee
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
-        continue-on-error: true
         with:
           args: >-
             ${{ github.event_name == 'pull_request'
-              && '--offline --verbose --no-progress --config repositories/feloh-corpus/lychee.toml ''./repositories/feloh-corpus/**/*.md'' ''./repositories/feloh-corpus/**/*.html'' ''./repositories/feloh-corpus/**/*.org'''
-              || '--verbose --no-progress --config repositories/feloh-corpus/lychee.toml ''./repositories/**/*.md'' ''./repositories/**/*.html'' ''./repositories/**/*.org''' }}
-          fail: false
+              && '--offline --verbose --no-progress --config repositories/feloh-corpus/lychee.toml ''./repositories/feloh-corpus/**/*.md'' ''./repositories/feloh-corpus/**/*.html'' ''./repositories/feloh-corpus/**/*.org'' ''./repositories/donfelohke.github.io/**/*.md'' ''./repositories/donfelohke.github.io/**/*.html'' ''./repositories/donfelohke.github.io/**/*.org'' ''./repositories/NAKEBUSEN/**/*.md'' ''./repositories/NAKEBUSEN/**/*.html'' ''./repositories/NAKEBUSEN/**/*.org'' ''./repositories/WARENA/**/*.md'' ''./repositories/WARENA/**/*.html'' ''./repositories/WARENA/**/*.org'' ''./repositories/Genje/**/*.md'' ''./repositories/Genje/**/*.html'' ''./repositories/Genje/**/*.org'' ''./repositories/Gallery/**/*.md'' ''./repositories/Gallery/**/*.html'' ''./repositories/Gallery/**/*.org'' ''./repositories/donfelohke/**/*.md'' ''./repositories/donfelohke/**/*.html'' ''./repositories/donfelohke/**/*.org'''
+              || '--verbose --no-progress --config repositories/feloh-corpus/lychee.toml ''./repositories/feloh-corpus/**/*.md'' ''./repositories/feloh-corpus/**/*.html'' ''./repositories/feloh-corpus/**/*.org'' ''./repositories/donfelohke.github.io/**/*.md'' ''./repositories/donfelohke.github.io/**/*.html'' ''./repositories/donfelohke.github.io/**/*.org'' ''./repositories/NAKEBUSEN/**/*.md'' ''./repositories/NAKEBUSEN/**/*.html'' ''./repositories/NAKEBUSEN/**/*.org'' ''./repositories/WARENA/**/*.md'' ''./repositories/WARENA/**/*.html'' ''./repositories/WARENA/**/*.org'' ''./repositories/Genje/**/*.md'' ''./repositories/Genje/**/*.html'' ''./repositories/Genje/**/*.org'' ''./repositories/Gallery/**/*.md'' ''./repositories/Gallery/**/*.html'' ''./repositories/Gallery/**/*.org'' ''./repositories/donfelohke/**/*.md'' ''./repositories/donfelohke/**/*.html'' ''./repositories/donfelohke/**/*.org''' }}
+          fail: true
           format: markdown
           output: lychee/out.md
+          jobSummary: true
+          token: ${{ github.token }}
+
+      - name: Check rendered IKAI portal routes
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          args: >-
+            ${{ github.event_name == 'pull_request'
+              && '--offline --verbose --no-progress --root-dir repositories/site-root --index-files index.html --fallback-extensions html --config repositories/feloh-corpus/lychee.toml ''./repositories/site-root/Ikai/**/*.html'''
+              || '--verbose --no-progress --root-dir repositories/site-root --index-files index.html --fallback-extensions html --config repositories/feloh-corpus/lychee.toml ''./repositories/site-root/Ikai/**/*.html''' }}
+          fail: true
+          format: markdown
+          output: lychee/ikai-out.md
           jobSummary: true
           token: ${{ github.token }}
 
@@ -149,6 +162,6 @@ jobs:
         if: always()
         shell: bash
         run: |
-          echo "Pull requests validate Corpus-local links without network access."
-          echo "Scheduled/manual/default-branch runs audit the ten-repository portfolio."
-          echo "Review the lychee job summary and triage false positives before promoting this check to a required gate."
+          echo "Pull requests validate local Markdown, HTML and Org links across the seven non-IKAI repositories, plus the rendered IKAI Pages portal, without network access."
+          echo "Scheduled/manual/default-branch runs audit the seven non-IKAI repositories and the rendered IKAI Pages portal with network access for external links."
+          echo "The two engstrand-config repositories are external references and are not checked out as portfolio-owned repositories."
