@@ -226,3 +226,10 @@ The linked documents are proposed research/validation work. They do not claim th
 - [World History and African Heritage](research/WORLD-HISTORY-AFRICAN-HERITAGE-PROGRAMME-CHARTER.md) — programme architecture, decision register, Green Sahara dossier, historical atlas and oral-history safeguards.
 - [World Today and Africa Today](world-africa-today/README.md) — global and continental baseline, regional systems, Kenya profile, country template and source framework.
 - [Research atlas reconciliation register](research/RESEARCH-ATLAS-RECONCILIATION-2026-12-21.md) — integration provenance, evidence controls and pre-merge validation gates. This integration remains a draft PR until checks pass.
+
+## FELOH ecosystem and economic sovereignty references · 21 December 2026
+
+- [Everything Thus Far](EVERYTHING_THUS_FAR.md) — current canon and ecosystem navigation.
+- [FELOH portfolio consolidation snapshot (6 December 2026)](FELOH-EVERYTHING-THUS-FAR-RESEARCH-AND-REPOSITORY-CONSOLIDATION-2026-12-06.md) — historical audit snapshot; not a current PR inventory.
+- [African Economic Sovereignty workstream](research/african-economic-sovereignty/README.md) — comparative assessment, country case-study framework and updated Africa justice / sovereignty baseline.
+- [Annotated Master Bibliography](../research/bibliography/master-bibliography.md) — located sources and their limitations; not an exhaustive or fully verified bibliography.
