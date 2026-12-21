@@ -341,3 +341,30 @@ pull_requests_as_of_2026_12_16:
     title: "Restore ecosystem programme on current main"
     state: "OPEN_DRAFT"
     handling: "Reconcile against merged ecosystem map and current governance records."
+
+
+execution_reconciliation_2026_12_21:
+  updated_at_utc: "2026-12-21T17:00:00Z"
+  verified_merges:
+    profile_pr_47: "MERGED — ownership correction; e3098e7d7f3d6140224bfd4f5d9dce4105a43e28"
+    warena_pr_94: "MERGED — public-platform entry and Hurd relative-link correction; 827ee95af879908981fe6615969f9e7dcbf58469"
+    website_pr_311: "MERGED — explicit human-confirmed appointment boundary; 3e63818aabf4aad7121f1c3b24321c6b0a1ca599"
+    ikai_pr_64: "MERGED — rendered portal relative-route correction; 955aee2e1530a3e359f2316ce8f786e7ac2ad42a"
+    website_pr_314: "MERGED — historical ten-source ownership wording correction; 04135d6c912aec41efd28c415eabc2f9e802220c"
+    ikai_pr_65: "MERGED — rendered engineering route correction; 47cc49d45748a8511f2d8b73248d8ca21b282537"
+    website_pr_318: "MERGED — service-copy and structured-data regression alignment; 38dcd435efec21f0e40f61a1ad28fd6a82086bb0"
+  cross_repository_validation:
+    corpus_pr_188_knowledge_base: "PASS — run 50851556134"
+    corpus_pr_188_link_integrity: "PASS — rerun of 50851556120 after WARENA #94 and IKAI #64/#65 reached main"
+    ikai_pages_deployment: "DISABLED — build validation is not a production deployment"
+  current_pr_inventory:
+    website: [319, 309, 308, 280]
+    corpus: [188, 185, 184, 179, 176, 154, 153, 148, 147, 145, 144, 143, 142]
+    nakebusen: [71]
+    warena: []
+    genje: [70, 68, 67]
+    ikai: [66]
+    gallery: [44]
+    profile: [49]
+    total_open: 24
+  release_boundary: "Post-merge GitHub Pages completion and independent production verification remain pending; research maturity labels are unchanged."
