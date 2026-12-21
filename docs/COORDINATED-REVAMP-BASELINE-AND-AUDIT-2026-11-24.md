@@ -2,7 +2,8 @@
 
 **Date:** 24 November 2026  
 **Programme:** [Issue #78](https://github.com/donfelohke/feloh-corpus/issues/78)  
-**Scope:** All ten existing public repositories, the public website and the GitHub account  
+**Scope:** Historical ten-source scope: eight owned repositories plus two external engineering references, the public website and GitHub account  
+**Ownership correction:** 21 December 2026 — the two Guile projects are external under engstrand-config; former-owner PR references are unverified.
 **Status:** ACTIVE — research and implementation proceed together  
 **Change authority:** Founder-approved; no new repositories by default
 
@@ -30,8 +31,8 @@ The connected GitHub account returned ten public repositories. All use `main` as
 | [Genje](https://github.com/donfelohke/Genje) | EXPRESSION creative and embodied practice | Strong cultural/contextual nuance and creative boundaries | Index latest movement notation research; strengthen provenance and interoperability trail |
 | [Gallery](https://github.com/donfelohke/Gallery) | Asset rights, consent and approval | Correctly initialized as governance, not a public image gallery; no asset is automatically approved | Keep empty/proposed states honest; test rights, consent and approval records before publication |
 | [donfelohke](https://github.com/donfelohke/donfelohke) | GitHub profile README | Profile README presents the five identities, selected work and latest research; selected-work order matches intended pinned hierarchy | Review short bio, public account fields, repository descriptions/topics and actual pinned repositories |
-| [dwl-guile](https://github.com/donfelohke/dwl-guile) | Supporting compositor project | README identifies upstream-based WARENA support role and disclaims unsupported release claims | Verify upstream relationship, licence, build/test instructions, supported state and attribution |
-| [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) | Supporting Guix Home integration | README identifies supporting integration role and WARENA research relationship | Verify package/service tests, installation examples, compatibility and upstream attribution |
+| [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) (external) | External compositor reference | README identifies upstream-based WARENA support role and disclaims unsupported release claims | Verify upstream relationship, licence, build/test instructions, supported state and attribution |
+| [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) (external) | External Guix Home integration reference | README identifies supporting integration role and WARENA research relationship | Verify package/service tests, installation examples, compatibility and upstream attribution |
 
 This is a README and repository metadata baseline, not a complete code, dependency, security or runtime audit of every repository.
 
@@ -61,7 +62,7 @@ The second implementation pass completed four additional documentation PRs:
 
 - [GENJE PR #41](https://github.com/donfelohke/Genje/pull/41) merged: consolidated the README, removed repeated identity addenda, indexed current movement/interoperability and cooperative-media research, and made the cultural art-direction rule more context-specific. Main validation passed: [run 45338071437](https://github.com/donfelohke/Genje/actions/runs/45338071437).
 - [Gallery PR #27](https://github.com/donfelohke/Gallery/pull/27) merged: consolidated governance guidance and made the initialized/pending approval state and text-first publication boundary clearer. Main validation passed: [run 45338085896](https://github.com/donfelohke/Gallery/actions/runs/45338085896). No assets were added or approved.
-- [home-service-dwl-guile PR #8](https://github.com/donfelohke/home-service-dwl-guile/pull/8) merged: documented the upstream project, the Org-mode installation guide and the upstream-channel/fork boundary. Documentation-only; this repository has no Actions workflow, and no Guix build or runtime validation is claimed.
+- Historical home-service-dwl-guile PR #8 reference — UNVERIFIED under the former owner. The 24 November record attributed it as merged, but the PR cannot be resolved under @donfelohke and is not reattributed to engstrand-config. No current CI, Guix build or runtime claim is made.
 - [FELOH Corpus PR #83](https://github.com/donfelohke/feloh-corpus/pull/83) merged: corrected the remaining malformed emphasis around the canonical transaction boundary and removed a repeated copy-system paragraph. Pull-request validation passed; post-merge validation is recorded separately in Actions.
 
 The four follow-up PRs are merged. No open PRs were returned by the account-wide open-PR query at the time of this update.

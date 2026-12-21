@@ -1,7 +1,8 @@
 # Deep-scope ecosystem audit — 26 November 2026
 
 **Programme:** [Coordinated revamp issue #78](https://github.com/donfelohke/feloh-corpus/issues/78)  
-**Scope:** Ten existing public repositories, current default-branch READMEs, documentation indexes, workflow definitions, selected implementation/build files and recent Actions results.  
+**Scope:** Historical ten-source scope (eight owned repositories plus two external references), current-at-the-time READMEs, documentation indexes, workflow definitions, selected implementation/build files and Actions results.  
+**Ownership correction:** 21 December 2026 — the Guile projects are external under engstrand-config; former-owner PR and technical claims require re-verification.
 **Status:** FIRST TECHNICAL PASS · NOT A COMPLETE SOURCE, SECURITY OR ACCESSIBILITY AUDIT  
 **Method:** Authenticated GitHub repository contents, workflow and run metadata, source-file inspection, and targeted searches.  
 **Policy:** No new repositories; no history rewriting; preserve upstream provenance and licence obligations.
@@ -9,12 +10,12 @@
 ## Executive findings
 
 1. **The fixed public price baseline is now explicit.** Retouch & Styling is KES 700; Sisterlocs Retie is KES 1,500; Artificial Locs Installation is KES 3,500. None is a starting-price estimate. Plus signs were removed from the affected current-facing website and Corpus records. The NAKEBUSEN service catalogue and website Public Facts Register remain the publication authorities.
-2. **Current-facing identity drift was found and corrected.** The Corpus, public website and supporting Guile project READMEs now map GRACE → NAKEBUSEN, GRIT → WARENA and GLORY → GENJE / GENJENESS. FELOH remains the human author. Historical dated documents are not silently rewritten.
+2. **Current-facing identity drift was found and corrected.** The Corpus and public website were updated to map GRACE → NAKEBUSEN, GRIT → WARENA and GLORY → GENJE / GENJENESS. The prior claim that the external Guile project READMEs were aligned under FELOH ownership is not verified. FELOH remains the human author. Historical dated documents are not silently rewritten.
 3. **IKAI had a failing deployment job despite a successful validation and Jekyll build.** The cause was a GitHub Pages deployment API 404 because Pages is not enabled. The deploy job is now fail-closed behind the repository variable `IKAI_PAGES_ENABLED=true`; validation/build continue without a false publication attempt.
 4. **Most specialist repository workflows validate documentation presence, not implementation behaviour.** This is acceptable as a documentation baseline, but it is not a software test suite, build verification, reproducibility proof or runtime acceptance.
-5. **The two supporting Guile repositories have no Actions workflow and no checked-in test target.** `dwl-guile` has a Makefile build path but no test target. The Guix package definition pins an older wlroots/Wayland compatibility set; a successful current build has not been established. `home-service-dwl-guile` needs a fork-specific Guix channel/provenance and activation-validation pass; its Org guide intentionally labels the shown channel example as upstream, not this fork.
+5. **The two Guile projects are external references, not FELOH-owned repositories.** The 26 November record's statements about their Actions workflows, test targets, Makefile, compatibility pins and package-source relationship are historical and have not been revalidated against the current engstrand-config repositories. Do not treat them as current build, CI or runtime facts.
 6. **Website manual verification remains open.** The source and automated checks pass, but keyboard-only, TalkBack/screen-reader, physical-device, contrast, zoom/reflow and fresh live-page inspection remain separate acceptance gates.
-7. **Cross-repository link integrity is not yet automatically tested.** Documentation indexes exist, but no complete automated link graph or link-check result has been established.
+7. **Cross-repository link integrity was not fully tested in this 26 November snapshot.** A later Corpus PR #186 proposes an eight-owned-repository workflow; its initial run correctly exposed remaining historical references in main. A passing portfolio-wide link scan is still pending.
 
 ## Repository-by-repository baseline
 
@@ -45,7 +46,7 @@ These results prove only the named workflow jobs and commit states. They do not 
 - Website PR [#214](https://github.com/donfelohke/donfelohke.github.io/pull/214): fixed-price notation in active-facing historical documentation.
 - Corpus PR [#89](https://github.com/donfelohke/feloh-corpus/pull/89): fixed-price canon in the Corpus README.
 - Website PR [#215](https://github.com/donfelohke/donfelohke.github.io/pull/215): current public README identity and fixed prices.
-- dwl-guile PR [#10](https://github.com/donfelohke/dwl-guile/pull/10) and home-service-dwl-guile PR [#10](https://github.com/donfelohke/home-service-dwl-guile/pull/10): current identity alignment in supporting project READMEs.
+- Historical dwl-guile PR #10 and home-service-dwl-guile PR #10 references — UNVERIFIED under the former owner; not reattributed to engstrand-config.
 - IKAI PR [#41](https://github.com/donfelohke/Ikai/pull/41): fail-closed Pages deployment gate.
 - NAKEBUSEN PR [#37](https://github.com/donfelohke/NAKEBUSEN/pull/37): exact fixed-price regression checks.
 - Corpus PR [#90](https://github.com/donfelohke/feloh-corpus/pull/90) and follow-up [#91](https://github.com/donfelohke/feloh-corpus/pull/91): exact fixed-price and current-pillar regression checks; final main workflow passes.

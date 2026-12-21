@@ -8,7 +8,7 @@ repository:
   name: "donfelohke/feloh-corpus"
   default_branch: "main"
   role: "Canonical governance, shared terminology, architecture, and decision provenance"
-  inventory_status: "TEN-SOURCE RESEARCH INVENTORY; ownership reconciled 2026-12-21: eight @donfelohke-owned repositories and two external repositories under engstrand-config. Earlier ten-entry lists must not be read as ten owned repositories. Full content-level review, branch rules, security, runtime and deployment evidence remain pending"
+  inventory_status: "EIGHT-REPOSITORY OWNED PORTFOLIO; eight @donfelohke-owned repositories and two separately tracked external references under engstrand-config. The ten-source research scope is not a ten-repository ownership claim. Current tree snapshot and selected entrypoint-link audit recorded 2026-12-21; full content-level review, source verification, branch rules, security, runtime and deployment evidence remain pending"
   owned_portfolio_repositories: 8
   external_references: 2
   documentation_register: "docs/FELOH-DOCUMENTATION-REGISTER-2026-12-03.md"
@@ -25,43 +25,43 @@ repositories:
   - id: REPO-CORPUS
     name: "donfelohke/feloh-corpus"
     role: "Shared canon and decision provenance"
-    status: "METADATA_AND_README_REVIEWED"
-    evidence: "Repository metadata, README, docs index, existing manifest and wiki-system proposal inspected 2026-12-03"
+    status: "METADATA_AND_ENTRYPOINTS_REVIEWED"
+    evidence: "Repository metadata, README, docs index, existing manifest and wiki-system proposal inspected 2026-12-21; current tree SHA and selected navigation-link checks are recorded in docs/PORTFOLIO-DOCUMENTATION-AND-DATA-INTEGRITY-AUDIT-2026-12-21.md"
   - id: REPO-SITE
     name: "donfelohke/donfelohke.github.io"
     role: "Public website and approved public views"
-    status: "METADATA_AND_README_REVIEWED"
-    evidence: "Repository metadata and README inspected 2026-12-03; full source, workflow and deployed-site checks pending"
+    status: "METADATA_AND_ENTRYPOINTS_REVIEWED"
+    evidence: "Repository metadata and README inspected 2026-12-21; current tree SHA and selected navigation-link checks are recorded in docs/PORTFOLIO-DOCUMENTATION-AND-DATA-INTEGRITY-AUDIT-2026-12-21.md; full source, workflow and deployed-site checks pending"
   - id: REPO-WARENA
     name: "donfelohke/WARENA"
     role: "Computing systems, reproducibility, networking, and recovery"
-    status: "METADATA_AND_README_REVIEWED"
-    evidence: "Repository metadata and README inspected 2026-12-03; open PRs #77 and #78 recorded for review"
+    status: "METADATA_AND_ENTRYPOINTS_REVIEWED"
+    evidence: "Repository metadata and README inspected 2026-12-21; current tree SHA and selected navigation-link checks are recorded in docs/PORTFOLIO-DOCUMENTATION-AND-DATA-INTEGRITY-AUDIT-2026-12-21.md; open PRs #77 and #78 recorded for review"
   - id: REPO-NAKEBUSEN
     name: "donfelohke/NAKEBUSEN"
     role: "Beauty craft, approved public information, and business operations"
-    status: "METADATA_AND_README_REVIEWED"
-    evidence: "Repository metadata and README inspected 2026-12-03; full service and operational source audit pending"
+    status: "METADATA_AND_ENTRYPOINTS_REVIEWED"
+    evidence: "Repository metadata and README inspected 2026-12-21; current tree SHA and selected navigation-link checks are recorded in docs/PORTFOLIO-DOCUMENTATION-AND-DATA-INTEGRITY-AUDIT-2026-12-21.md; full service and operational source audit pending"
   - id: REPO-GENJE
     name: "donfelohke/Genje"
     role: "Creative technology, livecoding, performance, and embodied practice"
-    status: "METADATA_AND_README_REVIEWED"
-    evidence: "Repository metadata and README inspected 2026-12-03; full creative provenance audit pending"
+    status: "METADATA_AND_ENTRYPOINTS_REVIEWED"
+    evidence: "Repository metadata and README inspected 2026-12-21; current tree SHA and selected navigation-link checks are recorded in docs/PORTFOLIO-DOCUMENTATION-AND-DATA-INTEGRITY-AUDIT-2026-12-21.md; full creative provenance audit pending"
   - id: REPO-IKAI
     name: "donfelohke/Ikai"
     role: "Reflective-compute research and privacy boundaries"
-    status: "METADATA_AND_README_REVIEWED"
-    evidence: "Repository metadata and README inspected 2026-12-03; full research, experiment and Pages audit pending"
+    status: "METADATA_AND_ENTRYPOINTS_REVIEWED"
+    evidence: "Repository metadata and README inspected 2026-12-21; current tree SHA and selected navigation-link checks are recorded in docs/PORTFOLIO-DOCUMENTATION-AND-DATA-INTEGRITY-AUDIT-2026-12-21.md; full research, experiment and Pages audit pending"
   - id: REPO-GALLERY
     name: "donfelohke/Gallery"
     role: "Curated assets and rights records"
-    status: "METADATA_AND_README_REVIEWED"
-    evidence: "Repository metadata and README inspected 2026-12-03; item-level rights and consent review pending"
+    status: "METADATA_AND_ENTRYPOINTS_REVIEWED"
+    evidence: "Repository metadata and README inspected 2026-12-21; current tree SHA and selected navigation-link checks are recorded in docs/PORTFOLIO-DOCUMENTATION-AND-DATA-INTEGRITY-AUDIT-2026-12-21.md; item-level rights and consent review pending"
   - id: REPO-PROFILE
     name: "donfelohke/donfelohke"
     role: "Founder identity and public repository navigation"
-    status: "METADATA_AND_README_REVIEWED"
-    evidence: "Repository metadata and README inspected 2026-12-03; account-level pins, descriptions and topics require separate review"
+    status: "METADATA_AND_ENTRYPOINTS_REVIEWED"
+    evidence: "Repository metadata and README inspected 2026-12-21; current tree SHA and selected navigation-link checks are recorded in docs/PORTFOLIO-DOCUMENTATION-AND-DATA-INTEGRITY-AUDIT-2026-12-21.md; account-level pins, descriptions and topics require separate review"
   - id: EXT-DWL-GUILE
     name: "engstrand-config/dwl-guile"
     role: "External reference: fork of djpohly/dwl relevant to WARENA compositor research; not FELOH-owned"
@@ -146,7 +146,7 @@ upgrade_stages:
     name: "Release manifest, checksums, export, and restoration test"
     status: "PROPOSED"
 open_questions:
-  - "Complete content-level quality review of the 496 documentation/research files identified in the 2026-12-06 tree snapshot; later additions are outside that historical count."
+  - "Complete content-level review of the 682 tracked text/config/source-like files in the 2026-12-21 snapshot; inventory and navigation checks do not establish content accuracy."
   - "Inspect branch protection and ruleset configuration before recommending settings changes."
   - "Reconcile remaining open Corpus pull requests #142, #143, #144, #145, #147, #148, #153 and #154; classify each as current, superseded or requiring rebase."
   - "Determine whether restricted research requires a separate private repository."
@@ -168,7 +168,7 @@ pull_requests_as_of_2026_12_03:
     number: 142
     title: "Restore ecosystem programme on current main"
     state: "OPEN_DRAFT"
-    handling: "Replacement for #136; includes all-ten-repository local link workflow correction"
+    handling: "Replacement for #136; historical attempt at a ten-source link workflow; not merged and superseded by PR #186's eight-owned-repository integrity workflow"
   - repository: "donfelohke/donfelohke.github.io"
     number: 247
     title: "Remove superseded Eldoret Plus Code directions"
@@ -179,12 +179,12 @@ pull_requests_as_of_2026_12_03:
     title: "Validate profile documentation links"
     state: "OPEN_DRAFT"
     handling: "Documentation-only local link validation workflow"
-  - repository: "UNRESOLVED (historical reference: donfelohke/dwl-guile)"
+  - repository: "UNRESOLVED historical @donfelohke/dwl-guile attribution; current project is external engstrand-config/dwl-guile"
     number: 20
     title: "Validate dwl-guile documentation links"
     state: "UNVERIFIED_STALE_REFERENCE"
     handling: "Historical inventory entry; repository and PR cannot be resolved at the claimed owner. Do not treat as an active PR or reattribute it to engstrand-config."
-  - repository: "UNRESOLVED (historical reference: donfelohke/home-service-dwl-guile)"
+  - repository: "UNRESOLVED historical @donfelohke/home-service-dwl-guile attribution; current project is external engstrand-config/home-service-dwl-guile"
     number: 21
     title: "Validate Guix Home service documentation links"
     state: "UNVERIFIED_STALE_REFERENCE"
@@ -262,7 +262,7 @@ ecosystem_alignment:
     - "https://github.com/donfelohke/WARENA/blob/main/docs/research/cooperative-networking-and-self-hosted-services-2026-11-23.md"
     - "https://github.com/donfelohke/Genje/blob/main/docs/research/GENJE-COOPERATIVE-NETWORKS-AND-EMBODIED-MEDIA-2026-11-23.md"
   website_change_policy: "Public website is a publication surface and is audited separately; this Corpus register does not authorise website changes."
-  audit_limit: "Repository metadata, all ten README files, recursive trees, documentation path counts, ten workflow files, selected workflow runs and repository rulesets were inspected. Full content-level review of 493 documentation/research files, complete workflow histories, legacy branch protection (endpoint returned 403), security, runtime, deployment and external-source verification remains pending."
+  audit_limit: "Authenticated metadata and recursive default-branch trees were refreshed for eight owned repositories plus two external references on 2026-12-21; eight owned root README and docs/README entrypoints were inspected, with 372 Markdown links and zero unresolved relative file/directory targets in those docs indexes. Selected ownership/path defects and workflow behaviour are recorded in docs/PORTFOLIO-DOCUMENTATION-AND-DATA-INTEGRITY-AUDIT-2026-12-21.md. Full content-level review of 682 tracked text/config/source-like files, complete external-link and anchor validation, workflow semantic review, legacy branch protection (endpoint previously returned 403), security, runtime, deployment and source verification remain pending."
 
 portfolio_execution_register:
   path: "docs/FELOH-MASTER-EXECUTION-REGISTER-2026-12-16.md"
@@ -341,3 +341,30 @@ pull_requests_as_of_2026_12_16:
     title: "Restore ecosystem programme on current main"
     state: "OPEN_DRAFT"
     handling: "Reconcile against merged ecosystem map and current governance records."
+
+
+execution_reconciliation_2026_12_21:
+  updated_at_utc: "2026-12-21T17:00:00Z"
+  verified_merges:
+    profile_pr_47: "MERGED — ownership correction; e3098e7d7f3d6140224bfd4f5d9dce4105a43e28"
+    warena_pr_94: "MERGED — public-platform entry and Hurd relative-link correction; 827ee95af879908981fe6615969f9e7dcbf58469"
+    website_pr_311: "MERGED — explicit human-confirmed appointment boundary; 3e63818aabf4aad7121f1c3b24321c6b0a1ca599"
+    ikai_pr_64: "MERGED — rendered portal relative-route correction; 955aee2e1530a3e359f2316ce8f786e7ac2ad42a"
+    website_pr_314: "MERGED — historical ten-source ownership wording correction; 04135d6c912aec41efd28c415eabc2f9e802220c"
+    ikai_pr_65: "MERGED — rendered engineering route correction; 47cc49d45748a8511f2d8b73248d8ca21b282537"
+    website_pr_318: "MERGED — service-copy and structured-data regression alignment; 38dcd435efec21f0e40f61a1ad28fd6a82086bb0"
+  cross_repository_validation:
+    corpus_pr_188_knowledge_base: "PASS — run 50851556134"
+    corpus_pr_188_link_integrity: "PASS — rerun of 50851556120 after WARENA #94 and IKAI #64/#65 reached main"
+    ikai_pages_deployment: "DISABLED — build validation is not a production deployment"
+  current_pr_inventory:
+    website: [319, 309, 308, 280]
+    corpus: [188, 185, 184, 179, 176, 154, 153, 148, 147, 145, 144, 143, 142]
+    nakebusen: [71]
+    warena: []
+    genje: [70, 68, 67]
+    ikai: [66]
+    gallery: [44]
+    profile: [49]
+    total_open: 24
+  release_boundary: "Post-merge GitHub Pages completion and independent production verification remain pending; research maturity labels are unchanged."

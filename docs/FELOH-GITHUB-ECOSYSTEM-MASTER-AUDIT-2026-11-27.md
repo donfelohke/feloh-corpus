@@ -4,13 +4,17 @@
 **Account:** [@donfelohke](https://github.com/donfelohke)  
 **Programme authority:** [FELOH Corpus issue #78](https://github.com/donfelohke/feloh-corpus/issues/78)  
 **Shared authority:** FELOH Corpus  
-**Status:** ACTIVE — refreshed account inventory, repository alignment tranche merged, further technical and publication verification outstanding
+**Status:** HISTORICAL AUDIT — later ownership correction supersedes the ten-owned-repository inventory claim; technical and publication verification remains outstanding
+
+## Ownership correction · 21 December 2026
+
+GitHub currently verifies eight owned repositories and two external references. The former owner paths for dwl-guile and home-service-dwl-guile return 404; their current repositories resolve under engstrand-config. Historical PR numbers and commit SHAs recorded below are preserved as historical assertions only where their claimed @donfelohke repository cannot be resolved. They are not reattributed to the external owner.
 
 ## 1. Executive result
 
-The authenticated account inventory returned ten public repositories. All ten use `main` as the default branch, are unarchived, and report administrative access for the connected account. The inventory is consistent with the ten-repository scope in issue #78.
+The 27 November record reported ten public repositories as an authenticated account inventory. The 21 December ownership reconciliation confirms eight repositories owned by @donfelohke and two external engineering references under engstrand-config. The earlier claim that all ten were owned and under administrative access is superseded. The ten-source research scope is retained as eight owned repositories plus two external references.
 
-Nine additive alignment pull requests were merged on 27 November 2026:
+Seven owned-repository alignment PRs were merged on 27 November 2026. Two further entries in the historical list were attributed to external projects; their PR references under @donfelohke cannot be resolved and are not verified:
 
 | Repository | PR | Result |
 |---|---:|---|
@@ -20,9 +24,9 @@ Nine additive alignment pull requests were merged on 27 November 2026:
 | Gallery | [#31](https://github.com/donfelohke/Gallery/pull/31) | Merged |
 | Profile README | [#29](https://github.com/donfelohke/donfelohke/pull/29) | Merged |
 | Public website | [#220](https://github.com/donfelohke/donfelohke.github.io/pull/220) | Merged |
-| dwl-guile | [#15](https://github.com/donfelohke/dwl-guile/pull/15) | Merged |
+| [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) (external) | Historical PR #15 — UNVERIFIED under former owner |
 | Genje | [#49](https://github.com/donfelohke/Genje/pull/49) | Merged |
-| home-service-dwl-guile | [#15](https://github.com/donfelohke/home-service-dwl-guile/pull/15) | Merged |
+| [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) (external) | Historical PR #15 — UNVERIFIED under former owner |
 
 These changes add dated alignment records and navigation. They do not establish runtime capability, browser accessibility, release readiness, or live deployment by themselves. The website merge may trigger publication; the deployed artifact must be checked separately.
 
@@ -38,8 +42,8 @@ These changes add dated alignment records and navigation. They do not establish 
 | [Genje](https://github.com/donfelohke/Genje) | Music, movement and creative practice | Music/event interoperability, movement notation, performance and provenance |
 | [Gallery](https://github.com/donfelohke/Gallery) | Asset rights and publication governance | Creator attribution, licences, consent, approval and derivative lineage |
 | [donfelohke](https://github.com/donfelohke/donfelohke) | Public profile README | Accurate human authorship, discovery order and current research links |
-| [dwl-guile](https://github.com/donfelohke/dwl-guile) | Guile-configurable Wayland compositor project | Upstream attribution, Guix evaluation, build and runtime validation |
-| [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) | GNU Guix Home integration | Channel provenance, service activation, rollback and integration tests |
+| [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) (external) | Guile-configurable Wayland compositor project | Upstream attribution, Guix evaluation, build and runtime validation |
+| [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) (external) | GNU Guix Home integration | Channel provenance, service activation, rollback and integration tests |
 
 No new repository is justified by this audit. The Corpus remains the shared governance and index layer; specialist repositories remain authoritative for their own work.
 
@@ -92,7 +96,7 @@ The seven PRs listed in section 1 were merged with expected head SHAs. Their com
 |---|---|---|
 | [Genje #49](https://github.com/donfelohke/Genje/pull/49) | Merged | Canonical identity alignment and bounded TidalCycles/SuperCollider architecture research merged. No installed or tested performance rig is claimed; the repository returned no PR-triggered workflow runs for the merge commit. |
 | [feloh-corpus #115](https://github.com/donfelohke/feloh-corpus/pull/115) | Hold | Contains an unsuitable shared taxonomy and terminology that conflicts with editorial direction. Reframe the material using precise, context-specific subject names; correct the relative link; review the large research addition source by source before merging. |
-| [home-service-dwl-guile #15](https://github.com/donfelohke/home-service-dwl-guile/pull/15) | Merged | Supporting WARENA/Guix Home integration alignment merged after narrowing the PR to repository scope. No PR-triggered workflow runs were returned for the merge commit; runtime activation and rollback remain unverified. |
+| Historical home-service-dwl-guile PR #15 reference | UNVERIFIED | The former-owner PR URL cannot be resolved. Do not attribute this record or its commit to engstrand-config. |
 | [feloh-corpus #93](https://github.com/donfelohke/feloh-corpus/pull/93) | Conflict | GitHub reports mergeable=false. Resolve against current main, then review all 50 claims, citations and evidence labels. |
 | [feloh-corpus #85](https://github.com/donfelohke/feloh-corpus/pull/85) | Conflict | GitHub reports mergeable=false. Resolve against current main; inspect image provenance and all dated claims before merge. |
 | [Ikai #42](https://github.com/donfelohke/Ikai/pull/42) | Conflict | GitHub reports mergeable=false. Resolve against current main and verify the Corpus evidence link and IKAI research boundaries. |
@@ -118,7 +122,7 @@ A prior workflow inventory identified nine workflow files across seven repositor
 
 **GENJE:** test a small music-event and movement-score exchange fixture. Report round-trip loss, timing semantics, authorship, licence, performer/choreographer attribution and transformation history. Motion capture is not equivalent to a complete human movement score.
 
-**dwl-guile and home-service-dwl-guile:** establish reproducible Guix evaluation/build, upstream source and channel provenance, service activation, runtime session checks and rollback. Preserve the distinction between upstream code and local modifications.
+**External dwl-guile and home-service-dwl-guile references:** establish reproducible Guix evaluation/build, upstream source and channel provenance, service activation, runtime session checks and rollback before relying on them. They are not portfolio-owned.
 
 **NAKEBUSEN:** keep commercial facts in its own service catalogue and operating records. Verify any regulatory or health-related statement against current Kenyan primary sources and appropriately scoped professional guidance.
 
@@ -218,7 +222,7 @@ Further corrections were made after the initial PR disposition:
 - The profile README now uses **creative greatness** rather than the superseded adjective in its GENJE description.
 - The profile's canonical identity note now explicitly records GENJE = **GREATNESS** and WARENA = **THE POWERFUL**, preserving these as distinct authored interpretations and keeping associated Sheng expressions separate.
 - GENJE PR #49's branch document was corrected so its heading and explanation do not replace the canonical interpretations. The PR remains open pending review of the TidalCycles/SuperCollider research addition and its sources.
-- home-service-dwl-guile PR #15's README no longer adds the unrelated shared taxonomy. Its PR description was narrowed to the repository's Guix Home integration responsibilities. The PR is still not mergeable against the updated main branch and must be reconciled before merge.
+- The 27 November register attributed a home-service-dwl-guile PR #15 to @donfelohke. The 21 December ownership audit cannot resolve that PR under the claimed owner. Do not treat it as a verified PR in the engstrand-config repository.
 - Corpus PR #115 remains held. Its broad research addition needs a careful editorial and source review; do not merge it in its current state.
 
 These corrections are on the relevant profile main branch or the named PR branches as stated. A branch correction is not a merge.
@@ -228,7 +232,7 @@ These corrections are on the relevant profile main branch or the named PR branch
 
 - The latest Corpus documentation validation run for this register revision completed successfully: [run 46039104935](https://github.com/donfelohke/feloh-corpus/actions/runs/46039104935).
 - The corrected GENJE alignment branch passed its repository baseline workflow: [run 46039044528](https://github.com/donfelohke/Genje/actions/runs/46039044528). This validates the repository's configured baseline checks only; it does not independently validate every research statement or upstream source.
-- The home-service branch has no returned workflow runs for this revision. Its PR remains unmergeable after the main branch advanced; preserve the corrected branch and reconcile it against current main before considering merge.
+- The historical home-service branch/PR attribution cannot be verified under @donfelohke. No CI or merge status is assigned to the external project.
 
 
 ## 15. Cross-repository canonical copy and README cleanup — 27 November 2026
@@ -251,9 +255,9 @@ The owner explicitly confirmed: **ALL CHANGES APPROVED**. This authorizes the re
 
 Two additional PRs were merged with their exact reviewed head SHAs:
 - [Genje #49](https://github.com/donfelohke/Genje/pull/49) — squash merge commit [7b062ea](https://github.com/donfelohke/Genje/commit/7b062ea9af5c3e061bc3e6d5fbef200dc68df770). The TidalCycles/SuperCollider addition remains a research architecture proposal; no integrated rig or measured performance is claimed.
-- [home-service-dwl-guile #15](https://github.com/donfelohke/home-service-dwl-guile/pull/15) — squash merge commit [103afd1](https://github.com/donfelohke/home-service-dwl-guile/commit/103afd18c7342f2d1063e659f65664708831d426). The README scope was narrowed to the Guix Home integration responsibility.
+- Historical home-service-dwl-guile PR #15 / commit 103afd18c7342f2d1063e659f65664708831d426 — UNVERIFIED attribution under the former owner; not reassigned to engstrand-config.
 
-No PR-triggered workflow runs were returned for either merge commit. Do not report CI success for these two merges.
+The historical workflow statement above cannot be tied to a verified external PR/commit. Do not report CI success for the external projects from this record.
 
 The public website's latest main-branch run [46039380920](https://github.com/donfelohke/donfelohke.github.io/actions/runs/46039380920) completed with all three jobs successful: static validation, Pages build and deployment. This is a confirmed GitHub Pages deployment. Real browser, Android-device, keyboard and screen-reader QA remains open under [website issue #187](https://github.com/donfelohke/donfelohke.github.io/issues/187).
 
