@@ -361,21 +361,33 @@ execution_reconciliation_2026_12_21:
     ikai_pages_deployment: "DISABLED — build validation is not a production deployment"
   current_pr_inventory:
     website: []
-    corpus: [189, 176, 154, 153, 148, 145, 144]
+    corpus: []
     nakebusen: []
     warena: []
     genje: []
     ikai: []
     gallery: []
     profile: []
-    total_open: 7
+    total_open: 0
   release_boundary: "Post-merge GitHub Pages completion and independent production verification remain pending; research maturity labels are unchanged."
 
 
 research_atlas_reconciliation_2026_12_21:
   integration_pr: 189
-  status: "DRAFT — review and validation required"
-  source_prs: [176, 154, 153, 148, 145, 144, 143]
+  status: "MERGED — 21 December 2026"
+  source_prs: [176, 154, 153, 148, 145, 144]
+  source_prs_closed_as_superseded: [176, 154, 153, 148, 145, 144]
+  superseded_source_pr: 143
+  merge_commit: "cff76d6a12f97c9dbf15d2d6aa5b28e7149ab4e9"
+  final_head: "4f6d5cb8fa6d309a2225eefce8124b6944021acc"
+  changed_files: 57
+  source_pr_file_path_entries: 85
+  new_source_definitions: 45
+  new_claim_definitions: 28
+  duplicate_new_definitions: 0
+  missing_new_claim_source_references: 0
+  documentation_validation: "PASS — run 50879715490"
+  ecosystem_link_integrity: "PASS — run 50879715412"
   preferred_land_before_kenya_source: 154
   superseded_duplicate_source: 143
   added_research_records: 37
