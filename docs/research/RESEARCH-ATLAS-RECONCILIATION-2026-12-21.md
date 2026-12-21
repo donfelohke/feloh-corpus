@@ -1,6 +1,6 @@
 # Research atlas reconciliation — 21 December 2026
 
-**Status:** INTEGRATION COMPLETE · FINAL CURRENT-HEAD CI RERUN REQUIRED · NOT YET MERGED  
+**Status:** MERGED · 21 DECEMBER 2026  
 **Base:** current `main` at branch creation  
 **Purpose:** preserve substantive research from conflicting research PRs while avoiding stale index, manifest and snapshot overwrites.
 
@@ -8,13 +8,13 @@
 
 | Source PR | Decision | Treatment |
 |---|---|---|
-| #176 — Africa justice, sovereignty and self-determination | Ported research baseline | New standalone research document retained. Incremental source and claim records were appended to the Corpus-wide registers; identifier deduplication and source-level validation remain required. The manifest was updated additively, not overwritten. |
-| #154 — Land Before Kenya evidence refresh | Ported updated Volume III records | Uses the newer evidence-refresh branch, not the older overlapping #143 snapshot. |
-| #153 — Black International Solidarity Track C | Ported programme, dossier, source/claim and C01/C02 research records | Standalone records retained; taxonomy and index updates consolidated here rather than copying stale snapshots. |
-| #145 — World History and African Heritage | Ported programme charter, execution plan, index, architecture, decision/consolidation registers and research dossiers | Research status remains RESEARCH; no programme launch or completed validation is implied. |
-| #144 — World Today and Africa Today | Ported baseline atlas, regional systems, historical context, strategic futures, Kenya profile and source framework | Country profiles remain evidence-limited; this is not a live news feed or current operational intelligence product. |
-| #148 — identity/status/portfolio navigation | Selectively reconciled | Applied founder-approved operating-location and fixed-price corrections to the sovereign master corpus, and clarified Eldoret as current operating locality in the canonical synthesis. Did not import dated portfolio snapshots or obsolete repository inventories. |
-| #143 — original Land Before Kenya atlas | CLOSED as superseded | No duplicate older Volume III content imported; the newer #154 refresh is selected and ported through #189. |
+| #176 — Africa justice, sovereignty and self-determination | CLOSED as superseded by #189 | Research baseline, comparative assessment, workstream index, annotated bibliography additions, and source/claim records integrated. |
+| #154 — Land Before Kenya evidence refresh | CLOSED as superseded by #189 | Newer evidence refresh integrated; uses this source rather than the overlapping older #143 snapshot. |
+| #153 — Black International Solidarity Track C | CLOSED as superseded by #189 | Programme, dossier register, source/claim register, C01/C02, and navigation integrated. |
+| #145 — World History and African Heritage | CLOSED as superseded by #189 | Programme architecture, Green Sahara dossier, historical atlas, research baselines and knowledge-stewardship protocol integrated; workstream maturity remains RESEARCH. |
+| #144 — World Today and Africa Today | CLOSED as superseded by #189 | Dated baseline atlas, regional systems, historical context, strategic futures, Kenya profile and source framework integrated; not a live news feed. |
+| #148 — identity/status/portfolio navigation | CLOSED as superseded by #189 | Canonical identity, origin/operations, fixed-price and transaction-boundary corrections integrated. Dated portfolio snapshots are retained as historical records, not current inventory. |
+| #143 — original Land Before Kenya atlas | CLOSED as superseded | No duplicate older Volume III content imported; the newer #154 refresh was selected and ported through #189. |
 
 ## Integrated research records
 
@@ -64,15 +64,15 @@
 - [Country register](../world-africa-today/country-register.md)
 - [Source framework](../world-africa-today/sources/README.md)
 
-## Evidence and publication controls
+| #189 — research atlas reconciliation | MERGED 21 December 2026 | Single integration PR for the six source PRs above. Merge commit: `cff76d6a12f97c9dbf15d2d6aa5b28e7149ab4e9`. |\n\n## Evidence and publication controls
 
 1. The documents retain their authored dates and stated status. A 6–13 December research snapshot is not automatically current as of 21 December.
 2. Institutional announcements, treaty text, secondary analysis, modelled scenarios, oral histories and author interpretation must remain separately identified.
 3. Do not convert programme charters, strategic futures or proposed actions into claims of implementation, impact or government policy.
 4. Country-level claims require country-level sources; continental aggregates must not be attributed to individual states.
 5. The Land Before Kenya framework must preserve site-specific chronology, provenance and uncertainty. Archaeological evidence does not by itself establish modern ethnic, linguistic or direct-descent claims.
-6. Research source/claim registers embedded in specialist documents are retained. Their entries have not yet been merged into the Corpus-wide `docs/source-register.md` and `docs/claim-register.md`; deduplication and identifier validation remain a pre-merge gate.
-7. Existing topic taxonomy and corpus manifest were deliberately not replaced with stale PR snapshots. A separate manifest/index update must follow after all path and identifier checks.
+6. Source and claim entries are consolidated in the Corpus-wide registers. The integration added 45 source definitions and 28 claim definitions relative to its base; no duplicate new definitions were found, and all 28 new claims resolve to registered source IDs.
+7. Existing topic taxonomy and corpus manifest were updated additively against current `main`; no stale PR manifest or index snapshot replaced newer records.
 
 ## Identity and commercial corrections applied
 
@@ -88,16 +88,16 @@
 
 ## Final validation and merge record
 
-- Knowledge base documentation validation: **PASSED** on head `82eab5e48d9da5d64e37ebb91e50bb1c74c18759`.
-- Ecosystem link integrity baseline: **PASSED** on the same head after correcting all broken relative links and the missing evidence-standards target.
-- PR #189 was mergeable at the last check; no unresolved review threads were found. The final documentation-index edits require a fresh workflow run before merge.
+- Knowledge base documentation validation: **PASSED** on final PR head `4f6d5cb8fa6d309a2225eefce8124b6944021acc` (run `50879715490`).
+- Ecosystem link integrity baseline: **PASSED** on the same final head after correcting all broken relative links and the missing evidence-standards target (run `50879715412`).
+- PR #189 merged successfully on 21 December 2026 as `cff76d6a12f97c9dbf15d2d6aa5b28e7149ab4e9`. No unresolved review threads were found. Source PRs #176, #154, #153, #148, #145 and #144 were closed as superseded; #143 was already closed as superseded.
 
-## Pre-merge gates
+## Post-merge research limitations and maintenance
 
-- Confirm the source/claim register audit on the final head: 45 new source definitions and 28 new claim definitions relative to the integration base; no new duplicate definitions found. A full reference scan of all 28 new claims found no references to missing source IDs.
-- Review additive updates to `docs/corpus-manifest.yml`, `DOCUMENTATION-TREE.md`, `docs/MASTER-TOPIC-REGISTER.md` and `docs/MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md` for path and taxonomy accuracy.
-- Run documentation validation and ecosystem-link integrity checks; investigate rather than ignore cancelled or failed checks.
-- Review all evidence claims whose underlying sources are summaries, access-limited pages, trackers or modelled estimates.
-- Only then mark this integration ready for merge.
+- Research maturity labels and evidence limitations remain unchanged; merge does not imply programme launch, independent peer review, fieldwork, community consent or full-text reanalysis.
+- Continue source-level and country-level research follow-up where the records identify abstract-only, summary-only, modelled or access-limited evidence.
+- Refresh time-sensitive World Today / Africa Today indicators before presenting them as current events or current operational intelligence.
+- Preserve the separation between NAKEBUSEN's Lodwar origin and Eldoret operations, and do not publish unverified entrance or directions.
+- Treat this register as integration provenance; specialist source documents remain authoritative for detailed research content.
 
 **All changed paths from the six source PRs are accounted for in the integration. No research programme is represented as launched, no source as fully verified beyond its stated scope, and no live operational status is inferred from this documentation integration.**
