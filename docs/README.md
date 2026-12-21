@@ -2,6 +2,11 @@
 
 **Purpose:** a concise entry point to the shared constitution, programme status, evidence rules and specialist work. This page is navigation, not a second canonical source.
 
+## Portfolio ownership and authority · 21 December 2026
+
+The verified @donfelohke portfolio contains **eight owned repositories**. The two Guile projects under `engstrand-config` are external technical references, not owned repositories. The ten-source research scope means eight owned repositories plus two external references. Shared identity and cross-project governance belong to the FELOH Corpus; each specialist repository remains authoritative for its own work. **ONLY NAKEBUSEN TRANSACTS commercially.** See the [repository ownership and dependency audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
+
+
 ## Active execution control · 16 December 2026
 
 - [FELOH Master Execution Register](FELOH-MASTER-EXECUTION-REGISTER-2026-12-16.md) — dated priority queue for the ten-source research scope (eight owned repositories plus two external references), open PR dispositions, human/technical gates, evidence requirements and December execution cadence. **PROPOSED CONTROL DOCUMENT; programme issue #78 remains the coordination index.**
