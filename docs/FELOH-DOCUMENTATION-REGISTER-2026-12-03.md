@@ -3,7 +3,8 @@
 **Register ID:** FELOH-MANIFEST-001  
 **Initial audit date:** 2026-12-03  
 **Latest refresh:** 2026-12-06  
-**Status:** TEN-REPOSITORY METADATA, README, RECURSIVE TREE AND WORKFLOW SOURCE REVIEW COMPLETED; SELECTED WORKFLOW RUNS REVIEWED; FULL DOCUMENTATION QUALITY AUDIT IN PROGRESS  
+**Ownership correction:** 2026-12-21 — the ten-source research scope is eight @donfelohke-owned repositories plus two external engstrand-config references.
+**Status:** HISTORICAL TEN-SOURCE INVENTORY (EIGHT OWNED + TWO EXTERNAL); SELECTED METADATA, README, TREE AND WORKFLOW SOURCE REVIEW COMPLETED; FULL DOCUMENTATION QUALITY AUDIT IN PROGRESS  
 **Authority:** FELOH Corpus; specialist repositories remain authoritative for their own implementation and operational records.  
 **Principle:** ONE CORPUS → MANY VIEWS → ONE PRACTICE.
 
@@ -89,8 +90,8 @@ Pull-request states and checks were refreshed on 2026-12-03.
 | WARENA | [#78 — Gate B GNUstep/Gershwin qualification](https://github.com/donfelohke/WARENA/pull/78) | Open; documentation-baseline check passed; review comments submitted | Gate B remains NOT PASSED until package, build, runtime and recovery evidence exists. |
 | Public website | [#247 — Superseded Eldoret directions](https://github.com/donfelohke/donfelohke.github.io/pull/247) | Open, draft; clean and mergeable; Static Site Validation, Site Checks and GitHub Pages build passed | Removes obsolete Plus Code from legacy docs; no public HTML change. |
 | Profile | [#38 — Documentation link validation](https://github.com/donfelohke/donfelohke/pull/38) | Open, draft; local-link workflow passed | Documentation-only validation; no profile content change. |
-| dwl-guile | [#20 — Documentation link validation](https://github.com/donfelohke/dwl-guile/pull/20) | Open, draft; local-link workflow passed | Documentation-only validation; no build/runtime claim. |
-| home-service-dwl-guile | [#21 — Documentation link validation](https://github.com/donfelohke/home-service-dwl-guile/pull/21) | Open, draft; workflow running at inspection | Documentation-only validation; Guix evaluation/build/runtime remain separate. |
+| engstrand-config/dwl-guile (external) | Historical PR #20 — UNVERIFIED under former owner | Former-owner state and CI claim not independently verifiable | Documentation-only validation; no build/runtime claim. |
+| engstrand-config/home-service-dwl-guile (external) | Historical PR #21 — UNVERIFIED under former owner | Former-owner state and CI claim not independently verifiable | Documentation-only validation; Guix evaluation/build/runtime remain separate. |
 
 NAKEBUSEN PR #51 and public website PR #241 both merged on 2026-12-02. Their source merges do not establish live deployment or post-merge manual QA.
 
@@ -277,8 +278,8 @@ A subsequent documentation-only commit `1a73c43124aec03fa4f42a490bd9b0c6812739ae
 | Profile | [#39](https://github.com/donfelohke/donfelohke/pull/39) | Documentation index and README navigation | Draft; no workflow run available on current main baseline |
 | WARENA | [#77](https://github.com/donfelohke/WARENA/pull/77) | NeXT/GNUstep/DEVA3/MAVERIK research | Review comments remain; assess evidence and scope |
 | WARENA | [#78](https://github.com/donfelohke/WARENA/pull/78) | Gate B GNUstep/Gershwin qualification | Review comments remain; no package/build/runtime qualification claimed |
-| dwl-guile | [#20](https://github.com/donfelohke/dwl-guile/pull/20) | Documentation-link workflow | Draft; documentation checks only |
-| home-service-dwl-guile | [#21](https://github.com/donfelohke/home-service-dwl-guile/pull/21) | Documentation-link workflow | Draft; documentation checks only |
+| engstrand-config/dwl-guile (external) | Historical PR #20 — UNVERIFIED under former owner | Documentation-link workflow | Former-owner reference; not a verified external PR |
+| engstrand-config/home-service-dwl-guile (external) | Historical PR #21 — UNVERIFIED under former owner | Documentation-link workflow | Former-owner reference; not a verified external PR |
 
 All listed PRs remain unmerged in this refresh. Their presence is not evidence of approval or deployment.
 
