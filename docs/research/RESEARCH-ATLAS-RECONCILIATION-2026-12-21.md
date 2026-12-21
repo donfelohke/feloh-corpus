@@ -88,10 +88,10 @@
 
 ## Pre-merge gates
 
-- Deduplicate and validate Corpus-wide source and claim IDs against all integrated research records.
+- Confirm the source/claim register audit on the final head: 11 new source definitions and 28 new claim definitions relative to the integration base; no new duplicate definitions found. Complete claim-to-source referential-integrity validation.
 - Review additive updates to `docs/corpus-manifest.yml`, `DOCUMENTATION-TREE.md`, `docs/MASTER-TOPIC-REGISTER.md` and `docs/MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md` for path and taxonomy accuracy.
 - Run documentation validation and ecosystem-link integrity checks; investigate rather than ignore cancelled or failed checks.
 - Review all evidence claims whose underlying sources are summaries, access-limited pages, trackers or modelled estimates.
 - Only then mark this integration ready for merge.
 
-**No research programme is represented as launched, no source as fully verified beyond its stated scope, and no live operational status is inferred from this documentation integration.**
+**All changed paths from the six source PRs are accounted for in the integration. No research programme is represented as launched, no source as fully verified beyond its stated scope, and no live operational status is inferred from this documentation integration.**
