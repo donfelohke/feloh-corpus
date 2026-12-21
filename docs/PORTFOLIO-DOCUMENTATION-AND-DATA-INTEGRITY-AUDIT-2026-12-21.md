@@ -1,0 +1,104 @@
+# FELOH Portfolio Documentation and Data Integrity Audit
+
+**Audit date:** 21 December 2026  
+**Scope:** All eight authenticated @donfelohke-owned public repositories, plus two external engineering references where relevant  
+**Method:** GitHub repository metadata, recursive default-branch Git trees, selected entrypoint file reads, exact relative-link resolution, targeted repository/path checks and open pull-request inventory  
+**Status:** CURRENT SNAPSHOT / PARTIAL CONTENT AUDIT — NOT A DECLARATION THAT ALL RESEARCH IS CURRENT
+
+## 1. Executive result
+
+The authenticated owner inventory contains **eight owned repositories**. Two additional repositories used in WARENA engineering research are owned by engstrand-config and are external references. The previous ten-source research scope remains valid only as eight owned repositories plus two external references.
+
+This audit found and records three confirmed documentation/integrity defects:
+
+1. WARENA's main README used two invalid donfelohke repository URLs for the external dwl-guile and home-service-dwl-guile projects.
+2. FELOH Corpus docs/README.md linked to a WARENA research file at the wrong path; the file is under docs/research/.
+3. The Corpus link-integrity workflow attempted to check out the two external projects as if they were owned repositories, skipped portfolio-wide checkout on pull-request events, and configured Lychee failures as non-blocking.
+
+Corrections are proposed in this refresh. WARENA's correction is committed to the existing WARENA PR #91 branch. Corpus changes in this audit are on a new review branch and are not yet merged into main.
+
+## 2. Authenticated repository inventory
+
+All eight owned repositories are public, unarchived and use main as the default branch at the audit snapshot.
+
+| Owned repository | Tree entries | Blobs | Text/config/source-like blobs | docs/ blobs | Last pushed (UTC) | Tree SHA |
+|---|---:|---:|---:|---:|---|---|
+| [feloh-corpus](https://github.com/donfelohke/feloh-corpus) | 243 | 211 | 210 | 149 | 2026-12-21 14:55:44 | d1197bde4d3f68fb7ce29f950449ece1a89ff7c4 |
+| [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | 149 | 139 | 133 | 88 | 2026-12-21 15:06:20 | 420c354a73516d541b0745b75a3a8590359c3b94 |
+| [WARENA](https://github.com/donfelohke/WARENA) | 111 | 105 | 105 | 96 | 2026-12-19 05:23:00 | af9c2f5c8f1d5d46316bf23f18526408a9c7a91f |
+| [Ikai](https://github.com/donfelohke/Ikai) | 97 | 80 | 79 | 39 | 2026-12-19 05:23:02 | bd0286f0cf52d9802fc81575fa15c04d54bbb275 |
+| [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) | 59 | 56 | 56 | 48 | 2026-12-19 05:22:57 | 2e41617df255fea76fcf1a06e67ad41457c3e7e5 |
+| [Genje](https://github.com/donfelohke/Genje) | 54 | 50 | 50 | 42 | 2026-12-21 06:36:21 | 9c17f62e56a00a14725aefd036919cafba8a6e63 |
+| [Gallery](https://github.com/donfelohke/Gallery) | 30 | 27 | 27 | 14 | 2026-12-19 05:23:07 | 9760991eae0019a373309b318f136e417c270935 |
+| [donfelohke](https://github.com/donfelohke/donfelohke) | 25 | 22 | 22 | 14 | 2026-12-19 05:23:10 | c6f6d76e04bb4c76842564b119740d04d2044d5b |
+| **Owned total** | **768** | **640** | **682** | **490** | — | — |
+
+Text/config/source-like counts include documentation, structured data, configuration and source files; they are inventory counts, not a claim that 682 documents were read or verified.
+
+### External references — not owned
+
+| Repository | Tree entries | Blobs | Relationship |
+|---|---:|---:|---|
+| [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) | 33 | 28 | Fork of djpohly/dwl; GitHub metadata reports parent djpohly/dwl. |
+| [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) | 18 | 16 | Independent repository; GitHub metadata reports fork=false. |
+
+GitHub API checks for the two corresponding donfelohke repository paths returned HTTP 404. Do not assign their commits, issues or pull requests to @donfelohke.
+
+## 3. Entrypoint and path validation
+
+- All eight owned repositories' docs/README.md files were inspected.
+- **372 Markdown links** were counted across those eight documentation indexes.
+- The checked relative file/directory targets in those eight indexes produced **zero unresolved local targets**.
+- The WARENA root README contained two stale external-owner URLs; these are corrected in the WARENA PR #91 branch.
+- The Corpus documentation index contained one incorrect cross-repository research path; the correct WARENA path is docs/research/WARENA-UTILITY-SHELL-KERNEL-AND-COMPOSABLE-SYSTEMS-RESEARCH-2026-11-27.md.
+
+This was a selected entrypoint/navigation check. It is not a complete link scan of all 682 text/config/source-like blobs, all anchors, all generated pages or all external URLs.
+
+## 4. Pull-request inventory snapshot
+
+The following open PRs were returned by GitHub on 21 December 2026. Open does not mean approved, mergeable, validated or current. Draft status is shown where GitHub reported it.
+
+| Repository | Open PRs |
+|---|---|
+| FELOH Corpus | [#185](https://github.com/donfelohke/feloh-corpus/pull/185) (draft), [#184](https://github.com/donfelohke/feloh-corpus/pull/184), [#179](https://github.com/donfelohke/feloh-corpus/pull/179) (draft), [#176](https://github.com/donfelohke/feloh-corpus/pull/176) (draft), [#154](https://github.com/donfelohke/feloh-corpus/pull/154) (draft), [#153](https://github.com/donfelohke/feloh-corpus/pull/153), [#148](https://github.com/donfelohke/feloh-corpus/pull/148), [#147](https://github.com/donfelohke/feloh-corpus/pull/147), [#145](https://github.com/donfelohke/feloh-corpus/pull/145) (draft), [#144](https://github.com/donfelohke/feloh-corpus/pull/144) (draft), [#143](https://github.com/donfelohke/feloh-corpus/pull/143) (draft), [#142](https://github.com/donfelohke/feloh-corpus/pull/142) (draft; GitHub reported not mergeable at audit time). |
+| Public website | [#280](https://github.com/donfelohke/donfelohke.github.io/pull/280) (draft), [#279](https://github.com/donfelohke/donfelohke.github.io/pull/279). |
+| WARENA | [#91](https://github.com/donfelohke/WARENA/pull/91). |
+| IKAI | [#61](https://github.com/donfelohke/Ikai/pull/61). |
+| NAKEBUSEN | [#68](https://github.com/donfelohke/NAKEBUSEN/pull/68). |
+| GENJE | [#68](https://github.com/donfelohke/Genje/pull/68) (draft), [#67](https://github.com/donfelohke/Genje/pull/67), [#65](https://github.com/donfelohke/Genje/pull/65). |
+| Gallery | [#41](https://github.com/donfelohke/Gallery/pull/41). |
+| Profile | [#45](https://github.com/donfelohke/donfelohke/pull/45). |
+
+The old Corpus PR #142 contains checkout steps for the two nonexistent donfelohke repositories and is reported non-mergeable. Do not merge it as-is. This refresh creates a separate clean review branch rather than rewriting or closing that historical PR.
+
+## 5. Corrections in this refresh
+
+### WARENA
+
+The existing PR #91 branch now replaces the two false owned-repository links with the verified engstrand-config URLs and labels both projects as external. Commit: e1f491e2cd3f1d6d78bb3ff865cb584a2c9388f3.
+
+### FELOH Corpus
+
+The refresh branch updates:
+
+- docs/README.md: adds this audit, distinguishes the 21 December current snapshot from the 16 December historical execution register, and fixes the WARENA research path.
+- .github/workflows/ecosystem-link-integrity.yml: checks out the eight owned repositories on pull-request, push, scheduled and manual runs; removes invalid external checkouts; checks for obsolete owner URLs; scans all eight repositories; and makes Lychee failures blocking.
+- lychee.toml: updates the audit scope description.
+- docs/corpus-manifest.yml: refreshes repository review status and the current content-review scope while preserving evidence and maturity limits.
+- docs/cross-repository-source-inventory.yml: replaces the 12 December tree snapshot with current tree SHAs, counts and push timestamps for all eight owned repositories and two external references.
+- docs/FELOH-GITHUB-ECOSYSTEM-MAP-2026-12-14.md: updates its current-state date.
+- This report: records the evidence, findings, PR state and limitations.
+
+## 6. What is not being asserted
+
+This audit does not establish that every historical research claim, statistic, citation, price, legal statement, asset right, workflow semantic, account setting, deployed runtime or live service is current. It does not treat file presence, a passing navigation check, a commit, an open PR or a successful documentation workflow as proof of those things.
+
+The remaining 682-file content review must be performed by domain, with source dates, claim-level evidence, exact repository revisions and clear VERIFIED / INTERPRETATION / PROPOSAL / UNKNOWN distinctions. Historical records should be preserved rather than silently rewritten.
+
+## 7. Reproduction and proof
+
+The tree SHAs above identify the exact repository snapshots used for the inventory. Repository metadata and file contents are available from GitHub's authenticated API. The focused navigation checks and corrected paths can be reproduced from the linked repository files.
+
+The automated eight-repository link workflow is proposed in this refresh branch. Its success must be demonstrated by a completed GitHub Actions run after the branch is pushed and the workflow executes; no successful run is claimed in this report.
+
+**Audit disposition:** ownership and selected navigation reconciliation complete; three defects identified; corrections prepared for review; full content and automated network-link verification remain pending.
