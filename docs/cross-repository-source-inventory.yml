@@ -36,7 +36,7 @@ phase_a:
     - "Authenticated owner inventory reconciled to eight owned repositories plus two external references."
     - "Current default-branch recursive tree snapshots captured for all eight owned repositories and both external references."
     - "All eight docs/README navigation indexes inspected; 372 Markdown links counted and no unresolved relative file/directory targets found in those indexes."
-    - "Three confirmed stale references identified: two obsolete WARENA owner URLs and one incorrect cross-repository WARENA research path."
+    - "Six files with stale path/owner references identified across WARENA, Corpus historical records and the profile portfolio map; the public website's historical ten-source wording was also corrected."
   pending:
     - "Full content review of the 682 tracked text/config/source-like blobs."
     - "Claim-by-claim source verification and dated-fact refresh."
