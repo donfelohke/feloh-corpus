@@ -10,7 +10,7 @@ include_fragments = "anchor-only"
 method = "get"
 
 exclude_path = [
-  "(^|/)repositories/Ikai/_layouts/",
+  "(^|/)repositories/Ikai/",
   "(^|/)repositories/Ikai/wiki/",
   "(^|/)repositories/Ikai/index\\.html$",
   "(^|/)repositories/Ikai/_site/.*\\.md$",
