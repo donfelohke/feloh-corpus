@@ -200,7 +200,7 @@ The following current records extend the research map. Their status is stated in
 - [Research Atlas Reconciliation Register](docs/research/RESEARCH-ATLAS-RECONCILIATION-2026-12-21.md) — integration map for the Africa justice and sovereignty baseline, Land Before Kenya Volume III, Black International Solidarity, World History and African Heritage, and World Today / Africa Today.
 - The integration accounts for every changed path from PRs #176, #154, #153, #148, #145 and #144: 85 source-PR file-path entries are represented in the 57-file integration diff. It retains 37 standalone research records and additively reconciles shared indexes.
 - The newer #154 Land Before Kenya evidence refresh is preferred over the overlapping original #143 snapshot.
-- Status: INTEGRATION COMPLETE; final-head validation pending. The register audit added 45 source definitions and 28 claim definitions relative to the integration base, with no new duplicate definitions found. All 28 new claim-to-source references resolve. Current-head documentation and ecosystem link-integrity workflows must pass before merge.
+- Status: MERGED 21 December 2026. Current-head documentation validation and ecosystem link-integrity checks passed. The register audit added 45 source definitions and 28 claim definitions relative to the integration base, with no new duplicate definitions found. All 28 new claim-to-source references resolve. Current-head documentation and ecosystem link-integrity workflows must pass before merge.
 
 
 ## 18. FELOH ecosystem navigation and historical portfolio record · 21 December 2026
