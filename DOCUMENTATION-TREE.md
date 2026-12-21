@@ -192,3 +192,12 @@ The following current records extend the research map. Their status is stated in
 - Related chronology: [Africa’s Emerging Diplomatic Realignment](docs/AFRICA-EMERGING-DIPLOMATIC-REALIGNMENT-WEST-AFRICA-SAHEL-2026-12-11.md).
 - Evidence: source IDs SRC-AES-20261212-001–009 and bounded claims CLM-AES-20261212-001–007.
 - Status: RESEARCH / INITIAL EVIDENCE SYNTHESIS. Do not infer implementation or overall performance from treaty text, official statements or a single independent assessment.
+
+
+
+## 17. Research atlas reconciliation · 21 December 2026
+
+- [Research Atlas Reconciliation Register](docs/research/RESEARCH-ATLAS-RECONCILIATION-2026-12-21.md) — integration map for the Africa justice and sovereignty baseline, Land Before Kenya Volume III, Black International Solidarity, World History and African Heritage, and World Today / Africa Today.
+- The integration ports 37 standalone research records from PRs #176, #154, #153, #145 and #144, and selectively applies approved identity/location/price corrections from #148.
+- The newer #154 Land Before Kenya evidence refresh is preferred over the overlapping original #143 snapshot.
+- Status: DRAFT / REVIEW REQUIRED. Corpus-wide source and claim ID deduplication, manifest validation and workflow checks remain outstanding.
