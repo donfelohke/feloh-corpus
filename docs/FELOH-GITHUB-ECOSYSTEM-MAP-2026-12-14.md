@@ -16,7 +16,7 @@ FELOH is a deliberately separated polyrepo ecosystem. Repositories are split by 
 - **Gallery** governs creative-asset provenance, rights, consent and publication approval.
 - The public website is the primary FELOH public front door: author/worldview, practice orientation, editorial ideas, research, projects and participation. It also carries the NAKEBUSEN customer journey; it does not replace specialist sources of truth.
 - The profile repository is the portfolio discovery surface.
-- `dwl-guile` and `home-service-dwl-guile` are supporting WARENA engineering repositories with upstream-derived histories.
+- Two external repositories are referenced in WARENA engineering research; neither is owned by @donfelohke. `engstrand-config/dwl-guile` is a fork of `djpohly/dwl`; `engstrand-config/home-service-dwl-guile` is an independently maintained Guix Home integration.
 
 ## Repository responsibility matrix
 
@@ -30,8 +30,15 @@ FELOH is a deliberately separated polyrepo ecosystem. Repositories are split by 
 | [Genje](https://github.com/donfelohke/Genje) | Creative practice, sound, movement and performance | Creative authorship and practice; not a WARENA subsidiary |
 | [Ikai](https://github.com/donfelohke/Ikai) | Reflective-computing research | Research / work in progress; no product, diagnosis or surveillance claim |
 | [Gallery](https://github.com/donfelohke/Gallery) | Asset provenance, rights, consent and publication decisions | Asset governance; possession or commit does not grant publication rights |
-| [dwl-guile](https://github.com/donfelohke/dwl-guile) | Guile-configurable dwl compositor fork | Supporting engineering; preserve upstream source and component licences |
-| [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) | Guix Home integration for dwl/Guile | Supporting engineering; preserve upstream attribution and validate integration separately |
+
+## External engineering references — not portfolio-owned
+
+| External repository | Verified relationship | Boundary |
+|---|---|---|
+| [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) | Fork of [djpohly/dwl](https://github.com/djpohly/dwl); owner is engstrand-config | External source reference only; do not attribute ownership, commits or pull requests to @donfelohke |
+| [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) | Independently maintained repository; owner is engstrand-config; not marked as a fork | External source reference only; do not describe it as a FELOH-owned fork |
+
+The authenticated @donfelohke inventory contains eight owned repositories. The two external references above are not included in that portfolio count. The ten-source research inventory therefore means eight owned repositories plus two external references, not ten owned repositories. See the [repository ownership and dependency audit](REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
 
 ## Cross-repository rules
 
@@ -57,7 +64,7 @@ FELOH is a deliberately separated polyrepo ecosystem. Repositories are split by 
 | Public ecosystem storytelling, orientation, discovery and participation | Website repository | Corpus for shared identity/governance; specialist repositories for their own authoritative records |
 | Public NAKEBUSEN service details, prices and customer safeguards | NAKEBUSEN | Website for presentation; Corpus for cross-project navigation |
 | Portfolio presentation | Profile repository | Link to canonical specialist records |
-| Upstream-derived compositor or Guix Home integration | Relevant supporting fork | WARENA for engineering context; retain upstream history |
+| Compositor or Guix Home integration research | WARENA | Link to external source repositories; preserve upstream attribution and do not imply ownership |
 
 ## Polyrepo coordination policy
 
