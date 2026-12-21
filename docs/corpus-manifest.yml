@@ -262,7 +262,7 @@ ecosystem_alignment:
     - "https://github.com/donfelohke/WARENA/blob/main/docs/research/cooperative-networking-and-self-hosted-services-2026-11-23.md"
     - "https://github.com/donfelohke/Genje/blob/main/docs/research/GENJE-COOPERATIVE-NETWORKS-AND-EMBODIED-MEDIA-2026-11-23.md"
   website_change_policy: "Public website is a publication surface and is audited separately; this Corpus register does not authorise website changes."
-  audit_limit: "Repository metadata, all ten README files, recursive trees, documentation path counts, ten workflow files, selected workflow runs and repository rulesets were inspected. Full content-level review of 493 documentation/research files, complete workflow histories, legacy branch protection (endpoint returned 403), security, runtime, deployment and external-source verification remains pending."
+  audit_limit: "Authenticated metadata and recursive default-branch trees were refreshed for eight owned repositories plus two external references on 2026-12-21; eight owned root README and docs/README entrypoints were inspected, with 372 Markdown links and zero unresolved relative file/directory targets in those docs indexes. Selected ownership/path defects and workflow behaviour are recorded in docs/PORTFOLIO-DOCUMENTATION-AND-DATA-INTEGRITY-AUDIT-2026-12-21.md. Full content-level review of 682 tracked text/config/source-like files, complete external-link and anchor validation, workflow semantic review, legacy branch protection (endpoint previously returned 403), security, runtime, deployment and source verification remain pending."
 
 portfolio_execution_register:
   path: "docs/FELOH-MASTER-EXECUTION-REGISTER-2026-12-16.md"
