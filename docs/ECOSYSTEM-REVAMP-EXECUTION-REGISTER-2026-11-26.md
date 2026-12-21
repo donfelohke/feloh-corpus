@@ -2,7 +2,8 @@
 
 **Date:** 26 November 2026 · updated 2 December 2026  
 **Programme:** [Coordinated revamp issue #78](https://github.com/donfelohke/feloh-corpus/issues/78)  
-**Scope:** All ten existing public repositories, the public website and GitHub account  
+**Scope:** Historical ten-source scope: eight owned repositories plus two external engineering references, the public website and GitHub account  
+**Ownership correction:** 21 December 2026 — dwl-guile and home-service-dwl-guile are external under engstrand-config; historical PR/commit references under @donfelohke are unverified.
 **Status:** ACTIVE — implementation in focused branches and pull requests  
 **Repository policy:** No new repositories by default; preserve history, licences, upstream attribution and project ownership.
 
@@ -30,8 +31,8 @@ The authenticated GitHub account is `@donfelohke`. The connected account returne
 | [Genje](https://github.com/donfelohke/Genje) | EXPRESSION creative practice | Movement notation, interoperability, creative provenance, rights and research indexing |
 | [Gallery](https://github.com/donfelohke/Gallery) | Asset governance | Rights, consent, attribution, approval workflow and honest initialized/pending status |
 | [donfelohke](https://github.com/donfelohke/donfelohke) | GitHub profile README | Human-author introduction, coherent project map, research links and discovery order |
-| [dwl-guile](https://github.com/donfelohke/dwl-guile) | Supporting compositor project | Upstream attribution, reproducible build guidance, compatibility and test evidence |
-| [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) | Supporting Guix Home integration | Upstream relationship, installation instructions, Guix channel provenance and activation validation |
+| [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) (external) | External compositor reference | Upstream attribution, reproducible build guidance, compatibility and test evidence |
+| [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) (external) | External Guix Home integration reference | Upstream relationship, installation instructions, Guix channel provenance and activation validation |
 
 This inventory is not a complete security, dependency, runtime or source-code audit. Each repository requires a scope-appropriate review.
 
@@ -135,8 +136,8 @@ The following pull requests were merged on 26 November:
 | `Ikai` | [#40](https://github.com/donfelohke/Ikai/pull/40) | Research index, current pillar mapping and founder-provided naming context |
 | `Genje` | [#43](https://github.com/donfelohke/Genje/pull/43) | Creative research/provenance index and current GLORY mapping |
 | `Gallery` | [#28](https://github.com/donfelohke/Gallery/pull/28) | Asset-governance documentation index |
-| `dwl-guile` | [#9](https://github.com/donfelohke/dwl-guile/pull/9) | Documentation index and corrected relative ecosystem link |
-| `home-service-dwl-guile` | [#9](https://github.com/donfelohke/home-service-dwl-guile/pull/9) | Configuration/provenance documentation index |
+| engstrand-config/dwl-guile (external) | Historical PR #9 — UNVERIFIED under former owner | Documentation index and relative ecosystem link were recorded historically |
+| engstrand-config/home-service-dwl-guile (external) | Historical PR #9 — UNVERIFIED under former owner | Configuration/provenance documentation index was recorded historically |
 
 The website's first post-merge test run exposed one stale test assertion for the superseded identity mapping. It was corrected in [website PR #213](https://github.com/donfelohke/donfelohke.github.io/pull/213), then merged.
 
@@ -400,8 +401,8 @@ The coordinated GPL and regulatory governance tranche has now merged across all 
 | `donfelohke.github.io` | [#227](https://github.com/donfelohke/donfelohke.github.io/pull/227) | Maintainer-facing GPL governance reference; no public page or deployment change in this PR |
 | `Gallery` | [#32](https://github.com/donfelohke/Gallery/pull/32) | Code licence distinguished from asset-level rights, consent and approval |
 | `donfelohke` | [#30](https://github.com/donfelohke/donfelohke/pull/30) | Governance reference; no blanket licence applied to profile text or brand materials |
-| `dwl-guile` | [#16](https://github.com/donfelohke/dwl-guile/pull/16) | GPL policy reference while preserving GPLv3-or-later and upstream licence files |
-| `home-service-dwl-guile` | [#16](https://github.com/donfelohke/home-service-dwl-guile/pull/16) | Governance reference while preserving root GPLv3 and component provenance |
+| engstrand-config/dwl-guile (external) | Historical PR #16 — UNVERIFIED under former owner | GPL policy reference was recorded historically; no current PR attribution |
+| engstrand-config/home-service-dwl-guile (external) | Historical PR #16 — UNVERIFIED under former owner | Governance reference was recorded historically; no current PR attribution |
 
 All ten PRs are confirmed merged. Repository validation workflows passed for Corpus, WARENA, NAKEBUSEN, IKAI, GENJE, the website and Gallery. The Corpus knowledge-base validation and report-only ecosystem link-integrity workflow both completed successfully on the Corpus governance commit. No workflow runs were returned for the profile README or the two Guile documentation-only PRs; those changes require manual diff review and do not claim runtime validation.
 
@@ -448,14 +449,9 @@ The policy remains report-only. The first upgraded run (#67) exposed a configura
 
 ### Guile / WARENA package-source boundary recorded
 
-Home service PR [#17](https://github.com/donfelohke/home-service-dwl-guile/pull/17) merged as `e084c0bf649d88d21976754cd1e86807ed8554a8`. The source-level audit confirms:
+The 30 November 2026 record attributed a home-service PR #17 and a separate WARENA-maintained dwl-guile fork to @donfelohke. The 21 December authenticated ownership audit supersedes that attribution: dwl-guile is an external fork of djpohly/dwl under engstrand-config; home-service-dwl-guile is an independently maintained external repository, not a fork. The old PR #17 and commit e084c0bf649d88d21976754cd1e86807ed8554a8 cannot be resolved under the former owner and are not reattributed.
 
-- `home-service-dwl-guile/dwl-guile/packages.scm` defaults to upstream `engstrand-config/dwl-guile` v2.0.2, resolved to signed commit `c671e3d17996040447765976f7be58819e9181ec`.
-- It does not currently package the separate WARENA-maintained `donfelohke/dwl-guile` fork.
-- The WARENA fork head audited was `8a99db82d027b535fb20f94c4157c1934cd2481e`, 26 commits ahead and zero behind upstream main, with merge base `3b9eb86637777a8f82211114a9c38d1c1ede03f7`.
-- The fork's root `guix.scm` is a separate local-source package expression, versioned 2.0.3. The Home service's `package` field permits an operator-supplied package override.
-
-The upstream default is preserved until a fork commit, Guix source hash, package evaluation/build, Home configuration generation/activation, isolated session test and rollback are evidenced. The fork's `.guix-channel` and `.guix-authorizations` mirror upstream; no new channel fingerprint or key was invented. No Scheme package expression or runtime behavior changed. Neither Guile repository currently has build/runtime CI; no package build, Home activation, compositor session, REPL or rollback test is claimed.
+The prior technical statements about a WARENA-owned fork head, ahead/behind counts, merge base, local package version and default package source are **UNVERIFIED historical assertions** for the claimed owner. Do not use them as current dependency or build facts. Re-evaluate the external repositories at exact current revisions before relying on package-source, Guix evaluation, activation or runtime conclusions.
 
 ### Website source-level QA
 
