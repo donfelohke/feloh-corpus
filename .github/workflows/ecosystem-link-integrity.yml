@@ -116,7 +116,15 @@ jobs:
       - name: Reject obsolete repository-owner URLs
         shell: bash
         run: |
-          if grep -RInE 'https://github\.com/donfelohke/(dwl-guile|home-service-dwl-guile)(/|$)' repositories --exclude-dir=.git; then
+          # On pull requests, validate the proposed Corpus tree without failing
+          # on still-unmerged fixes in other repositories' default branches.
+          if [[ "${{ github.event_name }}" == "pull_request" ]]; then
+            audit_roots="repositories/feloh-corpus"
+          else
+            audit_roots="repositories"
+          fi
+
+          if grep -RInE 'https://github\.com/donfelohke/(dwl-guile|home-service-dwl-guile)(/|$)' $audit_roots --exclude-dir=.git; then
             echo "::error::Use the verified engstrand-config external repository URLs."
             exit 1
           fi
