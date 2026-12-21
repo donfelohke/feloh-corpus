@@ -64,7 +64,11 @@
 - [Country register](../world-africa-today/country-register.md)
 - [Source framework](../world-africa-today/sources/README.md)
 
-| #189 — research atlas reconciliation | MERGED 21 December 2026 | Single integration PR for the six source PRs above. Merge commit: `cff76d6a12f97c9dbf15d2d6aa5b28e7149ab4e9`. |\n\n## Evidence and publication controls
+## Integration record
+
+- **PR #189 — MERGED 21 December 2026.** Single integration PR for the six source PRs above. Merge commit: `cff76d6a12f97c9dbf15d2d6aa5b28e7149ab4e9`.
+
+## Evidence and publication controls
 
 1. The documents retain their authored dates and stated status. A 6–13 December research snapshot is not automatically current as of 21 December.
 2. Institutional announcements, treaty text, secondary analysis, modelled scenarios, oral histories and author interpretation must remain separately identified.
