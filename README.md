@@ -96,6 +96,8 @@ The [public page](https://donfelohke.github.io/) leads with NAKEBUSEN loc-care c
 
 ## Research atlas and portfolio reconciliation · 21 December 2026
 
+**Reconciliation PR #189 merged:** `cff76d6a12f97c9dbf15d2d6aa5b28e7149ab4e9`. The six overlapping source PRs were closed as superseded after their changed paths and substantive records were integrated; the older #143 atlas PR was also superseded.
+
 - [Research Atlas Reconciliation](docs/research/RESEARCH-ATLAS-RECONCILIATION-2026-12-21.md) — integration map and pre-merge gates for current research PR cleanup.
 - [Africa: Justice, Sovereignty and Self-Determination](docs/research/africa-justice-sovereignty/AFRICA-JUSTICE-SOVEREIGNTY-RESEARCH-BASELINE-2026-12-13.md) — dated continental research baseline.
 - [The Land Before Kenya — Volume III](docs/land-before-kenya/README.md) — evidence atlas and source controls.
