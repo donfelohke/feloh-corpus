@@ -1,7 +1,8 @@
 # Ecosystem Documentation Reconciliation — 2026-11-18
 
 **Owner:** FELOH Corpus  
-**Scope:** Ten maintained public repositories, default branch `main`  
+**Scope:** Historical ten-source scope: eight @donfelohke-owned repositories plus two external engineering references  
+**Ownership correction:** 21 December 2026 — the two Guile projects are external under engstrand-config.
 **Method:** Repository tree inventory, primary README/index inspection, selected policy and service-document comparison, open-PR inventory.  
 **Status:** Rolling audit; not a certification that every line in every file has been reviewed.
 
@@ -15,7 +16,7 @@
 - IKAI owns reflective-computing research and privacy constraints.
 - GENJE owns creative practice, movement, notation, livecoding and provenance.
 - Gallery owns asset intake, provenance, rights and approval state.
-- The two WARENA forks retain upstream history; fork-specific maintenance and deployment maturity must be stated separately.
+- The two external Guile references have distinct ownership: engstrand-config/dwl-guile is a fork of djpohly/dwl; engstrand-config/home-service-dwl-guile is independently maintained and is not a fork. Neither is FELOH-owned.
 - A document, branch, merge or passing source-level test does not prove a deployed capability.
 
 ## Repository inventory
@@ -72,8 +73,8 @@ The following main-based documentation changes were merged after review of their
 | Gallery | [#15](https://github.com/donfelohke/Gallery/pull/15) | Desktop-policy reference alignment; asset approval rules preserved |
 | Profile | [#11](https://github.com/donfelohke/donfelohke/pull/11) | Service-label correction and portfolio source-of-truth wording |
 | Website | [#126](https://github.com/donfelohke/donfelohke.github.io/pull/126) | Approved homepage proposition, documentation ownership and release evidence |
-| `dwl-guile` fork | [#1](https://github.com/donfelohke/dwl-guile/pull/1) | Historical upstream baseline and fork maturity |
-| `home-service-dwl-guile` fork | [#1](https://github.com/donfelohke/home-service-dwl-guile/pull/1) | Upstream channel versus maintained-fork boundary |
+| engstrand-config/dwl-guile (external fork) | Historical PR #1 — UNVERIFIED under former owner | Historical upstream baseline and fork maturity |
+| engstrand-config/home-service-dwl-guile (external independent project) | Historical PR #1 — UNVERIFIED under former owner | Upstream channel and integration boundary |
 
 ## Remaining PR backlog
 
