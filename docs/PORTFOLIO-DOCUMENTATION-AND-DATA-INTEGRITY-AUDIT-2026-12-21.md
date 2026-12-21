@@ -87,7 +87,7 @@ These are review states, not merged production changes. The cross-repository sta
 
 ### WARENA
 
-The existing PR #91 branch now replaces the two false owned-repository links with the verified engstrand-config URLs and labels both projects as external. Commit: e1f491e2cd3f1d6d78bb3ff865cb584a2c9388f3.
+The existing PR #91 branch replaces the two false owned-repository links with verified engstrand-config URLs, labels both projects as external, and corrects a broken GNU Hurd research cross-reference from the WARENA root docs directory into `docs/research/`. Latest commit: `99634f70efa8bf88c9fc1da4332b6ed8a11e3854`.
 
 ### FELOH Corpus
 
@@ -98,7 +98,7 @@ The refresh branches update:
 - Eight Corpus historical records — PORTFOLIO-QUALITY-RELEASE-RECORD, ECOSYSTEM-REVAMP-STATUS, FELOH-GITHUB-ECOSYSTEM-MASTER-AUDIT, FELOH-DOCUMENTATION-REGISTER, ECOSYSTEM-DOCUMENTATION-RECONCILIATION, COORDINATED-REVAMP-BASELINE-AND-AUDIT, ECOSYSTEM-REVAMP-EXECUTION-REGISTER and DEEP-SCOPE-ECOSYSTEM-AUDIT — preserve historical PR/commit assertions as unverified and correct current repository attribution. The Corpus docs index path correction is a ninth Corpus file.
 - Profile docs/PORTFOLIO-OVERHAUL-2026-12-15.md (PR #47): corrects the portfolio count and labels both Guile projects external.
 - Website docs/ECOSYSTEM-UPDATE-2026-11-23.md (PR #302): corrects the opening ten-source scope statement.
-- .github/workflows/ecosystem-link-integrity.yml: checks out the eight owned repositories on pull-request, push, scheduled and manual runs; removes invalid external checkouts; checks the proposed Corpus tree for obsolete owner URLs during pull requests and all eight repositories on default-branch/scheduled/manual runs; scans all eight repositories; and makes Lychee failures blocking.
+- .github/workflows/ecosystem-link-integrity.yml: checks out the eight owned repositories on pull-request, push, scheduled and manual runs; removes invalid external checkouts; checks the proposed Corpus tree for obsolete owner URLs during pull requests and all eight repositories on default-branch/scheduled/manual runs; scans the seven non-IKAI repositories and the separately rendered IKAI Pages portal; and makes Lychee failures blocking.
 - lychee.toml: updates the audit scope description.
 - docs/corpus-manifest.yml: refreshes repository review status and the current content-review scope while preserving evidence and maturity limits.
 - docs/cross-repository-source-inventory.yml: replaces the 12 December tree snapshot with current tree SHAs, counts and push timestamps for all eight owned repositories and two external references.
@@ -118,3 +118,19 @@ The tree SHAs above identify the exact repository snapshots used for the invento
 The first automated link run [50830863225](https://github.com/donfelohke/feloh-corpus/actions/runs/50830863225) completed all eight checkouts and the IKAI build, then failed at the obsolete-owner guard. A second run [50831593499](https://github.com/donfelohke/feloh-corpus/actions/runs/50831593499) failed at the same guard while scanning other repositories' still-unmerged default branches; it did not reach Lychee. The Corpus documentation validation passed on the preceding head in [run 50831593689](https://github.com/donfelohke/feloh-corpus/actions/runs/50831593689). The guard has now been changed so pull-request runs inspect the proposed Corpus tree, while default-branch, scheduled and manual runs scan all eight owned repositories. The corrected workflow change is on head `4e4a8054f5b2ccc8a98237e5aea35025b7c0f94c`; run [50833071618](https://github.com/donfelohke/feloh-corpus/actions/runs/50833071618) was still in progress at refresh. The audit-note commit then advanced the PR to `bd8a8a24ceac31779d51f00a1958ec25f5bf20ea`; that latest head still needs its own CI result. WARENA baseline validation passed on PR #91 in [run 50830332093](https://github.com/donfelohke/WARENA/actions/runs/50830332093); profile documentation-link validation passed on PR #47 in [run 50831428394](https://github.com/donfelohke/donfelohke/actions/runs/50831428394); website static validation, site checks and Pages workflow all passed on PR #302 (runs [50831445471](https://github.com/donfelohke/donfelohke.github.io/actions/runs/50831445471), [50831445499](https://github.com/donfelohke/donfelohke.github.io/actions/runs/50831445499) and [50831446104](https://github.com/donfelohke/donfelohke.github.io/actions/runs/50831446104)). A fresh full link run is still required after the corrections merge; no portfolio-wide link pass is claimed.
 
 **Audit disposition:** ownership and selected navigation reconciliation complete; stale owner/path references and one historical scope statement have been corrected on four focused review PRs; selected documentation-index navigation checks found no unresolved relative targets; Corpus documentation validation passed on the prior PR head; the link-integrity workflow's earlier failure was traced to a cross-repository guard that has now been scoped correctly for PR runs; current-head CI evidence is still pending; full content and network-link verification remain pending.
+
+
+## 8. CI follow-up — 21 December 2026, 18:xx UTC
+
+The failed link-check job log was inspected rather than treated as an unexplained generic failure. It exposed two concrete classes of defects:
+
+1. IKAI's Jekyll site uses the GitHub Pages base path `/Ikai`. The previous local scan treated those deployment-root URLs as filesystem-root URLs, and it scanned raw Jekyll source plus generated output as if both were deployable pages. This generated false unresolved-root and extensionless-route errors.
+2. WARENA's agentic operating environment research document linked to the GNU Hurd/Nix compatibility record at the wrong relative path. The record exists under `docs/research/`.
+
+The current Corpus PR branch now builds IKAI into a separate staged site root at `repositories/site-root/Ikai`, excludes raw IKAI source from the generic multi-repository Lychee pass, and adds a dedicated rendered-portal pass using `--root-dir repositories/site-root`. This models the deployed `/Ikai` base path rather than pretending it is the runner's filesystem root. The WARENA PR #91 branch corrects the research cross-reference.
+
+Commits: Corpus workflow `520e5d22458f90f4f14f0ede25d16c6a65fc12d6`; Corpus Lychee scope `72a5659a41ef210cb462565c740227124454c05a`; WARENA link correction `99634f70efa8bf88c9fc1da4332b6ed8a11e3854`.
+
+Fresh checks for Corpus head `72a5659a41ef210cb462565c740227124454c05a` are queued as runs [50835376645](https://github.com/donfelohke/feloh-corpus/actions/runs/50835376645) and [50835376656](https://github.com/donfelohke/feloh-corpus/actions/runs/50835376656). WARENA baseline validation for its latest PR head is queued as [50835388120](https://github.com/donfelohke/WARENA/actions/runs/50835388120). No pass is claimed until these runs complete.
+
+**Updated disposition:** root causes of the previous link-check failure are identified; proposed workflow and source-link corrections are committed to the existing review branches; fresh CI is pending. The 682-file content review and full external-link validation remain outstanding.
