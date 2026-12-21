@@ -105,3 +105,8 @@
 - Treat this register as integration provenance; specialist source documents remain authoritative for detailed research content.
 
 **All changed paths from the six source PRs are accounted for in the integration. No research programme is represented as launched, no source as fully verified beyond its stated scope, and no live operational status is inferred from this documentation integration.**
+
+
+## Portfolio PR closure verification
+
+The final post-merge inventory checked all eight owned repositories on 21 December 2026. **Zero open pull requests** remained in the website, Corpus, NAKEBUSEN, WARENA, GENJE, IKAI, Gallery or profile repositories. The final inventory is recorded in `docs/corpus-manifest.yml`. Historical PR snapshots elsewhere in the manifest remain dated historical records and are superseded for current-state reporting by the final inventory section.
