@@ -9,13 +9,14 @@
 
 The authenticated owner inventory contains **eight owned repositories**. Two additional repositories used in WARENA engineering research are owned by engstrand-config and are external references. The previous ten-source research scope remains valid only as eight owned repositories plus two external references.
 
-This audit found and records three confirmed documentation/integrity defects:
+This audit found three confirmed defect classes across six files, plus a historical ownership-scope wording issue in the public website record:
 
-1. WARENA's main README used two invalid donfelohke repository URLs for the external dwl-guile and home-service-dwl-guile projects.
+1. Stale @donfelohke URLs for the external dwl-guile and home-service-dwl-guile projects appeared in WARENA's README, three historical Corpus audit/release records and the profile portfolio-overhaul record.
 2. FELOH Corpus docs/README.md linked to a WARENA research file at the wrong path; the file is under docs/research/.
 3. The Corpus link-integrity workflow attempted to check out the two external projects as if they were owned repositories, skipped portfolio-wide checkout on pull-request events, and configured Lychee failures as non-blocking.
+4. The website's 23 November ecosystem record already had a later ownership correction, but its opening scope sentence still described the ten-source list as an authenticated ten-repository inventory.
 
-Corrections are proposed in this refresh. WARENA's correction is committed to the existing WARENA PR #91 branch. Corpus changes in this audit are on a new review branch and are not yet merged into main.
+Corrections are proposed in four review branches: WARENA PR #91, Corpus PR #186, profile PR #47 and website PR #302. None of these PRs is merged at this audit stage.
 
 ## 2. Authenticated repository inventory
 
@@ -49,8 +50,8 @@ GitHub API checks for the two corresponding donfelohke repository paths returned
 - All eight owned repositories' docs/README.md files were inspected.
 - **372 Markdown links** were counted across those eight documentation indexes.
 - The checked relative file/directory targets in those eight indexes produced **zero unresolved local targets**.
-- The WARENA root README contained two stale external-owner URLs; these are corrected in the WARENA PR #91 branch.
-- The Corpus documentation index contained one incorrect cross-repository research path; the correct WARENA path is docs/research/WARENA-UTILITY-SHELL-KERNEL-AND-COMPOSABLE-SYSTEMS-RESEARCH-2026-11-27.md.
+- The WARENA root README and historical Corpus/profile records contained stale external-owner URLs; proposed corrections are in WARENA PR #91, Corpus PR #186 and profile PR #47.
+- The Corpus documentation index contained one incorrect cross-repository research path; the correct WARENA path is docs/research/WARENA-UTILITY-SHELL-KERNEL-AND-COMPOSABLE-SYSTEMS-RESEARCH-2026-11-27.md. The website's historical scope sentence is corrected in PR #302.
 
 This was a selected entrypoint/navigation check. It is not a complete link scan of all 682 text/config/source-like blobs, all anchors, all generated pages or all external URLs.
 
@@ -79,9 +80,13 @@ The existing PR #91 branch now replaces the two false owned-repository links wit
 
 ### FELOH Corpus
 
-The refresh branch updates:
+The refresh branches update:
 
-- docs/README.md: adds this audit, distinguishes the 21 December current snapshot from the 16 December historical execution register, and fixes the WARENA research path.
+- WARENA README.md (PR #91): replaces false owner URLs with verified external links.
+- Corpus docs/README.md: adds this audit, distinguishes the 21 December current snapshot from the 16 December historical execution register, and fixes the WARENA research path.
+- Corpus docs/PORTFOLIO-QUALITY-RELEASE-RECORD-2026-12-02.md, docs/ECOSYSTEM-REVAMP-STATUS-2026-11-27.md and docs/FELOH-GITHUB-ECOSYSTEM-MASTER-AUDIT-2026-11-27.md: preserve historical PR/commit assertions but mark external-owner PR references unverified and correct current repository attribution.
+- Profile docs/PORTFOLIO-OVERHAUL-2026-12-15.md (PR #47): corrects the portfolio count and labels both Guile projects external.
+- Website docs/ECOSYSTEM-UPDATE-2026-11-23.md (PR #302): corrects the opening ten-source scope statement.
 - .github/workflows/ecosystem-link-integrity.yml: checks out the eight owned repositories on pull-request, push, scheduled and manual runs; removes invalid external checkouts; checks for obsolete owner URLs; scans all eight repositories; and makes Lychee failures blocking.
 - lychee.toml: updates the audit scope description.
 - docs/corpus-manifest.yml: refreshes repository review status and the current content-review scope while preserving evidence and maturity limits.
@@ -99,6 +104,6 @@ The remaining 682-file content review must be performed by domain, with source d
 
 The tree SHAs above identify the exact repository snapshots used for the inventory. Repository metadata and file contents are available from GitHub's authenticated API. The focused navigation checks and corrected paths can be reproduced from the linked repository files.
 
-The automated eight-repository link workflow is proposed in this refresh branch. Its success must be demonstrated by a completed GitHub Actions run after the branch is pushed and the workflow executes; no successful run is claimed in this report.
+The first automated run of the revised eight-repository workflow is [run 50830863225](https://github.com/donfelohke/feloh-corpus/actions/runs/50830863225). All eight checkouts and the IKAI build passed, then the obsolete-owner guard correctly failed because WARENA main and the profile main still contain the historical links being corrected in PRs #91 and #47. The Lychee step was therefore skipped. The separate knowledge-base documentation validation passed in [run 50830862994](https://github.com/donfelohke/feloh-corpus/actions/runs/50830862994). A fresh full link run is required after the correction PRs merge; no portfolio-wide link pass is claimed yet.
 
-**Audit disposition:** ownership and selected navigation reconciliation complete; three defects identified; corrections prepared for review; full content and automated network-link verification remain pending.
+**Audit disposition:** ownership and selected navigation reconciliation complete; six files contain confirmed stale path/owner references across the identified defect classes; four focused correction PRs prepared; documentation validation passed; the full link workflow correctly exposed remaining unmerged corrections; full content and network-link verification remain pending.
