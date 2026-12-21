@@ -405,3 +405,17 @@ The [Kenya Local–Regional–Continental Geopolitical Atlas](research/KENYA-LOC
 - **Continental:** AU, AfCFTA, African industrialisation, financial and technological sovereignty.
 - **Global:** external powers, trade dependencies, finance, technology, infrastructure ownership and strategic bargaining.
 - **Evidence:** 12 sources and 11 bounded claims appended to the existing canonical registers. Data vintages, unresolved legal-status questions and research gaps remain explicit.
+
+
+
+## Research pathways added · 21 December 2026
+
+These records extend existing topics and do not create new taxonomy IDs:
+
+- **T-02 / T-03 / T-14 / T-17:** [Africa justice, sovereignty and self-determination baseline](research/africa-justice-sovereignty/AFRICA-JUSTICE-SOVEREIGNTY-RESEARCH-BASELINE-2026-12-13.md).
+- **T-01 / T-02 / T-03 / T-15:** [The Land Before Kenya Volume III atlas](land-before-kenya/README.md); site-level and linguistic attribution limits remain explicit.
+- **T-03 / T-14 / T-16 / T-17:** [Black International Solidarity programme](BLACK-INTERNATIONAL-SOLIDARITY-RESEARCH-PROGRAMME-2026-12-09.md).
+- **T-01 / T-02 / T-03 / T-14 / T-15 / T-16 / T-17:** [World History and African Heritage programme](research/WORLD-HISTORY-AFRICAN-HERITAGE-PROGRAMME-CHARTER.md).
+- **T-13 / T-14 / T-15 / T-16 / T-17:** [World Today and Africa Today atlas](world-africa-today/README.md).
+
+No new topic or dossier identifiers are introduced by this navigation update. See the [integration register](research/RESEARCH-ATLAS-RECONCILIATION-2026-12-21.md) for evidence controls and remaining gates.
