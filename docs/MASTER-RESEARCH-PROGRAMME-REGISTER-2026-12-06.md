@@ -247,3 +247,17 @@ Do not treat any linked pull request as merged, deployed, launched or approved f
 | Kenya Local–Regional–Continental Geopolitical Atlas | [Atlas dossier](research/KENYA-LOCAL-REGIONAL-CONTINENTAL-GEOPOLITICAL-ATLAS-2026-12-14.md); 47-county coverage register at [CSV](data/kenya-county-atlas-2026-12-14.csv) | INITIAL EVIDENCE-BASED ATLAS / RESEARCH | Complete county statistical/budget panels; reconcile regional treaty status; audit corridor components and ownership; build trade/energy datasets; collect consent-based community evidence |
 
 The atlas extends T-13/T-14 and existing political-economy, environment, UN/global-governance and digital-sovereignty topics. It is not a completed 47-county survey, GIS product, project audit or community consultation. Canonical source and claim registers contain SRC-KRCLA-20261214-001–012 and CLM-KRCLA-20261214-001–011.
+
+
+
+## 2026-12-21 — Integrated research atlas workstreams
+
+| Workstream | Integrated records | Status / next gate |
+|---|---|---|
+| Africa justice, sovereignty and self-determination | [Research baseline](research/africa-justice-sovereignty/AFRICA-JUSTICE-SOVEREIGNTY-RESEARCH-BASELINE-2026-12-13.md) | WORKING SYNTHESIS; verify primary passages, country evidence and competing explanations |
+| The Land Before Kenya | [Volume III evidence atlas](land-before-kenya/README.md) | RESEARCH; reconcile site chronology, provenance, source IDs and community knowledge protocols |
+| Black International Solidarity | [Programme](BLACK-INTERNATIONAL-SOLIDARITY-RESEARCH-PROGRAMME-2026-12-09.md) | RESEARCH; validate concepts, historiography and source/claim register |
+| World History and African Heritage | [Programme charter](research/WORLD-HISTORY-AFRICAN-HERITAGE-PROGRAMME-CHARTER.md) | RESEARCH / PROGRAMME ARCHITECTURE; no launch implied |
+| World Today and Africa Today | [Atlas](world-africa-today/README.md) | RESEARCH BASELINE; country profiles and current status require independent updating |
+
+Integration record: [Research Atlas Reconciliation Register](research/RESEARCH-ATLAS-RECONCILIATION-2026-12-21.md). The integration is not a verification or publication sign-off; source/claim deduplication and CI remain pre-merge gates.
