@@ -76,8 +76,15 @@ All three published prices are fixed for their listed service scopes. NAKEBUSEN'
 
 ## Repository ownership
 
-The Corpus governs shared definitions and cross-project records. Specialist repositories own their detailed work: [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN), [WARENA](https://github.com/donfelohke/WARENA), [IKAI](https://github.com/donfelohke/Ikai), [GENJE](https://github.com/donfelohke/Genje), [Gallery](https://github.com/donfelohke/Gallery), the [public website](https://github.com/donfelohke/donfelohke.github.io), and the [profile](https://github.com/donfelohke/donfelohke). Supporting engineering repositories: [dwl-guile](https://github.com/donfelohke/dwl-guile) and [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile).
+The Corpus governs shared definitions and cross-project records. Specialist repositories own their detailed work: [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN), [WARENA](https://github.com/donfelohke/WARENA), [IKAI](https://github.com/donfelohke/Ikai), [GENJE](https://github.com/donfelohke/Genje), [Gallery](https://github.com/donfelohke/Gallery), the [public website](https://github.com/donfelohke/donfelohke.github.io), and the [profile](https://github.com/donfelohke/donfelohke). External engineering references (not FELOH-owned): [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) and [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile).
 
 No new repository is required. Resolve cross-project conflicts through dated, traceable decisions; do not create parallel masters.
 
 **Evidence discipline:** a file on `main` proves its presence on that branch only. A commit is not a deployment; a successful build is not runtime validation; a proposal is not an operational capability. Keep unknowns visible.
+
+
+## Portfolio system
+
+The shared source of record for identity, terminology, governance, evidence and provenance. Specialist repositories remain authoritative for their own work.
+
+The canonical cross-repository presentation, ownership map, audience journeys, maturity labels and evidence rules are maintained in the [FELOH Portfolio System & Public Presentation](https://github.com/donfelohke/donfelohke/blob/main/docs/PORTFOLIO-SYSTEM-AND-PUBLIC-PRESENTATION-2026-12-21.md). This repository remains authoritative for its specialist subject; the shared guide does not replace its governance or detailed records.
