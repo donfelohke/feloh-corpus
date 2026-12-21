@@ -10,6 +10,19 @@
 
 This register is the execution view for the existing programme. It does not replace FELOH-MANIFEST-001, the ecosystem map, portfolio quality standard or specialist repository authorities.
 
+## 2026-12-19 status update — FELOH public platform
+
+This dated update supersedes the website-role and website-PR status statements in the 16 December snapshot below. The historical 16 December record is retained for provenance; it must not be read as current GitHub state.
+
+- **Public website role:** `donfelohke.github.io` is now the primary public front door for FELOH: author/worldview, GRACE · NAKEBUSEN, GRIT · WARENA, GLORY · GENJE, ideas, research, projects, repository orientation and participation. The GitHub profile is the secondary discovery/developer surface.
+- **Website PR #260:** MERGED on 19 December 2026 by squash merge. Merge commit: [`a59b3a896ef9ee3bb3fd5010e7a8822f28d29825`](https://github.com/donfelohke/donfelohke.github.io/commit/a59b3a896ef9ee3bb3fd5010e7a8822f28d29825). Main source was verified to contain the FELOH title and new homepage hero after merge.
+- **Pre-redesign archive:** `archive/main-before-feloh-public-platform-2026-12-19` preserves baseline commit `ebde43e71531652140010a6aaf11c11b0c96f098`.
+- **Automated post-merge workflows:** Site checks, Static site validation and GitHub Pages workflow were queued at the last inspection; completion and live deployment are NOT VERIFIED in this record.
+- **Human release gates remain open:** mobile/desktop browser review, keyboard and screen-reader review, contact/repository link verification and live URL/deployment confirmation.
+- **Cross-repository documentation alignment:** this update is being proposed through a separate Corpus PR. The profile and specialist repository READMEs are being aligned through separate focused PRs. No specialist ownership or commercial boundary changes.
+- **Commercial boundary:** ONLY NAKEBUSEN TRANSACTS. Website is the audience-facing route; NAKEBUSEN remains authoritative for services, prices, booking terms and payment safeguards. WARENA, GENJE, IKAI, Gallery and the Corpus do not gain transaction authority.
+- **Acceptance:** merge of the website source does not equal human QA, successful deployment or proof of customer outcomes. Update this register only when the corresponding evidence is observed.
+
 ## 1. Status vocabulary
 
 | Status | Meaning |

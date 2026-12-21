@@ -8,9 +8,11 @@ repository:
   name: "donfelohke/feloh-corpus"
   default_branch: "main"
   role: "Canonical governance, shared terminology, architecture, and decision provenance"
-  inventory_status: "TEN-REPOSITORY METADATA, README, RECURSIVE TREE AND WORKFLOW SOURCE REVIEW COMPLETED 2026-12-03 (735 TREE ENTRIES; 449 DOC/DOCS/WIKI PATH ENTRIES INCLUDING DIRECTORIES; 433 FILES THERE; 60 TOP-LEVEL RESEARCH FILES); on 2026-12-12 all ten repository front doors and selected documentation/workflow/PR updates were reviewed; full content-level review, branch rules, security, runtime and deployment evidence remain pending"
+  inventory_status: "TEN-SOURCE RESEARCH INVENTORY; ownership reconciled 2026-12-21: eight @donfelohke-owned repositories and two external repositories under engstrand-config. Earlier ten-entry lists must not be read as ten owned repositories. Full content-level review, branch rules, security, runtime and deployment evidence remain pending"
+  owned_portfolio_repositories: 8
+  external_references: 2
   documentation_register: "docs/FELOH-DOCUMENTATION-REGISTER-2026-12-03.md"
-  last_audited: "2026-12-12"
+  last_audited: "2026-12-21"
 canonical_rules:
   - "Do not replace a canonical document without inspecting its current content and authority."
   - "A claim is not an implementation."
@@ -60,16 +62,16 @@ repositories:
     role: "Founder identity and public repository navigation"
     status: "METADATA_AND_README_REVIEWED"
     evidence: "Repository metadata and README inspected 2026-12-03; account-level pins, descriptions and topics require separate review"
-  - id: REPO-DWL-GUILE
-    name: "donfelohke/dwl-guile"
-    role: "Supporting WARENA Guile-configurable Wayland compositor engineering"
-    status: "METADATA_AND_README_REVIEWED"
-    evidence: "Repository metadata and README inspected 2026-12-03; full source, CI, build and runtime qualification pending"
-  - id: REPO-HOME-SERVICE-DWL-GUILE
-    name: "donfelohke/home-service-dwl-guile"
-    role: "Supporting WARENA GNU Guix Home integration"
-    status: "METADATA_AND_README_REVIEWED"
-    evidence: "Repository metadata and README inspected 2026-12-03; full source, upstream, Guix evaluation and activation audit pending"
+  - id: EXT-DWL-GUILE
+    name: "engstrand-config/dwl-guile"
+    role: "External reference: fork of djpohly/dwl relevant to WARENA compositor research; not FELOH-owned"
+    status: "EXTERNAL_REFERENCE_VERIFIED"
+    evidence: "GitHub metadata inspected 2026-12-21; owner engstrand-config; fork=true; parent djpohly/dwl; not in the @donfelohke owned portfolio"
+  - id: EXT-HOME-SERVICE-DWL-GUILE
+    name: "engstrand-config/home-service-dwl-guile"
+    role: "External reference: independently maintained Guix Home integration; not FELOH-owned"
+    status: "EXTERNAL_REFERENCE_VERIFIED"
+    evidence: "GitHub metadata inspected 2026-12-21; owner engstrand-config; fork=false; not in the @donfelohke owned portfolio"
 topic_registers:
   status: "LOCATED_AND_UPDATED"
   primary_path: "docs/MASTER-TOPIC-REGISTER.md"
@@ -177,16 +179,16 @@ pull_requests_as_of_2026_12_03:
     title: "Validate profile documentation links"
     state: "OPEN_DRAFT"
     handling: "Documentation-only local link validation workflow"
-  - repository: "donfelohke/dwl-guile"
+  - repository: "UNRESOLVED (historical reference: donfelohke/dwl-guile)"
     number: 20
     title: "Validate dwl-guile documentation links"
-    state: "OPEN_DRAFT"
-    handling: "Documentation-only local link validation workflow; not build/runtime validation"
-  - repository: "donfelohke/home-service-dwl-guile"
+    state: "UNVERIFIED_STALE_REFERENCE"
+    handling: "Historical inventory entry; repository and PR cannot be resolved at the claimed owner. Do not treat as an active PR or reattribute it to engstrand-config."
+  - repository: "UNRESOLVED (historical reference: donfelohke/home-service-dwl-guile)"
     number: 21
     title: "Validate Guix Home service documentation links"
-    state: "OPEN_DRAFT"
-    handling: "Documentation-only local link validation workflow; not Guix build/runtime validation"
+    state: "UNVERIFIED_STALE_REFERENCE"
+    handling: "Historical inventory entry; repository and PR cannot be resolved at the claimed owner or current external owner. Do not treat as an active PR or reattribute it."
   - repository: "donfelohke/WARENA"
     number: 77
     title: "Research NeXT, GNUstep, DEVA3, MAVERIK and spatial alternatives"
