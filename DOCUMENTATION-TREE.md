@@ -201,3 +201,11 @@ The following current records extend the research map. Their status is stated in
 - The integration ports 37 standalone research records from PRs #176, #154, #153, #145 and #144, and selectively applies approved identity/location/price corrections from #148.
 - The newer #154 Land Before Kenya evidence refresh is preferred over the overlapping original #143 snapshot.
 - Status: DRAFT / REVIEW REQUIRED. Corpus-wide source and claim ID deduplication, manifest validation and workflow checks remain outstanding.
+
+
+## 18. FELOH ecosystem navigation and historical portfolio record · 21 December 2026
+
+- `docs/EVERYTHING_THUS_FAR.md` — current canon and ecosystem navigation.
+- `docs/FELOH-EVERYTHING-THUS-FAR-RESEARCH-AND-REPOSITORY-CONSOLIDATION-2026-12-06.md` — dated historical audit snapshot, not current repository/PR inventory.
+- `docs/research/african-economic-sovereignty/README.md` and comparative assessment — African economic sovereignty research workstream.
+- `research/bibliography/master-bibliography.md` — annotated bibliography, including the Africa justice / sovereignty source tranche.
