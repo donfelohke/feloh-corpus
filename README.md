@@ -93,3 +93,13 @@ The canonical cross-repository presentation, ownership map, audience journeys, m
 ## Public presentation alignment
 
 The [public page](https://donfelohke.github.io/) leads with NAKEBUSEN loc-care conversion in Eldoret and provides a secondary, source-linked F3L0H portfolio. The editorial direction is beauty editorial × technical minimalism: expressive serif headings, readable interface sans and monospace project metadata. Show work rather than unsupported claims; use authentic imagery only with channel-specific approval. The website is a presentation surface, not the authority for specialist records. Grace = NAKEBUSEN; Grit = WARENA; Glory = GENJE. Only NAKEBUSEN transacts. WARENA enables; GENJE expresses; IKAI researches; Gallery governs assets; the corpus governs shared records. Distinguish live work, prototypes and research; verify source links and status before publication. See the [public page source](https://github.com/donfelohke/donfelohke.github.io) and [corpus](https://github.com/donfelohke/feloh-corpus).
+
+## Research atlas and portfolio reconciliation · 21 December 2026
+
+- [Research Atlas Reconciliation](docs/research/RESEARCH-ATLAS-RECONCILIATION-2026-12-21.md) — integration map and pre-merge gates for current research PR cleanup.
+- [Africa: Justice, Sovereignty and Self-Determination](docs/research/africa-justice-sovereignty/AFRICA-JUSTICE-SOVEREIGNTY-RESEARCH-BASELINE-2026-12-13.md) — dated continental research baseline.
+- [The Land Before Kenya — Volume III](docs/land-before-kenya/README.md) — evidence atlas and source controls.
+- [Black International Solidarity](docs/BLACK-INTERNATIONAL-SOLIDARITY-RESEARCH-PROGRAMME-2026-12-09.md) — Track C research programme.
+- [World History and African Heritage](docs/research/WORLD-HISTORY-AFRICAN-HERITAGE-PROGRAMME-CHARTER.md) — programme architecture and Green Sahara dossier.
+- [World Today and Africa Today](docs/world-africa-today/README.md) — dated contemporary research atlas.
+- [Everything Thus Far](docs/EVERYTHING_THUS_FAR.md) — FELOH ecosystem navigation and current canon snapshot.
