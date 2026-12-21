@@ -1,6 +1,7 @@
 # FELOH Ecosystem Revamp — Status and Change Register
 
 **Updated:** 27 November 2026  
+**Ownership correction:** 21 December 2026 — eight repositories are @donfelohke-owned; the two Guile projects are external references under engstrand-config. Their historical PR references under the former owner are unverified.
 **Programme:** [Coordinated revamp issue #78](https://github.com/donfelohke/feloh-corpus/issues/78)  
 **Authority:** FELOH Corpus for shared identity, governance, evidence and cross-project navigation.  
 **Delivery rule:** focused branches and pull requests; preserve default branches, history, licences, upstream credit and specialist ownership.
@@ -14,7 +15,7 @@
 - **IKAI · MIRROR:** reflective-computing research / work in progress, not a released product.
 - **FELOH Corpus:** shared constitution, governance, evidence, provenance and navigation; not another practice domain.
 - **Gallery:** asset rights, consent, provenance and approval; not a public CDN.
-- **Supporting Guile repositories:** WARENA engineering artefacts, not separate practice domains.
+- **Supporting Guile references:** external engineering projects relevant to WARENA research; not portfolio-owned or separate practice domains.
 - **Commercial boundary:** **ONLY NAKEBUSEN TRANSACTS.**
 - **Public lockup:** NAKEBUSEN · WARENA POWERED / GRACE · GRIT · GLORY | GENJE ZA WARENA / BEAUTIFUL ROOTS. SOVEREIGN SYSTEMS.
 
@@ -39,12 +40,12 @@ The following focused documentation-only pull requests consolidate root README m
 | [IKAI I/O research](https://github.com/donfelohke/Ikai) | [#46](https://github.com/donfelohke/Ikai/pull/46) | Align mirror systems with current Linux buffer, clock and display contracts |
 | [GENJE](https://github.com/donfelohke/Genje) | [#48](https://github.com/donfelohke/Genje/pull/48) | Creative practice, movement notation and interoperability evidence |
 | [Gallery](https://github.com/donfelohke/Gallery) | [#30](https://github.com/donfelohke/Gallery/pull/30) | Asset provenance, rights, consent and human approval |
-| [dwl-guile](https://github.com/donfelohke/dwl-guile) | [#13](https://github.com/donfelohke/dwl-guile/pull/13) | Build scope, upstream provenance and runtime-validation limits |
-| [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) | [#14](https://github.com/donfelohke/home-service-dwl-guile/pull/14) | Guix Home integration, channel provenance and activation evidence |
-| [dwl-guile follow-up](https://github.com/donfelohke/dwl-guile) | [#14](https://github.com/donfelohke/dwl-guile/pull/14) | Remove an unavailable contribution-guide link from the README |
+| [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) (external) | Historical PR #13 — UNVERIFIED under former owner | Build scope, upstream provenance and runtime-validation limits |
+| [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) (external) | Historical PR #14 — UNVERIFIED under former owner | Guix Home integration, channel provenance and activation evidence |
+| [engstrand-config/dwl-guile follow-up](https://github.com/engstrand-config/dwl-guile) (external) | Historical PR #14 — UNVERIFIED under former owner | Remove an unavailable contribution-guide link from the README |
 | [Profile README](https://github.com/donfelohke/donfelohke) | [#28](https://github.com/donfelohke/donfelohke/pull/28) | Attribute IKAI naming context and index the latest WARENA research |
 
-All listed repository README and research changes have now been merged into their default branches. The WARENA, NAKEBUSEN, IKAI, GENJE and Gallery governance workflows passed on their final reviewed commits; the website static-site and Pages workflows passed; the Corpus link-integrity check is being completed for this register. The two supporting Guile repositories did not expose a PR validation workflow, so their changes were manually checked as documentation-only. These changes did not alter source code, assets, the service catalogue, prices or runtime configuration.
+The owned-repository README and research changes listed above were merged into their default branches. The two external project PR entries are historical references only; their PR numbers cannot be verified under the former owner and must not be counted as owned-repository merges. The WARENA, NAKEBUSEN, IKAI, GENJE and Gallery governance workflows passed on their final reviewed commits; the website static-site and Pages workflows passed; the Corpus link-integrity check is being completed for this register. The two external Guile repositories are not part of the owned portfolio; no current CI or runtime claim is made for them. These changes did not alter source code, assets, the service catalogue, prices or runtime configuration.
 
 The Corpus documentation front door was subsequently overhauled in [PR #113](https://github.com/donfelohke/feloh-corpus/pull/113): `docs/README.md` is now the concise start page, the complete former index is preserved as `docs/REFERENCE-INDEX.md`, and `DOCUMENTATION-TREE.md` now reflects the distinct GENJE practice and the approved NAKEBUSEN price baseline. The account field audit was merged in [PR #112](https://github.com/donfelohke/feloh-corpus/pull/112).
 
@@ -92,7 +93,7 @@ Repository descriptions and topics remain copy-ready in [GitHub Account Revamp �
 - GENJE: rights-cleared notation/interoperability fixtures and round-trip/loss reporting.
 - NAKEBUSEN: local operational/regulatory verification and customer-journey evidence.
 - Gallery: asset-level rights, consent and approval reconciliation.
-- Guile projects: upstream delta, Guix channel provenance, evaluation, build, activation and runtime evidence.
+- External Guile references: verify upstream delta, Guix channel provenance, evaluation, build, activation and runtime evidence before relying on them.
 - Website: physical-device, keyboard, screen-reader, language and deployed-page review.
 
 ### P3 — Stewardship
