@@ -24,14 +24,14 @@ All eight owned repositories are public, unarchived and use main as the default 
 
 | Owned repository | Tree entries | Blobs | Text/config/source-like blobs | docs/ blobs | Last pushed (UTC) | Tree SHA |
 |---|---:|---:|---:|---:|---|---|
-| [feloh-corpus](https://github.com/donfelohke/feloh-corpus) | 243 | 211 | 210 | 149 | 2026-12-21 14:55:44 | d1197bde4d3f68fb7ce29f950449ece1a89ff7c4 |
-| [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | 149 | 139 | 133 | 88 | 2026-12-21 15:06:20 | 420c354a73516d541b0745b75a3a8590359c3b94 |
-| [WARENA](https://github.com/donfelohke/WARENA) | 111 | 105 | 105 | 96 | 2026-12-19 05:23:00 | af9c2f5c8f1d5d46316bf23f18526408a9c7a91f |
+| [feloh-corpus](https://github.com/donfelohke/feloh-corpus) | 243 | 211 | 210 | 149 | 2026-12-21 15:17:45 | d1197bde4d3f68fb7ce29f950449ece1a89ff7c4 |
+| [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | 149 | 139 | 133 | 88 | 2026-12-21 15:17:43 | 6da28e2580b5281dc3fb5ee6fa3528ba8dc6dadc |
+| [WARENA](https://github.com/donfelohke/WARENA) | 111 | 105 | 105 | 96 | 2026-12-21 15:09:01 | af9c2f5c8f1d5d46316bf23f18526408a9c7a91f |
 | [Ikai](https://github.com/donfelohke/Ikai) | 97 | 80 | 79 | 39 | 2026-12-19 05:23:02 | bd0286f0cf52d9802fc81575fa15c04d54bbb275 |
 | [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) | 59 | 56 | 56 | 48 | 2026-12-19 05:22:57 | 2e41617df255fea76fcf1a06e67ad41457c3e7e5 |
 | [Genje](https://github.com/donfelohke/Genje) | 54 | 50 | 50 | 42 | 2026-12-21 06:36:21 | 9c17f62e56a00a14725aefd036919cafba8a6e63 |
 | [Gallery](https://github.com/donfelohke/Gallery) | 30 | 27 | 27 | 14 | 2026-12-19 05:23:07 | 9760991eae0019a373309b318f136e417c270935 |
-| [donfelohke](https://github.com/donfelohke/donfelohke) | 25 | 22 | 22 | 14 | 2026-12-19 05:23:10 | c6f6d76e04bb4c76842564b119740d04d2044d5b |
+| [donfelohke](https://github.com/donfelohke/donfelohke) | 25 | 22 | 22 | 14 | 2026-12-21 15:14:06 | c6f6d76e04bb4c76842564b119740d04d2044d5b |
 | **Owned total** | **768** | **640** | **682** | **490** | — | — |
 
 Text/config/source-like counts include documentation, structured data, configuration and source files; they are inventory counts, not a claim that 682 documents were read or verified.
@@ -72,6 +72,17 @@ The following open PRs were returned by GitHub on 21 December 2026. Open does no
 
 The old Corpus PR #142 contains checkout steps for the two nonexistent donfelohke repositories and is reported non-mergeable. Do not merge it as-is. This refresh creates a separate clean review branch rather than rewriting or closing that historical PR. The new correction PRs #186, #47 and #302 were opened after the initial 22-PR snapshot above.
 
+### Correction PR status — refreshed 21 December 2026, 15:22 UTC
+
+| PR | Current state | Evidence at refresh |
+|---|---|---|
+| [WARENA #91](https://github.com/donfelohke/WARENA/pull/91) | Open; mergeable; clean | README correction present; repository baseline workflow passed. |
+| [Corpus #186](https://github.com/donfelohke/feloh-corpus/pull/186) | Open; mergeable; clean | Documentation validation passed on the prior head. The link-integrity workflow failed on an earlier head because its stale-owner guard scanned other repositories' still-unmerged `main` branches. The guard has now been scoped to the proposed Corpus tree for pull-request runs; no workflow run had yet appeared for the latest head `655583a13bee2712e87235c0c11d6e4ba8ce5c74` when this note was written. |
+| [Profile #47](https://github.com/donfelohke/donfelohke/pull/47) | Open; mergeable; clean | Documentation-link validation passed. |
+| [Website #302](https://github.com/donfelohke/donfelohke.github.io/pull/302) | Open; mergeability not yet reported | Static validation, site checks and GitHub Pages workflow passed. |
+
+These are review states, not merged production changes. The cross-repository stale-owner guard will scan all eight repositories on default-branch, scheduled and manual runs; pull-request runs inspect the Corpus PR tree so independent corrections can be reviewed and merged without false failures from other repositories' unmerged branches.
+
 ## 5. Corrections in this refresh
 
 ### WARENA
@@ -87,7 +98,7 @@ The refresh branches update:
 - Eight Corpus historical records — PORTFOLIO-QUALITY-RELEASE-RECORD, ECOSYSTEM-REVAMP-STATUS, FELOH-GITHUB-ECOSYSTEM-MASTER-AUDIT, FELOH-DOCUMENTATION-REGISTER, ECOSYSTEM-DOCUMENTATION-RECONCILIATION, COORDINATED-REVAMP-BASELINE-AND-AUDIT, ECOSYSTEM-REVAMP-EXECUTION-REGISTER and DEEP-SCOPE-ECOSYSTEM-AUDIT — preserve historical PR/commit assertions as unverified and correct current repository attribution. The Corpus docs index path correction is a ninth Corpus file.
 - Profile docs/PORTFOLIO-OVERHAUL-2026-12-15.md (PR #47): corrects the portfolio count and labels both Guile projects external.
 - Website docs/ECOSYSTEM-UPDATE-2026-11-23.md (PR #302): corrects the opening ten-source scope statement.
-- .github/workflows/ecosystem-link-integrity.yml: checks out the eight owned repositories on pull-request, push, scheduled and manual runs; removes invalid external checkouts; checks for obsolete owner URLs; scans all eight repositories; and makes Lychee failures blocking.
+- .github/workflows/ecosystem-link-integrity.yml: checks out the eight owned repositories on pull-request, push, scheduled and manual runs; removes invalid external checkouts; checks the proposed Corpus tree for obsolete owner URLs during pull requests and all eight repositories on default-branch/scheduled/manual runs; scans all eight repositories; and makes Lychee failures blocking.
 - lychee.toml: updates the audit scope description.
 - docs/corpus-manifest.yml: refreshes repository review status and the current content-review scope while preserving evidence and maturity limits.
 - docs/cross-repository-source-inventory.yml: replaces the 12 December tree snapshot with current tree SHAs, counts and push timestamps for all eight owned repositories and two external references.
@@ -104,6 +115,6 @@ The remaining 682-file content review must be performed by domain, with source d
 
 The tree SHAs above identify the exact repository snapshots used for the inventory. Repository metadata and file contents are available from GitHub's authenticated API. The focused navigation checks and corrected paths can be reproduced from the linked repository files.
 
-The first automated run [50830863225](https://github.com/donfelohke/feloh-corpus/actions/runs/50830863225) passed all eight checkouts and the IKAI build, then correctly stopped at the obsolete-owner guard. A second run [50831593499](https://github.com/donfelohke/feloh-corpus/actions/runs/50831593499) exposed further historical URLs in five additional Corpus records and the profile main branch. Those eight additional Corpus historical records and the profile document have now been corrected on their review branches. The latest run after those updates is [50831593689](https://github.com/donfelohke/feloh-corpus/actions/runs/50831593689) for documentation validation and [50831593499](https://github.com/donfelohke/feloh-corpus/actions/runs/50831593499) for link integrity; the latter is the run that exposed the additional files and must not be described as a pass. The Corpus documentation validation passed on the preceding head in [run 50831514501](https://github.com/donfelohke/feloh-corpus/actions/runs/50831514501). WARENA baseline validation passed on PR #91 in [run 50830332093](https://github.com/donfelohke/WARENA/actions/runs/50830332093); profile documentation-link validation passed on PR #47 in [run 50831428394](https://github.com/donfelohke/donfelohke/actions/runs/50831428394); website static validation, site checks and Pages workflow all passed on PR #302 (runs [50831445471](https://github.com/donfelohke/donfelohke.github.io/actions/runs/50831445471), [50831445499](https://github.com/donfelohke/donfelohke.github.io/actions/runs/50831445499) and [50831446104](https://github.com/donfelohke/donfelohke.github.io/actions/runs/50831446104)). A new full link run is required after the latest Corpus push and after the correction PRs merge; no portfolio-wide link pass is claimed yet.
+The first automated link run [50830863225](https://github.com/donfelohke/feloh-corpus/actions/runs/50830863225) completed all eight checkouts and the IKAI build, then failed at the obsolete-owner guard. A second run [50831593499](https://github.com/donfelohke/feloh-corpus/actions/runs/50831593499) failed at the same guard while scanning other repositories' still-unmerged default branches; it did not reach Lychee. The Corpus documentation validation passed on the preceding head in [run 50831593689](https://github.com/donfelohke/feloh-corpus/actions/runs/50831593689). The guard has now been changed so pull-request runs inspect the proposed Corpus tree, while default-branch, scheduled and manual runs scan all eight owned repositories. This latest workflow change is on head `655583a13bee2712e87235c0c11d6e4ba8ce5c74`; no run had yet been returned for that head at audit refresh, so the corrected workflow is awaiting CI evidence. WARENA baseline validation passed on PR #91 in [run 50830332093](https://github.com/donfelohke/WARENA/actions/runs/50830332093); profile documentation-link validation passed on PR #47 in [run 50831428394](https://github.com/donfelohke/donfelohke/actions/runs/50831428394); website static validation, site checks and Pages workflow all passed on PR #302 (runs [50831445471](https://github.com/donfelohke/donfelohke.github.io/actions/runs/50831445471), [50831445499](https://github.com/donfelohke/donfelohke.github.io/actions/runs/50831445499) and [50831446104](https://github.com/donfelohke/donfelohke.github.io/actions/runs/50831446104)). A fresh full link run is still required after the corrections merge; no portfolio-wide link pass is claimed.
 
 **Audit disposition:** ownership and selected navigation reconciliation complete; six files contain confirmed stale path/owner references across the identified defect classes; four focused correction PRs prepared; documentation validation passed; the full link workflow correctly exposed remaining unmerged corrections; full content and network-link verification remain pending.
