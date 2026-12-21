@@ -7,9 +7,13 @@
 The verified @donfelohke portfolio contains **eight owned repositories**. The two Guile projects under `engstrand-config` are external technical references, not owned repositories. The ten-source research scope means eight owned repositories plus two external references. Shared identity and cross-project governance belong to the FELOH Corpus; each specialist repository remains authoritative for its own work. **ONLY NAKEBUSEN TRANSACTS commercially.** See the [repository ownership and dependency audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
 
 
-## Active execution control · 16 December 2026
+## Portfolio integrity update · 21 December 2026
 
-- [FELOH Master Execution Register](FELOH-MASTER-EXECUTION-REGISTER-2026-12-16.md) — dated priority queue for the ten-source research scope (eight owned repositories plus two external references), open PR dispositions, human/technical gates, evidence requirements and December execution cadence. **PROPOSED CONTROL DOCUMENT; programme issue #78 remains the coordination index.**
+- [Portfolio Documentation and Data Integrity Audit · 21 December 2026](PORTFOLIO-DOCUMENTATION-AND-DATA-INTEGRITY-AUDIT-2026-12-21.md) — authenticated eight-repository ownership snapshot, current tree SHAs and file counts, navigation checks, open-PR inventory, confirmed stale references, workflow corrections and explicit review limits. This is a point-in-time evidence record, not a claim that every research statement has been revalidated.
+
+## Historical execution register · 16 December 2026
+
+- [FELOH Master Execution Register](FELOH-MASTER-EXECUTION-REGISTER-2026-12-16.md) — dated priority queue for the ten-source research scope (eight owned repositories plus two external references), open PR dispositions, human/technical gates, evidence requirements and December execution cadence. Historical snapshot; consult the 21 December integrity audit for the current repository and open-PR inventory. **PROPOSED CONTROL DOCUMENT; programme issue #78 remains the coordination index.**
 
 ## Public platform · 19 December 2026
 
@@ -90,7 +94,7 @@ These documents operationalise the History & Human Civilisation and Kenya Decolo
 ## 5. Current cross-domain research additions · 27 November 2026
 
 - [WARENA — Freedom in machine-learning applications](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-FREEDOM-IN-MACHINE-LEARNING-RESEARCH-2026-11-27.md) — user freedom across code, models, weights, data, training, inference, hardware and governance.
-- [WARENA — Utility Shell, Kernel Boundaries and Composable Systems](https://github.com/donfelohke/WARENA/blob/main/docs/UTILITY-SHELL-KERNEL-AND-COMPOSABLE-SYSTEMS-RESEARCH-2026-11-27.md) — separates shell, kernel, service, IPC and I/O responsibilities; reuse-first feasibility agenda.
+- [WARENA — Utility Shell, Kernel Boundaries and Composable Systems](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-UTILITY-SHELL-KERNEL-AND-COMPOSABLE-SYSTEMS-RESEARCH-2026-11-27.md) — separates shell, kernel, service, IPC and I/O responsibilities; reuse-first feasibility agenda.
 
 These are research briefs, not implementation or product announcements. WARENA owns the technical records; the Corpus provides cross-project navigation and governance.
 
