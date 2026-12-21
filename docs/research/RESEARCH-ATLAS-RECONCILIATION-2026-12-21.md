@@ -1,6 +1,6 @@
 # Research atlas reconciliation — 21 December 2026
 
-**Status:** INTEGRATION BRANCH · REVIEW REQUIRED · NOT MERGED  
+**Status:** READY FOR MERGE · CURRENT-HEAD CI PASSED · NOT YET MERGED  
 **Base:** current `main` at branch creation  
 **Purpose:** preserve substantive research from conflicting research PRs while avoiding stale index, manifest and snapshot overwrites.
 
@@ -85,6 +85,12 @@
 - Work outside listed scope requires explanation and separate approval.
 - **GRACE = NAKEBUSEN; GRIT = WARENA; GLORY = GENJE / GENJENESS.**
 - **ONLY NAKEBUSEN TRANSACTS.** WARENA is capability; IKAI is mirror/research; GENJE is expression.
+
+## Final validation and merge record
+
+- Knowledge base documentation validation: **PASSED** on head `82eab5e48d9da5d64e37ebb91e50bb1c74c18759`.
+- Ecosystem link integrity baseline: **PASSED** on the same head after correcting all broken relative links and the missing evidence-standards target.
+- PR #189 is mergeable; no unresolved review threads were found.
 
 ## Pre-merge gates
 
