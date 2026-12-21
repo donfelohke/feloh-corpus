@@ -361,14 +361,14 @@ execution_reconciliation_2026_12_21:
     ikai_pages_deployment: "DISABLED — build validation is not a production deployment"
   current_pr_inventory:
     website: []
-    corpus: [189, 176, 154, 153, 148, 145, 144, 143]
+    corpus: [189, 176, 154, 153, 148, 145, 144]
     nakebusen: []
     warena: []
     genje: []
     ikai: []
     gallery: []
     profile: []
-    total_open: 8
+    total_open: 7
   release_boundary: "Post-merge GitHub Pages completion and independent production verification remain pending; research maturity labels are unchanged."
 
 
