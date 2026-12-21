@@ -5,7 +5,7 @@
 **Scope:** African continent, African peoples and institutions, and relevant diaspora connections  
 **Parent workstreams:** [African Economic Sovereignty](../african-economic-sovereignty/README.md) · [World & Africa Today](../../WORLD-AFRICA-GEOPOLITICS-AND-GLOBAL-AFRICA-RESEARCH-EXPANSION-2026-12-11.md)  
 **Canonical taxonomy:** T-02, T-03, T-11, T-13, T-14, T-15, T-16, T-17, T-18, T-19, T-21, T-22; D-54–D-63 and D-75 as relevant. No new topic or dossier ID is created by this document.  
-**Evidence policy:** [EVIDENCE-AND-EDITORIAL-STANDARDS.md](../../EVIDENCE-AND-EDITORIAL-STANDARDS.md) · [Source Register](../../source-register.md) · [Claim Register](../../claim-register.md)
+**Evidence policy:** [EVIDENCE-AND-EDITORIAL-STANDARDS.md](../../RESEARCH-PROGRAMME-STANDARDS-EVIDENCE-BENCHMARKS-LOCAL-SOLUTIONS-2026-11-24.md) · [Source Register](../../source-register.md) · [Claim Register](../../claim-register.md)
 
 > **Attribution rule:** The statement “Africa no longer wants mercy, we want Justice. We want control over our own destiny” was supplied to this research conversation with an attribution to Captain Ibrahim Traoré. This document does not assert a speech venue, date, recording, transcript or exact original wording. Do not add a UN venue or treat the attribution as verified until a primary recording, transcript or official publication is located.
 
