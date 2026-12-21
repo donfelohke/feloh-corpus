@@ -262,7 +262,7 @@ These are review branches, not merged or deployed work. Review each specialist r
 
 ## Research atlas reconciliation · 21 December 2026
 
-- [Research Atlas Reconciliation Register](research/RESEARCH-ATLAS-RECONCILIATION-2026-12-21.md) — integration map for Africa justice and sovereignty, The Land Before Kenya, Black International Solidarity, World History and African Heritage, and World Today / Africa Today. Records what was ported, what was deliberately not overwritten, and the evidence, taxonomy, manifest and validation gates still required before merge. **READY FOR MERGE; current-head documentation and link-integrity checks passed.**
+- [Research Atlas Reconciliation Register](research/RESEARCH-ATLAS-RECONCILIATION-2026-12-21.md) — integration map for Africa justice and sovereignty, The Land Before Kenya, Black International Solidarity, World History and African Heritage, and World Today / Africa Today. Records what was ported, what was deliberately not overwritten, and the evidence, taxonomy, manifest and validation gates still required before merge. **Integration complete; final current-head documentation and link-integrity rerun pending.**
 ## FELOH ecosystem navigation and historical portfolio record · 21 December 2026
 
 - [Everything Thus Far](EVERYTHING_THUS_FAR.md) — current canon and ecosystem navigation; use specialist repositories for implementation status.
