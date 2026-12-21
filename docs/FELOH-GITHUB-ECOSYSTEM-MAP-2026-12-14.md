@@ -1,6 +1,6 @@
 # FELOH GitHub Ecosystem Map
 
-**Status:** CURRENT PORTFOLIO ARCHITECTURE · updated 19 December 2026  
+**Status:** CURRENT PORTFOLIO ARCHITECTURE · updated 21 December 2026  
 **Authority:** This map describes repository responsibilities and routing. It does not supersede specialist repository records, licences, governance files or the Corpus manifest.
 
 ## Operating model
