@@ -14,7 +14,7 @@
 | #145 — World History and African Heritage | Ported programme charter, execution plan, index, architecture, decision/consolidation registers and research dossiers | Research status remains RESEARCH; no programme launch or completed validation is implied. |
 | #144 — World Today and Africa Today | Ported baseline atlas, regional systems, historical context, strategic futures, Kenya profile and source framework | Country profiles remain evidence-limited; this is not a live news feed or current operational intelligence product. |
 | #148 — identity/status/portfolio navigation | Selectively reconciled | Applied founder-approved operating-location and fixed-price corrections to the sovereign master corpus, and clarified Eldoret as current operating locality in the canonical synthesis. Did not import dated portfolio snapshots or obsolete repository inventories. |
-| #143 — original Land Before Kenya atlas | Superseded by #154 | No duplicate older Volume III content imported. |
+| #143 — original Land Before Kenya atlas | CLOSED as superseded | No duplicate older Volume III content imported; the newer #154 refresh is selected and ported through #189. |
 
 ## Integrated research records
 
