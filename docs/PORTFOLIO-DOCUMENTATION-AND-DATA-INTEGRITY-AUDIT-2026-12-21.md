@@ -16,7 +16,7 @@ This audit found three confirmed defect classes across six files, plus a histori
 3. The Corpus link-integrity workflow attempted to check out the two external projects as if they were owned repositories, skipped portfolio-wide checkout on pull-request events, and configured Lychee failures as non-blocking.
 4. The website's 23 November ecosystem record already had a later ownership correction, but its opening scope sentence still described the ten-source list as an authenticated ten-repository inventory.
 
-Corrections are proposed in four review branches: WARENA PR #91, Corpus PR #186, profile PR #47 and website PR #302. None of these PRs is merged at this audit stage.
+Corrections are proposed in four review branches: [WARENA PR #91](https://github.com/donfelohke/WARENA/pull/91), [Corpus PR #186](https://github.com/donfelohke/feloh-corpus/pull/186), [profile PR #47](https://github.com/donfelohke/donfelohke/pull/47) and [website PR #302](https://github.com/donfelohke/donfelohke.github.io/pull/302). None of these PRs is merged at this audit stage.
 
 ## 2. Authenticated repository inventory
 
@@ -50,7 +50,7 @@ GitHub API checks for the two corresponding donfelohke repository paths returned
 - All eight owned repositories' docs/README.md files were inspected.
 - **372 Markdown links** were counted across those eight documentation indexes.
 - The checked relative file/directory targets in those eight indexes produced **zero unresolved local targets**.
-- The WARENA root README and historical Corpus/profile records contained stale external-owner URLs; proposed corrections are in WARENA PR #91, Corpus PR #186 and profile PR #47.
+- The WARENA root README and historical Corpus/profile records contained stale external-owner URLs; proposed corrections are in WARENA PR #91, Corpus PR #186 and profile PR #47. The website's dated scope sentence is corrected separately in PR #302.
 - The Corpus documentation index contained one incorrect cross-repository research path; the correct WARENA path is docs/research/WARENA-UTILITY-SHELL-KERNEL-AND-COMPOSABLE-SYSTEMS-RESEARCH-2026-11-27.md. The website's historical scope sentence is corrected in PR #302.
 
 This was a selected entrypoint/navigation check. It is not a complete link scan of all 682 text/config/source-like blobs, all anchors, all generated pages or all external URLs.
@@ -70,7 +70,7 @@ The following open PRs were returned by GitHub on 21 December 2026. Open does no
 | Gallery | [#41](https://github.com/donfelohke/Gallery/pull/41). |
 | Profile | [#45](https://github.com/donfelohke/donfelohke/pull/45). |
 
-The old Corpus PR #142 contains checkout steps for the two nonexistent donfelohke repositories and is reported non-mergeable. Do not merge it as-is. This refresh creates a separate clean review branch rather than rewriting or closing that historical PR.
+The old Corpus PR #142 contains checkout steps for the two nonexistent donfelohke repositories and is reported non-mergeable. Do not merge it as-is. This refresh creates a separate clean review branch rather than rewriting or closing that historical PR. The new correction PRs #186, #47 and #302 were opened after the initial 22-PR snapshot above.
 
 ## 5. Corrections in this refresh
 
@@ -104,6 +104,6 @@ The remaining 682-file content review must be performed by domain, with source d
 
 The tree SHAs above identify the exact repository snapshots used for the inventory. Repository metadata and file contents are available from GitHub's authenticated API. The focused navigation checks and corrected paths can be reproduced from the linked repository files.
 
-The first automated run of the revised eight-repository workflow is [run 50830863225](https://github.com/donfelohke/feloh-corpus/actions/runs/50830863225). All eight checkouts and the IKAI build passed, then the obsolete-owner guard correctly failed because WARENA main and the profile main still contain the historical links being corrected in PRs #91 and #47. The Lychee step was therefore skipped. The separate knowledge-base documentation validation passed in [run 50830862994](https://github.com/donfelohke/feloh-corpus/actions/runs/50830862994). A fresh full link run is required after the correction PRs merge; no portfolio-wide link pass is claimed yet.
+The first automated run of the revised eight-repository workflow is [run 50830863225](https://github.com/donfelohke/feloh-corpus/actions/runs/50830863225). All eight checkouts and the IKAI build passed, then the obsolete-owner guard correctly failed because WARENA main and profile main still contain the historical links being corrected in PRs #91 and #47. Lychee was therefore skipped. The Corpus documentation validation passed in [run 50830862994](https://github.com/donfelohke/feloh-corpus/actions/runs/50830862994). The WARENA baseline check passed on PR #91 in [run 50830332093](https://github.com/donfelohke/WARENA/actions/runs/50830332093); profile documentation-link validation passed on PR #47 in [run 50831428394](https://github.com/donfelohke/donfelohke/actions/runs/50831428394); website static validation, site checks and Pages workflow all passed on PR #302 (runs [50831445471](https://github.com/donfelohke/donfelohke.github.io/actions/runs/50831445471), [50831445499](https://github.com/donfelohke/donfelohke.github.io/actions/runs/50831445499) and [50831446104](https://github.com/donfelohke/donfelohke.github.io/actions/runs/50831446104)). A fresh full portfolio link run is required after the correction PRs merge; no portfolio-wide link pass is claimed yet.
 
 **Audit disposition:** ownership and selected navigation reconciliation complete; six files contain confirmed stale path/owner references across the identified defect classes; four focused correction PRs prepared; documentation validation passed; the full link workflow correctly exposed remaining unmerged corrections; full content and network-link verification remain pending.
