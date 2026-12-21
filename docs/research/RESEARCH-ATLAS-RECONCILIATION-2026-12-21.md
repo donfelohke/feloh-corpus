@@ -8,7 +8,7 @@
 
 | Source PR | Decision | Treatment |
 |---|---|---|
-| #176 — Africa justice, sovereignty and self-determination | Ported research baseline | New standalone research document retained. Existing shared claim/source registers and manifest were not overwritten; their incremental entries require a separate deduplicated register pass. |
+| #176 — Africa justice, sovereignty and self-determination | Ported research baseline | New standalone research document retained. Incremental source and claim records were appended to the Corpus-wide registers; identifier deduplication and source-level validation remain required. The manifest was updated additively, not overwritten. |
 | #154 — Land Before Kenya evidence refresh | Ported updated Volume III records | Uses the newer evidence-refresh branch, not the older overlapping #143 snapshot. |
 | #153 — Black International Solidarity Track C | Ported programme, dossier, source/claim and C01/C02 research records | Standalone records retained; taxonomy and index updates consolidated here rather than copying stale snapshots. |
 | #145 — World History and African Heritage | Ported programme charter, execution plan, index, architecture, decision/consolidation registers and research dossiers | Research status remains RESEARCH; no programme launch or completed validation is implied. |
@@ -89,7 +89,7 @@
 ## Pre-merge gates
 
 - Deduplicate and validate Corpus-wide source and claim IDs against all integrated research records.
-- Update `docs/corpus-manifest.yml`, `DOCUMENTATION-TREE.md`, `docs/MASTER-TOPIC-REGISTER.md` and `docs/MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md` from current main, without replacing newer entries.
+- Review additive updates to `docs/corpus-manifest.yml`, `DOCUMENTATION-TREE.md`, `docs/MASTER-TOPIC-REGISTER.md` and `docs/MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md` for path and taxonomy accuracy.
 - Run documentation validation and ecosystem-link integrity checks; investigate rather than ignore cancelled or failed checks.
 - Review all evidence claims whose underlying sources are summaries, access-limited pages, trackers or modelled estimates.
 - Only then mark this integration ready for merge.
