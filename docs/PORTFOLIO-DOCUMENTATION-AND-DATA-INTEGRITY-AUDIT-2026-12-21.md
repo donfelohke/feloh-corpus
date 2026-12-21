@@ -134,3 +134,69 @@ Commits: Corpus workflow `520e5d22458f90f4f14f0ede25d16c6a65fc12d6`; Corpus Lych
 Corpus head `72a5659a41ef210cb462565c740227124454c05a` was superseded before its link check completed. The current workflow implementation is on head `e8456609a966e7fb8196f214f9540cc682c53349`: documentation validation [50835534550](https://github.com/donfelohke/feloh-corpus/actions/runs/50835534550) passed; link-integrity run [50835534100](https://github.com/donfelohke/feloh-corpus/actions/runs/50835534100) is pending. WARENA baseline validation for its latest PR head passed in [50835388120](https://github.com/donfelohke/WARENA/actions/runs/50835388120). The pending link run is the current gate; no portfolio-wide pass is claimed.
 
 **Updated disposition:** root causes of the previous link-check failure are identified; proposed workflow and source-link corrections are committed to the existing review branches; fresh CI is pending. The 682-file content review and full external-link validation remain outstanding.
+
+
+## 9. Execution reconciliation — 21 December 2026, 17:00 UTC
+
+This section records changes after the point-in-time inventory and CI follow-up above. Earlier dated snapshots remain preserved as historical evidence.
+
+### Verified integrations
+
+| Repository | PR | Merge time (UTC) | Merge commit | Scope and gate |
+|---|---:|---|---|---|
+| Profile | #47 | 16:34:08 | `e3098e7d7f3d6140224bfd4f5d9dce4105a43e28` | Eight owned repositories / two external references attribution; documentation-link validation passed. |
+| WARENA | #94 | 16:43:30 | `827ee95af879908981fe6615969f9e7dcbf58469` | Public-platform navigation and GNU Hurd research-link correction; repository baseline validation passed. |
+| Website | #311 | 16:51:35 | `3e63818aabf4aad7121f1c3b24321c6b0a1ca599` | Explicit human-confirmed appointment copy; all three website PR workflows passed. |
+| IKAI | #64 | 16:52:49 | `955aee2e1530a3e359f2316ce8f786e7ac2ad42a` | Corrected nested docs, pretty-permalink and excluded-governance links; IKAI build passed. |
+| Website | #314 | 16:55:50 | `04135d6c912aec41efd28c415eabc2f9e802220c` | Historical ten-source inventory wording clarified as eight owned plus two external; all three website PR workflows passed. |
+| IKAI | #65 | 16:59:12 | `47cc49d45748a8511f2d8b73248d8ca21b282537` | Replaced two raw Markdown links with the rendered engineering routes; IKAI build passed. |
+| Website | #318 | 16:59:29 | `38dcd435efec21f0e40f61a1ad28fd6a82086bb0` | Refined service descriptions and aligned regression tests with current Eldoret local-search metadata and HairSalon structured data; all three website PR workflows passed. |
+
+These merges do not establish live availability, appointment capacity, a completed IKAI product, or a deployment by themselves. The IKAI Pages deploy gate remains disabled.
+
+### Cross-repository integrity result
+
+Corpus PR #188 is rebuilt from current `main`, with zero commits behind and 15 changed files. On its current head:
+
+- Knowledge-base documentation validation: PASS (run 50851556134).
+- Cross-repository Markdown/HTML/Org links: PASS.
+- Rendered IKAI portal routes: PASS after IKAI #64 and #65 reached `main`; the rerun of link-integrity run 50851556120 completed successfully.
+
+The earlier 29-route failure was reduced to three, then resolved at source. The workflow uses Lychee `--index-files index.html` and `--fallback-extensions html` for the rendered Jekyll portal. The check is not weakened or made non-blocking.
+
+### Superseded branches
+
+The following older branches were closed only after their useful changes were recreated on current `main` or merged in a replacement:
+
+- WARENA #91 → replaced by merged #94.
+- Corpus #186 → replaced by current-main #188.
+- Website #302 and #310 → replaced by current-main #314.
+- Website #279, #312 and #315 → dependency update carried forward to current-main #319 (still under CI).
+- Website #313 and #316 → local SEO/structured-data work already present on main; remaining service-copy and test alignment merged in #318.
+- Website #317 → replaced by current-main #319.
+- NAKEBUSEN #68 → current-main #71.
+- GENJE #65 → current-main #70.
+- IKAI #61 → current-main #66.
+- Gallery #41 → current-main #44.
+- Profile #45 → current-main #49.
+
+### Open pull-request inventory at this update
+
+GitHub returned **24 open PRs** across the eight owned repositories:
+
+- Website: #319, #309, #308, #280.
+- FELOH Corpus: #188, #185, #184, #179, #176, #154, #153, #148, #147, #145, #144, #143, #142.
+- NAKEBUSEN: #71.
+- WARENA: none.
+- GENJE: #70, #68, #67.
+- IKAI: #66.
+- Gallery: #44.
+- Profile: #49.
+
+The founder-led homepage proposals #308/#309 remain unmerged. Their hero/title direction requires a deliberate decision because NAKEBUSEN's commercial-first customer journey is the current public baseline. The Kenyan music research PR pairs (#184/#185 and #67/#68) still require overlap and evidence review; no research maturity is promoted by this reconciliation.
+
+### Deployment and release boundary
+
+Website PR checks passed before merges, but the post-merge GitHub Pages run for the latest site update is not yet independently verified as a completed deployment. No production release is claimed here. Real-device QA and independent production verification remain separate release gates.
+
+**Updated disposition:** ownership correction and selected navigation fixes integrated; WARENA and IKAI route dependencies resolved; Corpus cross-repository and rendered-portal link checks passed on the current PR head; website appointment, historical-scope and local-search regression updates integrated; remaining work is PR evidence review, the v5.0.1 Pages action check, founder-hero decision, research overlap review and deployment verification.
