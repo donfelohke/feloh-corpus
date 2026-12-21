@@ -55,3 +55,19 @@ ownership_reconciliation_2026_12_21:
       relationship: "External independent project; GitHub metadata reports fork=false."
   note: "The ten-source research scope is eight owned repositories plus two external references; it is not a ten-repository ownership claim."
 next_phase: "Wave 1B — content review, claim/source verification and automated cross-repository integrity checks"
+
+
+latest_tree_snapshot_after_reconciliation_2026_12_21:
+  timestamp_note: "Authenticated recursive default-branch tree snapshots captured after the verified WARENA, IKAI, profile and website merges listed in the portfolio audit follow-up. Counts below are tree entries, blobs and docs/ blobs only; the earlier text/config/source-like file counts remain tied to the original snapshot and are not silently recalculated."
+  recursive_tree_truncated: false
+  repositories:
+    - { full_name: "donfelohke/feloh-corpus", ownership: "OWNED", tree_sha: "bf87d0302debbe85668c5f475cc65854b98f1ee4", tree_entries: 243, blob_count: 211, docs_blobs: 149 }
+    - { full_name: "donfelohke/donfelohke.github.io", ownership: "OWNED", tree_sha: "38dcd435efec21f0e40f61a1ad28fd6a82086bb0", tree_entries: 152, blob_count: 142, docs_blobs: 91 }
+    - { full_name: "donfelohke/WARENA", ownership: "OWNED", tree_sha: "827ee95af879908981fe6615969f9e7dcbf58469", tree_entries: 111, blob_count: 105, docs_blobs: 96 }
+    - { full_name: "donfelohke/Ikai", ownership: "OWNED", tree_sha: "47cc49d45748a8511f2d8b73248d8ca21b282537", tree_entries: 97, blob_count: 80, docs_blobs: 39 }
+    - { full_name: "donfelohke/NAKEBUSEN", ownership: "OWNED", tree_sha: "535659d1f05508dc5a08134b9baa7e1407fae521", tree_entries: 59, blob_count: 56, docs_blobs: 48 }
+    - { full_name: "donfelohke/Genje", ownership: "OWNED", tree_sha: "d5244476748aa6b6aaa138c68e277e70e3a09c5d", tree_entries: 54, blob_count: 50, docs_blobs: 42 }
+    - { full_name: "donfelohke/Gallery", ownership: "OWNED", tree_sha: "7d53e060ced47121bf55692ee4b44082882ef303", tree_entries: 30, blob_count: 27, docs_blobs: 14 }
+    - { full_name: "donfelohke/donfelohke", ownership: "OWNED", tree_sha: "e3098e7d7f3d6140224bfd4f5d9dce4105a43e28", tree_entries: 27, blob_count: 24, docs_blobs: 16 }
+    - { full_name: "engstrand-config/dwl-guile", ownership: "EXTERNAL", tree_sha: "3b9eb86637777a8f82211114a9c38d1c1ede03f7", tree_entries: 33, blob_count: 28, docs_blobs: 0 }
+    - { full_name: "engstrand-config/home-service-dwl-guile", ownership: "EXTERNAL", tree_sha: "09045a658a17a914d1bda4d23c04d99c40a1d63b", tree_entries: 18, blob_count: 16, docs_blobs: 0 }
