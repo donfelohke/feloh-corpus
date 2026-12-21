@@ -48,8 +48,8 @@ Earlier verb-based relationship wording is superseded. Its appearance in this da
 NAKEBUSEN is the founder-selected Turkana-rooted name associated with **“beautiful.”** The exact written form `nakebusen` is attested in the 2014 African Storybook Ng'aturkana text *Ekapolon Kayanja Ka Nakookeng* (`apese nakebusen`). Ohta (1989) records related forms `abus` and `aberu nakebusyen`; Kinyua (2020) documents related `abusi` / `Nakabusian` forms in Turkana personal naming. Exact derivation among the forms, tone, pronunciation and the story's sentence-level gloss remain open. See the [canonical name evidence record](research/TURKANA-LANGUAGE-LEXICAL-AND-NAKEBUSEN-NAMING-EVIDENCE-2026-12-12.md).
 
 Historical origin: **Kanamkemer / Lodwar, Turkana County, Kenya.**  
-Current loc-care operation: **Eldoret Town, Uasin Gishu County, Kenya.**  
-Keep historical origin and current service location distinct.
+Current operating locality: **Eldoret Town, Uasin Gishu County, Kenya.** Appointment-specific meeting point, exact shop/entrance directions and availability must be confirmed directly.  
+Keep historical origin and current operating locality distinct; do not republish obsolete or unverified directions.
 
 ### WARENA
 Current founder-approved recursive expansion:
