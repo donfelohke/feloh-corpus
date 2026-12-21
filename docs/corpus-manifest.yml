@@ -36,7 +36,7 @@ repositories:
     name: "donfelohke/WARENA"
     role: "Computing systems, reproducibility, networking, and recovery"
     status: "METADATA_AND_ENTRYPOINTS_REVIEWED"
-    evidence: "Repository metadata and README inspected 2026-12-21; current tree SHA and selected navigation-link checks are recorded in docs/PORTFOLIO-DOCUMENTATION-AND-DATA-INTEGRITY-AUDIT-2026-12-21.md; open PRs #77 and #78 recorded for review"
+    evidence: "Repository metadata and README inspected 2026-12-21; current tree SHA and selected navigation-link checks are recorded in docs/PORTFOLIO-DOCUMENTATION-AND-DATA-INTEGRITY-AUDIT-2026-12-21.md; final eight-repository PR inventory on 2026-12-21 found no open PRs"
   - id: REPO-NAKEBUSEN
     name: "donfelohke/NAKEBUSEN"
     role: "Beauty craft, approved public information, and business operations"
@@ -150,7 +150,6 @@ upgrade_stages:
 open_questions:
   - "Complete content-level review of the 682 tracked text/config/source-like files in the 2026-12-21 snapshot; inventory and navigation checks do not establish content accuracy."
   - "Inspect branch protection and ruleset configuration before recommending settings changes."
-  - "Reconcile remaining open Corpus pull requests #142, #143, #144, #145, #147, #148, #153 and #154; classify each as current, superseded or requiring rebase."
   - "Determine whether restricted research requires a separate private repository."
   - "Confirm licensing and attribution rules for each content class."
   - "Choose any static-site or search implementation only after inspecting existing Pages configuration and offline requirements."
@@ -397,3 +396,35 @@ research_atlas_reconciliation_2026_12_21:
     - "Corpus-wide source and claim identifier deduplication remains a pre-merge gate."
     - "Topic, programme and documentation-tree indexes require validation."
     - "Research maturity labels and evidence limitations remain unchanged."
+
+
+pull_request_inventory_2026_12_21_final:
+  audited_at_utc: "2026-12-21"
+  repositories_checked:
+    - "donfelohke.github.io"
+    - "donfelohke/feloh-corpus"
+    - "donfelohke/NAKEBUSEN"
+    - "donfelohke/WARENA"
+    - "donfelohke/Genje"
+    - "donfelohke/Ikai"
+    - "donfelohke/Gallery"
+    - "donfelohke/donfelohke"
+  open_pull_requests_by_repository:
+    website: []
+    corpus: []
+    nakebusen: []
+    warena: []
+    genje: []
+    ikai: []
+    gallery: []
+    profile: []
+  total_open: 0
+  corpus_research_atlas_integration:
+    integration_pr: 189
+    state: "MERGED"
+    merge_commit: "cff76d6a12f97c9dbf15d2d6aa5b28e7149ab4e9"
+    superseded_source_prs_closed: [176, 154, 153, 148, 145, 144]
+    previously_superseded_prs: [143]
+    documentation_validation: "PASS — run 50879715490"
+    ecosystem_link_integrity: "PASS — run 50879715412"
+  note: "This final inventory supersedes the older dated PR snapshots above for current-state reporting. Historical snapshots are retained as provenance and must not be read as live inventory."
