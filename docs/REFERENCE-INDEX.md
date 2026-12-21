@@ -216,3 +216,20 @@ The linked documents are proposed research/validation work. They do not claim th
 - [Kenya Local–Regional–Continental Geopolitical Atlas](research/KENYA-LOCAL-REGIONAL-CONTINENTAL-GEOPOLITICAL-ATLAS-2026-12-14.md) — county, regional, continental and global power analysis; trade, port, corridor and energy evidence; external-power comparison; local accountability chain.
 - [47-county atlas coverage register](data/kenya-county-atlas-2026-12-14.csv) — all 47 counties, analytical clusters and initial local-system research lenses.
 - Source IDs: SRC-KRCLA-20261214-001–012. Claim IDs: CLM-KRCLA-20261214-001–011. Both are appended to the canonical registers.
+
+
+## Research atlas expansion · 21 December 2026
+
+- [Africa justice, sovereignty and self-determination](research/africa-justice-sovereignty/AFRICA-JUSTICE-SOVEREIGNTY-RESEARCH-BASELINE-2026-12-13.md) — continental legal, fiscal, industrial, food, energy, technology and governance baseline.
+- [The Land Before Kenya — Volume III](land-before-kenya/README.md) — historical geography, archaeological chronology, Turkana Basin evidence and source register.
+- [Black International Solidarity](BLACK-INTERNATIONAL-SOLIDARITY-RESEARCH-PROGRAMME-2026-12-09.md) — Track C programme, contested concepts, historiography, dossier and source/claim registers.
+- [World History and African Heritage](research/WORLD-HISTORY-AFRICAN-HERITAGE-PROGRAMME-CHARTER.md) — programme architecture, decision register, Green Sahara dossier, historical atlas and oral-history safeguards.
+- [World Today and Africa Today](world-africa-today/README.md) — global and continental baseline, regional systems, Kenya profile, country template and source framework.
+- [Research atlas reconciliation register](research/RESEARCH-ATLAS-RECONCILIATION-2026-12-21.md) — integration provenance, evidence controls and pre-merge validation gates. This integration remains a draft PR until checks pass.
+
+## FELOH ecosystem and economic sovereignty references · 21 December 2026
+
+- [Everything Thus Far](EVERYTHING_THUS_FAR.md) — current canon and ecosystem navigation.
+- [FELOH portfolio consolidation snapshot (6 December 2026)](FELOH-EVERYTHING-THUS-FAR-RESEARCH-AND-REPOSITORY-CONSOLIDATION-2026-12-06.md) — historical audit snapshot; not a current PR inventory.
+- [African Economic Sovereignty workstream](research/african-economic-sovereignty/README.md) — comparative assessment, country case-study framework and updated Africa justice / sovereignty baseline.
+- [Annotated Master Bibliography](../research/bibliography/master-bibliography.md) — located sources and their limitations; not an exhaustive or fully verified bibliography.

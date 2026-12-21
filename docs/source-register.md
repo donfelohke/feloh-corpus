@@ -651,3 +651,135 @@ These sources support an initial legal, institutional, regional and historical b
 - Review: Published extract reviewed; tariff and contract analysis pending.
 
 These sources establish an initial legal, statistical and institutional baseline. They do not constitute a complete county panel, corridor audit, bilateral-agreement inventory, GIS layer or community-impact study.
+
+
+## Africa justice, sovereignty and self-determination — source set
+
+The following source records support the dated research baseline at [Africa: Justice, Sovereignty and Self-Determination](research/africa-justice-sovereignty/AFRICA-JUSTICE-SOVEREIGNTY-RESEARCH-BASELINE-2026-12-13.md). Retrieval date for this batch: 13 December 2026. Page screening is not equivalent to full-text extraction or claim verification.
+
+| Source ID | Source / date | Type | Use and limitation |
+|---|---|---|---|
+| SRC-AFR-20261213-001 | African Charter on Human and Peoples' Rights (1981; in force 1986), https://achpr.au.int/index.php/en/charter/african-charter-human-and-peoples-rights | Primary regional treaty | Articles 19–24; interpret with treaty status and jurisprudence. |
+| SRC-AFR-20261213-002 | ICCPR, https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights | Primary UN treaty | Article 1 self-determination; not a case-specific legal opinion. |
+| SRC-AFR-20261213-003 | ICESCR, https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-economic-social-and-cultural-rights | Primary UN treaty | Article 1 and resource/development language. |
+| SRC-AFR-20261213-004 | UNGA A/RES/80/250 (25 March 2026), https://digitallibrary.un.org/record/4107547 | Primary resolution / vote record | Resolution and 123–3–52 vote; not a court judgment or quantified award. |
+| SRC-AFR-20261213-005 | CERD General Recommendation No. 40, CERD/C/GC/40 (August 2026), https://www.ohchr.org/en/documents/general-comments-and-recommendations/general-recommendation-no40-reparatory-justice-harms | UN treaty-body guidance | Reparatory justice interpretation; advance unedited version and not a court judgment. |
+| SRC-AFR-20261213-006 | AU AUCER/AULER Fourth Joint Meeting (10–11 December 2026), https://au.int/en/newsevents/20261210/fourth-joint-meeting-african-union-committee-experts-reparations-aucer-and | Official AU event record | Institutional process and next steps; does not prove final CAP or remedy delivery. |
+| SRC-AFR-20261213-007 | AUC/OECD, Africa's Development Dynamics 2026, https://www.oecd.org/en/publications/2026/11/africa-s-development-dynamics-2026_9d129033/full-report/overview_1ff5513b.html | Institutional report | Debt and fiscal aggregates; country variation and methods must be retained. |
+| SRC-AFR-20261213-008 | UNCTAD Policy Brief No. 82 (28 September 2020), https://unctad.org/publication/curbing-illicit-financial-flows-finance-sustainable-development-africa | Institutional policy brief | US$88.6bn capital-flight estimate for 2013–2015; not a 2026 IFF total. |
+| SRC-AFR-20261213-009 | UN INC sixth session (30 November–10 December 2026), https://indico.un.org/event/1026153/overview | Official UN session record | Negotiation schedule and session materials; not proof of a final convention. |
+| SRC-AFR-20261213-010 | AfDB, Africa Industrialisation Index 2025 (24 May 2026), https://www.afdb.org/en/documents/africa-industrialisation-index-2025 | Institutional report | Manufacturing value-added and global-share indicators; inspect methodology and country tables. |
+| SRC-AFR-20261213-011 | AU, Africa Mining Vision, https://www.au.int/en/ti/amv/about | Official policy framework | Developmental mining approach; adoption is not implementation evidence. |
+| SRC-AFR-20261213-012 | AU, Africa's Green Minerals Strategy (18 March 2025), https://www.au.int/en/documents/20250318/africas-green-minerals-strategy-agms | Official policy framework | Value addition and regional industrialisation objectives; outcomes remain to be measured. |
+| SRC-AFR-20261213-013 | AU AfCFTA Agreement, https://au.int/en/treaties/agreement-establishing-african-continental-free-trade-area | Primary treaty / status list | Adoption and treaty text; current treaty metadata page displays 22 May 2019, which conflicts with AU's 2019 operational-phase decision and WTO record showing 30 May 2019. Preserve the discrepancy and consult Article 23/depositary chronology. |
+| SRC-AFR-20261213-014 | tralac AfCFTA ratification snapshot (7 September 2026), https://www.tralac.org/resources/infographic/13795-status-of-afcfta-ratification.html | Secondary dated legal-status tracker | 50 deposits reported as at 4 September 2026; not preference utilisation. |
+| SRC-AFR-20261213-015 | World Bank, Integrating Africa: From Threads to Hubs (August 2026), https://www.worldbank.org/en/news/press-release/2026/08/28/whats-next-for-africas-integration-agenda | Institutional report | Regional production and modelled services-trade scenario; scenario is not observed impact. |
+| SRC-AFR-20261213-016 | FAO, The State of Food Security and Nutrition in the World 2026, https://www.fao.org/publications/fao-flagship-publications/the-state-of-food-security-and-nutrition-in-the-world/2026/en | Official report and SDG 2.1.1 indicator data | 2025 hunger and food-insecurity estimates; distinguish undernourishment from moderate/severe food insecurity. |
+| SRC-AFR-20261213-017 | Tracking SDG 7: The Energy Progress Report 2026, https://trackingsdg7.esmap.org/downloads | Joint SDG 7 agency report and data portal | Sub-Saharan Africa electricity and clean-cooking access; corroborating joint release dated 24 June 2026: https://www.who.int/news/item/24-06-2026-655-million-people-still-living-without-electricity-underscore-urgent-need-to-deliver-on-universal-energy-access-target. |
+| SRC-AFR-20261213-018 | AU Continental AI Strategy (published 9 August 2024), https://au.int/en/documents/20240809/continental-artificial-intelligence-strategy | Official policy framework | Strategy and policy intent; not evidence of national capability. |
+| SRC-AFR-20261213-019 | AU Data Policy Framework (28 July 2022), https://au.int/en/documents/20220728/au-data-policy-framework | Official policy framework | Data governance and shared data-space objectives; not proof of control of digital infrastructure. |
+| SRC-AFR-20261213-020 | AU Agenda 2063 Second Ten-Year Implementation Plan (2024–2033), https://a2063.africa/publications/second-ten-year-implementation-plan-2024-to-2033 | Official plan | Seven Moonshots and delivery framework. |
+| SRC-AFR-20261213-021 | AU Commission Agenda 2063 progress readout (18 June 2026), https://www.au.int/pt/node/46540 | Official institutional readout | 53% reported programme performance; not a sovereignty or development score. |
+| SRC-AFR-20261213-022 | AU Executive Council Decision EX.CL/Dec.1360(XLIX) (29 July 2026), https://africanlii.org/en/akn/aa-au/doc/decision/2026-07-29/1360/eng%402026-07-29 | Official decision reproduced by AfricanLII | First biennial progress report decision; verify against AU source archive where available. |
+| SRC-AFR-20261213-023 | AU Security Council reform readout (11 May 2026), https://au.int/en/pressreleases/20260511/auc-chairperson-reaffirmed-africas-position-un-security-council-reform | Official AU position | Ezulwini/Sirte common position; does not establish UN reform adoption. |
+| SRC-AFR-20261213-024 | ECOWAS withdrawal statement (29 January 2025), https://www.ecowas.int/press-statement-2/ | Official regional organisation statement | Withdrawal effective date and transitional arrangements. |
+| SRC-AFR-20261213-025 | CESR sixth UN tax session tracker (December 2026), https://www.cesr.org/tracking-the-un-tax-convention-updates-from-the-sixth-negotiating-session/ | Civil-society analysis | Stakeholder and negotiation analysis; not an official agreed outcome. |
+
+
+### SRC-AFR-20261213-026 — African Union Assembly, Decision on launch of AfCFTA operational phase (July 2019)
+- **Type:** Primary AU Assembly decision.
+- **URL:** https://au.int/sites/default/files/decisions/37553-ext_assembly_au_dec_1-3_xii_e.pdf
+- **Use:** Records the twenty-second instrument deposit on 29 April 2019 and states that the Agreement entered into force on 30 May 2019.
+- **Limitations:** Official decision; retain the conflicting date displayed on the current AU treaty metadata page as a source-metadata discrepancy.
+- **Review status:** OFFICIAL DECISION PAGE SCREENED; exact paragraph 2–3 checked.
+
+### SRC-AFR-20261213-027 — World Trade Organization, Regional Trade Agreements database — AfCFTA
+- **Type:** WTO notification record.
+- **URL:** https://rtais.wto.org/UI/PublicShowRTAIDCard.aspx?rtaid=1086
+- **Use:** Lists entry into force as 30 May 2019.
+- **Limitations:** WTO notification record; not the AU depositary's original notice.
+- **Review status:** SOURCE-PAGE METADATA SCREENED.
+
+
+### SRC-AFR-20261213-028 — Treaty establishing the Confederation of Sahel States (AES), adopted at Niamey 6 July 2024
+- **Type:** Treaty text, hosted by Radiodiffusion Télévision du Burkina (RTB).
+- **URL:** https://www.rtb.bf/wp-content/uploads/2024/07/Traite-portant-creation-de-la-Confederation-AES-1.pdf
+- **Use:** Article 2 establishes the confederation between Burkina Faso, Mali and Niger; Article 25 provides that the treaty enters into force on deposit of the last instrument of ratification; signature page records adoption at Niamey on 6 July 2024.
+- **Limitations:** Treaty text is not itself proof that all ratification instruments were deposited. Verify depositary notices and each state's constitutional process.
+- **Review status:** PDF source text screened; Article 2, Article 25 and signature page checked.
+
+### SRC-AFR-20261213-029 — Presidency of Faso, “Consolidation de l’AES : les Chefs d’Etat adoptent le traité portant création de la confédération” (7 July 2024)
+- **Type:** Official presidential announcement.
+- **URL:** https://www.presidencedufaso.bf/consolidation-de-laes-les-chefs-detat-adoptent-le-traite-portant-creation-de-la-confederation/
+- **Use:** Confirms the 6 July 2024 Niamey summit and adoption of the confederation treaty by the three heads of state.
+- **Limitations:** Official government account; treaty wording and entry-into-force conditions must be taken from the treaty text.
+- **Review status:** Official page screened.
+
+
+### SRC-AFR-20261213-030 — United Nations Security Council document S/2023/695, Liptako-Gourma Charter
+- **Date:** 2023.
+- **Type:** UN document reproducing the charter establishing the Alliance of Sahel States between Burkina Faso, Mali and Niger.
+- **URL:** https://digitallibrary.un.org/record/4023359/files/S_2023_695-EN.pdf
+- **Use:** Primary documentary record for the charter and the three contracting parties.
+- **Limitations:** Charter text establishes the founding agreement and stated purposes, not subsequent performance or current security outcomes.
+- **Review status:** DOCUMENT AND ENCLOSURE SCREENED.
+
+
+## The Land Before Kenya — evidence refresh · 11 December 2026
+
+### SRC-LBK-20261211-001 — Namorotukunan and early Oldowan technology
+
+Braun, D. R., Palcu Rolier, D. V., Advokaat, E. L., Archer, W., Baraki, N. G., et al. (2025). “Early Oldowan technology thrived during Pliocene environmental change in the Turkana Basin, Kenya.” *Nature Communications*, 16, 9401. DOI: https://doi.org/10.1038/s41467-025-64244-x  
+**Use:** Three archaeological horizons at Namorotukunan (FwJj 52), c. 2.75, 2.58 and 2.44 Ma; Oldowan lithics and faunal evidence.  
+**Limits:** Site-specific; no language, ethnicity or modern continuity inference.
+
+### SRC-LBK-20261211-002 — Pleistocene lacustrine-margin dynamics
+
+Beck, C. C., Feibel, C. S., van der Lubbe, J., Lupien, R., Alexander, E., Campisano, C. J., & Cohen, A. S. (2026). “Pleistocene record of a dynamic, fluctuating lacustrine margin from the Turkana Basin, Kenya.” *Quaternary Science Reviews*, 389, 110097. DOI: https://doi.org/10.1016/j.quascirev.2026.110097  
+**Use:** Core-based reconstruction of Paleolake Lorenyang and lacustrine-margin fluctuation c. 1.9–1.4 Ma.  
+**Limits:** Sampled-core and reconstruction scope; not a complete shoreline map or deterministic behavioural explanation.
+
+### SRC-LBK-20261211-003 — Omo source-to-sink sediment contribution
+
+Poirier, P., Nutz, A., Godard, V., Ragon, T., Gassier, G., & Schuster, M. (2026). “27 million years of sediment production in the Omo River catchment and contribution to the sedimentation in the Turkana Depression (EARS, Kenya/Ethiopia).” *Journal of African Earth Sciences*, 243, 106271. DOI: https://doi.org/10.1016/j.jafrearsci.2026.106271  
+**Use:** Source-to-sink mass-balance and landscape-evolution estimates for sediment production and basin infill.  
+**Limits:** Model-dependent estimates; sediment contribution is not water contribution.
+
+### SRC-LBK-20261211-004 — Early pastoralist dietary variability
+
+Chritz, K. L., Sawchuk, E. A., Prendergast, M. E., et al. (2026). “Isotopic evidence for dietary variability among eastern Africa's first pastoralists.” *Proceedings of the National Academy of Sciences*, 123(22), e2532741123. DOI: https://doi.org/10.1073/pnas.2532741123  
+**Use:** Stable-isotope and contextual proxy study of 111 ancient foragers/herders from Kenya and Tanzania, c. 9,500–230 BP.  
+**Limits:** Sample- and baseline-dependent; do not generalise to all early pastoralists.
+
+### SRC-LBK-20261211-005 — Turkwel tradition review
+
+Petek-Sargeant, N. (2026). “A Review of the Turkwel Tradition: Cultural Variability and Social Change in the First Millennium CE East Africa.” *African Archaeological Review*, 43, 367–402. DOI: https://doi.org/10.1007/s10437-026-09658-8  
+**Use:** Regional synthesis of Turkwel-associated ceramics and sites across Kenya, Uganda, Ethiopia and South Sudan.  
+**Limits:** Review identifies uneven coverage, problematic dates and tentative phase/facies hypotheses; not direct proof of an ethnic or linguistic group.
+
+### SRC-LBK-20261211-006 — Swahili coast ancient DNA
+
+Wang, K., et al. (2023). “Entwined African and Asian genetic roots of medieval peoples of the Swahili coast.” *Nature*, 615, 866–873. DOI: https://doi.org/10.1038/s41586-023-05754-w  
+**Use:** Ancient DNA from 80 individuals at six medieval/early modern coastal towns and one inland site, c. 1250–1800 CE for the coastal samples.  
+**Limits:** Sampled individuals and sites only; genetic ancestry does not define Swahili language, culture, identity or every coastal community.
+
+These records index source identity and bounded relevance. They do not certify full supplementary-data reanalysis or complete literature coverage.
+
+
+## Green Sahara / African Humid Period source intake — 6 December 2026
+
+These records were discovered and checked at the source-page/abstract level during the initial GAP-01 synthesis. Unless a record explicitly states otherwise, full-text and supplementary-data review remains pending. They are discovery and citation records, not proof that every result has been independently reproduced.
+
+| Source ID | Source | Type / research use | Limitations / review status |
+|---|---|---|---|
+| SRC-AHP-001 | Trauth et al. (2024), “Early warning signals of the termination of the African Humid Period(s),” *Nature Communications*. https://doi.org/10.1038/s41467-024-47921-1 | Peer-reviewed research article; Chew Bahir basin record, transition variability and possible early-warning signals | Regional record from the southern Ethiopian Rift, not a direct proxy for the whole Sahara; abstract/source-page checked, full-text extraction pending |
+| SRC-AHP-002 | Salem et al. (2025), “Ancient DNA from the Green Sahara reveals ancestral North African lineage,” *Nature* 641:144–150. https://doi.org/10.1038/s41586-025-08793-7 | Peer-reviewed ancient-genomics study; two approximately 7,000-year-old Takarkori individuals | Very small sample from one locality; cannot define all Saharan populations or modern identities; source page/abstract checked; methods and supplements require review |
+| SRC-AHP-003 | Sylvestre et al. (2026), “Decadal-scale droughts disrupted the African Humid Period in the Sahara,” *Nature*. https://doi.org/10.1038/s41586-026-10336-7 | Peer-reviewed palaeoclimate study; Lake Yoa varved sediment and multiproxy drought evidence | One lake archive with regional reach and proxy-specific limits; source page/abstract checked; full article and data review pending |
+| SRC-AHP-004 | “Early Holocene greening of the Sahara requires Mediterranean winter rainfall” (2021), *Proceedings of the National Academy of Sciences*. https://doi.org/10.1073/pnas.2024898118 | Peer-reviewed palaeoclimate study; Lake Tislit pollen and leaf-wax record, northern moisture-source complexity | One northwestern Saharan/Moroccan record; not a substitute for monsoon-zone transects; abstract checked, full-text/data review pending |
+| SRC-AHP-005 | Cremaschi et al. (2014), “Takarkori rock shelter (SW Libya): an archive of Holocene climate and environmental changes in the central Sahara,” *Quaternary Science Reviews*. https://doi.org/10.1016/j.quascirev.2014.07.004 | Peer-reviewed geoarchaeology and archaeobotany; local occupation and environmental sequence | Site-formation processes and differences between inner/outer sequences matter; abstract checked, full-text and stratigraphic review pending |
+| SRC-AHP-006 | Sereno et al. (2008), “Lakeside Cemeteries in the Sahara: 5000 Years of Holocene Population and Environmental Change,” *PLoS ONE*. https://doi.org/10.1371/journal.pone.0002995 | Peer-reviewed Gobero archaeological study; burials, direct dating and occupational phases | Site-specific; craniometric categories must not be converted into modern racial identities; article page/abstract checked, methods and later reassessments pending |
+| SRC-AHP-007 | Kuper and Kröpelin (2006), “Climate-Controlled Holocene Occupation in the Sahara: Motor of Africa’s Evolution,” *Science*. https://doi.org/10.1126/science.1130989 | Peer-reviewed regional synthesis connecting climate and Saharan occupation | Foundational synthesis; assess against newer regional records and critiques; bibliographic record identified, full-text review pending |
+| SRC-AHP-008 | Drake et al. (2011), “Ancient watercourses and biogeography of the Sahara explain the peopling of the desert,” *Proceedings of the National Academy of Sciences*. https://doi.org/10.1073/pnas.1012231108 | Peer-reviewed palaeohydrology/biogeography study; reconstructed water networks and possible corridors | Reconstructed corridors do not independently prove human routes; abstract checked, model assumptions and archaeological corroboration pending |
+| SRC-AHP-009 | Wendorf and Schild (1998), “Nabta Playa and Its Role in Northeastern African Prehistory,” *Journal of Anthropological Archaeology*. https://doi.org/10.1006/jaar.1998.0319 | Peer-reviewed site synthesis; eastern Saharan settlement and human-livestock relationships | Site-specific and older; domestication and social interpretations require reassessment against later work; abstract checked, full-text review pending |
+
+**Next action:** obtain and review full texts, excavation reports and supplementary datasets; record exact page/table/figure support and any contradictory findings before upgrading review status.

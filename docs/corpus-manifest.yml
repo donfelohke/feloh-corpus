@@ -360,13 +360,28 @@ execution_reconciliation_2026_12_21:
     corpus_pr_188_link_integrity: "PASS — rerun of 50851556120 after WARENA #94 and IKAI #64/#65 reached main"
     ikai_pages_deployment: "DISABLED — build validation is not a production deployment"
   current_pr_inventory:
-    website: [319, 309, 308, 280]
-    corpus: [188, 185, 184, 179, 176, 154, 153, 148, 147, 145, 144, 143, 142]
-    nakebusen: [71]
+    website: []
+    corpus: [189, 176, 154, 153, 148, 145, 144]
+    nakebusen: []
     warena: []
-    genje: [70, 68, 67]
-    ikai: [66]
-    gallery: [44]
-    profile: [49]
-    total_open: 24
+    genje: []
+    ikai: []
+    gallery: []
+    profile: []
+    total_open: 7
   release_boundary: "Post-merge GitHub Pages completion and independent production verification remain pending; research maturity labels are unchanged."
+
+
+research_atlas_reconciliation_2026_12_21:
+  integration_pr: 189
+  status: "DRAFT — review and validation required"
+  source_prs: [176, 154, 153, 148, 145, 144, 143]
+  preferred_land_before_kenya_source: 154
+  superseded_duplicate_source: 143
+  added_research_records: 37
+  index: "docs/research/RESEARCH-ATLAS-RECONCILIATION-2026-12-21.md"
+  controls:
+    - "No wholesale overwrite of shared source/claim registers or manifest snapshots."
+    - "Corpus-wide source and claim identifier deduplication remains a pre-merge gate."
+    - "Topic, programme and documentation-tree indexes require validation."
+    - "Research maturity labels and evidence limitations remain unchanged."

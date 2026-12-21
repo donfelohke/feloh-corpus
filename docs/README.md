@@ -258,3 +258,13 @@ These are review branches, not merged or deployed work. Review each specialist r
 - [Kenya Local–Regional–Continental Geopolitical Atlas](research/KENYA-LOCAL-REGIONAL-CONTINENTAL-GEOPOLITICAL-ATLAS-2026-12-14.md) — connects the 47 counties to EAC, IGAD, COMESA, AU, trade, ports, corridors, energy interdependence, external partnerships and people-level outcomes. **INITIAL EVIDENCE-BASED ATLAS / RESEARCH.**
 - [47-county atlas coverage register](data/kenya-county-atlas-2026-12-14.csv) — machine-readable county coverage index; analytical clusters are not administrative regions and all profiles remain pending.
 - Canonical evidence: source-register.md records SRC-KRCLA-20261214-001–012; claim-register.md records CLM-KRCLA-20261214-001–011.
+
+
+## Research atlas reconciliation · 21 December 2026
+
+- [Research Atlas Reconciliation Register](research/RESEARCH-ATLAS-RECONCILIATION-2026-12-21.md) — integration map for Africa justice and sovereignty, The Land Before Kenya, Black International Solidarity, World History and African Heritage, and World Today / Africa Today. Records what was ported, what was deliberately not overwritten, and the evidence, taxonomy, manifest and validation gates still required before merge. **Integration complete; final current-head documentation and link-integrity rerun pending.**
+## FELOH ecosystem navigation and historical portfolio record · 21 December 2026
+
+- [Everything Thus Far](EVERYTHING_THUS_FAR.md) — current canon and ecosystem navigation; use specialist repositories for implementation status.
+- [FELOH portfolio consolidation snapshot (6 December 2026)](FELOH-EVERYTHING-THUS-FAR-RESEARCH-AND-REPOSITORY-CONSOLIDATION-2026-12-06.md) — preserved historical audit snapshot; not a current repository or PR inventory.
+- [African Economic Sovereignty workstream](research/african-economic-sovereignty/README.md) — dated comparative assessment and 13 December continental research supplement.
