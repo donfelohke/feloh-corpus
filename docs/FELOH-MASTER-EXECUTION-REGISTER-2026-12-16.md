@@ -280,7 +280,7 @@ Evidence:
 - Website [static validation](https://github.com/donfelohke/donfelohke.github.io/actions/runs/50979168009), [site checks](https://github.com/donfelohke/donfelohke.github.io/actions/runs/50979167986) and [Pages deployment](https://github.com/donfelohke/donfelohke.github.io/actions/runs/50979167948) succeeded on main commit `be4af774`.
 - Profile [documentation-link validation](https://github.com/donfelohke/donfelohke/actions/runs/50874497964) succeeded.
 - Gallery [governance validation](https://github.com/donfelohke/Gallery/actions/runs/50874488023) succeeded.
-- Corpus [knowledge-base validation](https://github.com/donfelohke/feloh-corpus/actions/runs/50881603339) succeeded. Its [ecosystem link-integrity run](https://github.com/donfelohke/feloh-corpus/actions/runs/50881603295) failed in the cross-repository Markdown/HTML/Org link-check step. All repository checkouts and the IKAI portal build succeeded. Exact failing-link output has not yet been recovered; root cause is **UNKNOWN**. Do not weaken or bypass the checker to obtain a green result.
+- Corpus [knowledge-base validation](https://github.com/donfelohke/feloh-corpus/actions/runs/50881603339) succeeded. Its [ecosystem link-integrity run](https://github.com/donfelohke/feloh-corpus/actions/runs/50881603295) failed in the cross-repository Markdown/HTML/Org link-check step. All repository checkouts and the IKAI portal build succeeded. Exact failing-link output has not yet been recovered; root cause remains **UNKNOWN**. The subsequent PR #190 ecosystem link-integrity run passed on the current PR head, so the main-branch failure was not reproduced in this PR validation. Confirm the workflow passes again after merge; do not weaken or bypass the checker.
 - NAKEBUSEN [repository validation](https://github.com/donfelohke/NAKEBUSEN/actions/runs/50874478394) succeeded.
 - WARENA [repository validation](https://github.com/donfelohke/WARENA/actions/runs/50874449749) succeeded.
 - GENJE [repository validation](https://github.com/donfelohke/Genje/actions/runs/50875959930) succeeded.
@@ -314,7 +314,7 @@ The two Guile repositories (`engstrand-config/dwl-guile` and `engstrand-config/h
 
 | Priority | Action | Acceptance evidence |
 |---|---|---|
-| P0 | Diagnose and fix the Corpus ecosystem link-integrity failure | Exact failing URLs/locations recovered; valid links repaired or explicitly documented; checker passes without broad suppression |
+| P0 | Confirm the Corpus ecosystem link-integrity baseline remains green on main | PR #190 link-check passes; repeat the check after merge and investigate only if the main-branch failure recurs |
 | P0 | Review PR #350 | All PR workflows pass; diff reviewed against current main; no service, price, location, support or identity regressions |
 | P0 | Complete website release QA | Clean browser, desktop/mobile, keyboard, screen-reader, focus, contrast, reduced-motion/transparency and CTA handoff evidence tied to deployed commit |
 | P1 | Complete source-level audits across owned repositories | Dated evidence for source, licence, dependencies, tests, runtime claims, research maturity and maintenance risks |
