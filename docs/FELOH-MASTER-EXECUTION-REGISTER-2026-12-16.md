@@ -293,7 +293,7 @@ A successful baseline workflow establishes only the checks that workflow actuall
 - PR #348 merged on 22 December and removed the decorative terminal prompt before the F3L0H identity. The current header preserves `F3L0H`, `@donfelohke` and `#HisGenjeness`.
 - PR #347 was closed as a duplicate of merged PR #348.
 - PR #344 was closed as stale/superseded after its branch fell nine commits behind current main.
-- [PR #350](https://github.com/donfelohke/donfelohke.github.io/pull/350) is the replacement candidate, rebuilt from current main. It keeps WhatsApp primary, adds direct Call and Plan your visit actions, adds quick links to services, portfolio and independent-works support, and makes the four existing maturity-labelled project records visible. The independent-works support/payment panel remains collapsed; its M-PESA instructions remain separate from NAKEBUSEN service payments. PR #350 is not merged or deployed.
+- [PR #351](https://github.com/donfelohke/donfelohke.github.io/pull/350) is the replacement candidate, rebuilt from current main. It keeps WhatsApp primary, adds direct Call and Plan your visit actions, adds quick links to services, portfolio and independent-works support, and makes the four existing maturity-labelled project records visible. The independent-works support/payment panel remains collapsed; its M-PESA instructions remain separate from NAKEBUSEN service payments. PR #351 is not merged or deployed.
 - Current main's static, site-check and Pages workflows pass. A fresh public text extraction reflects current page content, but text extraction is not real-browser acceptance.
 - Website issues [#187](https://github.com/donfelohke/donfelohke.github.io/issues/187) and [#35](https://github.com/donfelohke/donfelohke.github.io/issues/35) remain open. #187 is the single release-acceptance gate for live-page and real-browser QA.
 
@@ -315,7 +315,7 @@ The two Guile repositories (`engstrand-config/dwl-guile` and `engstrand-config/h
 | Priority | Action | Acceptance evidence |
 |---|---|---|
 | P0 | Confirm the Corpus ecosystem link-integrity baseline remains green on main | PR #190 link-check passes; repeat the check after merge and investigate only if the main-branch failure recurs |
-| P0 | Review PR #350 | All PR workflows pass; diff reviewed against current main; no service, price, location, support or identity regressions |
+| P0 | Review PR #351 | All PR workflows pass; diff reviewed against current main; no service, price, location, support or identity regressions |
 | P0 | Complete website release QA | Clean browser, desktop/mobile, keyboard, screen-reader, focus, contrast, reduced-motion/transparency and CTA handoff evidence tied to deployed commit |
 | P1 | Complete source-level audits across owned repositories | Dated evidence for source, licence, dependencies, tests, runtime claims, research maturity and maintenance risks |
 | P1 | Review both external Guile repositories | Upstream revision, local delta, licence, pinned inputs, reproducible build, activation/runtime and rollback evidence |
@@ -323,8 +323,8 @@ The two Guile repositories (`engstrand-config/dwl-guile` and `engstrand-config/h
 
 ### 5. Current PR/issue queue
 
-- Website PR #350: open; current candidate, checks and human QA pending.
-- Website PR #344: closed, superseded by #350.
+- Website PR #351: open; current candidate, checks and human QA pending.
+- Website PR #344: closed, superseded by #351.
 - Website PR #347: closed, duplicate of merged #348.
 - Website issues #187 and #35: open; #187 remains the release gate.
 - Corpus issue #78: open programme index; this dated update records the current snapshot.
