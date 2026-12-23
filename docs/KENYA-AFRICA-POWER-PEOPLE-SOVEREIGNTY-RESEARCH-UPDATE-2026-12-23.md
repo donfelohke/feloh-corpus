@@ -384,6 +384,8 @@ The following source set was checked on 23 December 2026. Review status is delib
 
 - **VERIFIED:** Martin Kimani was appointed UN Assistant Secretary-General for Africa in September 2026; the UN published his Sudan briefing on 21 December 2026. [SRC-POPSOV-20261223-001, SRC-POPSOV-20261223-002]
 - **VERIFIED:** IGAD convened a Third Forum of Special Envoys on Sudan in July 2026 and described a Quintet coordination process. [SRC-POPSOV-20261223-004]
+
+- **VERIFIED AS A DESCRIPTION OF THE UN HUMANITARIAN BRIEFING:** OCHA reported on 21 December 2026 that drone warfare was extending civilian harm and affecting essential infrastructure and humanitarian operations. [SRC-POPSOV-20261223-003]
 - **VERIFIED AS IEBC-REPORTED FIGURES:** Kenya's register contained 25,442,749 voters as at 8 December 2026; IEBC reported 3,322,291 new registrations since 29 September 2025. [SRC-POPSOV-20261223-007]
 - **VERIFIED:** IEBC reported completion of its second review of nomination rules for 105 submitting parties on 18 December 2026. [SRC-POPSOV-20261223-008]
 - **VERIFIED AS GOVERNMENT ANNOUNCEMENT:** Ghana and Burkina Faso announced plans for a railway connection and Paga inland port, including a letter of intent for the inland-port project. [SRC-POPSOV-20261223-006]
