@@ -583,3 +583,12 @@ These claims are bounded to the source passages and records listed. They do not 
 - **Scope/limits:** Secondary report only; nomination-rule compliance is not a measure of electoral support or candidate eligibility.
 - **Next check:** Obtain the certificate and verify the party's legal identity and records with IEBC and the Registrar of Political Parties.
 
+
+
+### CLM-POPSOV-20261223-011 — UN humanitarian briefing describes escalating civilian and infrastructure harm in Sudan
+
+- **Claim:** In its 21 December 2026 Security Council briefing, OCHA reported that drone warfare was extending civilian harm beyond front lines and affecting civilian locations, essential infrastructure and humanitarian operations.
+- **Sources:** SRC-POPSOV-20261223-003.
+- **Editorial status:** VERIFIED AS A DESCRIPTION OF THE UN HUMANITARIAN BRIEFING; underlying incident-level attribution remains subject to verification.
+- **Scope/limits:** This records what OCHA reported, not an independent adjudication of every incident or responsibility for individual attacks.
+- **Next check:** Acquire linked OHCHR incident reporting, humanitarian situation reports and corroborating field documentation.
