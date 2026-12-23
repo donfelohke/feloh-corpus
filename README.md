@@ -108,3 +108,5 @@ The [public page](https://donfelohke.github.io/) leads with NAKEBUSEN loc-care c
 - [World History and African Heritage](docs/research/WORLD-HISTORY-AFRICAN-HERITAGE-PROGRAMME-CHARTER.md) — programme architecture and Green Sahara dossier.
 - [World Today and Africa Today](docs/world-africa-today/README.md) — dated contemporary research atlas.
 - [Everything Thus Far](docs/EVERYTHING_THUS_FAR.md) — FELOH ecosystem navigation and current canon snapshot.
+
+- [Regional Integration and Collective Sovereignty — Agenda 2063, Jumuiya and CARICOM](docs/research/REGIONAL-INTEGRATION-COLLECTIVE-SOVEREIGNTY-AGENDA-2063-EAC-CARICOM-2026-12-23.md) — D-57 comparative baseline; institutional mandates, treaty design, regional courts, free movement and implementation evidence. RESEARCH / INITIAL COMPARATIVE BASELINE.
