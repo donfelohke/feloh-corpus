@@ -176,7 +176,7 @@ Research programmes remain research until their evidence and methods support str
 
 ## 8. Account presentation and repository quality
 
-Prepare concise descriptions and relevant topics for all ten repositories. Keep profile pins in the established order:
+Prepare concise descriptions and relevant topics for all eight owned repositories plus two external engineering references. Keep profile pins in the established order:
 
 1. Public website
 2. NAKEBUSEN
@@ -251,7 +251,7 @@ Do not report an action complete because a file was created. Completion requires
 
 ---
 
-**Programme principle:** one coherent ecosystem, ten repositories, clear authority boundaries, evidence before claims, human control over consequential changes.  
+**Programme principle:** one coherent ecosystem, eight owned repositories plus two external engineering references, clear authority boundaries, evidence before claims, human control over consequential changes.  
 **NAKEBUSEN · WARENA POWERED · GRACE · GRIT · GLORY.**
 
 
