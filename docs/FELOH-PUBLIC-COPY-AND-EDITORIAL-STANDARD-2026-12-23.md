@@ -8,7 +8,7 @@
 
 This standard makes FELOH public communication distinctive without allowing presentation to outrun evidence. It applies **BEAUTY × TECH × CREATIVE — SHOW, DON'T TELL** as a writing and information-design discipline: make the work desirable by making it visible, understandable and inspectable.
 
-The standard complements, and does not replace, the [FELOH Page-by-Page Editorial & Conversion Blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) and [FELOH Eye-Candy Copy & Editorial System](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md). The website documents audience-facing presentation; this Corpus document defines the cross-repository editorial rules. Specialist repositories remain authoritative for their own facts, implementation, service offers, research, creative records and asset rights.
+The standard complements, and does not replace, the [FELOH Page-by-Page Editorial & Conversion Blueprint](https://github.com/donfelohke/donfelohke.github.io/pull/353) and [FELOH Eye-Candy Copy & Editorial System](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md). The website documents audience-facing presentation; this Corpus document defines the cross-repository editorial rules. Specialist repositories remain authoritative for their own facts, implementation, service offers, research, creative records and asset rights.
 
 ## 2. Identity and authority
 
