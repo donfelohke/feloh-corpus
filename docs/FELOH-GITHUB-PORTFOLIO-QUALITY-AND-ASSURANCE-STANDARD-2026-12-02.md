@@ -223,3 +223,10 @@ A substantive document is ready for review when a reader can determine:
 - what changed and how to correct or supersede it.
 
 The standard is **independent understandability, traceability and honest status**, not maximum length or metadata ceremony.
+
+
+## Public copy and editorial assurance · 23 December 2026
+
+Apply the [FELOH Public Copy & Editorial Standard](FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) across the eight owned repositories. It defines the shared Show Don't Tell discipline, practice-specific voice, project maturity labels, evidence requirements, accessibility, search and publication review. The [website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/pull/353) applies those rules to the public homepage and conversion/discovery journeys.
+
+Editorial quality is not adjective density or visual novelty. A claim must be traceable to the owning source; a public-facing summary must expose the actual service, artifact, method, result or boundary. Keep commercial authority, participant consent, creative provenance and asset approval intact.
