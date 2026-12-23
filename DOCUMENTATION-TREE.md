@@ -217,3 +217,10 @@ The following current records extend the research map. Their status is stated in
 - Evidence records: `docs/source-register.md` SRC-POPSOV-20261223-001–014; `docs/claim-register.md` CLM-POPSOV-20261223-001–011.
 - Existing specialist dossiers remain authoritative for their subjects. This synthesis adds navigation and bounded evidence; it does not replace the Kenya geopolitical atlas, AES dossier, African economic sovereignty assessment or World & Africa Today programme.
 - Status: RESEARCH / INTEGRATED WORKING SYNTHESIS. No final country audit or leader performance verdict is claimed.
+
+
+## 20. Regional integration and collective sovereignty · 23 December 2026
+
+- [Regional Integration and Collective Sovereignty — Agenda 2063, Jumuiya and CARICOM](docs/research/REGIONAL-INTEGRATION-COLLECTIVE-SOVEREIGNTY-AGENDA-2063-EAC-CARICOM-2026-12-23.md) — D-57 comparative institutional baseline, including AU–REC architecture, EAC/Jumuiya treaty stages, CARICOM/CSME, regional courts, free movement, source register and bounded claim ledger.
+- Topic authority: T-03, T-14, T-15, T-16, T-17 and T-36. D-57 remains the existing canonical dossier; no new topic ID, repository or practice domain is created.
+- Evidence boundary: official instruments and institutional descriptions establish mandates and stated targets, not outcomes. EAC population figures remain unreconciled; CARICOM Enhanced Cooperation findings are limited to four participating states.
