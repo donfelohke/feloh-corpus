@@ -1,5 +1,7 @@
 # Brand Constitution — GRACE · GRIT · GLORY
 
+**Institutional boundary:** This document governs shared brand meaning and public identity. It is not the FELOH Corpus institutional charter; see the proposed [FELOH Corpus Charter](CHARTER.md) and [institutional architecture](docs/INSTITUTIONAL-ARCHITECTURE.md). The brand constitution remains a distinct instrument and is not replaced by the Corpus Charter.
+
 **Status:** CANONICAL BRAND DIRECTION  
 **Scope:** Shared brand meaning, public signature, and audience-specific deployment  
 **Applies to:** NAKEBUSEN, WARENA, DON FELOH / #HisGenjeness  
