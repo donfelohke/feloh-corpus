@@ -4,6 +4,19 @@ title: "FELOH Sovereign Corpus Manifest"
 status: PROPOSED
 authority: "Subject to review and approval through pull request"
 principle: "ONE CORPUS -> MANY VIEWS -> ONE PRACTICE"
+institution:
+  name: "FELOH Corpus"
+  character: "Independent intellectual institution originating from and supported by the FELOH ecosystem"
+  legal_status: "No statutory incorporation or legal personality asserted"
+  charter:
+    path: "CHARTER.md"
+    status: "PROPOSED_NOT_RATIFIED"
+  architecture: "docs/INSTITUTIONAL-ARCHITECTURE.md"
+  decision_register: "docs/INSTITUTIONAL-DECISION-REGISTER.md"
+  stewardship_policy: "docs/STEWARDSHIP-AND-CONTINUITY.md"
+  maturation_roadmap: "docs/INSTITUTIONAL-MATURATION-ROADMAP.md"
+  constitutional_authority: "Subject to explicit founding-authority ratification; existing accepted policies remain in force until then"
+  specialist_authority: "Each specialist repository retains primary authority over its own domain"
 repository:
   name: "donfelohke/feloh-corpus"
   default_branch: "main"
