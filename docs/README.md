@@ -1,5 +1,13 @@
 # FELOH Corpus — Documentation Start
 
+## Institutional foundation · 23 December 2026
+
+- [FELOH Corpus Charter](../CHARTER.md) — proposed founding purpose, identity, independence, authority and continuity instrument. **PROPOSED; not ratified.**
+- [Institutional and Constitutional Architecture](INSTITUTIONAL-ARCHITECTURE.md) — normative hierarchy, ecosystem relationships and disposition of existing policies.
+- [Institutional Decision Register](INSTITUTIONAL-DECISION-REGISTER.md) — reserved matters, decisions and amendment provenance.
+- [Stewardship and Institutional Continuity](STEWARDSHIP-AND-CONTINUITY.md) — future stewardship functions, succession and technical continuity obligations; no appointments presumed.
+- [Institutional Maturation Roadmap](INSTITUTIONAL-MATURATION-ROADMAP.md) — sequenced adoption and hardening gates. Research content remains out of scope.
+
 **Purpose:** a concise entry point to the shared constitution, programme status, evidence rules and specialist work. This page is navigation, not a second canonical source.
 
 ## Portfolio ownership and authority · 21 December 2026
