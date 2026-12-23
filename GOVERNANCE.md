@@ -60,3 +60,14 @@ This baseline does not claim that branch protection, required reviews, signing, 
 - Scope: repository governance rules and declared design constraints
 - Not asserted: implementation of every project described by the corpus
 - Review: revise when the governance process itself changes
+
+
+## Institutional constitutional relationship · proposed 23 December 2026
+
+The proposed [FELOH Corpus Charter](CHARTER.md) is intended to become the highest-level institutional instrument after explicit ratification. Until ratified, this Governance document and other accepted policies remain in force under their existing terms.
+
+The [Institutional and Constitutional Architecture](docs/INSTITUTIONAL-ARCHITECTURE.md) maps the proposed hierarchy and preserves the distinction between the Corpus and specialist repositories. The Corpus governs shared identity, terminology, evidence standards, provenance, cross-project relationships and institutional memory; specialist repositories retain primary authority for their own operational and domain records.
+
+The proposed [Institutional Decision Register](docs/INSTITUTIONAL-DECISION-REGISTER.md) records reserved and operational matters. The proposed [Stewardship and Institutional Continuity policy](docs/STEWARDSHIP-AND-CONTINUITY.md) defines future-ready roles without asserting that a council, successor or multi-person steward group exists.
+
+**Status discipline:** a proposal, merged document or policy requirement does not prove ratification, appointment, configuration, execution or successful recovery. Record each state with its own evidence.
