@@ -176,7 +176,7 @@ Research programmes remain research until their evidence and methods support str
 
 ## 8. Account presentation and repository quality
 
-Prepare concise descriptions and relevant topics for all ten repositories. Keep profile pins in the established order:
+Prepare concise descriptions and relevant topics for all eight owned repositories; keep the two external engineering references in a separate provenance record. Keep profile pins in the established order:
 
 1. Public website
 2. NAKEBUSEN
@@ -228,7 +228,7 @@ Destructive installation, repartitioning, firmware changes, production release, 
 - Publish a consolidated status report with evidence links.
 
 ### By 31 December 2026
-- Reconcile all ten repository front doors and current status records.
+- Reconcile all eight owned repository front doors and current status records; verify external references separately.
 - Give every open PR an explicit keep, revise, rebase, close or merge-review disposition.
 - Report website release status accurately, including any human QA still outstanding.
 - Validate NAKEBUSEN operating facts and enquiry journey or mark them pending.
@@ -251,7 +251,7 @@ Do not report an action complete because a file was created. Completion requires
 
 ---
 
-**Programme principle:** one coherent ecosystem, ten repositories, clear authority boundaries, evidence before claims, human control over consequential changes.  
+**Programme principle:** one coherent ecosystem, eight owned repositories plus two external engineering references, clear authority boundaries, evidence before claims, human control over consequential changes.  
 **NAKEBUSEN · WARENA POWERED · GRACE · GRIT · GLORY.**
 
 
@@ -335,3 +335,8 @@ The two Guile repositories (`engstrand-config/dwl-guile` and `engstrand-config/h
 This pass verified public repository inventory, main-branch README/front-door content, open PR/issue queues and latest observed workflow runs. It did not complete a full recursive code/security audit, independent research fact-check, real hardware/runtime test, human Kiswahili review, real-browser accessibility test or manual GitHub account-settings change. The exact Corpus link-check failure remains unresolved. Statuses must be refreshed before merge or release decisions.
 
 **Operating rule:** improve all eight owned repositories coherently, but change only where evidence identifies a real gap. Preserve upstream ownership, dated provenance, specialist authority and human approval gates.
+
+
+## Ownership scope reconciliation — 23 December 2026
+
+The authenticated account inventory confirms **eight owned repositories**. The two Guile engineering projects are external under `engstrand-config` and are included only for bounded upstream provenance, licence, reproducible-build and integration review. They are not account-owned repositories and must not receive @donfelohke account metadata, pins, branch protections or ownership claims. This scope supersedes earlier ten-owned-repository phrasing in the programme's historical snapshots.
