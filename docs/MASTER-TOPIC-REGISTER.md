@@ -419,3 +419,16 @@ These records extend existing topics and do not create new taxonomy IDs:
 - **T-13 / T-14 / T-15 / T-16 / T-17:** [World Today and Africa Today atlas](world-africa-today/README.md).
 
 No new topic or dossier identifiers are introduced by this navigation update. See the [integration register](research/RESEARCH-ATLAS-RECONCILIATION-2026-12-21.md) for evidence controls and remaining gates.
+
+
+## 2026-12-23 — Kenya–Africa power, people and sovereignty integration
+
+The [Kenya & Africa — Power, People and Sovereignty Research Update](KENYA-AFRICA-POWER-PEOPLE-SOVEREIGNTY-RESEARCH-UPDATE-2026-12-23.md) integrates existing topic authorities; it creates **no new topic or dossier identifiers**.
+
+- **T-03 / T-11:** liberation, Pan-Africanism, political authority, constitutional government and popular sovereignty.
+- **T-13 / T-16:** global geopolitics, UN diplomacy, Sudan, collective security and external relationships.
+- **T-14 / D-57:** African institutions, Mahama/Ghana, Traoré/Burkina Faso, AES and continental integration.
+- **T-15:** Kenya, Raila Odinga / Second Liberation, state operations, civic movements and 2027 electoral administration.
+- **T-17:** public finance, debt, ownership, resource value capture, industrialisation and political economy.
+- **Evidence:** SRC-POPSOV-20261223-001–014; CLM-POPSOV-20261223-001–010. Claim maturity is bounded to the source level stated in each record.
+- **Status:** RESEARCH / INTEGRATED WORKING SYNTHESIS. Primary-source acquisition, claim verification and outcome evaluation remain outstanding.
