@@ -430,5 +430,5 @@ The [Kenya & Africa — Power, People and Sovereignty Research Update](KENYA-AFR
 - **T-14 / D-57:** African institutions, Mahama/Ghana, Traoré/Burkina Faso, AES and continental integration.
 - **T-15:** Kenya, Raila Odinga / Second Liberation, state operations, civic movements and 2027 electoral administration.
 - **T-17:** public finance, debt, ownership, resource value capture, industrialisation and political economy.
-- **Evidence:** SRC-POPSOV-20261223-001–014; CLM-POPSOV-20261223-001–010. Claim maturity is bounded to the source level stated in each record.
+- **Evidence:** SRC-POPSOV-20261223-001–014; CLM-POPSOV-20261223-001–011. Claim maturity is bounded to the source level stated in each record.
 - **Status:** RESEARCH / INTEGRATED WORKING SYNTHESIS. Primary-source acquisition, claim verification and outcome evaluation remain outstanding.
