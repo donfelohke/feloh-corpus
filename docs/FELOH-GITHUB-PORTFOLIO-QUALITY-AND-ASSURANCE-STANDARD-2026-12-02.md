@@ -20,8 +20,8 @@ Make the public GitHub presence coherent, discoverable, trustworthy, usable and 
 | [GENJE](https://github.com/donfelohke/Genje) | Creative, musical, movement and embodied practice |
 | [Gallery](https://github.com/donfelohke/Gallery) | Asset provenance, consent, rights and curation |
 | [F3L0H profile](https://github.com/donfelohke) | Public identity and curated discovery |
-| [dwl-guile](https://github.com/donfelohke/dwl-guile) | Guile-configurable dwl engineering artefact |
-| [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) | GNU Guix Home integration |
+| [dwl-guile](https://github.com/engstrand-config/dwl-guile) | Guile-configurable dwl engineering artefact |
+| [home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) | GNU Guix Home integration |
 
 **GRACE · GRIT · GLORY. ONLY NAKEBUSEN TRANSACTS.** NAKEBUSEN owns customer transactions; WARENA enables; IKAI researches integration; GENJE creates and embodies; Gallery governs assets; FELOH authors and stewards the corpus. Never turn research or supporting repositories into implied customer offers.
 
