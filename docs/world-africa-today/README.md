@@ -61,3 +61,9 @@ This programme complements, but does not merge with, [The Land Before Kenya — 
 This is an initial source-led baseline. It does not yet constitute a full 54-country statistical dataset, complete conflict chronology, comprehensive institutional audit or independently verified national accounts comparison. Those require subsequent country and subject-specific work.
 
 **Last reviewed:** 6 December 2026.
+
+
+## Current political-power and sovereignty update · 23 December 2026
+
+- [Kenya & Africa — Power, People and Sovereignty Research Update](../KENYA-AFRICA-POWER-PEOPLE-SOVEREIGNTY-RESEARCH-UPDATE-2026-12-23.md) — Kenya as primary case; comparative work on Martin Kimani/Sudan, Mahama/Ghana and Traoré/Burkina Faso; regional institutions, external relationships and popular sovereignty. This is an integrated research route, not a live news feed or final leader assessment.
+- Dated source and claim records: SRC-POPSOV-20261223-001–014 and CLM-POPSOV-20261223-001–010 in the Corpus source and claim registers.
