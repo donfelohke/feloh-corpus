@@ -1,5 +1,8 @@
 # FELOH Corpus
 
+> **Institutional foundation in review · 23 December 2026**  
+> FELOH Corpus is being constituted as an independent intellectual institution originating from and supported by the FELOH ecosystem. The proposed [Charter](CHARTER.md), [institutional architecture](docs/INSTITUTIONAL-ARCHITECTURE.md), [decision register](docs/INSTITUTIONAL-DECISION-REGISTER.md) and [stewardship framework](docs/STEWARDSHIP-AND-CONTINUITY.md) are **PROPOSED, not yet ratified**. Existing accepted policies remain in force pending review. The Corpus does not claim statutory incorporation or an appointed steward body.
+
 **One corpus · many views · one practice.**
 
 The FELOH Corpus is the shared source of record for identity, terminology, governance, evidence, provenance and cross-project navigation. Specialist repositories remain authoritative for their own research, engineering, creative work, business operations and assets. This repository connects those records; it does not duplicate or replace them.
