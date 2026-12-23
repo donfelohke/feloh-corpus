@@ -142,8 +142,8 @@ A document, design brief, successful compile or research note does not by itself
 | [Ikai](https://github.com/donfelohke/Ikai) | MIRROR research, protocols, privacy and knowledge base |
 | [Genje](https://github.com/donfelohke/Genje) | EXPRESSION practice, creative source and movement research |
 | [Gallery](https://github.com/donfelohke/Gallery) | Asset provenance, rights, consent and approval |
-| [dwl-guile](https://github.com/donfelohke/dwl-guile) | Supporting compositor project and upstream integration |
-| [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) | Supporting GNU Guix Home service integration |
+| [dwl-guile](https://github.com/engstrand-config/dwl-guile) | External compositor project reference |
+| [home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) | External Guix Home integration reference |
 
 No new repository is required. Specialist repositories remain authoritative for their detailed records. The Corpus routes and governs shared knowledge rather than duplicating implementation documentation.
 
