@@ -282,4 +282,4 @@ These are review branches, not merged or deployed work. Review each specialist r
 
 - [Kenya & Africa — Power, People and Sovereignty Research Update](KENYA-AFRICA-POWER-PEOPLE-SOVEREIGNTY-RESEARCH-UPDATE-2026-12-23.md) — integrated research layer connecting Kenya's state operations, Raila Odinga / Second Liberation, public finance, civic power and 2027 electoral administration with Martin Kimani and Sudan, Mahama and Ghana, Traoré and Burkina Faso, the AES, regional institutions and external relationships. **RESEARCH / INTEGRATED WORKING SYNTHESIS; bounded source checks, not a completed country audit or final political verdict.**
 - Canonical source records: [source-register.md](source-register.md), SRC-POPSOV-20261223-001–014.
-- Bounded claim records: [claim-register.md](claim-register.md), CLM-POPSOV-20261223-001–010.
+- Bounded claim records: [claim-register.md](claim-register.md), CLM-POPSOV-20261223-001–011.
