@@ -181,6 +181,6 @@ jobs:
         if: always()
         shell: bash
         run: |
-          echo "Pull requests validate local Markdown, HTML and Org links across the seven non-IKAI repositories, plus the rendered IKAI Pages portal, without network access."
-          echo "Scheduled/manual/default-branch runs audit the seven non-IKAI repositories and the rendered IKAI Pages portal with network access for external links."
+          echo "Local Markdown, HTML and Org links across seven owned repositories and rendered IKAI portal routes are blocking checks on every event."
+          echo "External URL availability is a separate advisory network report on push, schedule and manual runs; HTTP access denial is not classified as a dead source."
           echo "The two engstrand-config repositories are external references and are not checked out as portfolio-owned repositories."
