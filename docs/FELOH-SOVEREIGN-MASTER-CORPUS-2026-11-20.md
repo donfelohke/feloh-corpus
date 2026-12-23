@@ -156,8 +156,8 @@ A status applies to a specific claim, artefact and date. A file existing on `mai
 | [Gallery](https://github.com/donfelohke/Gallery) | Asset intake, source, attribution, licences, rights, consent and approval |
 | [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | Public presentation, webcopy, accessibility, browser tests, deployment and recovery evidence |
 | [donfelohke](https://github.com/donfelohke/donfelohke) | Public author profile and navigation |
-| [dwl-guile](https://github.com/donfelohke/dwl-guile) | Supporting WARENA compositor fork; upstream lineage retained |
-| [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) | Supporting Guix Home service fork; upstream lineage retained |
+| [dwl-guile](https://github.com/engstrand-config/dwl-guile) | External WARENA compositor reference; upstream lineage retained |
+| [home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) | External Guix Home integration project; upstream lineage retained |
 
 The Corpus is the shared constitutional source of record, not a mirror of every specialist document. Specialist details remain in their owning repositories. Public website copy is a view of approved facts, not a second authority for technical or commercial policy.
 
