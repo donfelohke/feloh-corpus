@@ -270,3 +270,11 @@ Integration record: [Research Atlas Reconciliation Register](research/RESEARCH-A
 - **New evidence intake:** source-register.md adds SRC-POPSOV-20261223-001–014; claim-register.md adds CLM-POPSOV-20261223-001–011.
 - **Priority change:** Raila Odinga / Second Liberation moves from a planned dedicated study to an active research priority. Primary-source chronology, claim ledger and contested-interpretation review remain outstanding.
 - **Immediate evidence gates:** acquire and analyse OAG public-debt audits; extract IEBC county-level voter data; archive the Linda Mwananchi compliance certificate; obtain Ghana–Burkina signed instruments and project feasibility records; acquire Sudan UN/IGAD/AU mediation and humanitarian records; audit Raffinor-BF ownership, throughput, traceability and public returns.
+
+
+## 2026-12-23 — Regional integration and collective sovereignty comparative research
+
+- [Regional Integration and Collective Sovereignty — Agenda 2063, Jumuiya and CARICOM](research/REGIONAL-INTEGRATION-COLLECTIVE-SOVEREIGNTY-AGENDA-2063-EAC-CARICOM-2026-12-23.md) — D-57 initial comparative baseline covering the AU's Agenda 2063 and REC architecture, EAC treaty-based integration, CARICOM/CSME, regional courts, differentiated free movement and implementation evidence.
+- **Topic routing:** T-03 (Pan-Africanism and self-determination); T-14 (Africa Today / AU and RECs); T-15 (Kenya and East Africa / EAC); T-16 and T-36 (regional legal institutions and treaty accountability); T-17 (political economy, trade and distribution).
+- **Status:** RESEARCH / INITIAL COMPARATIVE BASELINE. The dossier does not rank the institutions or claim their mandates are fully implemented. It records the unresolved EAC population-source discrepancy and distinguishes CARICOM's four-state Enhanced Cooperation regime from Community-wide CSME arrangements.
+- **Next gates:** authenticate treaty/protocol texts and ratification tables; verify EAC trade-series denominator and baseline; reconcile population vintages; collect AU/STYIP and CARICOM implementation indicators; review EACJ/CCJ judgments and compliance; add independent scholarship and affected-community evidence.
