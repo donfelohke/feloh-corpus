@@ -390,3 +390,42 @@ The current documentation improvement pass removes repeated portfolio-system and
 | P1 | Prepare profile metadata and pins | Exact bio, repository descriptions/topics and proposed pin order; account-level changes verified separately by owner |
 
 **Reporting rule:** distinguish inspected source from executed tests, file presence from enabled controls, merged commits from deployed outputs, and research proposals from demonstrated results. Preserve specialist authority, upstream attribution and human approval gates. **ONLY NAKEBUSEN TRANSACTS.**
+
+
+---
+
+## Follow-up verification — 23 December 2026 · workflow, repository metadata and licence-file sampling
+
+This follow-up records evidence obtained after the initial 23 December snapshot above. It supersedes the earlier workflow states where they differ.
+
+### Pull-request workflow results
+
+The following pull-request head commits were checked directly. All listed workflow runs completed successfully:
+
+| Repository / PR | Head commit | Workflow results |
+|---|---|---|
+| `donfelohke` #51 | `11347351` | Documentation link validation — PASS |
+| `Genje` #71 | `ed6bd199` | Repository baseline — PASS |
+| `Ikai` #68 | `91c1a402` | IKAI validation and build — PASS |
+| `Gallery` #45 | `cf294a8b` | Gallery governance baseline — PASS |
+| `feloh-corpus` #196 | `e33fb4ac` | Ecosystem link integrity — PASS; knowledge-base documentation validation — PASS |
+| `feloh-corpus` #194 | `dabd6975` | Ecosystem link integrity — PASS; knowledge-base documentation validation — PASS |
+| `feloh-corpus` #191 | `dab0880d` | Ecosystem link integrity — PASS; knowledge-base documentation validation — PASS |
+
+A successful workflow is evidence only for the jobs and checks actually executed. It does not constitute human research review, rendered UI review, security assessment, or deployment proof.
+
+### Repository metadata and root licence-file sample
+
+GitHub repository metadata was retrieved for all eight owned public repositories. All eight report `main` as the default branch, are public and unarchived, and expose merge-commit, squash and rebase merge methods. Auto-merge is disabled on all eight.
+
+A root-path `LICENSE` file was retrieved successfully from seven repositories: `donfelohke.github.io`, `NAKEBUSEN`, `WARENA`, `Genje`, `Ikai`, `feloh-corpus` and `Gallery`. Each returned text begins with the GNU General Public License, version 3. The root-path lookup for `donfelohke` returned HTTP 404. This is a file-presence and text sample only: it does not establish complete licensing of every file, asset, dataset, dependency or contribution, nor does it determine whether the profile repository is intentionally unlicensed. That question remains open for owner review.
+
+### Repository-control limitations
+
+The metadata response does not expose branch-protection rules, repository rulesets, required status checks, signed-commit enforcement, secret scanning, code scanning, Dependabot configuration, private vulnerability reporting, or release/tag policy. These controls remain **NOT VERIFIED**; do not infer they are disabled or enabled from this response. The presence of `SECURITY.md` in a repository likewise does not prove that GitHub private vulnerability reporting is enabled or tested.
+
+### Current authored open-PR queue
+
+Seven authored PRs were confirmed open at this follow-up: profile #51; GENJE #71; IKAI #68; Gallery #45; Corpus #196, #194 and #191. The PR #196 description's earlier reference to three open PRs is stale and must be corrected to seven. All seven remain unmerged and mergeable in the observed metadata.
+
+**Disposition:** workflow gates are green. The five documentation PRs remain subject to complete diff and rendered-view review; Corpus research PRs #194 and #191 remain subject to substantive source, claim and overlap review. No PR was merged by this audit.
