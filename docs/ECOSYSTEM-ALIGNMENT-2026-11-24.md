@@ -48,7 +48,7 @@ This is a connected-account repository discovery and documentation alignment pas
 
 - [WARENA](https://github.com/donfelohke/WARENA) · [GENJE](https://github.com/donfelohke/Genje) · [IKAI](https://github.com/donfelohke/Ikai)
 - [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) · [Gallery](https://github.com/donfelohke/Gallery) · [Founder profile](https://github.com/donfelohke/donfelohke)
-- [dwl-guile](https://github.com/donfelohke/dwl-guile) · [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile)
+- [dwl-guile](https://github.com/engstrand-config/dwl-guile) · [home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile)
 - [Public website — excluded from this update](https://github.com/donfelohke/donfelohke.github.io)
 
 
