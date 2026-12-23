@@ -66,7 +66,6 @@ Add only topics supported by the repository's current content.
 | Gallery | `digital-archive`, `asset-provenance`, `rights-management`, `consent`, `curation` |
 | Profile | `profile-readme`, `portfolio` |
 | External projects | Do not assign @donfelohke account topics or pins |
-| Home service | `guix`, `guix-home`, `guile`, `scheme`, `wayland`, `dwl` |
 
 ## 5. Homepage URL policy
 
