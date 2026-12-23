@@ -106,7 +106,7 @@ GENJE does not imply an automated choreography engine, validated performer datas
 ### WARENA — CAPABILITY
 WARENA is **Warena Architecture Re Network/ed Artefact**. Preserve the deliberate form **Network/ed**. WARENA is a systems architecture for creating, connecting, reproducing, maintaining and evolving computational artefacts. It is not merely a Linux distribution or desktop environment.
 
-**GENJE NODE** is a WARENA manifestation for creative/embodied systems, not a separate practice domain. The WARENA repository owns configuration, stack policy, runbooks and implementation evidence. The `dwl-guile` and `home-service-dwl-guile` repositories are supporting forks; fork ownership does not imply upstream ownership, successful deployment or operational maturity.
+**GENJE NODE** is a WARENA manifestation for creative/embodied systems, not a separate practice domain. The WARENA repository owns configuration, stack policy, runbooks and implementation evidence. The `dwl-guile` and `home-service-dwl-guile` repositories are external engineering references under `engstrand-config`; WARENA owns its configuration and integration policy, not those projects. Reference does not imply deployment or operational maturity.
 
 ### NAKEBUSEN — ROOT
 NAKEBUSEN is used with the founder-supplied interpretation “Beautiful” in Turkana; formal linguistic verification remains open. It is the grounded physical practice and enterprise. Its current public lead is loc care in Eldoret Town, Uasin Gishu County, Kenya. NAKEBUSEN began in Kanamkemer, Lodwar, Turkana County; preserve origin and current operations as distinct facts. The service catalogue and Public Facts Register, not copied summaries, own the current service and payment facts. Enquiry, booking, quote, payment and completed service are distinct states.
@@ -156,8 +156,8 @@ A status applies to a specific claim, artefact and date. A file existing on `mai
 | [Gallery](https://github.com/donfelohke/Gallery) | Asset intake, source, attribution, licences, rights, consent and approval |
 | [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | Public presentation, webcopy, accessibility, browser tests, deployment and recovery evidence |
 | [donfelohke](https://github.com/donfelohke/donfelohke) | Public author profile and navigation |
-| [dwl-guile](https://github.com/donfelohke/dwl-guile) | Supporting WARENA compositor fork; upstream lineage retained |
-| [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) | Supporting Guix Home service fork; upstream lineage retained |
+| [dwl-guile](https://github.com/engstrand-config/dwl-guile) | External WARENA compositor reference; upstream lineage retained |
+| [home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) | External Guix Home integration reference; upstream lineage retained |
 
 The Corpus is the shared constitutional source of record, not a mirror of every specialist document. Specialist details remain in their owning repositories. Public website copy is a view of approved facts, not a second authority for technical or commercial policy.
 
