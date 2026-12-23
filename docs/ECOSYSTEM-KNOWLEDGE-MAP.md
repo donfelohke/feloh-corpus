@@ -31,8 +31,8 @@ WARENA-maintained source forks:
 | [Gallery](https://github.com/donfelohke/Gallery) | Asset rights, permissions, approval and provenance | Approved assets only |
 | [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | Public NAKEBUSEN website and enquiry paths | Public implementation; deployment verified separately |
 | [donfelohke](https://github.com/donfelohke/donfelohke) | Public identity, portfolio and repository navigation | Curated profile |
-| [dwl-guile](https://github.com/donfelohke/dwl-guile) | Maintained upstream-derived Guile-configurable Wayland compositor fork | Experimental / secondary research track |
-| [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) | Guix Home service integration for dwl-guile | WIP; distinct from X11 WM-NG and desktop sessions |
+| [dwl-guile](https://github.com/engstrand-config/dwl-guile) | External Guile-configurable Wayland compositor project | Experimental / secondary research track |
+| [home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) | Guix Home service integration for dwl-guile | WIP; distinct from X11 WM-NG and desktop sessions |
 
 ## Domain questions
 
