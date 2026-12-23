@@ -66,8 +66,8 @@ Ancient/medieval histories; precolonial systems; colonialism; enslavement (trans
 **Status:** RESEARCH
 
 ### T-03 · Black nationalism & liberation
-Pan-Africanism; African/Black nationalism and internationalism; anti-colonial movements; self-determination; sovereignty; political/economic/cultural/intellectual liberation; continental integration; liberation philosophies; contemporary movements.  
-**Status:** RESEARCH · **Related:** #NotYetUhuru
+Pan-Africanism; African/Black nationalism and internationalism; anti-colonial movements; self-determination; sovereignty; political/economic/cultural/intellectual liberation; continental integration; liberation philosophies; contemporary movements; regional institutions and collective agency.  
+**Status:** RESEARCH · **Related:** #NotYetUhuru · **Docs:** [Agenda 2063–EAC–CARICOM comparison](research/REGIONAL-INTEGRATION-COLLECTIVE-SOVEREIGNTY-AGENDA-2063-EAC-CARICOM-2026-12-23.md)
 
 ### T-04 · Black ingenuity & knowledge
 Science, mathematics, astronomy, medicine, engineering, architecture, agriculture, metallurgy, navigation, computing; inventions; indigenous technologies; knowledge transmission; inventors, scientists, engineers, entrepreneurs, institutions; contemporary innovation ecosystems.  
@@ -118,20 +118,20 @@ Geopolitics; multipolarity; trade and finance; energy; food; technology and AI c
 **Status:** PROPOSED / standing cycle
 
 ### T-14 · Africa today
-AU and RECs (EAC, IGAD, ECOWAS, SADC, COMESA); political economy; industrialisation; infrastructure; energy; agriculture; mining; debt; monetary sovereignty; education; health; digital sovereignty; youth; urbanisation; land; security; democracy; diaspora; African futures.  
-**Status:** PROPOSED · Eight-domain frame in programme master
+AU and RECs (EAC, IGAD, ECOWAS, SADC, COMESA); Agenda 2063 and AfCFTA; AU–REC coordination; regional treaty implementation; political economy; industrialisation; infrastructure; energy; agriculture; mining; debt; monetary sovereignty; education; health; digital sovereignty; youth; urbanisation; land; security; democracy; diaspora; African futures.  
+**Status:** PROPOSED · Eight-domain frame in programme master · **Docs:** [Regional integration comparison](research/REGIONAL-INTEGRATION-COLLECTIVE-SOVEREIGNTY-AGENDA-2063-EAC-CARICOM-2026-12-23.md)
 
 ### T-15 · Kenya & East Africa
-Kenyan history (precolonial–present); constitution and devolution; political economy; land; public finance; debt; accountability; elections; Turkana, Lodwar/Kanamkemer, Eldoret/Uasin Gishu; regional trade; international relations.  
-**Status:** RESEARCH · **Docs:** Kenya 50-claims; #NotYetUhuru; Kenya Decolonisation pillars
+Kenyan history (precolonial–present); constitution and devolution; political economy; land; public finance; debt; accountability; elections; Turkana, Lodwar/Kanamkemer, Eldoret/Uasin Gishu; EAC/Jumuiya treaty obligations; regional trade, mobility and infrastructure; international relations.  
+**Status:** RESEARCH · **Docs:** Kenya 50-claims; #NotYetUhuru; Kenya Decolonisation pillars; [EAC–CARICOM comparison](research/REGIONAL-INTEGRATION-COLLECTIVE-SOVEREIGNTY-AGENDA-2063-EAC-CARICOM-2026-12-23.md)
 
 ### T-16 · United Nations & global governance
-UN system; Security Council and veto; ICJ/ICC; agencies; peacekeeping; Global South representation; reform proposals; multilateralism and alternatives.  
-**Status:** PROPOSED
+UN system; Security Council and veto; ICJ/ICC; agencies; peacekeeping; Global South representation; reform proposals; multilateralism and alternatives; regional courts and treaty-enforcement systems.  
+**Status:** PROPOSED · **Cross-ref:** [EACJ / CCJ comparison](research/REGIONAL-INTEGRATION-COLLECTIVE-SOVEREIGNTY-AGENDA-2063-EAC-CARICOM-2026-12-23.md)
 
 ### T-17 · Political economy & development
-Capital, class, labour, production, distribution; industrial and trade policy; public finance; debt; FDI; dependency theory; economic sovereignty; cooperatives; informal economies; entrepreneurship.  
-**Status:** RESEARCH
+Capital, class, labour, production, distribution; industrial and trade policy; public finance; debt; FDI; dependency theory; economic sovereignty; cooperatives; informal economies; entrepreneurship; regional value chains and distributional outcomes.  
+**Status:** RESEARCH · **Cross-ref:** [Agenda 2063–EAC–CARICOM comparison](research/REGIONAL-INTEGRATION-COLLECTIVE-SOVEREIGNTY-AGENDA-2063-EAC-CARICOM-2026-12-23.md)
 
 ---
 
@@ -298,7 +298,7 @@ These stay **individually identifiable**; they are not extra disciplines.
 | D-54 | African political economy | RESEARCH |
 | D-55 | Africa Today & the World Today | PROPOSED |
 | D-56 | United Nations reform | PROPOSED |
-| D-57 | African sovereignty & continental integration | RESEARCH |
+| D-57 | [African sovereignty & continental integration — Agenda 2063, EAC/Jumuiya and CARICOM comparison](research/REGIONAL-INTEGRATION-COLLECTIVE-SOVEREIGNTY-AGENDA-2063-EAC-CARICOM-2026-12-23.md) | RESEARCH / INITIAL COMPARATIVE BASELINE |
 | D-58 | Neocolonialism & institutional dependency | RESEARCH |
 | D-59 | Black wealth, capital & enterprise | RESEARCH |
 | D-60 | Indigenous knowledge & intellectual sovereignty | RESEARCH |
@@ -418,4 +418,17 @@ These records extend existing topics and do not create new taxonomy IDs:
 - **T-01 / T-02 / T-03 / T-14 / T-15 / T-16 / T-17:** [World History and African Heritage programme](research/WORLD-HISTORY-AFRICAN-HERITAGE-PROGRAMME-CHARTER.md).
 - **T-13 / T-14 / T-15 / T-16 / T-17:** [World Today and Africa Today atlas](world-africa-today/README.md).
 
-No new topic or dossier identifiers are introduced by this navigation update. See the [integration register](research/RESEARCH-ATLAS-RECONCILIATION-2026-12-21.md) for evidence controls and remaining gates.
+No new topic or dossier identifiers are introduced by this navigation update. D-57 remains the canonical dossier for African sovereignty and continental integration; CARICOM is an external comparative case, not a new African topic. See the [integration register](research/RESEARCH-ATLAS-RECONCILIATION-2026-12-21.md) for evidence controls and remaining gates.
+
+
+## Regional integration comparative baseline · 23 December 2026
+
+The [Regional Integration and Collective Sovereignty dossier](research/REGIONAL-INTEGRATION-COLLECTIVE-SOVEREIGNTY-AGENDA-2063-EAC-CARICOM-2026-12-23.md) extends existing topics without creating a parallel taxonomy:
+
+- **T-03:** Pan-Africanism, African self-determination and regional solidarity.
+- **T-14 / D-57:** Agenda 2063, AU–REC coordination, African sovereignty and continental integration.
+- **T-15:** EAC/Jumuiya, Kenya's regional treaty obligations, mobility and infrastructure.
+- **T-16 / T-36:** regional courts, treaty interpretation, legal accountability and institutional authority.
+- **T-17:** regional trade, productive capacity, value chains and distributional outcomes.
+
+The dossier is an initial comparative baseline, not a performance ranking. It records a mismatch between two EAC population figures published by EAC institutions and leaves the denominator unresolved. The CARICOM Enhanced Cooperation example is bounded to four participating states; it is not universal Community-wide free movement.
