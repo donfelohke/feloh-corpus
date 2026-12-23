@@ -253,3 +253,85 @@ Do not report an action complete because a file was created. Completion requires
 
 **Programme principle:** one coherent ecosystem, ten repositories, clear authority boundaries, evidence before claims, human control over consequential changes.  
 **NAKEBUSEN · WARENA POWERED · GRACE · GRIT · GLORY.**
+
+
+---
+
+## Progress update — 22 December 2026 · eight-owned-repository verification
+
+This update supersedes the 16 December PR and workflow snapshots above where current evidence differs. It does not erase historical decisions or convert incomplete audits into completed work.
+
+### 1. Current owned-repository inventory and workflow snapshot
+
+The account-owned portfolio currently contains eight public repositories. The following are the latest observed main-branch commits and workflow outcomes in this review:
+
+| Repository | Main commit | Latest observed validation |
+|---|---|---|
+| Public website | `be4af774` | Static site validation PASS; site checks PASS; GitHub Pages deploy PASS |
+| Profile README | `bba583be` | Documentation-link validation PASS |
+| Gallery | `2a922fba` | Gallery governance baseline PASS |
+| FELOH Corpus | `b16b20e3` | Knowledge-base validation PASS; ecosystem link-integrity check FAIL |
+| NAKEBUSEN | `b47dd632` | Repository baseline PASS |
+| WARENA | `f41e1725` | Repository baseline PASS |
+| GENJE | `e4ac24b8` | Repository baseline PASS |
+| IKAI | `1cc52e0f` | Validation and build PASS |
+
+Evidence:
+- Website [static validation](https://github.com/donfelohke/donfelohke.github.io/actions/runs/50979168009), [site checks](https://github.com/donfelohke/donfelohke.github.io/actions/runs/50979167986) and [Pages deployment](https://github.com/donfelohke/donfelohke.github.io/actions/runs/50979167948) succeeded on main commit `be4af774`.
+- Profile [documentation-link validation](https://github.com/donfelohke/donfelohke/actions/runs/50874497964) succeeded.
+- Gallery [governance validation](https://github.com/donfelohke/Gallery/actions/runs/50874488023) succeeded.
+- Corpus [knowledge-base validation](https://github.com/donfelohke/feloh-corpus/actions/runs/50881603339) succeeded. Its [ecosystem link-integrity run](https://github.com/donfelohke/feloh-corpus/actions/runs/50881603295) failed in the cross-repository Markdown/HTML/Org link-check step. All repository checkouts and the IKAI portal build succeeded. Exact failing-link output has not yet been recovered; root cause remains **UNKNOWN**. The subsequent PR #190 ecosystem link-integrity run passed on the current PR head, so the main-branch failure was not reproduced in this PR validation. Confirm the workflow passes again after merge; do not weaken or bypass the checker.
+- NAKEBUSEN [repository validation](https://github.com/donfelohke/NAKEBUSEN/actions/runs/50874478394) succeeded.
+- WARENA [repository validation](https://github.com/donfelohke/WARENA/actions/runs/50874449749) succeeded.
+- GENJE [repository validation](https://github.com/donfelohke/Genje/actions/runs/50875959930) succeeded.
+- IKAI [validation/build](https://github.com/donfelohke/Ikai/actions/runs/50874469427) succeeded.
+
+A successful baseline workflow establishes only the checks that workflow actually runs. It is not a full security, dependency, licence, runtime, hardware, research-quality or release audit.
+
+### 2. Website change and release disposition
+
+- PR #348 merged on 22 December and removed the decorative terminal prompt before the F3L0H identity. The current header preserves `F3L0H`, `@donfelohke` and `#HisGenjeness`.
+- PR #347 was closed as a duplicate of merged PR #348.
+- PR #344 was closed as stale/superseded after its branch fell nine commits behind current main.
+- [PR #351](https://github.com/donfelohke/donfelohke.github.io/pull/350) is the replacement candidate, rebuilt from current main. It keeps WhatsApp primary, adds direct Call and Plan your visit actions, adds quick links to services, portfolio and independent-works support, and makes the four existing maturity-labelled project records visible. The independent-works support/payment panel remains collapsed; its M-PESA instructions remain separate from NAKEBUSEN service payments. PR #351 is not merged or deployed.
+- Current main's static, site-check and Pages workflows pass. A fresh public text extraction reflects current page content, but text extraction is not real-browser acceptance.
+- Website issues [#187](https://github.com/donfelohke/donfelohke.github.io/issues/187) and [#35](https://github.com/donfelohke/donfelohke.github.io/issues/35) remain open. #187 is the single release-acceptance gate for live-page and real-browser QA.
+
+### 3. Specialist repository and ownership boundaries
+
+The reviewed README/front-door records remain coherent:
+- NAKEBUSEN is the sole commercial transaction practice; Eldoret is its current operating base and Lodwar/Kanamkemer is provenance.
+- WARENA owns systems engineering and infrastructure; it is not a separate checkout.
+- GENJE owns creative expression and authorship; research protocols are not claims of completed parsers, benchmarks or production systems.
+- IKAI remains research/work in progress, not a released product or service.
+- FELOH Corpus remains the shared governance, evidence and navigation source; specialist repositories retain authority over their own records.
+- Gallery governs asset rights, consent, provenance and publication approval; asset presence is not publication permission.
+- The profile README remains the secondary discovery surface, with the public website as the primary audience-facing entry point.
+
+The two Guile repositories (`engstrand-config/dwl-guile` and `engstrand-config/home-service-dwl-guile`) are external upstream references, not account-owned portfolio repositories. They remain in the wider ten-source programme for provenance, licence, reproducible-build and runtime review. No external repository was modified in this pass.
+
+### 4. Open work and next actions
+
+| Priority | Action | Acceptance evidence |
+|---|---|---|
+| P0 | Confirm the Corpus ecosystem link-integrity baseline remains green on main | PR #190 link-check passes; repeat the check after merge and investigate only if the main-branch failure recurs |
+| P0 | Review PR #351 | All PR workflows pass; diff reviewed against current main; no service, price, location, support or identity regressions |
+| P0 | Complete website release QA | Clean browser, desktop/mobile, keyboard, screen-reader, focus, contrast, reduced-motion/transparency and CTA handoff evidence tied to deployed commit |
+| P1 | Complete source-level audits across owned repositories | Dated evidence for source, licence, dependencies, tests, runtime claims, research maturity and maintenance risks |
+| P1 | Review both external Guile repositories | Upstream revision, local delta, licence, pinned inputs, reproducible build, activation/runtime and rollback evidence |
+| P1 | Prepare GitHub account metadata pack | Exact profile bio, descriptions, topics and pin order; owner-applied settings verified separately |
+
+### 5. Current PR/issue queue
+
+- Website PR #351: open; current candidate, checks and human QA pending.
+- Website PR #344: closed, superseded by #351.
+- Website PR #347: closed, duplicate of merged #348.
+- Website issues #187 and #35: open; #187 remains the release gate.
+- Corpus issue #78: open programme index; this dated update records the current snapshot.
+- No open PRs or issues were returned for NAKEBUSEN, WARENA, GENJE, IKAI, Gallery or the profile repository in this review.
+
+### 6. Explicit limitations
+
+This pass verified public repository inventory, main-branch README/front-door content, open PR/issue queues and latest observed workflow runs. It did not complete a full recursive code/security audit, independent research fact-check, real hardware/runtime test, human Kiswahili review, real-browser accessibility test or manual GitHub account-settings change. The exact Corpus link-check failure remains unresolved. Statuses must be refreshed before merge or release decisions.
+
+**Operating rule:** improve all eight owned repositories coherently, but change only where evidence identifies a real gap. Preserve upstream ownership, dated provenance, specialist authority and human approval gates.
