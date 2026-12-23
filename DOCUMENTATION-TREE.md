@@ -209,3 +209,10 @@ The following current records extend the research map. Their status is stated in
 - `docs/FELOH-EVERYTHING-THUS-FAR-RESEARCH-AND-REPOSITORY-CONSOLIDATION-2026-12-06.md` — dated historical audit snapshot, not current repository/PR inventory.
 - `docs/research/african-economic-sovereignty/README.md` and comparative assessment — African economic sovereignty research workstream.
 - `research/bibliography/master-bibliography.md` — annotated bibliography, including the Africa justice / sovereignty source tranche.
+
+
+## 19. Regional integration and collective sovereignty · 23 December 2026
+
+- [Regional Integration and Collective Sovereignty — Agenda 2063, Jumuiya and CARICOM](docs/research/REGIONAL-INTEGRATION-COLLECTIVE-SOVEREIGNTY-AGENDA-2063-EAC-CARICOM-2026-12-23.md) — D-57 comparative institutional baseline, including AU–REC architecture, EAC/Jumuiya treaty stages, CARICOM/CSME, regional courts, free movement, source register and bounded claim ledger.
+- Topic authority: T-03, T-14, T-15, T-16, T-17 and T-36. D-57 remains the existing canonical dossier; no new topic ID, repository or practice domain is created.
+- Evidence boundary: official instruments and institutional descriptions establish mandates and stated targets, not outcomes. EAC population figures remain unreconciled; CARICOM Enhanced Cooperation findings are limited to four participating states.
