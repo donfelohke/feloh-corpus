@@ -239,3 +239,5 @@ The linked documents are proposed research/validation work. They do not claim th
 
 - [Kenya & Africa — Power, People and Sovereignty Research Update](KENYA-AFRICA-POWER-PEOPLE-SOVEREIGNTY-RESEARCH-UPDATE-2026-12-23.md) — integrated layer for Kenya, Raila Odinga / Second Liberation, state operations, public finance, civic power and 2027 electoral administration; Martin Kimani and Sudan; Mahama and Ghana; Traoré and Burkina Faso; AES; external relationships and regional institutions. RESEARCH / INTEGRATED WORKING SYNTHESIS.
 - Evidence intake: SRC-POPSOV-20261223-001–014 in [source-register.md](source-register.md); CLM-POPSOV-20261223-001–011 in [claim-register.md](claim-register.md).
+
+- [Regional Integration and Collective Sovereignty — Agenda 2063, Jumuiya and CARICOM](research/REGIONAL-INTEGRATION-COLLECTIVE-SOVEREIGNTY-AGENDA-2063-EAC-CARICOM-2026-12-23.md) — D-57 comparative institutional baseline with source and claim registers.
