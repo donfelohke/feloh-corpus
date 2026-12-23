@@ -335,3 +335,97 @@ The two Guile repositories (`engstrand-config/dwl-guile` and `engstrand-config/h
 This pass verified public repository inventory, main-branch README/front-door content, open PR/issue queues and latest observed workflow runs. It did not complete a full recursive code/security audit, independent research fact-check, real hardware/runtime test, human Kiswahili review, real-browser accessibility test or manual GitHub account-settings change. The exact Corpus link-check failure remains unresolved. Statuses must be refreshed before merge or release decisions.
 
 **Operating rule:** improve all eight owned repositories coherently, but change only where evidence identifies a real gap. Preserve upstream ownership, dated provenance, specialist authority and human approval gates.
+
+
+---
+
+## Progress update — 23 December 2026 · account-wide audit and documentation consolidation
+
+This dated update supersedes older live-state snapshots above where current evidence differs. Historical entries remain for provenance; do not treat their PR queues, workflow states or dates as current.
+
+### Verified account inventory
+
+The current @donfelohke owned public portfolio contains eight repositories: `donfelohke`, `donfelohke.github.io`, `NAKEBUSEN`, `WARENA`, `Genje`, `Ikai`, `feloh-corpus` and `Gallery`. All eight report `main` as their default branch. This is a naming/inventory observation, not evidence that branch protection, CI or release governance is uniformly configured.
+
+The two repositories `engstrand-config/dwl-guile` and `engstrand-config/home-service-dwl-guile` remain external references, not owned repositories.
+
+### Current open authored pull requests
+
+The account-wide open-PR search initially returned three items. Four documentation PRs were then created by this audit. The current seven-item queue is:
+
+| Repository | PR | Subject | Disposition |
+|---|---:|---|---|
+| `donfelohke` | [#51](https://github.com/donfelohke/donfelohke/pull/51) | Improve GitHub profile clarity and portfolio navigation | Open; presentation-only; documentation-link workflow passed; rendered/mobile review remains |
+| `Genje` | [#71](https://github.com/donfelohke/Genje/pull/71) | Docs: consolidate GENJE portfolio navigation | Open; README-only; repository baseline workflow passed |
+| `Ikai` | [#68](https://github.com/donfelohke/Ikai/pull/68) | Docs: consolidate IKAI research README navigation | Open; README-only; validation in progress at last poll |
+| `Gallery` | [#45](https://github.com/donfelohke/Gallery/pull/45) | Docs: consolidate Gallery asset-governance README | Open; README-only; governance validation passed |
+| `feloh-corpus` | [#196](https://github.com/donfelohke/feloh-corpus/pull/196) | Docs: refresh FELOH execution register from 23 Dec audit | Open; register update; no pull-request workflow run returned at last poll |
+| `feloh-corpus` | [#194](https://github.com/donfelohke/feloh-corpus/pull/194) | Research: integrate Kenya–Africa power, people and sovereignty | Open; research review required; not merged in this audit |
+| `feloh-corpus` | [#191](https://github.com/donfelohke/feloh-corpus/pull/191) | Research: compare Agenda 2063, EAC/Jumuiya and CARICOM | Open; research review required; not merged in this audit |
+
+Do not merge, close or rebase these PRs based on age or title. Review full diffs, source quality, overlap, current base, checks and acceptance evidence first.
+
+### Front-door and policy review
+
+The eight repository READMEs were sampled. All eight have a `SECURITY.md`; this confirms file presence only, not that private vulnerability reporting is enabled or that every reporting route has been tested. The specialist roles and commercial authority boundaries remain consistent in the reviewed front doors.
+
+The current documentation improvement pass removes repeated portfolio-system and public-presentation sections from the GENJE, IKAI and Gallery READMEs. Their specialist material remains in place; cross-repository navigation points to the canonical portfolio system and operating guide. These changes are proposed in separate focused pull requests and are not yet merged.
+
+### Verified gaps and audit limits
+
+- The Corpus execution register contained a 16 December snapshot and a 22 December update. The dated queue and historical status sections must be read as snapshots, not live state.
+- GENJE, IKAI and Gallery contained duplicated cross-repository presentation text at the end of their READMEs; consolidation is proposed without changing specialist authority.
+- A complete technical audit remains outstanding: workflow definitions and run histories, branch protection/rulesets, licence and dependency coverage, release/tag practice, issue triage, security feature settings and rendered mobile profile review have not all been verified in this pass.
+- README and SECURITY.md presence does not establish code quality, security posture, legal compliance, release readiness or operational deployment.
+
+### Next acceptance gates
+
+| Priority | Action | Acceptance evidence |
+|---|---|---|
+| P0 | Review profile PR #51 | Current diff, link checks, rendered desktop/mobile profile and explicit merge decision |
+| P0 | Review README consolidation PRs | Specialist content retained, duplicate sections removed, relative links resolved, diff reviewed |
+| P0 | Review Corpus PRs #194 and #191 | Evidence/source review, overlap reconciliation, current checks and explicit disposition |
+| P1 | Complete technical repository audit | Per-repository workflow/run evidence, branch governance, licence, dependencies, releases/tags and security settings recorded |
+| P1 | Refresh issue #78 and programme queue | Current issue/PR references, owner, blocker, next action and acceptance criteria |
+| P1 | Prepare profile metadata and pins | Exact bio, repository descriptions/topics and proposed pin order; account-level changes verified separately by owner |
+
+**Reporting rule:** distinguish inspected source from executed tests, file presence from enabled controls, merged commits from deployed outputs, and research proposals from demonstrated results. Preserve specialist authority, upstream attribution and human approval gates. **ONLY NAKEBUSEN TRANSACTS.**
+
+
+---
+
+## Follow-up verification — 23 December 2026 · workflow, repository metadata and licence-file sampling
+
+This follow-up records evidence obtained after the initial 23 December snapshot above. It supersedes the earlier workflow states where they differ.
+
+### Pull-request workflow results
+
+The following pull-request head commits were checked directly. All listed workflow runs completed successfully:
+
+| Repository / PR | Head commit | Workflow results |
+|---|---|---|
+| `donfelohke` #51 | `11347351` | Documentation link validation — PASS |
+| `Genje` #71 | `ed6bd199` | Repository baseline — PASS |
+| `Ikai` #68 | `91c1a402` | IKAI validation and build — PASS |
+| `Gallery` #45 | `cf294a8b` | Gallery governance baseline — PASS |
+| `feloh-corpus` #196 | `e33fb4ac` | Ecosystem link integrity — PASS; knowledge-base documentation validation — PASS |
+| `feloh-corpus` #194 | `dabd6975` | Ecosystem link integrity — PASS; knowledge-base documentation validation — PASS |
+| `feloh-corpus` #191 | `dab0880d` | Ecosystem link integrity — PASS; knowledge-base documentation validation — PASS |
+
+A successful workflow is evidence only for the jobs and checks actually executed. It does not constitute human research review, rendered UI review, security assessment, or deployment proof.
+
+### Repository metadata and root licence-file sample
+
+GitHub repository metadata was retrieved for all eight owned public repositories. All eight report `main` as the default branch, are public and unarchived, and expose merge-commit, squash and rebase merge methods. Auto-merge is disabled on all eight.
+
+A root-path `LICENSE` file was retrieved successfully from seven repositories: `donfelohke.github.io`, `NAKEBUSEN`, `WARENA`, `Genje`, `Ikai`, `feloh-corpus` and `Gallery`. Each returned text begins with the GNU General Public License, version 3. The root-path lookup for `donfelohke` returned HTTP 404. This is a file-presence and text sample only: it does not establish complete licensing of every file, asset, dataset, dependency or contribution, nor does it determine whether the profile repository is intentionally unlicensed. That question remains open for owner review.
+
+### Repository-control limitations
+
+The metadata response does not expose branch-protection rules, repository rulesets, required status checks, signed-commit enforcement, secret scanning, code scanning, Dependabot configuration, private vulnerability reporting, or release/tag policy. These controls remain **NOT VERIFIED**; do not infer they are disabled or enabled from this response. The presence of `SECURITY.md` in a repository likewise does not prove that GitHub private vulnerability reporting is enabled or tested.
+
+### Current authored open-PR queue
+
+Seven authored PRs were confirmed open at this follow-up: profile #51; GENJE #71; IKAI #68; Gallery #45; Corpus #196, #194 and #191. The PR #196 description's earlier reference to three open PRs is stale and must be corrected to seven. All seven remain unmerged and mergeable in the observed metadata.
+
+**Disposition:** workflow gates are green. The five documentation PRs remain subject to complete diff and rendered-view review; Corpus research PRs #194 and #191 remain subject to substantive source, claim and overlap review. No PR was merged by this audit.
