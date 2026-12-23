@@ -15,8 +15,8 @@ feloh-corpus                    ← shared canon, evidence, governance
 └── Gallery                       approved assets, rights and provenance
 
 External engineering references (not FELOH-owned):
-├── dwl-guile                     Guile-configurable Wayland compositor fork
-└── home-service-dwl-guile        Guix Home service fork for dwl-guile
+├── dwl-guile                     External Guile-configurable Wayland compositor
+└── home-service-dwl-guile        External Guix Home integration project
 ```
 
 ## Repository responsibilities
