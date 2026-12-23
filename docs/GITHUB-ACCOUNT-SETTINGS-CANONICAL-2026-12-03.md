@@ -1,6 +1,6 @@
 # GitHub account and repository metadata — canonical settings
 
-**Review date:** 3 December 2026  
+**Review date:** 23 December 2026  
 **Status:** COPY-READY MANUAL SETTINGS; not yet applied to account metadata  
 **Programme:** [Coordinated revamp issue #78](https://github.com/donfelohke/feloh-corpus/issues/78)
 
@@ -34,7 +34,7 @@ Use **F3L0H 🇰🇪** as the public display identity and **@donfelohke** as the
 
 Keep Gallery and the two Guile engineering repositories discoverable in the repository list, but do not displace the six primary destinations.
 
-## 3. Repository descriptions — copy-ready
+## 3. Repository descriptions — eight owned repositories
 
 | Repository | Description |
 |---|---|
@@ -46,14 +46,17 @@ Keep Gallery and the two Guile engineering repositories discoverable in the repo
 | `Genje` | GENJE ZA WARENA: Genge-rooted sound, livecoding, music, movement and creative technology |
 | `Gallery` | Governed creative and research archive for asset provenance, rights, consent and publication |
 | `donfelohke` | F3L0H profile README and public index of the FELOH ecosystem |
-| `dwl-guile` | Guile-configurable dwl Wayland compositor research and GNU/Linux desktop engineering |
-| `home-service-dwl-guile` | GNU Guix Home service for configuring dwl-guile with Guile Scheme |
 
 Descriptions state purpose and maturity without claiming production readiness, certification or unsupported capabilities.
 
-## 4. Repository topics — recommended, not keyword stuffing
+The two Guile projects are **external references**, not account-owned repositories. Do not apply @donfelohke repository descriptions or imply account-level ownership:
 
-Add only topics supported by the repository's current content.
+- [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) — external Guile-configurable Wayland compositor.
+- [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) — external Guix Home integration.
+
+## 4. Repository topics — eight owned repositories only
+
+Add only topics supported by each repository's current content.
 
 | Repository | Topics |
 |---|---|
@@ -65,8 +68,8 @@ Add only topics supported by the repository's current content.
 | GENJE | `genge`, `livecoding`, `algorithmic-music`, `movement`, `choreography`, `creative-technology` |
 | Gallery | `digital-archive`, `asset-provenance`, `rights-management`, `consent`, `curation` |
 | Profile | `profile-readme`, `portfolio` |
-| dwl-guile | `wayland`, `dwl`, `guile`, `scheme`, `linux`, `compositor` |
-| Home service | `guix`, `guix-home`, `guile`, `scheme`, `wayland`, `dwl` |
+
+External Guile repositories retain their owners' own metadata and topics. No description or topic changes to those repositories are authorised by this guide.
 
 ## 5. Homepage URL policy
 
@@ -103,8 +106,8 @@ The connected GitHub integration used for this programme can update repository f
 |---|---|
 | Profile copy and field values approved | COPY READY |
 | Six-repository pin order | COPY READY |
-| Ten repository descriptions | COPY READY |
-| Ten topic sets | RECOMMENDED; apply only relevant topics |
+| Eight owned-repository descriptions | COPY READY |
+| Eight owned-repository topic sets | RECOMMENDED; apply only relevant topics |
 | Homepage URL policy | DEFINED |
 | Account fields applied | MANUAL ACTION PENDING |
 | Pins applied | MANUAL ACTION PENDING |
