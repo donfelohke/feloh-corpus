@@ -51,8 +51,8 @@ The authenticated repository inventory returned ten repositories owned by `@donf
 | [Gallery](https://github.com/donfelohke/Gallery) | Asset provenance, rights, consent, integrity, curation and approval | README and docs index define asset manifest, curation queue and publication gates | Not a public CDN, portfolio or fifth practice domain |
 | [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | Public website | README describes the bilingual, static, NAKEBUSEN-first public entry and commercial hierarchy | Public copy must follow NAKEBUSEN approved facts; no IKAI public site |
 | [donfelohke](https://github.com/donfelohke/donfelohke) | GitHub profile and portfolio navigation | README identifies the founder and routes to the practices and public home | Index only; specialist documentation remains in canonical repositories |
-| [dwl-guile](https://github.com/donfelohke/dwl-guile) | Supporting WARENA compositor engineering project | README documents project scope, dependencies, build limitations and validation requirements | Not a separate desktop distribution or practice domain |
-| [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) | Supporting GNU Guix Home service integration | README documents installation, upstream attribution, Guix provenance and validation requirements | Preserve upstream identity and licence obligations |
+| [dwl-guile](https://github.com/engstrand-config/dwl-guile) | Supporting WARENA compositor engineering project | README documents project scope, dependencies, build limitations and validation requirements | Not a separate desktop distribution or practice domain |
+| [home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) | Supporting External GNU Guix Home integration project | README documents installation, upstream attribution, Guix provenance and validation requirements | Preserve upstream identity and licence obligations |
 
 ### 3.1 Cross-repository quality finding
 
