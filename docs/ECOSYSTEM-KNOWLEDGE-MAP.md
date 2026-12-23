@@ -14,7 +14,7 @@ feloh-corpus                    ← shared canon, evidence, governance
 ├── Ikai                          reflective-compute research (WIP)
 └── Gallery                       approved assets, rights and provenance
 
-WARENA-maintained source forks:
+External engineering references (not FELOH-owned):
 ├── dwl-guile                     Guile-configurable Wayland compositor fork
 └── home-service-dwl-guile        Guix Home service fork for dwl-guile
 ```
