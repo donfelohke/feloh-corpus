@@ -32,7 +32,7 @@ Use **F3L0H 🇰🇪** as the public display identity and **@donfelohke** as the
 5. [Ikai](https://github.com/donfelohke/Ikai) — reflective-computing research; R&D / WIP.
 6. [Genje](https://github.com/donfelohke/Genje) — GENJE ZA WARENA creative practice.
 
-Keep Gallery and the two Guile engineering repositories discoverable in the repository list, but do not displace the six primary destinations.
+Keep Gallery discoverable in the owned-repository list. Link to the two external Guile projects from WARENA documentation; they are not entries in the @donfelohke owned-repository list.
 
 ## 3. Repository descriptions — eight owned repositories
 
