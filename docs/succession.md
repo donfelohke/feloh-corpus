@@ -1,5 +1,8 @@
 # Stewardship and Succession
 
+**Institutional relationship:** This file remains the practical handover checklist. The proposed constitutional framework is in [CHARTER.md](../CHARTER.md), with the future-ready stewardship policy in [STEWARDSHIP-AND-CONTINUITY.md](STEWARDSHIP-AND-CONTINUITY.md). Those instruments are proposed until ratified; this checklist does not imply that successors or stewards have been appointed.
+
+
 ## Objective
 
 The corpus should remain understandable, maintainable, and useful beyond the availability of any single founder or contributor. Succession is a practice of transferring context and authority, not merely handing over credentials.
