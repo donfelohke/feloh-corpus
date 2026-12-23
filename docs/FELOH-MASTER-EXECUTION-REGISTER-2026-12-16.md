@@ -355,11 +355,11 @@ The account-wide open-PR search initially returned three items. Four documentati
 
 | Repository | PR | Subject | Disposition |
 |---|---:|---|---|
-| `donfelohke` | [#51](https://github.com/donfelohke/donfelohke/pull/51) | Improve GitHub profile clarity and portfolio navigation | Open; presentation-only; link validation passed; rendered/mobile review remains |
-| `Genje` | [#71](https://github.com/donfelohke/Genje/pull/71) | Docs: consolidate GENJE portfolio navigation | Open; README-only; repository validation running |
-| `Ikai` | [#68](https://github.com/donfelohke/Ikai/pull/68) | Docs: consolidate IKAI research README navigation | Open; README-only; validation queued |
+| `donfelohke` | [#51](https://github.com/donfelohke/donfelohke/pull/51) | Improve GitHub profile clarity and portfolio navigation | Open; presentation-only; documentation-link workflow passed; rendered/mobile review remains |
+| `Genje` | [#71](https://github.com/donfelohke/Genje/pull/71) | Docs: consolidate GENJE portfolio navigation | Open; README-only; repository baseline workflow passed |
+| `Ikai` | [#68](https://github.com/donfelohke/Ikai/pull/68) | Docs: consolidate IKAI research README navigation | Open; README-only; validation in progress at last poll |
 | `Gallery` | [#45](https://github.com/donfelohke/Gallery/pull/45) | Docs: consolidate Gallery asset-governance README | Open; README-only; governance validation passed |
-| `feloh-corpus` | [#196](https://github.com/donfelohke/feloh-corpus/pull/196) | Docs: refresh FELOH execution register from 23 Dec audit | Open; register update; workflows running |
+| `feloh-corpus` | [#196](https://github.com/donfelohke/feloh-corpus/pull/196) | Docs: refresh FELOH execution register from 23 Dec audit | Open; register update; no pull-request workflow run returned at last poll |
 | `feloh-corpus` | [#194](https://github.com/donfelohke/feloh-corpus/pull/194) | Research: integrate Kenya–Africa power, people and sovereignty | Open; research review required; not merged in this audit |
 | `feloh-corpus` | [#191](https://github.com/donfelohke/feloh-corpus/pull/191) | Research: compare Agenda 2063, EAC/Jumuiya and CARICOM | Open; research review required; not merged in this audit |
 
