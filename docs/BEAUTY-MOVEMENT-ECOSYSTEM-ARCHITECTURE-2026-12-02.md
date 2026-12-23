@@ -209,7 +209,7 @@ No hardware installation, production deployment, fieldwork, clinical evaluation,
 - [Gallery](https://github.com/donfelohke/Gallery) owns asset rights, consent, attribution, integrity and publication approval.
 - [Public website](https://donfelohke.github.io/) remains a NAKEBUSEN-first, bilingual commercial entry; it is not the full ecosystem portal.
 - [GitHub profile](https://github.com/donfelohke) is a concise public index, not the constitutional source of record.
-- [dwl-guile](https://github.com/donfelohke/dwl-guile) and [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) remain supporting WARENA engineering projects.
+- [dwl-guile](https://github.com/engstrand-config/dwl-guile) and [home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) remain supporting WARENA engineering projects.
 - FELOH Corpus governs shared identity, terminology, evidence, provenance and cross-project relationships.
 
 ## 11. Decisions still open

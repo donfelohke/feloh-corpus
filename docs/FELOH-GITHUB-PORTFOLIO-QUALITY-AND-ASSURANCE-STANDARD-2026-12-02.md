@@ -20,8 +20,8 @@ Make the public GitHub presence coherent, discoverable, trustworthy, usable and 
 | [GENJE](https://github.com/donfelohke/Genje) | Creative, musical, movement and embodied practice |
 | [Gallery](https://github.com/donfelohke/Gallery) | Asset provenance, consent, rights and curation |
 | [F3L0H profile](https://github.com/donfelohke) | Public identity and curated discovery |
-| [dwl-guile](https://github.com/donfelohke/dwl-guile) | Guile-configurable dwl engineering artefact |
-| [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) | GNU Guix Home integration |
+| [dwl-guile](https://github.com/engstrand-config/dwl-guile) | Guile-configurable dwl engineering artefact |
+| [home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) | GNU Guix Home integration |
 
 **GRACE · GRIT · GLORY. ONLY NAKEBUSEN TRANSACTS.** NAKEBUSEN owns customer transactions; WARENA enables; IKAI researches integration; GENJE creates and embodies; Gallery governs assets; FELOH authors and stewards the corpus. Never turn research or supporting repositories into implied customer offers.
 
@@ -104,7 +104,7 @@ This document establishes the shared quality bar and portfolio map. It does not 
 
 ## Documentation record standard · 6 December 2026
 
-This section governs new and materially revised documentation across all ten repositories. It is a common minimum, not a requirement to rewrite every historical file or impose identical structures on different disciplines.
+This section governs new and materially revised documentation across eight owned repositories, with external references governed by provenance and licence checks. It is a common minimum, not a requirement to rewrite every historical file or impose identical structures on different disciplines.
 
 ### 1. Classify before writing
 

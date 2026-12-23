@@ -176,7 +176,7 @@ Research programmes remain research until their evidence and methods support str
 
 ## 8. Account presentation and repository quality
 
-Prepare concise descriptions and relevant topics for all ten repositories. Keep profile pins in the established order:
+Prepare concise descriptions and relevant topics for the eight owned repositories only; maintain external project details in a separate provenance record. Keep profile pins in the established order:
 
 1. Public website
 2. NAKEBUSEN
@@ -228,7 +228,7 @@ Destructive installation, repartitioning, firmware changes, production release, 
 - Publish a consolidated status report with evidence links.
 
 ### By 31 December 2026
-- Reconcile all ten repository front doors and current status records.
+- Reconcile all eight owned repository front doors and current status records; verify external references separately.
 - Give every open PR an explicit keep, revise, rebase, close or merge-review disposition.
 - Report website release status accurately, including any human QA still outstanding.
 - Validate NAKEBUSEN operating facts and enquiry journey or mark them pending.
@@ -251,7 +251,7 @@ Do not report an action complete because a file was created. Completion requires
 
 ---
 
-**Programme principle:** one coherent ecosystem, ten repositories, clear authority boundaries, evidence before claims, human control over consequential changes.  
+**Programme principle:** one coherent ecosystem, eight owned repositories plus two external engineering references, clear authority boundaries, evidence before claims, human control over consequential changes.  
 **NAKEBUSEN · WARENA POWERED · GRACE · GRIT · GLORY.**
 
 

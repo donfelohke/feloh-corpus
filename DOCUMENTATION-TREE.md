@@ -43,8 +43,8 @@ GENJE is a distinct EXPRESSION practice. “GENJE ZA WARENA” denotes creative/
 | [Gallery](https://github.com/donfelohke/Gallery) | Asset source, provenance, rights and approval | Unapproved assets are not publishable |
 | [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | Public website and release evidence | Website deployment must be verified separately |
 | [donfelohke](https://github.com/donfelohke/donfelohke) | Public author profile | Public identity/navigation |
-| [dwl-guile](https://github.com/donfelohke/dwl-guile) | Supporting WARENA compositor fork | Fork ownership is not upstream ownership or deployment |
-| [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) | Supporting Guix Home service fork | Fork ownership is not deployment evidence |
+| [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) | External WARENA compositor reference | External project ownership; reference does not imply integration or deployment |
+| [home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) | External Guix Home integration project | External project; no ownership or deployment claim |
 
 ## 4. Domain facts and precedence
 
