@@ -46,8 +46,8 @@ Keep Gallery and the two Guile engineering repositories discoverable in the repo
 | `Genje` | GENJE ZA WARENA: Genge-rooted sound, livecoding, music, movement and creative technology |
 | `Gallery` | Governed creative and research archive for asset provenance, rights, consent and publication |
 | `donfelohke` | F3L0H profile README and public index of the FELOH ecosystem |
-| `dwl-guile` | Guile-configurable dwl Wayland compositor research and GNU/Linux desktop engineering |
-| `home-service-dwl-guile` | GNU Guix Home service for configuring dwl-guile with Guile Scheme |
+| External reference: `engstrand-config/dwl-guile` | Guile-configurable dwl Wayland compositor; not an account-owned repository |
+| External reference: `engstrand-config/home-service-dwl-guile` | GNU Guix Home integration; not an account-owned repository |
 
 Descriptions state purpose and maturity without claiming production readiness, certification or unsupported capabilities.
 
@@ -65,7 +65,7 @@ Add only topics supported by the repository's current content.
 | GENJE | `genge`, `livecoding`, `algorithmic-music`, `movement`, `choreography`, `creative-technology` |
 | Gallery | `digital-archive`, `asset-provenance`, `rights-management`, `consent`, `curation` |
 | Profile | `profile-readme`, `portfolio` |
-| dwl-guile | `wayland`, `dwl`, `guile`, `scheme`, `linux`, `compositor` |
+| External projects | Do not assign @donfelohke account topics or pins |
 | Home service | `guix`, `guix-home`, `guile`, `scheme`, `wayland`, `dwl` |
 
 ## 5. Homepage URL policy
