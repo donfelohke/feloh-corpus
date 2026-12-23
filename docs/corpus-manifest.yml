@@ -282,7 +282,7 @@ portfolio_execution_register:
   path: "docs/FELOH-MASTER-EXECUTION-REGISTER-2026-12-16.md"
   status: "PROPOSED_CONTROL_DOCUMENT"
   last_refreshed: "2026-12-16"
-  scope: "Ten existing repositories, public website, portfolio presentation, research, engineering, creative practice and governance"
+  scope: "Eight owned repositories plus two external engineering references, public website, portfolio presentation, research, engineering, creative practice and governance"
   note: "Execution view only; FELOH-MANIFEST-001 remains the shared governance manifest and specialist repositories remain authoritative for their own work."
 pull_requests_as_of_2026_12_16:
   - repository: "donfelohke/donfelohke"
