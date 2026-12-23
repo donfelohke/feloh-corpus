@@ -233,3 +233,9 @@ The linked documents are proposed research/validation work. They do not claim th
 - [FELOH portfolio consolidation snapshot (6 December 2026)](FELOH-EVERYTHING-THUS-FAR-RESEARCH-AND-REPOSITORY-CONSOLIDATION-2026-12-06.md) — historical audit snapshot; not a current PR inventory.
 - [African Economic Sovereignty workstream](research/african-economic-sovereignty/README.md) — comparative assessment, country case-study framework and updated Africa justice / sovereignty baseline.
 - [Annotated Master Bibliography](../research/bibliography/master-bibliography.md) — located sources and their limitations; not an exhaustive or fully verified bibliography.
+
+
+## Kenya & Africa political power and sovereignty · 23 December 2026
+
+- [Kenya & Africa — Power, People and Sovereignty Research Update](KENYA-AFRICA-POWER-PEOPLE-SOVEREIGNTY-RESEARCH-UPDATE-2026-12-23.md) — integrated layer for Kenya, Raila Odinga / Second Liberation, state operations, public finance, civic power and 2027 electoral administration; Martin Kimani and Sudan; Mahama and Ghana; Traoré and Burkina Faso; AES; external relationships and regional institutions. RESEARCH / INTEGRATED WORKING SYNTHESIS.
+- Evidence intake: SRC-POPSOV-20261223-001–014 in [source-register.md](source-register.md); CLM-POPSOV-20261223-001–011 in [claim-register.md](claim-register.md).

@@ -497,3 +497,98 @@ These claims are bounded to the cited publications and their stated samples, met
 - **Editorial status:** INTERPRETATION / METHOD CONTROL, grounded in the source's stated reconstruction.
 - **Scope/limits:** Animal biogeography and water-network reconstruction are not direct evidence of a named human migration, language or ethnic group.
 - **Next check:** Compare dated archaeological sites, mobility isotopes and route accessibility for each proposed corridor.
+
+
+## Kenya–Africa Power, People and Sovereignty claims · 23 December 2026
+
+These claims are bounded to the source passages and records listed. They do not constitute full policy, country or programme evaluations.
+
+### CLM-POPSOV-20261223-001 — Martin Kimani's UN appointment and Sudan briefing
+
+- **Claim:** The UN announced Martin Kimani's appointment as Assistant Secretary-General for Africa in September 2026; the UN published his open Security Council remarks on Sudan dated 21 December 2026.
+- **Sources:** SRC-POPSOV-20261223-001; SRC-POPSOV-20261223-002.
+- **Editorial status:** VERIFIED AT OFFICIAL SOURCE LEVEL.
+- **Scope/limits:** Establishes appointment and publication of remarks, not policy effectiveness or conflict-party compliance.
+- **Next check:** Compare subsequent UN reporting, Security Council products and implementation of mediation proposals.
+
+### CLM-POPSOV-20261223-002 — UN and IGAD mediation coordination on Sudan
+
+- **Claim:** IGAD reported convening a Third Forum of Special Envoys on 21 July 2026, involving the Quintet and other mediation actors to harmonise Sudan peace efforts.
+- **Sources:** SRC-POPSOV-20261223-004.
+- **Editorial status:** VERIFIED AS AN OFFICIAL INSTITUTIONAL REPORT.
+- **Scope/limits:** The forum's occurrence and stated purpose do not prove that mediation became coherent or effective.
+- **Next check:** Acquire meeting outcomes, follow-up records and Sudanese civilian stakeholder assessments.
+
+### CLM-POPSOV-20261223-003 — Kenya's registered-voter baseline
+
+- **Claim:** IEBC reported 25,442,749 registered voters as at 8 December 2026 and 3,322,291 registrations since 29 September 2025.
+- **Sources:** SRC-POPSOV-20261223-007.
+- **Editorial status:** VERIFIED AS IEBC-REPORTED ADMINISTRATIVE FIGURES.
+- **Scope/limits:** Register totals are not turnout forecasts, party preferences or a complete assessment of registration quality.
+- **Next check:** Extract county and constituency tables and compare with subsequent IEBC releases.
+
+### CLM-POPSOV-20261223-004 — IEBC second review of party nomination rules
+
+- **Claim:** IEBC announced on 18 December 2026 that all 105 political parties that submitted nomination rules had met the applicable requirements following its second review.
+- **Sources:** SRC-POPSOV-20261223-008.
+- **Editorial status:** VERIFIED AS IEBC'S REPORTED PROCEDURAL DETERMINATION.
+- **Scope/limits:** Does not establish popularity, internal democratic practice, candidate eligibility or electoral success.
+- **Next check:** Archive the full notice and the underlying party-specific compliance records.
+
+### CLM-POPSOV-20261223-005 — Ghana–Burkina Faso railway and Paga inland-port proposal
+
+- **Claim:** Ghana's Information Services Department reported that Ghana and Burkina Faso agreed to pursue a railway connection and inland port at Paga, with a letter of intent for the inland-port project.
+- **Sources:** SRC-POPSOV-20261223-006.
+- **Editorial status:** VERIFIED AS A GOVERNMENT ANNOUNCEMENT.
+- **Scope/limits:** Does not establish completed feasibility, financing, procurement, construction or operation.
+- **Next check:** Obtain signed instruments, feasibility studies, financing and procurement records.
+
+### CLM-POPSOV-20261223-006 — Mahama's stated economic-sovereignty position
+
+- **Claim:** Ghana's official account of Mahama's 11 December 2026 address records his call for African economic sovereignty, value addition and stronger regional industrial and infrastructure cooperation.
+- **Sources:** SRC-POPSOV-20261223-005.
+- **Editorial status:** VERIFIED AS AN ATTRIBUTED SPEECH REPORT.
+- **Scope/limits:** Verifies the stated position, not its implementation or economic results.
+- **Next check:** Compare with budget allocations, industrial output, trade composition and programme delivery.
+
+### CLM-POPSOV-20261223-007 — Raffinor-BF inauguration and stated capacity
+
+- **Claim:** Raffinor-BF and Associated Press report the inauguration of Burkina Faso's first national gold refinery in September 2026 and an initial stated capacity of approximately 164 tonnes per year.
+- **Sources:** SRC-POPSOV-20261223-012; SRC-POPSOV-20261223-013.
+- **Editorial status:** CORROBORATED AT INAUGURATION / SPECIFICATION LEVEL.
+- **Scope/limits:** Capacity is not actual throughput, certified output, net state revenue or household benefit.
+- **Next check:** Obtain operating, ownership, feedstock, assay, export, tax and audit records.
+
+### CLM-POPSOV-20261223-008 — Dissolution of political parties in Burkina Faso
+
+- **Claim:** Reuters reported that Burkina Faso's military government approved a decree dissolving political parties on 29 January 2026; Human Rights Watch documented broader concerns about political and civic restrictions.
+- **Sources:** SRC-POPSOV-20261223-010; SRC-POPSOV-20261223-011.
+- **Editorial status:** CORROBORATED; legal and rights implications require continued review.
+- **Scope/limits:** Attribute human-rights findings and government justifications; do not infer every reported allegation is judicially established.
+- **Next check:** Obtain the decree, subsequent legislation, court records and responses from affected organisations and authorities.
+
+### CLM-POPSOV-20261223-009 — Kenya public-debt audit source availability
+
+- **Claim:** The Office of the Auditor-General maintains an index of public-debt audits covering domestic debt, Eurobond proceeds, commercial loans, debt servicing and external-loan contracting.
+- **Sources:** SRC-POPSOV-20261223-009.
+- **Editorial status:** VERIFIED AT INDEX LEVEL.
+- **Scope/limits:** No audit finding is established by the index page alone.
+- **Next check:** Acquire and analyse each relevant report, recommendation, management response and parliamentary follow-up.
+
+### CLM-POPSOV-20261223-010 — Linda Mwananchi nomination-rule compliance report
+
+- **Claim:** Capital FM reported that Linda Mwananchi Movement received IEBC compliance certification for its nomination rules ahead of the 2027 election.
+- **Sources:** SRC-POPSOV-20261223-014.
+- **Editorial status:** UNVERIFIED PENDING PRIMARY CERTIFICATE.
+- **Scope/limits:** Secondary report only; nomination-rule compliance is not a measure of electoral support or candidate eligibility.
+- **Next check:** Obtain the certificate and verify the party's legal identity and records with IEBC and the Registrar of Political Parties.
+
+
+
+### CLM-POPSOV-20261223-011 — UN humanitarian briefing describes escalating civilian and infrastructure harm in Sudan
+
+- **Claim:** In its 21 December 2026 Security Council briefing, OCHA reported that drone warfare was extending civilian harm beyond front lines and affecting civilian locations, essential infrastructure and humanitarian operations.
+- **Sources:** SRC-POPSOV-20261223-003.
+- **Editorial status:** VERIFIED AS A DESCRIPTION OF THE UN HUMANITARIAN BRIEFING; underlying incident-level attribution remains subject to verification.
+- **Scope/limits:** This records what OCHA reported, not an independent adjudication of every incident or responsibility for individual attacks.
+- **Next check:** Acquire linked OHCHR incident reporting, humanitarian situation reports and corroborating field documentation.

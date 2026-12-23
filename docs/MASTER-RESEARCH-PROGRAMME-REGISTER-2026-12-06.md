@@ -130,7 +130,7 @@ This register maps research domains to existing documentation, status and next w
 | #NotYetUhuru | [not-yet-uhuru/](not-yet-uhuru/README.md) | RESEARCH | |
 | Regional historical geography & deep time | **[Master synthesis](THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md)** + **[In-depth research programme](THE-LAND-BEFORE-KENYA-IN-DEPTH-RESEARCH-PROGRAMME-2026-12-11.md)** | RESEARCH | Chronology, geography, commerce, heritage before the modern state; five sequential programmes defined |
 | Contemporary politics (2024–2027) | Programme master §5 | RESEARCH | Distinguish contribution, compromise, contradiction |
-| Raila Odinga / Second Liberation | Named in programme master | PROPOSED | Dedicated study |
+| Raila Odinga / Second Liberation | [Integrated Kenya–Africa research update](KENYA-AFRICA-POWER-PEOPLE-SOVEREIGNTY-RESEARCH-UPDATE-2026-12-23.md) | RESEARCH / PRIORITY | Primary-source chronology, constitutional record, contested-claim ledger and legacy assessment remain outstanding |
 
 ---
 
@@ -261,3 +261,12 @@ The atlas extends T-13/T-14 and existing political-economy, environment, UN/glob
 | World Today and Africa Today | [Atlas](world-africa-today/README.md) | RESEARCH BASELINE; country profiles and current status require independent updating |
 
 Integration record: [Research Atlas Reconciliation Register](research/RESEARCH-ATLAS-RECONCILIATION-2026-12-21.md). The integration is not a verification or publication sign-off; source/claim deduplication and CI remain pre-merge gates.
+
+
+## 2026-12-23 — Integrated Kenya–Africa power and sovereignty research
+
+- [Kenya & Africa — Power, People and Sovereignty Research Update](KENYA-AFRICA-POWER-PEOPLE-SOVEREIGNTY-RESEARCH-UPDATE-2026-12-23.md) — integrates T-03, T-11, T-13, T-14, T-15, T-16 and T-17, D-57 and the Kenya Decolonisation cross-cut. Covers Kenya's constitutional state, Raila Odinga / Second Liberation, state operations, public finance, civic power and 2027 electoral administration; Martin Kimani and Sudan; Mahama and Ghana; Traoré and Burkina Faso; AES and external relationships.
+- **Status:** RESEARCH / INTEGRATED WORKING SYNTHESIS. This is a routing and bounded source update, not a completed country audit, full biography or final political verdict.
+- **New evidence intake:** source-register.md adds SRC-POPSOV-20261223-001–014; claim-register.md adds CLM-POPSOV-20261223-001–011.
+- **Priority change:** Raila Odinga / Second Liberation moves from a planned dedicated study to an active research priority. Primary-source chronology, claim ledger and contested-interpretation review remain outstanding.
+- **Immediate evidence gates:** acquire and analyse OAG public-debt audits; extract IEBC county-level voter data; archive the Linda Mwananchi compliance certificate; obtain Ghana–Burkina signed instruments and project feasibility records; acquire Sudan UN/IGAD/AU mediation and humanitarian records; audit Raffinor-BF ownership, throughput, traceability and public returns.

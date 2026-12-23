@@ -209,3 +209,11 @@ The following current records extend the research map. Their status is stated in
 - `docs/FELOH-EVERYTHING-THUS-FAR-RESEARCH-AND-REPOSITORY-CONSOLIDATION-2026-12-06.md` — dated historical audit snapshot, not current repository/PR inventory.
 - `docs/research/african-economic-sovereignty/README.md` and comparative assessment — African economic sovereignty research workstream.
 - `research/bibliography/master-bibliography.md` — annotated bibliography, including the Africa justice / sovereignty source tranche.
+
+
+## 19. Kenya–Africa power, people and sovereignty research · 23 December 2026
+
+- [Kenya & Africa — Power, People and Sovereignty Research Update](docs/KENYA-AFRICA-POWER-PEOPLE-SOVEREIGNTY-RESEARCH-UPDATE-2026-12-23.md) — integrated research layer for Kenya, Raila Odinga / Second Liberation, state operations, public finance, civic power and 2027 electoral administration; Martin Kimani and Sudan; Mahama and Ghana; Traoré and Burkina Faso; AES; regional institutions and external relationships.
+- Evidence records: `docs/source-register.md` SRC-POPSOV-20261223-001–014; `docs/claim-register.md` CLM-POPSOV-20261223-001–011.
+- Existing specialist dossiers remain authoritative for their subjects. This synthesis adds navigation and bounded evidence; it does not replace the Kenya geopolitical atlas, AES dossier, African economic sovereignty assessment or World & Africa Today programme.
+- Status: RESEARCH / INTEGRATED WORKING SYNTHESIS. No final country audit or leader performance verdict is claimed.
