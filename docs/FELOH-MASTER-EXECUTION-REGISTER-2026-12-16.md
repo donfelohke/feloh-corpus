@@ -429,3 +429,41 @@ The metadata response does not expose branch-protection rules, repository rulese
 Seven authored PRs were confirmed open at this follow-up: profile #51; GENJE #71; IKAI #68; Gallery #45; Corpus #196, #194 and #191. The PR #196 description's earlier reference to three open PRs is stale and must be corrected to seven. All seven remain unmerged and mergeable in the observed metadata.
 
 **Disposition:** workflow gates are green. The five documentation PRs remain subject to complete diff and rendered-view review; Corpus research PRs #194 and #191 remain subject to substantive source, claim and overlap review. No PR was merged by this audit.
+
+
+---
+
+## Follow-up verification — 23 December 2026 · integration disposition and stale-link remediation
+
+This dated update supersedes the earlier open-PR queue and workflow status above where they differ. Historical entries are retained as snapshots.
+
+### Integration disposition
+
+| Change | Final disposition | Evidence |
+|---|---|---|
+| Profile navigation and identity correction | MERGED | `donfelohke/donfelohke#51`; merge commit `6c557413` |
+| GENJE README navigation consolidation | MERGED | `Genje#71`; merge commit `1fcd75b6` |
+| IKAI README navigation consolidation | MERGED | `Ikai#68`; merge commit `525b8fb7` |
+| Gallery README governance consolidation | MERGED | `Gallery#45`; merge commit `3c1561d2` |
+| FELOH execution-register refresh | MERGED | `feloh-corpus#196`; merge commit `789000ca` |
+| Kenya–Africa power, people and sovereignty research | MERGED | `feloh-corpus#194`; merge commit `3f9181c4` |
+| Agenda 2063–EAC/Jumuiya–CARICOM comparison | INTEGRATED ON MAIN; original PR superseded | D-57 dossier and navigation verified on `main`; commit `96bdf881`. Original #191 closed without merge; rebased replacement #199 also closed without merge after the same dossier was confirmed on current `main`. |
+| External Guile project ownership/link correction | MERGED | Profile #52 merge commit `f11c5aaa`; WARENA #96 merge commit `fc484d8a` |
+
+The D-57 research remains an initial comparative baseline, not a performance ranking or completed implementation audit. Its evidence limits, unresolved EAC population discrepancy and four-state boundary for CARICOM Enhanced Cooperation remain part of the canonical dossier.
+
+### Ecosystem-link integrity remediation
+
+The Corpus ecosystem-link workflow on commit `60a1a907` initially failed at the obsolete-owner URL guard. Job logs identified six stale URLs in four documents:
+- Profile: `docs/ECOSYSTEM-ALIGNMENT-2026-11-24.md` and `docs/PORTFOLIO-REVIEW-2026-12-15.md`.
+- WARENA: `docs/GUILE-WM-WMNG-GUIX-SESSION-AUDIT-2026-11.md` and `docs/knowledge-base-index.md`.
+
+The links now point to the verified external `engstrand-config` projects. The records explicitly distinguish those projects from FELOH-owned repositories and preserve WARENA's ownership of its own configuration and integration policy. Profile #52 and WARENA #96 documentation checks passed before merge.
+
+A fresh Corpus push validation is required after this register update to confirm the cross-repository ownership guard now passes. Until that run completes, the latest Corpus ecosystem-link workflow result remains **FAIL / remediation merged, rerun pending**. The knowledge-base documentation validation on the same Corpus head passed.
+
+### Current PR disposition
+
+The seven-PR queue recorded in the earlier snapshot is no longer current. Six PRs were merged (#51, #71, #68, #45, #196, #194). The comparative research is integrated on `main`; #191 and #199 were closed as superseded, not merged. The two new provenance-correction PRs (#52 and #96) were merged after their checks passed.
+
+**Reporting rule:** merged source changes are not deployment evidence. CI results apply only to the exact commit and job stated. Do not describe the Corpus ecosystem-link guard as green until the post-remediation run succeeds.
