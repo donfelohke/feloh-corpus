@@ -114,7 +114,7 @@ The observed batch therefore contains **19 open PRs**: the original 16 plus thre
 
 ### Search completeness note
 
-A subsequent broad open-PR search returned 18 results. Direct fetch of founder-profile PR [#55](https://github.com/donfelohke/donfelohke/pull/55) independently confirmed it remains open; it was omitted from that search response. The 19-PR total above therefore reflects the 16 initial search results plus three created PRs, cross-checked with direct fetch for #55. This illustrates why search results are an inventory aid rather than the sole authority for an individual PR's state.
+A later broad open-PR search returned 22 results after the four additional specialist PRs; direct fetch of profile PR #55 confirmed it remained open, bringing the known total to 23. Direct fetch of founder-profile PR [#55](https://github.com/donfelohke/donfelohke/pull/55) independently confirmed it remains open; it was omitted from that search response. The 19-PR total above therefore reflects the 16 initial search results plus three created PRs, cross-checked with direct fetch for #55. This illustrates why search results are an inventory aid rather than the sole authority for an individual PR's state.
 
 
 ## 8. Additional specialist evidence PRs discovered in the follow-up audit
