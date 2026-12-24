@@ -163,7 +163,7 @@ Repository state was checked against GitHub's current open-PR search during this
 - [#71 — NAKEBUSEN + WARENA convergence](https://github.com/donfelohke/Ikai/pull/71): draft; preserve the proposition as domain integration, not a merger, separate business or transaction channel.
 
 ### No open PRs in the current inventory
-The website, Gallery, NAKEBUSEN, founder profile and GENJE returned no open PRs in this review. This does not mean those repositories require no maintenance; it means no open pull request was present in the queried inventory.
+At the initial inventory cut, the website, Gallery, NAKEBUSEN, founder profile and GENJE returned no open PRs. This reconciliation subsequently opened companion documentation PRs in those repositories; see the following register. The initial zero-PR observation is historical, not the current state.
 
 ## 5. Integration sequence and acceptance gates
 
@@ -193,3 +193,21 @@ When new upstream evidence arrives, update the specialist record first, then rou
 
 **Beautiful Roots. Sovereign Systems.**  
 **NAKEBUSEN · WARENA POWERED · GENJE ZA WARENA**
+
+
+### Portfolio reconciliation PRs opened during this work
+
+The following companion PRs were opened from fresh branches based on each repository's current `main`. Their branches compare as ahead with zero commits behind at the time of verification. They are documentation-only and remain subject to review; none has been merged by this update.
+
+| Repository | PR | Scope |
+|---|---|---|
+| FELOH Corpus | [#216](https://github.com/donfelohke/feloh-corpus/pull/216) | Canonical research and documentation reconciliation record |
+| Public website | [#357](https://github.com/donfelohke/donfelohke.github.io/pull/357) | Cross-project research routing; public-claim discipline |
+| Gallery | [#50](https://github.com/donfelohke/Gallery/pull/50) | Research routing; asset rights and publication approval remain separate |
+| NAKEBUSEN | [#76](https://github.com/donfelohke/NAKEBUSEN/pull/76) | Research routing; commercial facts, payments and customer journey unchanged |
+| Founder profile | [#58](https://github.com/donfelohke/donfelohke/pull/58) | Portfolio routing and maturity discipline |
+| WARENA | [#110](https://github.com/donfelohke/WARENA/pull/110) | Upstream status/qualification note and shared research routing |
+| IKAI | [#74](https://github.com/donfelohke/Ikai/pull/74) | Participant-authority and research routing |
+| GENJE | [#77](https://github.com/donfelohke/Genje/pull/77) | Creative/movement authority and research routing |
+
+The companion PRs do not replace the existing specialist research PRs listed above. Existing research branches remain diverged from current `main` and require controlled porting of unique work onto fresh branches; no force-push is requested.
