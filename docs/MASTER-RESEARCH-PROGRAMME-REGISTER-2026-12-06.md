@@ -130,6 +130,7 @@ This register maps research domains to existing documentation, status and next w
 | #NotYetUhuru | [not-yet-uhuru/](not-yet-uhuru/README.md) | RESEARCH | |
 | Regional historical geography & deep time | **[Master synthesis](THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md)** + **[In-depth research programme](THE-LAND-BEFORE-KENYA-IN-DEPTH-RESEARCH-PROGRAMME-2026-12-11.md)** | RESEARCH | Chronology, geography, commerce, heritage before the modern state; five sequential programmes defined |
 | Contemporary politics (2024–2027) | Programme master §5 | RESEARCH | Distinguish contribution, compromise, contradiction |
+| Harambee: community self-help and development | [C-19 dossier](research/BLACK-INTERNATIONAL-SOLIDARITY-C19-HARAMBEE-KENYAN-COLLECTIVE-SELF-HELP-2026-12-24.md) | RESEARCH / INITIAL SOURCE-BOUNDED SYNTHESIS | Acquire 1963/1965 primary policy records; verify Nyanza origin lead; compare regional cases and distributional outcomes |
 | Raila Odinga / Second Liberation | [Integrated Kenya–Africa research update](KENYA-AFRICA-POWER-PEOPLE-SOVEREIGNTY-RESEARCH-UPDATE-2026-12-23.md) | RESEARCH / PRIORITY | Primary-source chronology, constitutional record, contested-claim ledger and legacy assessment remain outstanding |
 
 ---
@@ -256,7 +257,7 @@ The atlas extends T-13/T-14 and existing political-economy, environment, UN/glob
 |---|---|---|
 | Africa justice, sovereignty and self-determination | [Research baseline](research/africa-justice-sovereignty/AFRICA-JUSTICE-SOVEREIGNTY-RESEARCH-BASELINE-2026-12-13.md) | WORKING SYNTHESIS; verify primary passages, country evidence and competing explanations |
 | The Land Before Kenya | [Volume III evidence atlas](land-before-kenya/README.md) | RESEARCH; reconcile site chronology, provenance, source IDs and community knowledge protocols |
-| Black International Solidarity | [Programme](BLACK-INTERNATIONAL-SOLIDARITY-RESEARCH-PROGRAMME-2026-12-09.md) | RESEARCH; validate concepts, historiography and source/claim register |
+| Black International Solidarity | [Programme](BLACK-INTERNATIONAL-SOLIDARITY-RESEARCH-PROGRAMME-2026-12-09.md) | RESEARCH; validate concepts, historiography and source/claim register; C-19 adds a Kenya case study |
 | World History and African Heritage | [Programme charter](research/WORLD-HISTORY-AFRICAN-HERITAGE-PROGRAMME-CHARTER.md) | RESEARCH / PROGRAMME ARCHITECTURE; no launch implied |
 | World Today and Africa Today | [Atlas](world-africa-today/README.md) | RESEARCH BASELINE; country profiles and current status require independent updating |
 
