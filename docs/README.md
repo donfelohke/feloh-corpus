@@ -294,3 +294,9 @@ These are review branches, not merged or deployed work. Review each specialist r
 - Bounded claim records: [claim-register.md](claim-register.md), CLM-POPSOV-20261223-001–011.
 
 - [Regional Integration and Collective Sovereignty — Agenda 2063, Jumuiya and CARICOM (2026-12-23)](research/REGIONAL-INTEGRATION-COLLECTIVE-SOVEREIGNTY-AGENDA-2063-EAC-CARICOM-2026-12-23.md) — D-57 comparison of AU/REC architecture, EAC treaty integration and CARICOM/CSME; includes primary-source register, bounded claims and unresolved data gaps. RESEARCH / INITIAL COMPARATIVE BASELINE.
+
+## Free Culture and LibreSource research · 24 December 2026
+
+- [Free Culture, LibreSource and Open Creative Practice — Research Map](FREE-CULTURE-LIBRESOURCE-AND-OPEN-CREATIVE-PRACTICE-RESEARCH-2026-12-24.md) — adoption map for GNU Coding Standards, Free Cultural Works, CC licences, TOPLAP, Algorave, Libre Graphics, open hardware, REUSE/SPDX and Local Contexts. RESEARCH / NO NEW STANDARD OR LICENCE.
+- [Software Freedom and GPL Governance Decision](decisions/DEC-2026-11-29-002-GPL-SOFTWARE-FREEDOM-GOVERNANCE.md) — existing binding software policy; not extended to media or cultural works by assumption.
+- Specialist records: [WARENA engineering reference](https://github.com/donfelohke/WARENA/blob/main/docs/research/GNU-SOFTWARE-ENGINEERING-AND-MAINTAINER-PRACTICE-REFERENCE-2026-12-24.md) and [GENJE Free Culture / live-coding crosswalk](https://github.com/donfelohke/Genje/blob/main/docs/GENJE-FREE-CULTURE-AND-LIVE-CODING-PRACTICE-2026-12-24.md).
