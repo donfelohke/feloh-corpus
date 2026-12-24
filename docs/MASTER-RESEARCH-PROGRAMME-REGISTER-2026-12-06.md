@@ -341,3 +341,14 @@ See [FELOH GitHub Open PR Batch Reconciliation](FELOH-GITHUB-OPEN-PR-BATCH-RECON
 | African Landmass Knowledge Atlas | [Master atlas dossier](research/AFRICAN-LANDMASS-KNOWLEDGE-ATLAS-2026-12-24.md); Corpus governs shared taxonomy and provenance; specialist records remain authoritative | RESEARCH / MASTER PROGRAMME ARCHITECTURE | Reconcile its 24 local divisions against T-01–T-48 and the 77-heading subject atlas; build geographic, island, historical-region, language/endonym and chronology indexes; then execute AL-01–AL-12 work packages with claim-level sources |
 
 **Boundary:** no new canonical topic or dossier IDs; the diaspora and global networks are linked but not conflated with the landmass. This programme is not an exhaustive inventory, completed literature review or verified continent-wide dataset. Presence in the register does not imply research completion.
+
+
+## 13. AU governance, peace financing and early warning · 24 December 2026
+
+| Programme | Authority / route | Status | Next work |
+|---|---|---|---|
+| Johannesburg Declaration and AU–REC Governance Research | [FELOH Corpus dossier](JOHANNESBURG-DECLARATION-AND-AU-RECS-GOVERNANCE-RESEARCH-2026-12-24.md); AU instruments and APRM records remain primary institutional authorities | INITIAL SOURCE-BOUNDED SYNTHESIS | Acquire the announced Declaration; verify title, issuer, adoption, signatories and relationship to APRM's proposed Johannesburg Consensus Communiqué; extract clauses and map owners, budgets, deadlines and reporting |
+| AU early warning / preventive diplomacy baseline | AU PSC communiqué 1349 (21 May 2026); APRM/APSA/AGA and Continental Early Warning System | PRE-EXISTING INSTITUTIONAL BASELINE | Compare symposium outcomes with existing mandates; establish operational response pathways and documented early-action evidence |
+| Peace financing and African philanthropy | Symposium theme and APRM event report | RESEARCH QUESTIONS; NO NEW FUNDING COMMITMENT VERIFIED | Examine funding sources, public accountability, allocation rules, additionality, audit and community representation in the primary outcome text |
+
+**Boundary:** This registration does not establish that the Johannesburg Declaration has been acquired, adopted or implemented. The symposium's reported discussion topics are not treated as binding commitments. No new topic ID or specialist repository is created.
