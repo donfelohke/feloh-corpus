@@ -211,3 +211,14 @@ The following companion PRs were opened from fresh branches based on each reposi
 | GENJE | [#77](https://github.com/donfelohke/Genje/pull/77) | Creative/movement authority and research routing |
 
 The companion PRs do not replace the existing specialist research PRs listed above. Existing research branches remain diverged from current `main` and require controlled porting of unique work onto fresh branches; no force-push is requested.
+
+
+### Fresh-current-main integration branches opened after the initial inventory
+
+The substantive work in the earlier diverged branches has now been ported additively to fresh branches based on current main:
+
+- [FELOH Corpus #217](https://github.com/donfelohke/feloh-corpus/pull/217) — Before Africa evidence update, 2026 working notes, Technology & Systems Atlas data/schema and index entries.
+- [WARENA #111](https://github.com/donfelohke/WARENA/pull/111) — upstream review, governance/capability proposals, systems audit, MAVERIK, XR, African digital sovereignty and roadmap records.
+- [IKAI #75](https://github.com/donfelohke/Ikai/pull/75) — convergence research programme and additive current-main updates to its core documentation.
+
+These integration PRs preserve unique substantive files while avoiding force-pushes to the diverged source branches. The original PRs remain open pending validation and explicit supersession/closure after their replacement content passes checks.
