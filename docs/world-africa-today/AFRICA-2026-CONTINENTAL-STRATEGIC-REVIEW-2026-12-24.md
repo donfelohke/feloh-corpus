@@ -208,3 +208,56 @@ Keep source status separate from implementation status. For quantitative claims,
 10. 2027 scenarios with explicit drivers, uncertainties, indicators and assumptions.
 
 **Editorial conclusion:** Africa before external narratives; African primary sources before commentary; documented realities before aspiration. The measure of sovereignty is not the language of a declaration but the capacity to govern resources, build institutions, deliver services and account to the people affected.
+
+
+## 16. Agenda 2063 implementation: a measurable delivery gap
+
+The AU Executive Council's EX.CL/Dec.1360(XLIX), adopted on 29 July 2026, takes note of the first biennial continental progress report on the Second Ten-Year Implementation Plan (STYIP, 2024–2033). The decision records an overall continental performance score of **53%** for the first reporting cycle. It records participation by **44 Member States and five RECs** in the reporting process [SRC-AFR-20261224-011].
+
+The same decision identifies stronger performance in governance reforms, institutional systems, policy coordination and human-capital development, while expressing concern about slower progress in continental integration, peace and security, industrial transformation, domestic resource mobilisation and economic resilience. It also identifies weak statistical systems, limited financing, weak links between plans and budgets, low subnational implementation capacity, debt pressures, climate shocks and conflict-related disruptions [SRC-AFR-20261224-011].
+
+The AU Commission Chairperson's 4 December 2026 readout repeats the 53% figure and reports that approximately **81% of the AU programme budget continues to be financed by international partners** [SRC-AFR-20261224-012]. This is an attributed leadership statement, not a substitute for the AU's audited financial statements or a detailed analysis of assessed contributions, arrears, earmarked funds and programme-budget execution.
+
+**Analytical implication [C]:** the 53% score is a continental aggregate for the first STYIP reporting cycle, not a 2026 outcome score, not a mean for every country and not a measure of household-level impact. The reporting participation figure does not mean that the other Member States made no progress; it means their reporting evidence was not included in that cycle as described by the decision.
+
+The decision adopts the first biennial report and its recommendations as the principal continental accountability mechanism. It directs the next biennial report, covering 2026–2027, to the Executive Council in February 2028. It also calls for stronger links between STYIP objectives and national budgets, medium-term expenditure frameworks and public investment plans [SRC-AFR-20261224-011].
+
+This gives the 2027 research agenda a concrete accountability test: compare reported progress with national and subnational budgets, executed expenditure, project delivery, statistical quality and citizen-facing outcomes.
+
+## 17. Forecast reconciliation: three different 2026 growth estimates
+
+The year-end evidence now contains three institutional estimates that must remain distinct:
+
+| Institution / publication | Geography | 2026 growth estimate | Interpretation |
+|---|---|---:|---|
+| IMF, October 2026 REO | Sub-Saharan Africa | 4.5% | Regional forecast; distinguishes resource-intensive and non-resource-intensive country groups. |
+| World Bank, October 2026 Africa Economic Update | Sub-Saharan Africa | 4.3% | Regional forecast; emphasises debt service, fiscal space, energy/transport costs and AI readiness. |
+| AfDB, May 2026 African Economic Outlook | Africa | 4.2% | Continental forecast published earlier in the year. |
+
+The AfDB estimate is not a competing measurement of the exact same forecast vintage and geography as the later IMF and World Bank Sub-Saharan Africa estimates. The IMF and World Bank forecasts are also not actual 2026 national-accounts outcomes. The World Bank's October release separately projects median Sub-Saharan African inflation at 5.5% in 2026, while the IMF's October REO projects a median of 4.3%; retain each figure with its institution, definition and publication vintage rather than combining them [SRC-AFR-20261224-002; SRC-AFR-20261224-003; SRC-AFR-20261224-013].
+
+The IMF AFRREO October 2026 data mapper states that its dataset covers 45 countries in the IMF African Department and that projections use country-desk information as of 1 October 2026. It warns that country-specific definitions and data quality can affect comparability [SRC-AFR-20261224-014]. This is a useful macroeconomic input, not a complete dataset for all 55 AU Member States.
+
+## 18. 2027 outlook: monitor drivers, not headlines
+
+This is a scenario-monitoring framework, not a point forecast.
+
+| Driver | Upside pathway | Downside pathway | Indicators to monitor |
+|---|---|---|---|
+| Global energy and freight | Normalisation reduces import costs and inflation pressure | Renewed disruption raises fuel, food and transport costs | Import prices, freight rates, fuel supply, current accounts |
+| Fiscal and debt conditions | Credible adjustment and productive investment improve resilience | High interest costs and refinancing pressure crowd out services and investment | Debt service/revenue, reserves, arrears, budget execution |
+| Climate / El Niño | Adequate rainfall supports crops, pasture and hydropower | Rainfall shocks damage food systems, water supply and electricity | Seasonal forecasts, crop conditions, reservoir levels, food-security classifications |
+| Regional security | Effective mediation and coordinated preventive action reduce disruption | Conflicts spread, displace communities and interrupt corridors | Ceasefires, displacement, access, cross-border incidents, response funding |
+| Agenda 2063 delivery | National budgets and reporting align with STYIP priorities | Plans remain weakly connected to financing and subnational delivery | Budget tagging, expenditure, procurement, project completion, biennial indicators |
+| Digital / AI readiness | Reliable power, connectivity, skills and compute enable productive adoption | Imported systems deepen dependency without local value capture | Infrastructure capacity, local procurement, skills, data governance and measured productivity |
+
+The IMF's October 2026 outlook identifies downside risks including energy disruption, sovereign repricing, further aid reductions and severe weather shocks, especially El Niño [SRC-AFR-20261224-002]. The scenario table translates those risks into observable monitoring variables; it does not assign probabilities or claim that any pathway has occurred.
+
+## 19. Companion implementation tracker
+
+Use the [Africa 2026 Country and Continental Implementation Tracker](AFRICA-2026-COUNTRY-AND-IMPLEMENTATION-TRACKER.md) as the operational research register. It contains:
+- a 55-member AU country intake matrix, initially marked NOT ASSESSED rather than populated with unsupported country claims;
+- a continental implementation tracker for Agenda 2063, AU financing, NAFAD, water, AfCFTA, AI, peace/security and health;
+- a reusable country evidence template and source rules.
+
+The tracker is a scaffold, not a completed country audit. Specialist country records remain authoritative.
