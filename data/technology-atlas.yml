@@ -1,0 +1,3178 @@
+{
+  "atlas_id": "FELOH-TECH-ATLAS-001",
+  "title": "FELOH Technology & Systems Atlas",
+  "version": "0.1.0",
+  "updated": "2026-12-24",
+  "status": "PROPOSED / RESEARCH REGISTER",
+  "authority": {
+    "shared": "donfelohke/feloh-corpus",
+    "specialist": {
+      "WARENA": "donfelohke/WARENA",
+      "NAKEBUSEN": "donfelohke/NAKEBUSEN",
+      "IKAI": "donfelohke/Ikai",
+      "GENJE": "donfelohke/Genje",
+      "FELOH": "donfelohke/feloh-corpus"
+    },
+    "rule": "The Corpus owns cross-pursuit identity, taxonomy and routing. Specialist repositories own their domain architecture, implementation and qualification evidence."
+  },
+  "principles": [
+    "Function-first classification; a technology may have multiple functions but receives one primary group.",
+    "Technology identity is distinct from adoption, maturity, installation, qualification and deployment.",
+    "Research presence is not approval. No deployment claim is inferred from a repository mention.",
+    "Upstream status, licence and version claims require dated evidence; unknown values remain explicit.",
+    "Prefer reuse, interoperability, local utility, repairability, reproducibility and human authority."
+  ],
+  "function_groups": [
+    "system-foundation",
+    "hardware-compute",
+    "desktop-graphics",
+    "software-development",
+    "build-toolchain",
+    "developer-environment",
+    "source-control-collaboration",
+    "isolation-virtualisation",
+    "storage-recovery",
+    "data-knowledge",
+    "networking-communication",
+    "security-trust",
+    "publishing-web",
+    "operations-automation",
+    "research-computation",
+    "spatial-robotics",
+    "local-ai-inference",
+    "audio-music-livecoding",
+    "audiovisual-creative",
+    "movement-choreography",
+    "live-communication",
+    "commerce-operations",
+    "documentation-provenance"
+  ],
+  "status_vocabularies": {
+    "adoption_status": [
+      "reference",
+      "preferred-candidate",
+      "candidate",
+      "comparison",
+      "research",
+      "exception-path",
+      "preference",
+      "alternative",
+      "external-reference",
+      "policy",
+      "rejected",
+      "deferred",
+      "unknown"
+    ],
+    "maturity": [
+      "concept",
+      "research",
+      "specified",
+      "implemented",
+      "built",
+      "prototype",
+      "qualified",
+      "live",
+      "deployed",
+      "unknown"
+    ],
+    "evidence_status": [
+      "UPSTREAM_VERIFIED",
+      "PARTIAL_UPSTREAM_CHECK",
+      "UPSTREAM_REPOSITORY_CHECKED",
+      "NOT_REVALIDATED",
+      "UNKNOWN",
+      "REFERENCE_HARDWARE_CONTEXT",
+      "ACCOUNT_CONNECTED_REPOSITORIES_AUDITED"
+    ]
+  },
+  "record_fields": {
+    "id": "Stable atlas identifier; do not reuse after retirement.",
+    "name": "Canonical technology or framework name.",
+    "function_group": "Primary functional category.",
+    "primary_function": "Workload-oriented description.",
+    "pursuit_owner": "One or more FELOH practice owners.",
+    "technology_type": "Technology class; distinguish standard, protocol, method, software, service and hardware.",
+    "adoption_status": "Relationship to current architecture; not an installation state.",
+    "maturity": "Evidence maturity; do not infer from adoption status.",
+    "upstream_url": "Canonical upstream or standards source.",
+    "license": "Exact licence where verified; otherwise unknown or component-specific.",
+    "evidence_date": "Date of the last recorded evidence check.",
+    "evidence_status": "Explicit quality and freshness of evidence.",
+    "alternatives": "Comparable options; not necessarily equivalent.",
+    "notes": "Boundaries, constraints and qualification caveats."
+  },
+  "records": [
+    {
+      "id": "OS-001",
+      "name": "GNU/Linux",
+      "function_group": "system-foundation",
+      "primary_function": "General-purpose operating-system environment",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "operating-system ecosystem",
+      "adoption_status": "reference",
+      "maturity": "reference",
+      "upstream_url": "https://www.kernel.org/",
+      "license": "unknown",
+      "evidence_date": "unknown",
+      "evidence_status": "UNKNOWN",
+      "alternatives": [
+        "Debian",
+        "Arch Linux",
+        "GNU Guix System"
+      ],
+      "notes": "Primary operating environment direction; host installation is not asserted."
+    },
+    {
+      "id": "OS-002",
+      "name": "GNU Guix System",
+      "function_group": "system-foundation",
+      "primary_function": "Declarative and reproducible operating system",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "operating system",
+      "adoption_status": "reference",
+      "maturity": "research",
+      "upstream_url": "https://guix.gnu.org/",
+      "license": "GPL-3.0-or-later (project-level; verify component)",
+      "evidence_date": "2026-12-24",
+      "evidence_status": "PARTIAL_UPSTREAM_CHECK",
+      "alternatives": [
+        "NixOS",
+        "Debian"
+      ],
+      "notes": "Reference foundation; Gate A remains unexecuted in the qualification matrix."
+    },
+    {
+      "id": "OS-003",
+      "name": "GNU Hurd",
+      "function_group": "system-foundation",
+      "primary_function": "Alternative GNU operating-system kernel architecture",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "kernel / operating system",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://www.gnu.org/software/hurd/",
+      "license": "unknown",
+      "evidence_date": "2026-12-24",
+      "evidence_status": "PARTIAL_UPSTREAM_CHECK",
+      "alternatives": [
+        "Linux",
+        "other microkernel systems"
+      ],
+      "notes": "Research target; not a qualified workstation host."
+    },
+    {
+      "id": "OS-004",
+      "name": "Linux kernel",
+      "function_group": "system-foundation",
+      "primary_function": "Kernel for GNU/Linux systems",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "kernel",
+      "adoption_status": "reference",
+      "maturity": "research",
+      "upstream_url": "https://www.kernel.org/",
+      "license": "GPL-2.0-only",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "GNU Hurd"
+      ],
+      "notes": "Kernel baseline; exact target version is workload-specific."
+    },
+    {
+      "id": "OS-005",
+      "name": "Linux-Libre",
+      "function_group": "system-foundation",
+      "primary_function": "Freedom-oriented Linux kernel distribution",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "kernel",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://www.fsfla.org/ikiwiki/selibre/linux-libre/",
+      "license": "GPL-2.0-only (kernel base)",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Conventional Linux kernel"
+      ],
+      "notes": "Evaluate hardware and firmware trade-offs separately."
+    },
+    {
+      "id": "OS-006",
+      "name": "Debian",
+      "function_group": "system-foundation",
+      "primary_function": "Comparative GNU/Linux distribution",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "distribution",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://www.debian.org/",
+      "license": "DFSG-free; component licences vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "GNU Guix System",
+        "Arch Linux"
+      ],
+      "notes": "Comparative host and compatibility environment."
+    },
+    {
+      "id": "OS-007",
+      "name": "Arch Linux",
+      "function_group": "system-foundation",
+      "primary_function": "Comparative rolling GNU/Linux distribution",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "distribution",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://archlinux.org/",
+      "license": "component licences vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "GNU Guix System",
+        "Debian"
+      ],
+      "notes": "Comparative testing environment."
+    },
+    {
+      "id": "OS-008",
+      "name": "Nonguix",
+      "function_group": "system-foundation",
+      "primary_function": "Guix channel for packages outside GNU Guix policy",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "package channel",
+      "adoption_status": "exception-path",
+      "maturity": "research",
+      "upstream_url": "https://gitlab.com/nonguix/nonguix",
+      "license": "component licences vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Guix official channels"
+      ],
+      "notes": "Documented exception path; not the default freedom profile."
+    },
+    {
+      "id": "OS-009",
+      "name": "RDE",
+      "function_group": "system-foundation",
+      "primary_function": "Declarative Guix environment configuration framework",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "configuration framework",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://github.com/abcdw/rde",
+      "license": "GPL-3.0-or-later (verify current metadata)",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Native Guix configuration"
+      ],
+      "notes": "Candidate configuration layer; pin and prove incremental value."
+    },
+    {
+      "id": "HW-001",
+      "name": "AMD Ryzen / x86-64",
+      "function_group": "hardware-compute",
+      "primary_function": "General-purpose workstation CPU architecture",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "hardware architecture",
+      "adoption_status": "reference",
+      "maturity": "unknown",
+      "upstream_url": "https://www.amd.com/",
+      "license": "vendor-specific",
+      "evidence_date": "unknown",
+      "evidence_status": "REFERENCE_HARDWARE_CONTEXT",
+      "alternatives": [
+        "ARM64",
+        "RISC-V"
+      ],
+      "notes": "Reference hardware includes HP EliteBook 835 G8 Ryzen 5 PRO 5650U."
+    },
+    {
+      "id": "HW-002",
+      "name": "ARM64 / AArch64",
+      "function_group": "hardware-compute",
+      "primary_function": "64-bit ARM processor architecture",
+      "pursuit_owner": [
+        "WARENA",
+        "IKAI"
+      ],
+      "technology_type": "hardware architecture",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://www.arm.com/architecture",
+      "license": "architecture documentation; silicon licences vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "x86-64",
+        "RISC-V"
+      ],
+      "notes": "Relevant to edge and SoC platforms."
+    },
+    {
+      "id": "HW-003",
+      "name": "RISC-V",
+      "function_group": "hardware-compute",
+      "primary_function": "Open instruction-set architecture",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "hardware architecture",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://riscv.org/",
+      "license": "specifications under open licences; implementations vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "x86-64",
+        "ARM64"
+      ],
+      "notes": "Research architecture; not an approved hardware procurement."
+    },
+    {
+      "id": "HW-004",
+      "name": "LinkStar H68K",
+      "function_group": "hardware-compute",
+      "primary_function": "Candidate RK3568 edge-computing platform",
+      "pursuit_owner": [
+        "IKAI",
+        "WARENA"
+      ],
+      "technology_type": "hardware platform",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://www.friendlyelec.com/",
+      "license": "hardware/software component licences vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Other ARM64 SBCs"
+      ],
+      "notes": "Candidate only; validate firmware, I/O, thermal and camera support."
+    },
+    {
+      "id": "GUI-001",
+      "name": "Gershwin",
+      "function_group": "desktop-graphics",
+      "primary_function": "GNUstep-based desktop environment",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "desktop environment",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://github.com/",
+      "license": "unknown",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Other GNUstep desktops",
+        "Xfce",
+        "GNOME"
+      ],
+      "notes": "Research and packaging target, not a production default."
+    },
+    {
+      "id": "GUI-002",
+      "name": "GNUstep",
+      "function_group": "desktop-graphics",
+      "primary_function": "Object-oriented application and GUI framework",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "application framework",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://gnustep.github.io/",
+      "license": "GPL/LGPL and component-specific; verify",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Qt",
+        "GTK"
+      ],
+      "notes": "Native desktop application framework."
+    },
+    {
+      "id": "GUI-003",
+      "name": "X.Org Server",
+      "function_group": "desktop-graphics",
+      "primary_function": "X11 display server and compatibility baseline",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "display server",
+      "adoption_status": "reference",
+      "maturity": "research",
+      "upstream_url": "https://www.x.org/",
+      "license": "MIT-style and component-specific licences",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "XLibre",
+        "Wayland compositors"
+      ],
+      "notes": "Control baseline for desktop comparison."
+    },
+    {
+      "id": "GUI-004",
+      "name": "XLibre",
+      "function_group": "desktop-graphics",
+      "primary_function": "Alternative X11 display-server project",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "display server",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://github.com/X11Libre/xserver",
+      "license": "component licences vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "X.Org Server"
+      ],
+      "notes": "Parallel evaluation; do not infer production readiness from release existence."
+    },
+    {
+      "id": "GUI-005",
+      "name": "Wayland",
+      "function_group": "desktop-graphics",
+      "primary_function": "Display protocol and compositor ecosystem",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "display protocol",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://wayland.freedesktop.org/",
+      "license": "MIT",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "X11"
+      ],
+      "notes": "Comparative architecture; not the current desktop-first direction."
+    },
+    {
+      "id": "GUI-006",
+      "name": "Guile-WM",
+      "function_group": "desktop-graphics",
+      "primary_function": "Guile-configurable window-management research",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "window manager",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://github.com/",
+      "license": "unknown",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "X.Org window managers",
+        "dwl-guile"
+      ],
+      "notes": "Experimental; separate from Gershwin qualification."
+    },
+    {
+      "id": "GUI-007",
+      "name": "Mesa",
+      "function_group": "desktop-graphics",
+      "primary_function": "Open-source graphics drivers and implementation stack",
+      "pursuit_owner": [
+        "WARENA",
+        "IKAI",
+        "GENJE"
+      ],
+      "technology_type": "graphics stack",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://mesa3d.org/",
+      "license": "MIT and component-specific",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Vendor driver stacks"
+      ],
+      "notes": "Graphics compatibility and acceleration layer."
+    },
+    {
+      "id": "LANG-001",
+      "name": "GNU Guile / Scheme",
+      "function_group": "software-development",
+      "primary_function": "Primary extensible systems language and runtime direction",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "language / runtime",
+      "adoption_status": "reference",
+      "maturity": "research",
+      "upstream_url": "https://www.gnu.org/software/guile/",
+      "license": "LGPL-3.0-or-later; verify modules",
+      "evidence_date": "2026-12-24",
+      "evidence_status": "PARTIAL_UPSTREAM_CHECK",
+      "alternatives": [
+        "Common Lisp",
+        "Python",
+        "other Scheme implementations"
+      ],
+      "notes": "Guile 3.0.12 appears in current distribution package evidence; exact upstream stable tag should be verified."
+    },
+    {
+      "id": "LANG-002",
+      "name": "C23",
+      "function_group": "software-development",
+      "primary_function": "Low-level systems programming",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "programming language",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://www.open-std.org/jtc1/sc22/wg14/",
+      "license": "ISO standard; compiler support varies",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Rust",
+        "Ada",
+        "C++"
+      ],
+      "notes": "Use for appropriate ABI, kernel-adjacent and systems workloads."
+    },
+    {
+      "id": "LANG-003",
+      "name": "Ada",
+      "function_group": "software-development",
+      "primary_function": "Strongly typed systems and high-integrity programming",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "programming language",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://www.adacore.com/about-ada",
+      "license": "standard; compiler licences vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "C",
+        "Rust"
+      ],
+      "notes": "Evaluate only against a defined reliability workload."
+    },
+    {
+      "id": "LANG-004",
+      "name": "Objective-C",
+      "function_group": "software-development",
+      "primary_function": "GNUstep application implementation language",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "programming language",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://clang.llvm.org/",
+      "license": "compiler and runtime licences vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "C++",
+        "Swift"
+      ],
+      "notes": "GNUstep-oriented application development."
+    },
+    {
+      "id": "LANG-005",
+      "name": "Rust",
+      "function_group": "software-development",
+      "primary_function": "Memory-safe systems programming for bounded tools",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "programming language",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://www.rust-lang.org/",
+      "license": "MIT OR Apache-2.0",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "C",
+        "Ada",
+        "Guile"
+      ],
+      "notes": "Use where a concrete safety or ecosystem advantage is demonstrated."
+    },
+    {
+      "id": "LANG-006",
+      "name": "C++",
+      "function_group": "software-development",
+      "primary_function": "Performance-sensitive libraries, graphics and robotics",
+      "pursuit_owner": [
+        "WARENA",
+        "IKAI",
+        "GENJE"
+      ],
+      "technology_type": "programming language",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://isocpp.org/",
+      "license": "ISO standard; compiler/toolchain licences vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "C",
+        "Rust"
+      ],
+      "notes": "Use where required by upstream ecosystems or workload."
+    },
+    {
+      "id": "LANG-007",
+      "name": "Python",
+      "function_group": "software-development",
+      "primary_function": "Research scripting, automation and scientific analysis",
+      "pursuit_owner": [
+        "WARENA",
+        "IKAI"
+      ],
+      "technology_type": "programming language",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://www.python.org/",
+      "license": "PSF-2.0",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Guile",
+        "R",
+        "Julia"
+      ],
+      "notes": "Bounded research/tooling language, not assumed as systems substrate."
+    },
+    {
+      "id": "LANG-008",
+      "name": "Haskell",
+      "function_group": "software-development",
+      "primary_function": "TidalCycles language ecosystem",
+      "pursuit_owner": [
+        "GENJE"
+      ],
+      "technology_type": "programming language",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://www.haskell.org/",
+      "license": "BSD-3-Clause (compiler project; packages vary)",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Other livecoding languages"
+      ],
+      "notes": "Required ecosystem dependency for TidalCycles."
+    },
+    {
+      "id": "LANG-009",
+      "name": "Bash / POSIX Shell",
+      "function_group": "software-development",
+      "primary_function": "System administration and portable command automation",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "shell language",
+      "adoption_status": "reference",
+      "maturity": "research",
+      "upstream_url": "https://www.gnu.org/software/bash/",
+      "license": "GPL-3.0-or-later (Bash)",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Guile scripts"
+      ],
+      "notes": "Prefer portable shell where portability matters."
+    },
+    {
+      "id": "BUILD-001",
+      "name": "GCC",
+      "function_group": "build-toolchain",
+      "primary_function": "GNU compiler collection",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "compiler",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://gcc.gnu.org/",
+      "license": "GPL-3.0-or-later with runtime exceptions; verify",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Clang"
+      ],
+      "notes": "Preferred compiler where workload and upstream support favour it."
+    },
+    {
+      "id": "BUILD-002",
+      "name": "Clang / LLVM",
+      "function_group": "build-toolchain",
+      "primary_function": "C-family compiler and compiler infrastructure",
+      "pursuit_owner": [
+        "WARENA",
+        "IKAI"
+      ],
+      "technology_type": "compiler infrastructure",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://llvm.org/",
+      "license": "Apache-2.0 WITH LLVM-exception",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "GCC"
+      ],
+      "notes": "Needed for some ecosystems; compare per target."
+    },
+    {
+      "id": "BUILD-003",
+      "name": "GNU Make",
+      "function_group": "build-toolchain",
+      "primary_function": "Build automation",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "build tool",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://www.gnu.org/software/make/",
+      "license": "GPL-3.0-or-later",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Ninja",
+        "Meson"
+      ],
+      "notes": "Existing build-system interoperability."
+    },
+    {
+      "id": "BUILD-004",
+      "name": "Meson",
+      "function_group": "build-toolchain",
+      "primary_function": "Build configuration system",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "build system",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://mesonbuild.com/",
+      "license": "Apache-2.0",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "CMake",
+        "Autotools"
+      ],
+      "notes": "Common in upstream native software."
+    },
+    {
+      "id": "BUILD-005",
+      "name": "Ninja",
+      "function_group": "build-toolchain",
+      "primary_function": "Fast build execution backend",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "build tool",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://ninja-build.org/",
+      "license": "Apache-2.0",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "GNU Make"
+      ],
+      "notes": "Typically paired with Meson or CMake."
+    },
+    {
+      "id": "BUILD-006",
+      "name": "CMake",
+      "function_group": "build-toolchain",
+      "primary_function": "Cross-platform build configuration",
+      "pursuit_owner": [
+        "WARENA",
+        "IKAI",
+        "GENJE"
+      ],
+      "technology_type": "build system",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://cmake.org/",
+      "license": "BSD-3-Clause",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Meson",
+        "Autotools"
+      ],
+      "notes": "Upstream dependency for multiple native projects."
+    },
+    {
+      "id": "BUILD-007",
+      "name": "GNU Autotools",
+      "function_group": "build-toolchain",
+      "primary_function": "Portable configure/build infrastructure",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "build system",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://www.gnu.org/software/automake/",
+      "license": "GPL-2.0-or-later and component licences",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Meson",
+        "CMake"
+      ],
+      "notes": "Legacy and GNU ecosystem compatibility."
+    },
+    {
+      "id": "BUILD-008",
+      "name": "Cargo",
+      "function_group": "build-toolchain",
+      "primary_function": "Rust package and build manager",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "package/build tool",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://doc.rust-lang.org/cargo/",
+      "license": "MIT OR Apache-2.0",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Guix package definitions"
+      ],
+      "notes": "Use inside reproducible Guix build boundaries."
+    },
+    {
+      "id": "BUILD-009",
+      "name": "GHC / Cabal",
+      "function_group": "build-toolchain",
+      "primary_function": "Haskell compiler and package/build tooling",
+      "pursuit_owner": [
+        "GENJE"
+      ],
+      "technology_type": "compiler / build tooling",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://www.haskell.org/ghc/",
+      "license": "BSD-3-Clause (GHC); packages vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Stack"
+      ],
+      "notes": "TidalCycles ecosystem support."
+    },
+    {
+      "id": "DEV-001",
+      "name": "GNU Emacs",
+      "function_group": "developer-environment",
+      "primary_function": "Primary extensible editing and computing environment",
+      "pursuit_owner": [
+        "WARENA",
+        "FELOH",
+        "GENJE"
+      ],
+      "technology_type": "editor / environment",
+      "adoption_status": "reference",
+      "maturity": "research",
+      "upstream_url": "https://www.gnu.org/software/emacs/",
+      "license": "GPL-3.0-or-later",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Other programmable editors"
+      ],
+      "notes": "Preferred workbench direction; not evidence of current host installation."
+    },
+    {
+      "id": "DEV-002",
+      "name": "Geiser",
+      "function_group": "developer-environment",
+      "primary_function": "Scheme REPL and editor integration",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "Emacs package",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://gitlab.com/emacs-geiser/geiser",
+      "license": "GPL-3.0-or-later",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Other Scheme editor integrations"
+      ],
+      "notes": "Guile development workflow."
+    },
+    {
+      "id": "DEV-003",
+      "name": "Org-mode",
+      "function_group": "developer-environment",
+      "primary_function": "Structured notes, literate documents and task organisation",
+      "pursuit_owner": [
+        "FELOH",
+        "WARENA"
+      ],
+      "technology_type": "Emacs package / document format",
+      "adoption_status": "reference",
+      "maturity": "research",
+      "upstream_url": "https://orgmode.org/",
+      "license": "GPL-3.0-or-later",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Markdown",
+        "plain text"
+      ],
+      "notes": "Authoritative research notes where selected; exports are derived views."
+    },
+    {
+      "id": "DEV-004",
+      "name": "Tilix",
+      "function_group": "developer-environment",
+      "primary_function": "Terminal emulator",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "terminal emulator",
+      "adoption_status": "preference",
+      "maturity": "unknown",
+      "upstream_url": "https://github.com/gnunn1/tilix",
+      "license": "unknown",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Other terminal emulators"
+      ],
+      "notes": "User preference; verify maintenance and target desktop compatibility."
+    },
+    {
+      "id": "DEV-005",
+      "name": "Git",
+      "function_group": "source-control-collaboration",
+      "primary_function": "Distributed version control",
+      "pursuit_owner": [
+        "FELOH",
+        "WARENA",
+        "all pursuits"
+      ],
+      "technology_type": "version-control system",
+      "adoption_status": "reference",
+      "maturity": "research",
+      "upstream_url": "https://git-scm.com/",
+      "license": "GPL-2.0-only",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Fossil"
+      ],
+      "notes": "Version control is not backup, sync or archive."
+    },
+    {
+      "id": "DEV-006",
+      "name": "GitHub",
+      "function_group": "source-control-collaboration",
+      "primary_function": "Hosted repository collaboration and review",
+      "pursuit_owner": [
+        "FELOH",
+        "WARENA",
+        "all pursuits"
+      ],
+      "technology_type": "hosting platform",
+      "adoption_status": "reference",
+      "maturity": "research",
+      "upstream_url": "https://github.com/",
+      "license": "proprietary service; Git is separate",
+      "evidence_date": "unknown",
+      "evidence_status": "ACCOUNT_CONNECTED_REPOSITORIES_AUDITED",
+      "alternatives": [
+        "Codeberg",
+        "self-hosted Git forge"
+      ],
+      "notes": "Public collaboration surface; not sole authoritative corpus."
+    },
+    {
+      "id": "DEV-007",
+      "name": "Codeberg",
+      "function_group": "source-control-collaboration",
+      "primary_function": "Federated/free-software oriented Git forge",
+      "pursuit_owner": [
+        "FELOH",
+        "WARENA",
+        "GENJE"
+      ],
+      "technology_type": "hosting platform",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://codeberg.org/",
+      "license": "service and software licences vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "GitHub",
+        "self-hosted forge"
+      ],
+      "notes": "Alternative hosting and upstream location for some projects."
+    },
+    {
+      "id": "DEV-008",
+      "name": "ripgrep",
+      "function_group": "developer-environment",
+      "primary_function": "Fast recursive text search",
+      "pursuit_owner": [
+        "WARENA",
+        "FELOH"
+      ],
+      "technology_type": "search utility",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://github.com/BurntSushi/ripgrep",
+      "license": "MIT OR Unlicense",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "grep",
+        "ag"
+      ],
+      "notes": "Developer and corpus search."
+    },
+    {
+      "id": "DEV-009",
+      "name": "Recoll",
+      "function_group": "knowledge-retrieval",
+      "primary_function": "Full-text indexing and retrieval",
+      "pursuit_owner": [
+        "FELOH",
+        "WARENA"
+      ],
+      "technology_type": "search/indexing tool",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://www.lesbonscomptes.com/recoll/",
+      "license": "GPL-2.0-or-later",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Local embeddings",
+        "native search"
+      ],
+      "notes": "Local document retrieval."
+    },
+    {
+      "id": "CON-001",
+      "name": "Podman",
+      "function_group": "isolation-virtualisation",
+      "primary_function": "Daemonless container management",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "container engine",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://podman.io/",
+      "license": "Apache-2.0",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Docker",
+        "system containers"
+      ],
+      "notes": "Use only where container boundary is justified."
+    },
+    {
+      "id": "CON-002",
+      "name": "Bubblewrap",
+      "function_group": "isolation-virtualisation",
+      "primary_function": "Unprivileged sandboxing",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "sandbox tool",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://github.com/containers/bubblewrap",
+      "license": "LGPL-2.0-or-later",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Namespaces",
+        "other sandboxing"
+      ],
+      "notes": "Application isolation candidate."
+    },
+    {
+      "id": "CON-003",
+      "name": "QEMU",
+      "function_group": "isolation-virtualisation",
+      "primary_function": "Machine emulation and virtualisation",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "emulator / hypervisor",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://www.qemu.org/",
+      "license": "GPL-2.0-or-later and component licences",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "VirtualBox",
+        "hardware virtualisation"
+      ],
+      "notes": "Useful for Hurd and cross-platform qualification."
+    },
+    {
+      "id": "CON-004",
+      "name": "KVM",
+      "function_group": "isolation-virtualisation",
+      "primary_function": "Linux kernel virtualisation",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "virtualisation subsystem",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://www.linux-kvm.org/",
+      "license": "GPL-2.0-only (kernel)",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "QEMU TCG",
+        "other hypervisors"
+      ],
+      "notes": "Linux-host virtualisation capability."
+    },
+    {
+      "id": "CON-005",
+      "name": "libvirt",
+      "function_group": "isolation-virtualisation",
+      "primary_function": "Virtualisation management API and daemon",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "management framework",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://libvirt.org/",
+      "license": "LGPL-2.1-or-later",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Direct QEMU management"
+      ],
+      "notes": "Management layer when justified."
+    },
+    {
+      "id": "STO-001",
+      "name": "Btrfs",
+      "function_group": "storage-recovery",
+      "primary_function": "Copy-on-write Linux filesystem",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "filesystem",
+      "adoption_status": "preferred-candidate",
+      "maturity": "research",
+      "upstream_url": "https://btrfs.readthedocs.io/",
+      "license": "GPL-2.0-only (kernel)",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "ext4",
+        "OpenZFS"
+      ],
+      "notes": "Preferred filesystem direction; no tested restore claim."
+    },
+    {
+      "id": "STO-002",
+      "name": "ext4",
+      "function_group": "storage-recovery",
+      "primary_function": "General-purpose Linux filesystem",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "filesystem",
+      "adoption_status": "alternative",
+      "maturity": "research",
+      "upstream_url": "https://www.kernel.org/doc/html/latest/admin-guide/ext4.html",
+      "license": "GPL-2.0-only (kernel)",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Btrfs"
+      ],
+      "notes": "Alternative baseline."
+    },
+    {
+      "id": "STO-003",
+      "name": "ext2",
+      "function_group": "storage-recovery",
+      "primary_function": "Simple filesystem with Hurd relevance",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "filesystem",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://www.gnu.org/software/hurd/",
+      "license": "GPL-2.0-only (Linux implementation; Hurd details vary)",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Other Hurd-supported filesystems"
+      ],
+      "notes": "Hurd-specific support and semantics require verification."
+    },
+    {
+      "id": "STO-004",
+      "name": "OpenZFS",
+      "function_group": "storage-recovery",
+      "primary_function": "Advanced filesystem and volume manager",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "filesystem / volume manager",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://openzfs.org/",
+      "license": "CDDL-1.0",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Btrfs",
+        "ext4"
+      ],
+      "notes": "Comparative storage research."
+    },
+    {
+      "id": "STO-005",
+      "name": "LUKS / cryptsetup",
+      "function_group": "storage-recovery",
+      "primary_function": "Block-device encryption",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "encryption tooling",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://gitlab.com/cryptsetup/cryptsetup",
+      "license": "GPL-2.0-or-later",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Other disk-encryption schemes"
+      ],
+      "notes": "Encryption is not a substitute for backup."
+    },
+    {
+      "id": "STO-006",
+      "name": "Restic",
+      "function_group": "storage-recovery",
+      "primary_function": "Encrypted, deduplicated backup and restore",
+      "pursuit_owner": [
+        "WARENA",
+        "FELOH"
+      ],
+      "technology_type": "backup tool",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://restic.net/",
+      "license": "BSD-2-Clause",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "BorgBackup",
+        "Kopia"
+      ],
+      "notes": "Independent restore test is mandatory."
+    },
+    {
+      "id": "STO-007",
+      "name": "BagIt",
+      "function_group": "storage-recovery",
+      "primary_function": "Digital content packaging and fixity manifest standard",
+      "pursuit_owner": [
+        "FELOH"
+      ],
+      "technology_type": "archival standard",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://datatracker.ietf.org/doc/html/rfc8493",
+      "license": "IETF RFC; implementation licences vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "RO-Crate",
+        "custom manifests"
+      ],
+      "notes": "Archive packaging, not a live backup system."
+    },
+    {
+      "id": "DB-001",
+      "name": "SQLite",
+      "function_group": "data-knowledge",
+      "primary_function": "Embedded relational database",
+      "pursuit_owner": [
+        "FELOH",
+        "WARENA",
+        "IKAI"
+      ],
+      "technology_type": "database",
+      "adoption_status": "reference",
+      "maturity": "research",
+      "upstream_url": "https://sqlite.org/",
+      "license": "Public domain",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "PostgreSQL"
+      ],
+      "notes": "Local structured records and derived projections."
+    },
+    {
+      "id": "DB-002",
+      "name": "DuckDB",
+      "function_group": "data-knowledge",
+      "primary_function": "Analytical database and query engine",
+      "pursuit_owner": [
+        "FELOH",
+        "WARENA"
+      ],
+      "technology_type": "database",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://duckdb.org/",
+      "license": "MIT",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "SQLite",
+        "PostgreSQL"
+      ],
+      "notes": "Analytical processing of research corpora."
+    },
+    {
+      "id": "DB-003",
+      "name": "PostgreSQL",
+      "function_group": "data-knowledge",
+      "primary_function": "Client/server relational database",
+      "pursuit_owner": [
+        "WARENA",
+        "NAKEBUSEN"
+      ],
+      "technology_type": "database",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://www.postgresql.org/",
+      "license": "PostgreSQL License",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "SQLite"
+      ],
+      "notes": "Only where multi-user transactional workload warrants it."
+    },
+    {
+      "id": "DB-004",
+      "name": "QGIS",
+      "function_group": "data-knowledge",
+      "primary_function": "Geospatial information system",
+      "pursuit_owner": [
+        "FELOH",
+        "WARENA"
+      ],
+      "technology_type": "GIS application",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://qgis.org/",
+      "license": "GPL-2.0-or-later",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "GRASS GIS"
+      ],
+      "notes": "Geospatial analysis and mapping."
+    },
+    {
+      "id": "DB-005",
+      "name": "Zotero",
+      "function_group": "data-knowledge",
+      "primary_function": "Bibliographic reference management",
+      "pursuit_owner": [
+        "FELOH"
+      ],
+      "technology_type": "research tool",
+      "adoption_status": "reference",
+      "maturity": "research",
+      "upstream_url": "https://www.zotero.org/",
+      "license": "AGPL-3.0 (client); verify components",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "JabRef"
+      ],
+      "notes": "Research bibliography and citation management."
+    },
+    {
+      "id": "DB-006",
+      "name": "YAML",
+      "function_group": "data-knowledge",
+      "primary_function": "Human-readable structured metadata format",
+      "pursuit_owner": [
+        "FELOH",
+        "WARENA"
+      ],
+      "technology_type": "data format",
+      "adoption_status": "reference",
+      "maturity": "research",
+      "upstream_url": "https://yaml.org/",
+      "license": "specification; implementation licences vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "JSON",
+        "TOML"
+      ],
+      "notes": "Use schema validation; avoid ambiguous implicit typing."
+    },
+    {
+      "id": "DB-007",
+      "name": "Markdown",
+      "function_group": "data-knowledge",
+      "primary_function": "Portable plain-text documentation format",
+      "pursuit_owner": [
+        "FELOH",
+        "all pursuits"
+      ],
+      "technology_type": "document format",
+      "adoption_status": "reference",
+      "maturity": "research",
+      "upstream_url": "https://commonmark.org/",
+      "license": "specification; implementation licences vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Org-mode",
+        "AsciiDoc"
+      ],
+      "notes": "Portable publication and technical documentation."
+    },
+    {
+      "id": "NET-001",
+      "name": "Ethernet",
+      "function_group": "networking-communication",
+      "primary_function": "Wired local networking",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "network technology",
+      "adoption_status": "reference",
+      "maturity": "research",
+      "upstream_url": "https://standards.ieee.org/standard/802_3-2022.html",
+      "license": "IEEE standard",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Wi-Fi"
+      ],
+      "notes": "Physical and link-layer infrastructure."
+    },
+    {
+      "id": "NET-002",
+      "name": "Wi-Fi",
+      "function_group": "networking-communication",
+      "primary_function": "Wireless local networking",
+      "pursuit_owner": [
+        "WARENA",
+        "IKAI"
+      ],
+      "technology_type": "network technology",
+      "adoption_status": "reference",
+      "maturity": "research",
+      "upstream_url": "https://www.wi-fi.org/",
+      "license": "Wi-Fi Alliance/IEEE standards",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Ethernet"
+      ],
+      "notes": "Hardware and firmware support must be inventoried."
+    },
+    {
+      "id": "NET-003",
+      "name": "Bluetooth",
+      "function_group": "networking-communication",
+      "primary_function": "Short-range wireless peripheral communication",
+      "pursuit_owner": [
+        "WARENA",
+        "IKAI"
+      ],
+      "technology_type": "network technology",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://www.bluetooth.com/specifications/",
+      "license": "Bluetooth specifications",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "USB",
+        "wired interfaces"
+      ],
+      "notes": "Peripheral and sensor connectivity."
+    },
+    {
+      "id": "NET-004",
+      "name": "TCP/IP",
+      "function_group": "networking-communication",
+      "primary_function": "Core internetwork protocol suite",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "protocol suite",
+      "adoption_status": "reference",
+      "maturity": "research",
+      "upstream_url": "https://www.rfc-editor.org/",
+      "license": "IETF RFCs",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Other network stacks"
+      ],
+      "notes": "Core communications foundation."
+    },
+    {
+      "id": "NET-005",
+      "name": "DNS",
+      "function_group": "networking-communication",
+      "primary_function": "Naming and service discovery across IP networks",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "protocol / service",
+      "adoption_status": "reference",
+      "maturity": "research",
+      "upstream_url": "https://www.rfc-editor.org/rfc/rfc1035",
+      "license": "IETF RFCs",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "mDNS",
+        "static naming"
+      ],
+      "notes": "Global and delegated naming."
+    },
+    {
+      "id": "NET-006",
+      "name": "mDNS",
+      "function_group": "networking-communication",
+      "primary_function": "Multicast local name resolution and discovery",
+      "pursuit_owner": [
+        "WARENA",
+        "IKAI"
+      ],
+      "technology_type": "protocol",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://www.rfc-editor.org/rfc/rfc6762",
+      "license": "IETF RFC",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "DNS-SD",
+        "static configuration"
+      ],
+      "notes": "Local discovery without central infrastructure."
+    },
+    {
+      "id": "NET-007",
+      "name": "SSH / OpenSSH",
+      "function_group": "networking-communication",
+      "primary_function": "Secure remote login and administration",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "protocol / implementation",
+      "adoption_status": "reference",
+      "maturity": "research",
+      "upstream_url": "https://www.openssh.com/",
+      "license": "BSD-style; component licences vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Console access",
+        "VPN"
+      ],
+      "notes": "Administrative access; keys and trust policy required."
+    },
+    {
+      "id": "NET-008",
+      "name": "WireGuard",
+      "function_group": "networking-communication",
+      "primary_function": "Modern encrypted IP tunnel",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "VPN protocol / implementation",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://www.wireguard.com/",
+      "license": "GPL-2.0 (Linux implementation); implementations vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "IPsec",
+        "Yggdrasil"
+      ],
+      "notes": "Point-to-point and site connectivity."
+    },
+    {
+      "id": "NET-009",
+      "name": "Yggdrasil",
+      "function_group": "networking-communication",
+      "primary_function": "Encrypted IPv6 mesh networking",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "overlay network",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://github.com/yggdrasil-network/yggdrasil-go",
+      "license": "LGPL-3.0-or-later (verify release)",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "WireGuard",
+        "GNUnet"
+      ],
+      "notes": "Research candidate; not a replacement for basic network operations."
+    },
+    {
+      "id": "NET-010",
+      "name": "GNUnet",
+      "function_group": "networking-communication",
+      "primary_function": "Decentralised networking framework",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "network framework",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://gnunet.org/",
+      "license": "AGPL-3.0-or-later (verify components)",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Yggdrasil",
+        "conventional IP services"
+      ],
+      "notes": "Research subject; scope and integration require validation."
+    },
+    {
+      "id": "NET-011",
+      "name": "MQTT",
+      "function_group": "networking-communication",
+      "primary_function": "Lightweight publish/subscribe messaging protocol",
+      "pursuit_owner": [
+        "WARENA",
+        "IKAI"
+      ],
+      "technology_type": "messaging protocol",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://mqtt.org/",
+      "license": "OASIS standard",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "NATS",
+        "AMQP"
+      ],
+      "notes": "Telemetry and constrained-device messaging."
+    },
+    {
+      "id": "NET-012",
+      "name": "NATS",
+      "function_group": "networking-communication",
+      "primary_function": "Messaging and event communication system",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "messaging system",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://nats.io/",
+      "license": "Apache-2.0",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "MQTT",
+        "AMQP"
+      ],
+      "notes": "Use only for demonstrated service/event coordination."
+    },
+    {
+      "id": "SEC-001",
+      "name": "nftables",
+      "function_group": "security-trust",
+      "primary_function": "Linux packet filtering and firewall framework",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "firewall",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://www.netfilter.org/projects/nftables/",
+      "license": "GPL-2.0-only",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "iptables compatibility layer"
+      ],
+      "notes": "Firewall policy and network segmentation."
+    },
+    {
+      "id": "SEC-002",
+      "name": "KeePassXC",
+      "function_group": "security-trust",
+      "primary_function": "Local password and credential vault",
+      "pursuit_owner": [
+        "WARENA",
+        "FELOH"
+      ],
+      "technology_type": "credential manager",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://keepassxc.org/",
+      "license": "GPL-2.0-or-later",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "pass"
+      ],
+      "notes": "Local credential custody."
+    },
+    {
+      "id": "SEC-003",
+      "name": "pass",
+      "function_group": "security-trust",
+      "primary_function": "Unix password manager using GPG",
+      "pursuit_owner": [
+        "WARENA",
+        "FELOH"
+      ],
+      "technology_type": "credential manager",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://www.passwordstore.org/",
+      "license": "GPL-2.0-or-later",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "KeePassXC"
+      ],
+      "notes": "CLI credential management."
+    },
+    {
+      "id": "SEC-004",
+      "name": "GPG / OpenPGP",
+      "function_group": "security-trust",
+      "primary_function": "Cryptographic encryption and signing",
+      "pursuit_owner": [
+        "WARENA",
+        "FELOH"
+      ],
+      "technology_type": "cryptographic standard / tooling",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://gnupg.org/",
+      "license": "GPL-3.0-or-later (GnuPG)",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Age",
+        "SSH signatures"
+      ],
+      "notes": "Identity, signing and encryption; key lifecycle is separate."
+    },
+    {
+      "id": "SEC-005",
+      "name": "Sigstore",
+      "function_group": "security-trust",
+      "primary_function": "Software signing and verification ecosystem",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "supply-chain security",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://www.sigstore.dev/",
+      "license": "Apache-2.0 and component licences",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "GPG",
+        "other signing systems"
+      ],
+      "notes": "Evaluate trust model, transparency log and offline requirements."
+    },
+    {
+      "id": "SEC-006",
+      "name": "TUF",
+      "function_group": "security-trust",
+      "primary_function": "Secure software update framework",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "security framework",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://theupdateframework.io/",
+      "license": "MIT",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Custom update verification"
+      ],
+      "notes": "Threat-modelled update metadata and key rotation."
+    },
+    {
+      "id": "SEC-007",
+      "name": "in-toto",
+      "function_group": "security-trust",
+      "primary_function": "Software supply-chain provenance framework",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "provenance framework",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://in-toto.io/",
+      "license": "Apache-2.0",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "SLSA provenance"
+      ],
+      "notes": "Attestation and workflow integrity."
+    },
+    {
+      "id": "SEC-008",
+      "name": "SLSA",
+      "function_group": "security-trust",
+      "primary_function": "Supply-chain security assurance framework",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "security framework",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://slsa.dev/",
+      "license": "specification; implementation licences vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "in-toto",
+        "TUF"
+      ],
+      "notes": "Assurance model, not a tool or guarantee by itself."
+    },
+    {
+      "id": "WEB-001",
+      "name": "HTML",
+      "function_group": "publishing-web",
+      "primary_function": "Semantic web document structure",
+      "pursuit_owner": [
+        "FELOH",
+        "NAKEBUSEN",
+        "WARENA"
+      ],
+      "technology_type": "web standard",
+      "adoption_status": "reference",
+      "maturity": "research",
+      "upstream_url": "https://html.spec.whatwg.org/",
+      "license": "WHATWG standard",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Other publishing formats"
+      ],
+      "notes": "Static publication layer."
+    },
+    {
+      "id": "WEB-002",
+      "name": "CSS",
+      "function_group": "publishing-web",
+      "primary_function": "Web presentation and layout",
+      "pursuit_owner": [
+        "FELOH",
+        "NAKEBUSEN"
+      ],
+      "technology_type": "web standard",
+      "adoption_status": "reference",
+      "maturity": "research",
+      "upstream_url": "https://www.w3.org/Style/CSS/",
+      "license": "W3C specifications",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Native platform UI toolkits"
+      ],
+      "notes": "Web presentation only."
+    },
+    {
+      "id": "WEB-003",
+      "name": "Bulma",
+      "function_group": "publishing-web",
+      "primary_function": "CSS framework",
+      "pursuit_owner": [
+        "NAKEBUSEN",
+        "FELOH"
+      ],
+      "technology_type": "CSS framework",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://bulma.io/",
+      "license": "MIT",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Plain CSS"
+      ],
+      "notes": "Lightweight styling; no JavaScript dependency required."
+    },
+    {
+      "id": "WEB-004",
+      "name": "GitHub Pages",
+      "function_group": "publishing-web",
+      "primary_function": "Static website hosting",
+      "pursuit_owner": [
+        "FELOH",
+        "NAKEBUSEN"
+      ],
+      "technology_type": "hosting service",
+      "adoption_status": "reference",
+      "maturity": "research",
+      "upstream_url": "https://pages.github.com/",
+      "license": "proprietary hosted service; static output",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Codeberg Pages",
+        "self-hosting"
+      ],
+      "notes": "Publishing surface, not specialist source-of-truth."
+    },
+    {
+      "id": "OPS-001",
+      "name": "GNU Shepherd",
+      "function_group": "operations-automation",
+      "primary_function": "Service supervision and lifecycle management",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "service manager",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://www.gnu.org/software/shepherd/",
+      "license": "GPL-3.0-or-later",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "systemd",
+        "runit"
+      ],
+      "notes": "Guix service management baseline."
+    },
+    {
+      "id": "OPS-002",
+      "name": "GNU Octave",
+      "function_group": "research-computation",
+      "primary_function": "Numerical computation and scientific scripting",
+      "pursuit_owner": [
+        "FELOH",
+        "WARENA"
+      ],
+      "technology_type": "scientific computing",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://octave.org/",
+      "license": "GPL-3.0-or-later",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Python",
+        "Julia",
+        "MATLAB"
+      ],
+      "notes": "Numerical analysis."
+    },
+    {
+      "id": "OPS-003",
+      "name": "NumPy / SciPy",
+      "function_group": "research-computation",
+      "primary_function": "Numerical arrays and scientific algorithms",
+      "pursuit_owner": [
+        "FELOH",
+        "WARENA",
+        "IKAI"
+      ],
+      "technology_type": "scientific libraries",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://numpy.org/",
+      "license": "BSD-3-Clause; dependency licences vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "GNU Octave",
+        "Julia"
+      ],
+      "notes": "Python research ecosystem."
+    },
+    {
+      "id": "OPS-004",
+      "name": "Pandoc",
+      "function_group": "research-computation",
+      "primary_function": "Document conversion and publishing",
+      "pursuit_owner": [
+        "FELOH",
+        "WARENA"
+      ],
+      "technology_type": "document converter",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://pandoc.org/",
+      "license": "GPL-2.0-or-later",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Quarto",
+        "format-specific tooling"
+      ],
+      "notes": "Transform between Org, Markdown, HTML, PDF and other formats."
+    },
+    {
+      "id": "OPS-005",
+      "name": "BagIt",
+      "function_group": "research-computation",
+      "primary_function": "Research data packaging and fixity",
+      "pursuit_owner": [
+        "FELOH"
+      ],
+      "technology_type": "archival standard",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://datatracker.ietf.org/doc/html/rfc8493",
+      "license": "IETF RFC",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "RO-Crate"
+      ],
+      "notes": "Evidence and dataset transfer."
+    },
+    {
+      "id": "SPAT-001",
+      "name": "OpenCV",
+      "function_group": "spatial-robotics",
+      "primary_function": "Computer vision library",
+      "pursuit_owner": [
+        "IKAI",
+        "WARENA"
+      ],
+      "technology_type": "computer vision framework",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://opencv.org/",
+      "license": "Apache-2.0 (current releases; verify modules)",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Open3D",
+        "custom vision pipelines"
+      ],
+      "notes": "Image processing and vision."
+    },
+    {
+      "id": "SPAT-002",
+      "name": "ROS 2",
+      "function_group": "spatial-robotics",
+      "primary_function": "Robotics middleware and integration framework",
+      "pursuit_owner": [
+        "IKAI",
+        "WARENA"
+      ],
+      "technology_type": "robotics middleware",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://www.ros.org/",
+      "license": "Apache-2.0 (core; packages vary)",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Direct IPC",
+        "custom middleware"
+      ],
+      "notes": "Only where robotics integration warrants the stack."
+    },
+    {
+      "id": "SPAT-003",
+      "name": "RTAB-Map",
+      "function_group": "spatial-robotics",
+      "primary_function": "RGB-D, stereo and lidar SLAM framework",
+      "pursuit_owner": [
+        "IKAI"
+      ],
+      "technology_type": "SLAM framework",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://introlab.github.io/rtabmap/",
+      "license": "BSD-3-Clause",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "ORB-SLAM3"
+      ],
+      "notes": "IKAI baseline candidate; benchmark against defined sensors/workload."
+    },
+    {
+      "id": "SPAT-004",
+      "name": "ORB-SLAM3",
+      "function_group": "spatial-robotics",
+      "primary_function": "Visual and visual-inertial SLAM system",
+      "pursuit_owner": [
+        "IKAI"
+      ],
+      "technology_type": "SLAM framework",
+      "adoption_status": "comparison",
+      "maturity": "research",
+      "upstream_url": "https://github.com/UZ-SLAMLab/ORB_SLAM3",
+      "license": "GPL-3.0",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "RTAB-Map"
+      ],
+      "notes": "Comparative SLAM candidate; compare against RTAB-Map."
+    },
+    {
+      "id": "SPAT-005",
+      "name": "Open3D",
+      "function_group": "spatial-robotics",
+      "primary_function": "3D data processing library",
+      "pursuit_owner": [
+        "IKAI",
+        "WARENA"
+      ],
+      "technology_type": "3D processing library",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://www.open3d.org/",
+      "license": "MIT",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "PCL"
+      ],
+      "notes": "Point clouds and geometry processing."
+    },
+    {
+      "id": "SPAT-006",
+      "name": "OpenXR",
+      "function_group": "spatial-robotics",
+      "primary_function": "Cross-platform XR API",
+      "pursuit_owner": [
+        "IKAI",
+        "WARENA",
+        "GENJE"
+      ],
+      "technology_type": "API standard",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://www.khronos.org/openxr/",
+      "license": "Khronos specification; implementations vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Native platform APIs"
+      ],
+      "notes": "Candidate native interface; no headset or runtime qualification claimed."
+    },
+    {
+      "id": "SPAT-007",
+      "name": "NVIDIA Omniverse",
+      "function_group": "spatial-robotics",
+      "primary_function": "Industrial 3D collaboration, simulation and digital-twin platform",
+      "pursuit_owner": [
+        "IKAI",
+        "WARENA",
+        "GENJE"
+      ],
+      "technology_type": "proprietary platform",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://www.nvidia.com/en-us/omniverse/",
+      "license": "proprietary; component terms vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Blender",
+        "OpenUSD-native tools"
+      ],
+      "notes": "Comparative research only; assess proprietary dependencies and hardware requirements."
+    },
+    {
+      "id": "SPAT-008",
+      "name": "OpenUSD",
+      "function_group": "spatial-robotics",
+      "primary_function": "Interoperable 3D scene description and interchange",
+      "pursuit_owner": [
+        "IKAI",
+        "GENJE",
+        "WARENA"
+      ],
+      "technology_type": "3D data standard / ecosystem",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://openusd.org/",
+      "license": "Apache-2.0",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "glTF"
+      ],
+      "notes": "Interchange and scene composition; not a renderer."
+    },
+    {
+      "id": "ML-001",
+      "name": "ONNX",
+      "function_group": "local-ai-inference",
+      "primary_function": "Model interchange format",
+      "pursuit_owner": [
+        "IKAI",
+        "WARENA"
+      ],
+      "technology_type": "model format",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://onnx.ai/",
+      "license": "MIT",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Framework-native model formats"
+      ],
+      "notes": "Interoperability format; does not establish model freedom."
+    },
+    {
+      "id": "ML-002",
+      "name": "ONNX Runtime",
+      "function_group": "local-ai-inference",
+      "primary_function": "Cross-platform model inference runtime",
+      "pursuit_owner": [
+        "IKAI",
+        "WARENA"
+      ],
+      "technology_type": "inference runtime",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://onnxruntime.ai/",
+      "license": "MIT",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "OpenVINO",
+        "llama.cpp"
+      ],
+      "notes": "Benchmark on target CPU/GPU and preserve local operation."
+    },
+    {
+      "id": "ML-003",
+      "name": "llama.cpp",
+      "function_group": "local-ai-inference",
+      "primary_function": "Local inference for supported language models",
+      "pursuit_owner": [
+        "IKAI",
+        "WARENA"
+      ],
+      "technology_type": "inference runtime",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://github.com/ggml-org/llama.cpp",
+      "license": "MIT",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "ONNX Runtime",
+        "other runtimes"
+      ],
+      "notes": "Model licensing, weights and data rights remain separate."
+    },
+    {
+      "id": "ML-004",
+      "name": "GGUF",
+      "function_group": "local-ai-inference",
+      "primary_function": "Model file format",
+      "pursuit_owner": [
+        "IKAI",
+        "WARENA"
+      ],
+      "technology_type": "file format",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://github.com/ggml-org/ggml",
+      "license": "MIT (implementation; model files vary)",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "ONNX"
+      ],
+      "notes": "A format does not imply freedom or safety of model weights."
+    },
+    {
+      "id": "ML-005",
+      "name": "PyTorch",
+      "function_group": "local-ai-inference",
+      "primary_function": "Machine-learning development framework",
+      "pursuit_owner": [
+        "IKAI",
+        "WARENA"
+      ],
+      "technology_type": "ML framework",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://pytorch.org/",
+      "license": "BSD-style; dependencies vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "TensorFlow",
+        "JAX"
+      ],
+      "notes": "Research framework; runtime footprint and hardware backend matter."
+    },
+    {
+      "id": "ML-006",
+      "name": "OpenVINO",
+      "function_group": "local-ai-inference",
+      "primary_function": "Inference optimisation toolkit",
+      "pursuit_owner": [
+        "IKAI",
+        "WARENA"
+      ],
+      "technology_type": "inference toolkit",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://www.openvino.ai/",
+      "license": "Apache-2.0",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "ONNX Runtime",
+        "CPU-native runtimes"
+      ],
+      "notes": "Evaluate for target Intel hardware only where relevant."
+    },
+    {
+      "id": "ML-007",
+      "name": "ROCm",
+      "function_group": "local-ai-inference",
+      "primary_function": "AMD GPU compute ecosystem",
+      "pursuit_owner": [
+        "IKAI",
+        "WARENA",
+        "GENJE"
+      ],
+      "technology_type": "GPU compute stack",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://rocm.docs.amd.com/",
+      "license": "component licences vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "CPU inference",
+        "CUDA"
+      ],
+      "notes": "Hardware and distro support must be verified."
+    },
+    {
+      "id": "ML-008",
+      "name": "CUDA",
+      "function_group": "local-ai-inference",
+      "primary_function": "NVIDIA GPU compute platform",
+      "pursuit_owner": [
+        "IKAI",
+        "WARENA",
+        "GENJE"
+      ],
+      "technology_type": "GPU compute stack",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://developer.nvidia.com/cuda-zone",
+      "license": "proprietary toolkit; terms vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "ROCm",
+        "Vulkan",
+        "CPU inference"
+      ],
+      "notes": "Proprietary dependency; use only when workload justifies."
+    },
+    {
+      "id": "AUD-001",
+      "name": "SuperCollider",
+      "function_group": "audio-music-livecoding",
+      "primary_function": "Audio synthesis, DSP and algorithmic composition platform",
+      "pursuit_owner": [
+        "GENJE"
+      ],
+      "technology_type": "audio programming environment",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://supercollider.github.io/",
+      "license": "GPL-3.0-or-later",
+      "evidence_date": "2026-12-24",
+      "evidence_status": "UPSTREAM_REPOSITORY_CHECKED",
+      "alternatives": [
+        "Pure Data",
+        "Faust"
+      ],
+      "notes": "Upstream describes scsynth, supernova, sclang and scide; WARENA integration not qualified."
+    },
+    {
+      "id": "AUD-002",
+      "name": "TidalCycles",
+      "function_group": "audio-music-livecoding",
+      "primary_function": "Pattern-based livecoding music system",
+      "pursuit_owner": [
+        "GENJE"
+      ],
+      "technology_type": "livecoding framework",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://tidalcycles.org/",
+      "license": "GPL-3.0-or-later (verify current)",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Sonic Pi",
+        "Strudel"
+      ],
+      "notes": "Verify canonical upstream and current maintenance before pinning."
+    },
+    {
+      "id": "AUD-003",
+      "name": "SuperDirt",
+      "function_group": "audio-music-livecoding",
+      "primary_function": "Sound engine for TidalCycles patterns",
+      "pursuit_owner": [
+        "GENJE"
+      ],
+      "technology_type": "audio engine",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://github.com/musikinformatik/SuperDirt",
+      "license": "GPL-3.0-or-later (verify)",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Other Tidal sound backends"
+      ],
+      "notes": "TidalCycles audio backend."
+    },
+    {
+      "id": "AUD-004",
+      "name": "JACK",
+      "function_group": "audio-music-livecoding",
+      "primary_function": "Low-latency audio connection infrastructure",
+      "pursuit_owner": [
+        "GENJE",
+        "WARENA"
+      ],
+      "technology_type": "audio server / API",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://jackaudio.org/",
+      "license": "GPL/LGPL and component licences",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "PipeWire JACK compatibility"
+      ],
+      "notes": "Real-time audio routing."
+    },
+    {
+      "id": "AUD-005",
+      "name": "PipeWire",
+      "function_group": "audio-music-livecoding",
+      "primary_function": "Linux audio/video routing and session infrastructure",
+      "pursuit_owner": [
+        "GENJE",
+        "WARENA"
+      ],
+      "technology_type": "media server",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://pipewire.org/",
+      "license": "MIT and component licences",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "JACK",
+        "PulseAudio",
+        "ALSA"
+      ],
+      "notes": "Audio/video graph and device routing."
+    },
+    {
+      "id": "AUD-006",
+      "name": "ALSA",
+      "function_group": "audio-music-livecoding",
+      "primary_function": "Linux kernel and userspace audio architecture",
+      "pursuit_owner": [
+        "GENJE",
+        "WARENA"
+      ],
+      "technology_type": "audio subsystem",
+      "adoption_status": "reference",
+      "maturity": "research",
+      "upstream_url": "https://www.alsa-project.org/",
+      "license": "GPL/LGPL and component licences",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Other OS audio stacks"
+      ],
+      "notes": "Linux audio foundation."
+    },
+    {
+      "id": "AUD-007",
+      "name": "MIDI",
+      "function_group": "audio-music-livecoding",
+      "primary_function": "Musical instrument control protocol",
+      "pursuit_owner": [
+        "GENJE"
+      ],
+      "technology_type": "protocol",
+      "adoption_status": "reference",
+      "maturity": "research",
+      "upstream_url": "https://midi.org/",
+      "license": "MIDI specifications; terms vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "OSC"
+      ],
+      "notes": "Instrument and controller interoperability."
+    },
+    {
+      "id": "AUD-008",
+      "name": "OSC",
+      "function_group": "audio-music-livecoding",
+      "primary_function": "Open Sound Control messaging protocol",
+      "pursuit_owner": [
+        "GENJE",
+        "IKAI"
+      ],
+      "technology_type": "protocol",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://opensoundcontrol.stanford.edu/",
+      "license": "open specification",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "MIDI",
+        "MQTT"
+      ],
+      "notes": "Real-time control and audiovisual coordination."
+    },
+    {
+      "id": "AUD-009",
+      "name": "Faust",
+      "function_group": "audio-music-livecoding",
+      "primary_function": "Functional language for audio DSP",
+      "pursuit_owner": [
+        "GENJE"
+      ],
+      "technology_type": "audio DSP language",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://faust.grame.fr/",
+      "license": "GPL-2.0-or-later and commercial licensing options; verify",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "SuperCollider",
+        "C++ DSP"
+      ],
+      "notes": "DSP research and code generation."
+    },
+    {
+      "id": "AV-001",
+      "name": "Hydra",
+      "function_group": "audiovisual-creative",
+      "primary_function": "Livecoded visual synthesis environment",
+      "pursuit_owner": [
+        "GENJE"
+      ],
+      "technology_type": "visual livecoding framework",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://hydra.ojack.xyz/",
+      "license": "MIT",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "TouchDesigner",
+        "Processing"
+      ],
+      "notes": "Browser-based tool; assess against native-first policy before adopting."
+    },
+    {
+      "id": "AV-002",
+      "name": "Blender",
+      "function_group": "audiovisual-creative",
+      "primary_function": "3D modelling, animation, rendering and compositing",
+      "pursuit_owner": [
+        "GENJE",
+        "IKAI"
+      ],
+      "technology_type": "3D creation suite",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://www.blender.org/",
+      "license": "GPL-3.0-or-later",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "OpenUSD-native tools",
+        "other 3D suites"
+      ],
+      "notes": "Creative and spatial production tool."
+    },
+    {
+      "id": "AV-003",
+      "name": "Natron",
+      "function_group": "audiovisual-creative",
+      "primary_function": "Node-based compositing",
+      "pursuit_owner": [
+        "GENJE"
+      ],
+      "technology_type": "compositing application",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://natrongithub.github.io/",
+      "license": "GPL-2.0-or-later",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Blender compositor",
+        "other compositors"
+      ],
+      "notes": "Verify current maintenance and packaging."
+    },
+    {
+      "id": "AV-004",
+      "name": "FFmpeg",
+      "function_group": "audiovisual-creative",
+      "primary_function": "Audio/video encoding, decoding and processing",
+      "pursuit_owner": [
+        "GENJE",
+        "WARENA"
+      ],
+      "technology_type": "multimedia framework",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://ffmpeg.org/",
+      "license": "LGPL/GPL depending on build options",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "GStreamer",
+        "MLT"
+      ],
+      "notes": "Build configuration determines licence and codec availability."
+    },
+    {
+      "id": "AV-005",
+      "name": "GStreamer",
+      "function_group": "audiovisual-creative",
+      "primary_function": "Composable multimedia processing pipelines",
+      "pursuit_owner": [
+        "GENJE",
+        "WARENA",
+        "IKAI"
+      ],
+      "technology_type": "multimedia framework",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://gstreamer.freedesktop.org/",
+      "license": "LGPL-2.1-or-later; plugins vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "FFmpeg",
+        "MLT"
+      ],
+      "notes": "Media pipeline and device integration."
+    },
+    {
+      "id": "AV-006",
+      "name": "OBS Studio",
+      "function_group": "audiovisual-creative",
+      "primary_function": "Livestreaming, recording and scene composition",
+      "pursuit_owner": [
+        "GENJE"
+      ],
+      "technology_type": "broadcasting application",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://obsproject.com/",
+      "license": "GPL-2.0-or-later",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "GStreamer pipelines"
+      ],
+      "notes": "Capture and broadcast workflow."
+    },
+    {
+      "id": "AV-007",
+      "name": "MLT Framework",
+      "function_group": "audiovisual-creative",
+      "primary_function": "Multimedia production framework",
+      "pursuit_owner": [
+        "GENJE"
+      ],
+      "technology_type": "media framework",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://www.mltframework.org/",
+      "license": "LGPL-2.1-or-later",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "GStreamer",
+        "FFmpeg"
+      ],
+      "notes": "Video editing and production pipeline."
+    },
+    {
+      "id": "MOVE-001",
+      "name": "Laban Movement Analysis",
+      "function_group": "movement-choreography",
+      "primary_function": "Framework for observing and analysing movement",
+      "pursuit_owner": [
+        "GENJE",
+        "IKAI"
+      ],
+      "technology_type": "movement-analysis framework",
+      "adoption_status": "reference",
+      "maturity": "research",
+      "upstream_url": "https://labaninstitute.org/",
+      "license": "educational/intellectual-property terms vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Other movement-analysis systems"
+      ],
+      "notes": "Methodology, not software."
+    },
+    {
+      "id": "MOVE-002",
+      "name": "Bartenieff Fundamentals",
+      "function_group": "movement-choreography",
+      "primary_function": "Movement principles and body connectivity framework",
+      "pursuit_owner": [
+        "GENJE"
+      ],
+      "technology_type": "movement practice framework",
+      "adoption_status": "reference",
+      "maturity": "research",
+      "upstream_url": "https://labaninstitute.org/",
+      "license": "educational/intellectual-property terms vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Somatic movement methods"
+      ],
+      "notes": "Embodied practice and analysis."
+    },
+    {
+      "id": "MOVE-003",
+      "name": "Labanotation / Kinetography Laban",
+      "function_group": "movement-choreography",
+      "primary_function": "Movement notation systems",
+      "pursuit_owner": [
+        "GENJE"
+      ],
+      "technology_type": "notation system",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://www.labanotation.org/",
+      "license": "standards and educational materials; verify",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Benesh Movement Notation"
+      ],
+      "notes": "Notation and preservation; distinguish systems and variants."
+    },
+    {
+      "id": "MOVE-004",
+      "name": "Pose estimation / motion capture",
+      "function_group": "movement-choreography",
+      "primary_function": "Computational movement observation",
+      "pursuit_owner": [
+        "GENJE",
+        "IKAI"
+      ],
+      "technology_type": "technical capability",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://opencv.org/",
+      "license": "tool/model licences vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Manual notation",
+        "inertial sensors"
+      ],
+      "notes": "No biometric identity, emotion or beauty inference."
+    },
+    {
+      "id": "LIVE-001",
+      "name": "WebRTC",
+      "function_group": "live-communication",
+      "primary_function": "Real-time browser/device communication",
+      "pursuit_owner": [
+        "GENJE",
+        "WARENA"
+      ],
+      "technology_type": "protocol / framework",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://webrtc.org/",
+      "license": "BSD-style; browser implementations vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "SRT",
+        "RTMP"
+      ],
+      "notes": "Evaluate native-first and browser boundaries separately."
+    },
+    {
+      "id": "LIVE-002",
+      "name": "RTMP",
+      "function_group": "live-communication",
+      "primary_function": "Real-time media transport protocol",
+      "pursuit_owner": [
+        "GENJE"
+      ],
+      "technology_type": "streaming protocol",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://www.adobe.com/devnet/rtmp.html",
+      "license": "specification; implementation licences vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "SRT",
+        "WebRTC"
+      ],
+      "notes": "Streaming ingest compatibility."
+    },
+    {
+      "id": "LIVE-003",
+      "name": "SRT",
+      "function_group": "live-communication",
+      "primary_function": "Low-latency resilient media transport",
+      "pursuit_owner": [
+        "GENJE"
+      ],
+      "technology_type": "streaming protocol",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://github.com/Haivision/srt",
+      "license": "MPL-2.0",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "RIST",
+        "WebRTC"
+      ],
+      "notes": "Contribution and remote production transport."
+    },
+    {
+      "id": "BIZ-001",
+      "name": "WhatsApp Business",
+      "function_group": "commerce-operations",
+      "primary_function": "Customer enquiry and communication channel",
+      "pursuit_owner": [
+        "NAKEBUSEN"
+      ],
+      "technology_type": "hosted communication service",
+      "adoption_status": "reference",
+      "maturity": "unknown",
+      "upstream_url": "https://business.whatsapp.com/",
+      "license": "proprietary service",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Telephone",
+        "other messaging"
+      ],
+      "notes": "Primary enquiry channel; enquiry is not booking."
+    },
+    {
+      "id": "BIZ-002",
+      "name": "M-PESA",
+      "function_group": "commerce-operations",
+      "primary_function": "Mobile money payment service",
+      "pursuit_owner": [
+        "NAKEBUSEN"
+      ],
+      "technology_type": "payment service",
+      "adoption_status": "reference",
+      "maturity": "unknown",
+      "upstream_url": "https://www.safaricom.co.ke/personal/m-pesa",
+      "license": "proprietary service",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Cash",
+        "bank transfer"
+      ],
+      "notes": "Commercial payment rail; service configuration requires owner confirmation."
+    },
+    {
+      "id": "BIZ-003",
+      "name": "Daraja API",
+      "function_group": "commerce-operations",
+      "primary_function": "M-PESA developer integration API",
+      "pursuit_owner": [
+        "NAKEBUSEN",
+        "WARENA"
+      ],
+      "technology_type": "payment API",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://developer.safaricom.co.ke/",
+      "license": "proprietary API terms",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Manual M-PESA reconciliation"
+      ],
+      "notes": "Research only; no integration is implied."
+    },
+    {
+      "id": "BIZ-004",
+      "name": "GnuCash",
+      "function_group": "commerce-operations",
+      "primary_function": "Personal and small-business accounting",
+      "pursuit_owner": [
+        "NAKEBUSEN"
+      ],
+      "technology_type": "accounting software",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://www.gnucash.org/",
+      "license": "GPL-2.0-or-later",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "LibreOffice Calc"
+      ],
+      "notes": "Use only if accounting needs justify the workflow."
+    },
+    {
+      "id": "BIZ-005",
+      "name": "LibreOffice Calc",
+      "function_group": "commerce-operations",
+      "primary_function": "Spreadsheet-based operational and financial records",
+      "pursuit_owner": [
+        "NAKEBUSEN",
+        "FELOH"
+      ],
+      "technology_type": "spreadsheet application",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://www.libreoffice.org/",
+      "license": "MPL-2.0",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "GnuCash",
+        "CSV/SQLite"
+      ],
+      "notes": "Low-complexity records; protect customer data."
+    },
+    {
+      "id": "DOC-001",
+      "name": "Pandoc",
+      "function_group": "documentation-provenance",
+      "primary_function": "Document conversion and publication",
+      "pursuit_owner": [
+        "FELOH",
+        "WARENA"
+      ],
+      "technology_type": "document converter",
+      "adoption_status": "candidate",
+      "maturity": "research",
+      "upstream_url": "https://pandoc.org/",
+      "license": "GPL-2.0-or-later",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Native exporters"
+      ],
+      "notes": "Portable document production."
+    },
+    {
+      "id": "DOC-002",
+      "name": "Zotero",
+      "function_group": "documentation-provenance",
+      "primary_function": "Citation and source library management",
+      "pursuit_owner": [
+        "FELOH"
+      ],
+      "technology_type": "reference manager",
+      "adoption_status": "reference",
+      "maturity": "research",
+      "upstream_url": "https://www.zotero.org/",
+      "license": "AGPL-3.0 (client; verify)",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "JabRef"
+      ],
+      "notes": "Research source management."
+    },
+    {
+      "id": "DOC-003",
+      "name": "Git provenance",
+      "function_group": "documentation-provenance",
+      "primary_function": "Versioned authorship and change history",
+      "pursuit_owner": [
+        "FELOH",
+        "WARENA"
+      ],
+      "technology_type": "provenance practice",
+      "adoption_status": "reference",
+      "maturity": "research",
+      "upstream_url": "https://git-scm.com/",
+      "license": "GPL-2.0-only",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Signed archival manifests"
+      ],
+      "notes": "Does not alone prove source truth or authorship identity."
+    },
+    {
+      "id": "DOC-004",
+      "name": "SPDX",
+      "function_group": "documentation-provenance",
+      "primary_function": "Software licence and SBOM metadata standards",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "standard",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://spdx.dev/",
+      "license": "Linux Foundation project; standards licences vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "CycloneDX"
+      ],
+      "notes": "Licensing and software-component metadata."
+    },
+    {
+      "id": "DOC-005",
+      "name": "CycloneDX",
+      "function_group": "documentation-provenance",
+      "primary_function": "Software bill of materials standard",
+      "pursuit_owner": [
+        "WARENA"
+      ],
+      "technology_type": "standard",
+      "adoption_status": "research",
+      "maturity": "research",
+      "upstream_url": "https://cyclonedx.org/",
+      "license": "specification; implementation licences vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "SPDX"
+      ],
+      "notes": "SBOM generation and exchange."
+    },
+    {
+      "id": "DOC-006",
+      "name": "Decision records / ADRs",
+      "function_group": "documentation-provenance",
+      "primary_function": "Durable rationale for architecture decisions",
+      "pursuit_owner": [
+        "FELOH",
+        "WARENA"
+      ],
+      "technology_type": "governance method",
+      "adoption_status": "reference",
+      "maturity": "research",
+      "upstream_url": "https://adr.github.io/",
+      "license": "method; template licences vary",
+      "evidence_date": "unknown",
+      "evidence_status": "NOT_REVALIDATED",
+      "alternatives": [
+        "Org decision logs"
+      ],
+      "notes": "Record decisions, alternatives, consequences and supersession."
+    }
+  ]
+}
