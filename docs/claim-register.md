@@ -649,3 +649,28 @@ These claims are bounded to the source passages and records listed. They do not 
 - **Sources:** SRC-AFR-20261224-009; SRC-AFR-20261224-010.
 - **Editorial status:** VERIFIED AS DATED OFFICIAL SITUATION REPORTING.
 - **Scope/limits:** Does not establish each country's outbreak status on 24 December 2026. Later national Ministry of Health or Africa CDC closure notices are required before asserting outbreak termination.
+
+
+### CLM-AFR-20261224-010 — Agenda 2063 first biennial STYIP report records 53% continental performance
+- **Claim:** AU Executive Council EX.CL/Dec.1360(XLIX) takes note of an overall 53% performance score for the first STYIP reporting cycle and records participation by 44 Member States and five RECs.
+- **Sources:** SRC-AFR-20261224-011.
+- **Editorial status:** VERIFIED IN OFFICIAL AU DECISION.
+- **Scope/limits:** First reporting cycle for STYIP 2024–2033; not a 2026 country score, not a uniform result across states and not a household-outcome measure. The decision also records varied progress and reporting/data limitations.
+
+### CLM-AFR-20261224-011 — AU leadership reports partner financing of approximately 81% of programme budget
+- **Claim:** The AU Commission Chairperson's 4 December 2026 PRC opening readout states that approximately 81% of the AU programme budget continues to be financed by international partners.
+- **Sources:** SRC-AFR-20261224-012.
+- **Editorial status:** VERIFIED AS AN ATTRIBUTED OFFICIAL LEADERSHIP STATEMENT.
+- **Scope/limits:** Not independently reconciled here to audited financial statements, budget execution, arrears, assessed contributions or earmarked funding. Do not describe as an audited ratio without that reconciliation.
+
+### CLM-AFR-20261224-012 — AfDB's May 2026 African Economic Outlook projects 4.2% continental growth
+- **Claim:** AfDB's May 2026 African Economic Outlook projects Africa-wide growth of 4.2% in 2026.
+- **Sources:** SRC-AFR-20261224-013.
+- **Editorial status:** VERIFIED AS AN INSTITUTIONAL FORECAST.
+- **Scope/limits:** Continental coverage and May forecast vintage; distinct from October IMF/World Bank Sub-Saharan Africa forecasts.
+
+### CLM-AFR-20261224-013 — IMF AFRREO database covers 45 African Department countries
+- **Claim:** The IMF October 2026 AFRREO data mapper describes 26 macroeconomic series and coverage of 45 countries in the IMF African Department, with projections based on information available to country desks as of 1 October 2026.
+- **Sources:** SRC-AFR-20261224-014.
+- **Editorial status:** VERIFIED AS DATASET METADATA.
+- **Scope/limits:** Not a complete 55-member AU dataset; variable definitions and country data quality may not be fully comparable.
