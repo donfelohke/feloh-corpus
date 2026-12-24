@@ -115,3 +115,27 @@ The observed batch therefore contains **19 open PRs**: the original 16 plus thre
 ### Search completeness note
 
 A subsequent broad open-PR search returned 18 results. Direct fetch of founder-profile PR [#55](https://github.com/donfelohke/donfelohke/pull/55) independently confirmed it remains open; it was omitted from that search response. The 19-PR total above therefore reflects the 16 initial search results plus three created PRs, cross-checked with direct fetch for #55. This illustrates why search results are an inventory aid rather than the sole authority for an individual PR's state.
+
+
+## 8. Additional specialist evidence PRs discovered in the follow-up audit
+
+A later GitHub search surfaced four additional open PRs not present in the initial 16-result snapshot:
+
+| Repository | PR | Subject | State at follow-up |
+|---|---:|---|---|
+| FELOH Corpus | [#206](https://github.com/donfelohke/feloh-corpus/pull/206) | 24 December cross-domain evidence update: PAPSS/Pesalink, GNU Taler/GNUnet, movement annotation tools, OpenXR and NVIDIA XR | OPEN |
+| GENJE | [#74](https://github.com/donfelohke/Genje/pull/74) | Microsoft LabanotationSuite and movement annotation tools | OPEN |
+| WARENA | [#107](https://github.com/donfelohke/WARENA/pull/107) | PAPSS, GNU Taler, GNUnet and XR evidence updates | OPEN |
+| IKAI | [#72](https://github.com/donfelohke/Ikai/pull/72) | OpenXR spatial interaction, hand-tracking permissions and participant authority | OPEN |
+
+The verified portfolio queue is now **23 open PRs** at this follow-up: the initial 16, three earlier documentation PRs (#207, profile #55 and website #354), and these four additional specialist evidence PRs. The superseded Corpus PR #205 is closed and is not counted. A broad search returned 22; direct fetch separately confirmed profile #55 remains open.
+
+### 8.1 Merge-order and overlap implications
+
+- **Corpus #206 / #207:** both touch `docs/README.md`. Review the evidence addendum (#206) and the free-software programme (#207) as separate documents; merge one, refresh the other against main, then verify both index entries remain.
+- **WARENA #106 / #107:** #106 is the broader African digital sovereignty programme; #107 is a narrower PAPSS/Taler/GNUnet and XR evidence update. Compare source overlap and shared `docs/README.md` edits. Avoid duplicate claims; preserve the more detailed source register and update the programme roadmap.
+- **WARENA #104 / #107:** both touch XR/OpenXR/Omniverse evidence. Reconcile version facts and licensing once, then link from the appropriate specialist records.
+- **GENJE #72 / #74:** both touch GENJE's documentation index. Preserve the editorial-standard changes and add the Microsoft tool evidence link without overwriting Kinetography Lab navigation.
+- **IKAI #71 / #72:** both touch IKAI documentation entry points. Keep the NAKEBUSEN + WARENA convergence proposition separate from the optional OpenXR/participant-authority addendum.
+
+These are file-overlap warnings, not evidence of actual merge conflicts. Fetch current diffs and compare after each merge. All four PRs were returned as mergeable in their individual fetch at this audit, but branch freshness and CI/review status still require inspection.
