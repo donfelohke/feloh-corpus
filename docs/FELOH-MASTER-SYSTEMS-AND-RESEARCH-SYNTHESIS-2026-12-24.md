@@ -207,6 +207,10 @@ Proposed work packages:
 
 A prototype requires a separately approved scope and explicit acceptance criteria. Do not modify/deploy a host or imply production readiness from a historical feasibility study.
 
+## 3.13 Free software and cultural freedom
+
+The [FELOH Free Software, Free Culture and Libre Infrastructure Research Programme](FELOH-FREE-SOFTWARE-FREE-CULTURE-AND-LIBRE-INFRASTRUCTURE-RESEARCH-PROGRAMME-2026-12-24.md) connects GNU software freedoms, copyleft/licensing, GNU engineering practice, free culture, Creative Commons, Algorave/TOPLAP and collaborative infrastructure. Its proposed charter remains under review; it does not supersede WARENA, GENJE or Gallery authority and is not yet adopted.
+
 ## 4. Shared architecture: movement and spatial data
 
 A shared research architecture may connect GENJE, IKAI and XR without forcing a single application:
