@@ -43,12 +43,15 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 
 ## Specialist research refresh · 24 December 2026
 
-- [WARENA-XR-01 — Extended Reality and Spatial Computing Master Research Programme](https://github.com/donfelohke/WARENA/pull/104) — movement-centred spatial computing, OpenXR/Monado qualification, OpenUSD/glTF, IKAI RSI, GENJE workloads and a source-bounded Microsoft LabanotationSuite audit. Research only.
-- [WARENA African Digital Sovereignty Programme](https://github.com/donfelohke/WARENA/pull/106) — GNUnet/GNS, GNU Taler, African community networks, PAPSS, Kenyan payment rails, regulatory feasibility and monetary-sovereignty analysis. Research only; no financial or network deployment.
-- [IKAI convergence research](https://github.com/donfelohke/Ikai/pull/71) — IKAI = NAKEBUSEN + WARENA, with explicit transaction, technical, participant and creative authority boundaries.
-- [GENJE editorial and practice documentation alignment](https://github.com/donfelohke/Genje/pull/72) — shared editorial standard while preserving GENJE's independent creative and embodied practice authority.
+- [WARENA-XR-01 — Extended Reality and Spatial Computing Master Research Programme](https://github.com/donfelohke/WARENA/pull/104) — movement-centred spatial computing, OpenXR/Monado qualification, OpenUSD/glTF, IKAI RSI and GENJE workloads. Research only.
+- [WARENA African Digital Sovereignty Programme](https://github.com/donfelohke/WARENA/pull/106) — GNUnet/GNS, GNU Taler, African community networks, PAPSS, Kenyan payment rails, regulatory feasibility and monetary-sovereignty analysis. Research only.
+- [WARENA PAPSS / GNU Taler / GNUnet and XR evidence update](https://github.com/donfelohke/WARENA/pull/107) — focused evidence addenda, including PAPSS settlement-model caveats and OpenXR/OVXR updates.
+- [WARENA GNU engineering and maintainer reference](https://github.com/donfelohke/WARENA/pull/108) — merged; selective upstream adoption map, not a universal coding mandate.
+- [IKAI convergence research](https://github.com/donfelohke/Ikai/pull/71) and [IKAI OpenXR participant-authority research](https://github.com/donfelohke/Ikai/pull/72) — keep convergence boundaries distinct from optional XR sensing and consent requirements.
+- [GENJE editorial and practice documentation alignment](https://github.com/donfelohke/Genje/pull/72) and [Microsoft LabanotationSuite research](https://github.com/donfelohke/Genje/pull/74) — preserve GENJE's independent creative, notation and embodied-practice authority.
+- [NAKEBUSEN payment research boundary](https://github.com/donfelohke/NAKEBUSEN/pull/74) — WARENA payment research does not change NAKEBUSEN checkout, service or transaction procedures.
 
-These are specialist PRs under review, not merged decisions. The Corpus routes shared concepts and evidence; it does not supersede specialist records.
+The Corpus routes shared concepts and evidence; it does not supersede specialist records. Open PR status and merged status are stated separately; none of the research links implies implementation or deployment.
 
 ## Spatial XR and reflective computing cross-project update · 14 December 2026
 
