@@ -362,3 +362,8 @@ These are review branches, not merged or deployed work. Review each specialist r
 The files above port the unique substantive additions from the earlier Before Africa, working-notes and Technology Atlas branches onto the current main baseline. Shared README/index edits are reconciled here; the earlier diverged branches are not force-pushed.
 
 - [FELOH Portfolio — Research and Documentation Reconciliation](FELOH-PORTFOLIO-RESEARCH-AND-DOCUMENTATION-RECONCILIATION-2026-12-24.md) — cross-project source evidence, authority map, current integration register and non-authorisations.
+
+
+## AU governance and peace-security research · 24 December 2026
+
+- [Johannesburg Declaration and AU–REC Governance Research](JOHANNESBURG-DECLARATION-AND-AU-RECS-GOVERNANCE-RESEARCH-2026-12-24.md) — source-bounded symposium record, APRM/APSA/AGA institutional baseline, peace-financing and philanthropy evaluation questions, early-warning/early-action analysis, and Kenya/East Africa relevance. **The announced Declaration's primary text remains outstanding; its contents and relationship to the proposed Johannesburg Consensus Communiqué are not inferred.**
