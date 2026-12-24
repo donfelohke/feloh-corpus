@@ -1,7 +1,7 @@
 # FELOH Technology & Systems Atlas
 
 **Atlas ID:** FELOH-TECH-ATLAS-001  
-**Version:** 0.1.0  
+**Version:** 0.2.0  
 **Updated:** 24 December 2026  
 **Status:** PROPOSED / RESEARCH REGISTER  
 **Canonical data:** [`data/technology-atlas.yml`](../data/technology-atlas.yml)  
@@ -60,13 +60,13 @@ Specialist repositories remain authoritative for domain-specific decisions and e
 
 ## Data contract
 
-Every record has a stable ID, canonical name, primary functional category, function statement, pursuit owner(s), technology type, adoption status, maturity, upstream URL, licence, evidence date/status, alternatives and caveats.
+Every record has a stable ID, canonical name, primary functional category, optional secondary functions, function statement, pursuit owner(s), technology type, adoption status, maturity, upstream URL, licence, evidence date/status, alternatives and caveats. Version, release date and source-level evidence fields are populated only where checked.
 
-The YAML file is currently encoded as JSON-compatible YAML to keep parsing deterministic across common YAML 1.2 implementations. Validate it against the JSON Schema before accepting bulk changes. The data file is the machine-readable source; this document is its human-readable guide.
+The YAML file is currently encoded as JSON-compatible YAML to keep parsing deterministic across common YAML 1.2 implementations. Validate it against the JSON Schema before accepting bulk changes. The schema supports optional upstream version/release date, evidence source records and secondary functional roles. The data file is the machine-readable source; this document is its human-readable guide.
 
 ## Current scope and limitations
 
-This first pass includes 145 records across 23 functional categories. It consolidates established WARENA architecture and cross-pursuit tools, but is not yet a complete dependency/SBOM inventory. Some names are technologies or methodologies rather than software packages. Versions, exact licences, maintenance status, Guix package availability and host installation are intentionally left unknown where not revalidated.
+This first pass includes 142 unique canonical technology records across 23 functional categories. Secondary functions are represented without duplicating technology identities. It consolidates established WARENA architecture and cross-pursuit tools, but is not yet a complete dependency/SBOM inventory. Some names are technologies or methodologies rather than software packages. Versions, exact licences, maintenance status, Guix package availability and host installation are intentionally left unknown where not revalidated.
 
 Priority enrichment:
 1. Validate canonical upstream locations and exact licences for each record.
