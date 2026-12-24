@@ -546,3 +546,45 @@ The earlier Corpus PR #209 execution-register branch is stale and conflicts with
 - External `engstrand-config` Guile repositories remain references, not owned repositories.
 
 **Current disposition:** 22 documentation/research/workflow PRs merged; 7 superseded template PRs closed without merge; 10 substantive draft PRs retained for evidence and branch reconciliation. No code deployment, payment integration, hardware qualification or public product release is claimed.
+## 2026-12-24 final follow-up — current portfolio state after canonical-link and quality updates
+
+This update supersedes the immediately preceding 22-merge snapshot where counts and PR states differ.
+
+### Additional confirmed merges
+
+| Repository | PR | Result |
+|---|---:|---|
+| FELOH Corpus | #211 | Refreshed master execution register, open-PR reconciliation and documentation index |
+| FELOH Corpus | #212 | Proposed eight-repository quality standard and index; remains PROPOSED, not ratified |
+| Public website | #356 | Replaced links to merged PRs with canonical main-branch research documents |
+| Founder profile | #57 | Replaced merged/superseded PR links with canonical Corpus research documents |
+
+**Cumulative result:** 26 documentation, research-routing and repository-workflow PRs merged in this update cycle. All eight owned repositories now have evidence-led PR templates; the public website's existing template was improved rather than duplicated. Gallery's shared-rights navigation and the public profile/website canonical links are updated.
+
+### Superseded control PRs
+
+- Corpus #209 was closed without merge; the current execution register is integrated by #211.
+- Corpus #204 was closed without merge; its proposed quality standard was rebased onto current main and integrated by #212.
+- Seven old template PRs remain closed without merge because clean-base replacements were merged, as recorded in the preceding section.
+
+### Current open queue — 9 substantive drafts
+
+| Repository | PR | Current GitHub state | Next gate |
+|---|---:|---|---|
+| WARENA | #106 | DRAFT / NOT MERGEABLE | Rebase programme and reconcile current main, source evidence and payment/network regulatory boundaries |
+| IKAI | #71 | DRAFT / NOT MERGEABLE | Reconcile 10-file convergence rewrite with current IKAI main; review deletions and preserve existing authority/consent safeguards |
+| FELOH Corpus | #202 | DRAFT / NOT MERGEABLE | Validate YAML against JSON Schema, audit 142 canonical records, provenance, duplicates and specialist ownership |
+| WARENA | #105 | DRAFT / MERGEABLE METADATA | Refresh proposed roadmap to reflect the completed #99/#107/#108 work and current nine-PR queue before readiness |
+| WARENA | #104 | DRAFT / NOT MERGEABLE | Reconcile XR programme with current OpenXR/OVXR evidence and specialist IKAI/GENJE records |
+| WARENA | #103 | DRAFT / NOT MERGEABLE | Keep historical MAVERIK source recovery first; validate prototype scaffold separately and preserve no-deployment boundary |
+| WARENA | #101 | DRAFT / NOT MERGEABLE | Reconcile systems/upstream audit and current WARENA baseline |
+| WARENA | #100 | DRAFT / NOT MERGEABLE | Review overlap with existing Technology Constitution; preserve PROPOSED status unless separately adopted |
+| WARENA | #98 | DRAFT / NOT MERGEABLE | Refresh upstream source/version evidence and exact Guix baseline status |
+
+Eight of the nine drafts currently report mergeable=false; WARENA #105 reports mergeable=true but remains draft. These are GitHub metadata observations, not approvals or validation results. Do not force-merge stale branches. The open-PR search across all eight owned repositories returned these nine open PRs; the two external Guile references are not owned repositories and were not modified.
+
+### Quality-standard status
+
+The FELOH GitHub Repository Quality Standard is now present on Corpus main, indexed and explicitly **PROPOSED**. It is not an adopted constitution, certification or scorecard result. The PR template changes are implemented in repository metadata; no branch protection, permissions, secrets, workflows or deployment settings were altered.
+
+**Final boundary:** 26 merges are documentation/research/workflow changes only. No customer payment journey, service price, payment integration, production system, hardware qualification, participant sensing, creative asset publication or public product release was changed or claimed.
