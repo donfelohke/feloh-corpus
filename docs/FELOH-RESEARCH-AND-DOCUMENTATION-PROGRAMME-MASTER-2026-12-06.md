@@ -124,7 +124,9 @@ Contemporary focus: 2024 protest movement, #TukoKadi, 2026 voter-registration en
 Dedicated study of Raila Odinga and the Second Liberation: political struggles, constitutional reform, 2007–08 National Accord, 2010 Constitution, 2018 Handshake, 2025 political agreement — distinguishing historical contribution, compromise, institutional consequences and unresolved contradictions.
 
 Guiding direction: **#NotYetUhuru · HARAMBEE · LAND · FREEDOM · DIGNITY · SOVEREIGNTY**  
-Harambee examined as collective effort, not patronage or compelled loyalty.
+Harambee examined as a historically specific Kenyan formation: communal work and self-help precedents, nationalist mobilisation, post-independence development policy, citizenship, public responsibility, regional variation and the documented risks of coercion and patronage. Do not treat all Kenyan mutual-aid practices as Harambee or equate Harambee with Pan-Africanism.
+
+Dedicated case study: [C-19 — Harambee: Kenyan Collective Self-Help, Solidarity and the Politics of Development](research/BLACK-INTERNATIONAL-SOLIDARITY-C19-HARAMBEE-KENYAN-COLLECTIVE-SELF-HELP-2026-12-24.md). This is an initial source-bounded synthesis; primary policy and speech records, local archives and regional oral histories remain research gates.
 
 Existing related record: [Kenya 50-claim evidence review (2026-11-27)](KENYA-50-CLAIMS-EVIDENCE-REVIEW-2026-11-27.md) · [#NotYetUhuru programme](not-yet-uhuru/README.md).
 
