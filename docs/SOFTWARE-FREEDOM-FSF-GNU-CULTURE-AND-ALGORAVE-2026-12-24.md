@@ -142,3 +142,7 @@ This research does not:
 - approve publication of any Gallery asset.
 
 **Principle:** grant the freedoms the project controls, preserve rights granted by others, and never mistake technical access for ethical or legal permission.
+
+## Canonical research map and specialist authority
+
+This thematic synthesis is complemented by the portfolio's [Free Culture, LibreSource and Open Creative Practice — Research Map](FREE-CULTURE-LIBRESOURCE-AND-OPEN-CREATIVE-PRACTICE-RESEARCH-2026-12-24.md), which records the upstream adoption map, GNU engineering references, Free Cultural Works, Creative Commons, TOPLAP/Algorave, libre graphics, open hardware, REUSE/SPDX and cultural-protocol boundaries. Use that map for cross-domain terminology and source routing; retain this document for the focused FSF campaign and GPL/cultural-rights synthesis. WARENA's [GNU engineering reference](https://github.com/donfelohke/WARENA/blob/main/docs/research/GNU-SOFTWARE-ENGINEERING-AND-MAINTAINER-PRACTICE-REFERENCE-2026-12-24.md) and GENJE's [live-coding practice crosswalk](https://github.com/donfelohke/Genje/blob/main/docs/GENJE-FREE-CULTURE-AND-LIVE-CODING-PRACTICE-2026-12-24.md) remain specialist records.
