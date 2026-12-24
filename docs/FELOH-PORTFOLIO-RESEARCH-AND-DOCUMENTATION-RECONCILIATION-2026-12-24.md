@@ -233,3 +233,23 @@ After porting the unique work to current-main integration branches, the followin
 - IKAI: #71 and the intermediate index-only #74 → [#75](https://github.com/donfelohke/Ikai/pull/75).
 
 The current substantive integration PRs are therefore Corpus #217, WARENA #111 and IKAI #75. The shared portfolio register remains #216. Companion authority-routing PRs remain open in the website, Gallery, NAKEBUSEN, founder profile and GENJE repositories. Closing the stale PRs did not merge, delete or force-update their branches.
+
+
+### Final integration status · 24 December 2026
+
+The preceding PR inventory and "companion PRs remain open" statement record an earlier review cut. They are superseded by the final merge state:
+
+| Repository | Merged PR | Integrated result |
+|---|---:|---|
+| FELOH Corpus | [#216](https://github.com/donfelohke/feloh-corpus/pull/216), [#217](https://github.com/donfelohke/feloh-corpus/pull/217) | Shared evidence register, Before Africa update, 2026 working notes, Technology & Systems Atlas and schema |
+| WARENA | [#111](https://github.com/donfelohke/WARENA/pull/111) | Upstream research, governance/capability proposals, systems audit, MAVERIK, XR, African digital sovereignty and reconciled indexes |
+| IKAI | [#75](https://github.com/donfelohke/Ikai/pull/75) | Convergence programme, privacy/participant safeguards and current-main documentation updates |
+| Public website | [#357](https://github.com/donfelohke/donfelohke.github.io/pull/357) | Cross-project research routing and public-claim discipline |
+| Gallery | [#50](https://github.com/donfelohke/Gallery/pull/50) | Cross-project routing; asset-specific rights and approval remain mandatory |
+| NAKEBUSEN | [#76](https://github.com/donfelohke/NAKEBUSEN/pull/76) | Research routing; services, prices, payment instructions and customer journey unchanged |
+| Founder profile | [#58](https://github.com/donfelohke/donfelohke/pull/58) | Portfolio routing and maturity discipline |
+| GENJE | [#77](https://github.com/donfelohke/Genje/pull/77) | Creative/movement authority and research routing |
+
+The final GitHub open-PR inventory returned **zero open pull requests across all eight owned repositories**. This is an integration status, not a certification of every repository's implementation, release readiness or deployment.
+
+No system installation, procurement, host modification, payment integration, participant sensing, device qualification, asset publication or production deployment was performed or claimed. The website and business-facing content were not changed by these documentation-routing updates.
