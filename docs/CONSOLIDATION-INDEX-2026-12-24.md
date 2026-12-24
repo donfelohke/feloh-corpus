@@ -35,3 +35,9 @@
 - FELOH: human authorship and decision authority.
 
 **ONLY NAKEBUSEN TRANSACTS.** Research records do not authorise implementation, procurement, deployment, commercial launch, payment changes or participant-data collection.
+
+## Free Culture and LibreSource research · 24 December 2026
+
+- [Free Culture, LibreSource and Open Creative Practice — Research Map](FREE-CULTURE-LIBRESOURCE-AND-OPEN-CREATIVE-PRACTICE-RESEARCH-2026-12-24.md) — adoption map for GNU Coding Standards, Free Cultural Works, CC licences, TOPLAP, Algorave, Libre Graphics, open hardware, REUSE/SPDX and Local Contexts. RESEARCH / NO NEW STANDARD OR LICENCE.
+- [Software Freedom and GPL Governance Decision](decisions/DEC-2026-11-29-002-GPL-SOFTWARE-FREEDOM-GOVERNANCE.md) — existing binding software policy; not extended to media or cultural works by assumption.
+- Specialist records: [WARENA engineering reference](https://github.com/donfelohke/WARENA/blob/main/docs/research/GNU-SOFTWARE-ENGINEERING-AND-MAINTAINER-PRACTICE-REFERENCE-2026-12-24.md) and [GENJE Free Culture / live-coding crosswalk](https://github.com/donfelohke/Genje/blob/main/docs/GENJE-FREE-CULTURE-AND-LIVE-CODING-PRACTICE-2026-12-24.md).
