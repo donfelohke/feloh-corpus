@@ -12,7 +12,7 @@ The FELOH Corpus is the shared source of record for identity, terminology, gover
 
 ## Public copy and editorial governance
 
-- [FELOH Public Copy & Editorial Standard](docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — active cross-repository standard for Beauty × Tech × Creative, Show Don't Tell, practice-specific voice, evidence-led project summaries, accessibility and publication review. The website's [page-by-page editorial blueprint](https://github.com/donfelohke/donfelohke.github.io/pull/353) governs the actual public-site hierarchy.
+- [FELOH Public Copy & Editorial Standard](docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — active cross-repository standard for Beauty × Tech × Creative, Show Don't Tell, practice-specific voice, evidence-led project summaries, accessibility and publication review. The website's [page-by-page editorial blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) governs the actual public-site hierarchy.
 
 ## Public platform
 
