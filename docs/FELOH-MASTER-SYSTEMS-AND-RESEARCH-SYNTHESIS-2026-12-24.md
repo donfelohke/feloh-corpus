@@ -209,7 +209,7 @@ A prototype requires a separately approved scope and explicit acceptance criteri
 
 ## 3.13 Free software and cultural freedom
 
-The [FELOH Free Software, Free Culture and Libre Infrastructure Research Programme](FELOH-FREE-SOFTWARE-FREE-CULTURE-AND-LIBRE-INFRASTRUCTURE-RESEARCH-PROGRAMME-2026-12-24.md) connects GNU software freedoms, copyleft/licensing, GNU engineering practice, free culture, Creative Commons, Algorave/TOPLAP and collaborative infrastructure. Its proposed charter remains under review; it does not supersede WARENA, GENJE or Gallery authority and is not yet adopted.
+The [FELOH Free Software, Free Culture and Libre Infrastructure Research Programme](FELOH-FREE-SOFTWARE-FREE-CULTURE-AND-LIBRE-INFRASTRUCTURE-RESEARCH-PROGRAMME-2026-12-24.md) connects GNU software freedoms, copyleft/licensing, GNU engineering practice, free culture, Creative Commons, Algorave/TOPLAP and collaborative infrastructure. Its proposed charter remains under review; it does not supersede WARENA, GENJE or Gallery authority and is not yet adopted. WARENA's GNU engineering and maintainer reference (PR #108) has since merged as a selective upstream adoption map; it does not impose GNU standards on unrelated projects or establish compliance.
 
 ## 4. Shared architecture: movement and spatial data
 
@@ -264,7 +264,7 @@ Benchmarks must disclose hardware, software revision, configuration, dataset, sa
 
 This document does not:
 - select a final movement notation or universal movement ontology;
-- identify the exact Microsoft suite without further evidence;
+- treat Microsoft's LabanotationSuite as a complete dance-notation or full-body capture solution; its identity is verified, but its documented robotics/upper-torso scope is limited;
 - establish a verified Kinetography Lab TAM/SAM/SOM;
 - authorise a commercial launch or product pricing;
 - select a final IKAI hardware platform;
