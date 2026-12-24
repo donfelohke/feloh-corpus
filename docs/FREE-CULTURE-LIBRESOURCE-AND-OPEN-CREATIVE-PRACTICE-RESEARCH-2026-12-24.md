@@ -242,3 +242,59 @@ A cited framework is not evidence of compliance. A checklist is not a test resul
 - Local Contexts Labels: https://localcontexts.org/labels/about-the-labels/
 
 **Boundary:** This is a research and adoption map. It creates no new licence, standard, certification, institutional affiliation, cultural authority or permission to disclose material.
+
+## 14. Campaigns, organisations and community initiatives
+
+### Free software campaigns and institutions
+
+The FSF campaigns page is a useful primary-source map of advocacy themes: https://www.fsf.org/campaigns/
+
+Its page is labelled “Current campaigns” but carries an original publication date of 25 January 2013 and includes a mixture of current-facing and historical campaign material. Treat it as a campaign catalogue, not proof that every listed campaign is currently staffed, funded or active. Verify each campaign's current status, recent activity, maintainers and action routes before including it in a live directory.
+
+The page's themes include:
+- User freedom and migration pathways (Freedom Ladder, Upgrade from Windows).
+- Mobile and firmware freedom (Librephone, Free BIOS).
+- Repairability and control of software-dependent hardware (Fight to Repair).
+- Free software-friendly web delivery (Free JavaScript).
+- Hardware that supports free software and restricted-boot concerns.
+- Surveillance and decentralised communications.
+- DRM and cultural access (Defective by Design).
+- Free formats and document interoperability (OpenDocument, PlayOgg).
+- High-priority free software projects and software-patent policy.
+
+These themes map to WARENA's hardware, firmware, operating-system, formats, networking and repair research. The Free JavaScript campaign is an FSF campaign position; WARENA's separate native-first / no-JavaScript policy remains its own project decision.
+
+Related organisations have distinct mandates:
+- **FSFE:** public awareness, policy advocacy and legal support for software freedom in Europe; not a branch of the FSF. https://fsfe.org/about/ourwork.html
+- **Software Freedom Conservancy:** fiscal sponsorship and support for free/open-source software projects; https://sfconservancy.org/
+- **Electronic Frontier Foundation:** digital civil liberties, privacy and freedom of expression; https://www.eff.org/
+- **Open Source Initiative:** stewardship and advocacy for the Open Source Definition and related ecosystem; https://opensource.org/
+- **Creative Commons:** legal tools and community infrastructure for sharing knowledge and culture; https://creativecommons.org/what-we-do/ and https://creativecommons.org/community/
+- **Open Knowledge Foundation:** open knowledge and data commons; https://okfn.org/
+
+Do not collapse these organisations into one movement hierarchy. Compare mandate, governance, geographic scope, funding, current programmes and actual outcomes.
+
+### Free Culture and Open Culture initiatives
+
+- **Creative Commons Open Culture:** cultural heritage, GLAM institutions, public-domain preservation and reuse; https://creativecommons.org/course/cc-cert-edu/unit-1-what-is-creative-commons/1-3-creative-commons-and-open-culture/
+- **Libre Graphics Meeting:** developer/artist/practitioner exchange around libre graphics; https://libregraphicsmeeting.org/
+- **Open Source Design:** design collaboration with open-source projects; https://opensourcedesign.net/
+- **Free Music Archive:** catalogue/discovery model for independently published music; assess licence metadata and actual rights per track; https://freemusicarchive.org/
+- **Freesound:** community sound library; check each sound's licence and attribution conditions; https://freesound.org/
+- **Wikimedia Commons:** freely reusable media repository with per-file licensing and provenance; https://commons.wikimedia.org/
+- **Openverse:** discovery across openly licensed and public-domain media; verify the source item's licence and provenance rather than relying only on search metadata; https://openverse.org/
+- **Public Lab:** community science and open environmental research tools; https://publiclab.org/
+
+These are not interchangeable. Some are advocacy organisations, some standards or licensing bodies, some repositories, and some communities. A repository of media does not itself grant blanket rights to all items, and a community platform does not guarantee that every uploaded work meets a Free Culture definition.
+
+### LibreSource platform: disambiguation
+
+The historical LibreSource software project describes itself as a collaborative web portal for software development, groupware, community management, archiving and web publishing. Its documentation describes a Java/J2EE application, JOnAS application server, PostgreSQL and Subversion integrations. The project site shows content last edited on 14 September 2012.
+
+References:
+- https://dev.libresource.org/home/overview.html
+- https://dev.libresource.org/
+
+The historical platform is not the source of the FELOH concept defined in this document. Given the age of its public documentation, do not recommend it for current deployment without a fresh source, security, dependency, licence and maintenance audit.
+
+**Terminology rule:** use “LibreSource (FELOH concept)” when referring to the working concept of practical source availability and continuity; use “LibreSource platform” only when referring to the historical collaborative software project.
