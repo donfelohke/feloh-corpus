@@ -1,7 +1,7 @@
 {
   "atlas_id": "FELOH-TECH-ATLAS-001",
   "title": "FELOH Technology & Systems Atlas",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "updated": "2026-12-24",
   "status": "PROPOSED / RESEARCH REGISTER",
   "authority": {
@@ -143,7 +143,21 @@
         "NixOS",
         "Debian"
       ],
-      "notes": "Reference foundation; Gate A remains unexecuted in the qualification matrix."
+      "notes": "Reference foundation; Gate A remains unexecuted in the qualification matrix.",
+      "evidence_sources": [
+        {
+          "source_url": "https://bordeaux.guix.gnu.org/",
+          "source_type": "upstream-build-farm",
+          "checked_date": "2026-12-24",
+          "supports": "Captured build-farm derivations for Guix 1.5.0-8; this is build evidence, not proof of a new upstream release."
+        },
+        {
+          "source_url": "https://view.qaq.land/guix/-/log/master",
+          "source_type": "source-history-mirror",
+          "checked_date": "2026-12-24",
+          "supports": "Source history snapshot shows Guix package commits through 2026-12-23; mirror evidence, not an official release announcement."
+        }
+      ]
     },
     {
       "id": "OS-003",
@@ -450,12 +464,22 @@
       "maturity": "research",
       "upstream_url": "https://github.com/X11Libre/xserver",
       "license": "component licences vary",
-      "evidence_date": "unknown",
-      "evidence_status": "NOT_REVALIDATED",
+      "evidence_date": "2026-12-24",
+      "evidence_status": "PARTIAL_UPSTREAM_CHECK",
       "alternatives": [
         "X.Org Server"
       ],
-      "notes": "Parallel evaluation; do not infer production readiness from release existence."
+      "notes": "Parallel evaluation; do not infer production readiness from release existence.",
+      "upstream_version": "25.2.4",
+      "release_date": "2026-12-09",
+      "evidence_sources": [
+        {
+          "source_url": "https://github.com/X11Libre/xserver/releases",
+          "source_type": "upstream-release-page",
+          "checked_date": "2026-12-24",
+          "supports": "Release page lists xlibre-xserver-25.2.4 dated 2026-12-09."
+        }
+      ]
     },
     {
       "id": "GUI-005",
@@ -540,7 +564,16 @@
         "Python",
         "other Scheme implementations"
       ],
-      "notes": "Guile 3.0.12 appears in current distribution package evidence; exact upstream stable tag should be verified."
+      "notes": "Guile 3.0.12 appears in current distribution package evidence; exact upstream stable tag should be verified.",
+      "upstream_version": "3.0.12",
+      "evidence_sources": [
+        {
+          "source_url": "https://portstatus.org/lang/guile3/",
+          "source_type": "downstream-package-status",
+          "checked_date": "2026-12-24",
+          "supports": "FreeBSD port updated to Guile 3.0.12 on 2026-12-06 and links the upstream v3.0.12 NEWS tag; not a direct Guix package verification."
+        }
+      ]
     },
     {
       "id": "LANG-002",
@@ -1321,13 +1354,23 @@
       "maturity": "research",
       "upstream_url": "https://restic.net/",
       "license": "BSD-2-Clause",
-      "evidence_date": "unknown",
-      "evidence_status": "NOT_REVALIDATED",
+      "evidence_date": "2026-12-24",
+      "evidence_status": "PARTIAL_UPSTREAM_CHECK",
       "alternatives": [
         "BorgBackup",
         "Kopia"
       ],
-      "notes": "Independent restore test is mandatory."
+      "notes": "Independent restore test is mandatory.",
+      "upstream_version": "0.20.0",
+      "release_date": "2026-11-19",
+      "evidence_sources": [
+        {
+          "source_url": "https://restic.net/blog/2026-11-19/restic-0.20.0-released/",
+          "source_type": "upstream-release-announcement",
+          "checked_date": "2026-12-24",
+          "supports": "Restic 0.20.0 release announcement and security/repair changes."
+        }
+      ]
     },
     {
       "id": "STO-007",
@@ -1348,7 +1391,11 @@
         "RO-Crate",
         "custom manifests"
       ],
-      "notes": "Archive packaging, not a live backup system."
+      "notes": "Archive packaging, not a live backup system.",
+      "secondary_functions": [
+        "documentation-provenance",
+        "operations-automation"
+      ]
     },
     {
       "id": "DB-001",
@@ -1454,7 +1501,10 @@
       "alternatives": [
         "JabRef"
       ],
-      "notes": "Research bibliography and citation management."
+      "notes": "Research bibliography and citation management.",
+      "secondary_functions": [
+        "documentation-provenance"
+      ]
     },
     {
       "id": "DB-006",
@@ -1680,13 +1730,23 @@
       "maturity": "research",
       "upstream_url": "https://github.com/yggdrasil-network/yggdrasil-go",
       "license": "LGPL-3.0-or-later (verify release)",
-      "evidence_date": "unknown",
-      "evidence_status": "NOT_REVALIDATED",
+      "evidence_date": "2026-12-24",
+      "evidence_status": "PARTIAL_UPSTREAM_CHECK",
       "alternatives": [
         "WireGuard",
         "GNUnet"
       ],
-      "notes": "Research candidate; not a replacement for basic network operations."
+      "notes": "Research candidate; not a replacement for basic network operations.",
+      "upstream_version": "0.5.15",
+      "release_date": "2026-10-24",
+      "evidence_sources": [
+        {
+          "source_url": "https://github.com/yggdrasil-network/yggdrasil-go/releases",
+          "source_type": "upstream-release-page",
+          "checked_date": "2026-12-24",
+          "supports": "Release 0.5.15 dated 2026-10-24; Go 1.26 required to build."
+        }
+      ]
     },
     {
       "id": "NET-010",
@@ -1701,13 +1761,22 @@
       "maturity": "research",
       "upstream_url": "https://gnunet.org/",
       "license": "AGPL-3.0-or-later (verify components)",
-      "evidence_date": "unknown",
-      "evidence_status": "NOT_REVALIDATED",
+      "evidence_date": "2026-12-24",
+      "evidence_status": "PARTIAL_UPSTREAM_CHECK",
       "alternatives": [
         "Yggdrasil",
         "conventional IP services"
       ],
-      "notes": "Research subject; scope and integration require validation."
+      "notes": "Research subject; scope and integration require validation.",
+      "upstream_version": "0.29.0",
+      "evidence_sources": [
+        {
+          "source_url": "https://stage.gnunet.org/en/news/2026-08-0.29.0.html",
+          "source_type": "upstream-release-announcement",
+          "checked_date": "2026-12-24",
+          "supports": "GNUnet 0.29.0 announcement and explicit protocol compatibility/usability/privacy caveats."
+        }
+      ]
     },
     {
       "id": "NET-011",
@@ -2072,48 +2141,6 @@
       "notes": "Python research ecosystem."
     },
     {
-      "id": "OPS-004",
-      "name": "Pandoc",
-      "function_group": "research-computation",
-      "primary_function": "Document conversion and publishing",
-      "pursuit_owner": [
-        "FELOH",
-        "WARENA"
-      ],
-      "technology_type": "document converter",
-      "adoption_status": "candidate",
-      "maturity": "research",
-      "upstream_url": "https://pandoc.org/",
-      "license": "GPL-2.0-or-later",
-      "evidence_date": "unknown",
-      "evidence_status": "NOT_REVALIDATED",
-      "alternatives": [
-        "Quarto",
-        "format-specific tooling"
-      ],
-      "notes": "Transform between Org, Markdown, HTML, PDF and other formats."
-    },
-    {
-      "id": "OPS-005",
-      "name": "BagIt",
-      "function_group": "research-computation",
-      "primary_function": "Research data packaging and fixity",
-      "pursuit_owner": [
-        "FELOH"
-      ],
-      "technology_type": "archival standard",
-      "adoption_status": "candidate",
-      "maturity": "research",
-      "upstream_url": "https://datatracker.ietf.org/doc/html/rfc8493",
-      "license": "IETF RFC",
-      "evidence_date": "unknown",
-      "evidence_status": "NOT_REVALIDATED",
-      "alternatives": [
-        "RO-Crate"
-      ],
-      "notes": "Evidence and dataset transfer."
-    },
-    {
       "id": "SPAT-001",
       "name": "OpenCV",
       "function_group": "spatial-robotics",
@@ -2476,12 +2503,28 @@
       "upstream_url": "https://supercollider.github.io/",
       "license": "GPL-3.0-or-later",
       "evidence_date": "2026-12-24",
-      "evidence_status": "UPSTREAM_REPOSITORY_CHECKED",
+      "evidence_status": "PARTIAL_UPSTREAM_CHECK",
       "alternatives": [
         "Pure Data",
         "Faust"
       ],
-      "notes": "Upstream describes scsynth, supernova, sclang and scide; WARENA integration not qualified."
+      "notes": "Upstream describes scsynth, supernova, sclang and scide; WARENA integration not qualified.",
+      "upstream_version": "3.14.1",
+      "release_date": "2026-11-24",
+      "evidence_sources": [
+        {
+          "source_url": "https://github.com/supercollider/supercollider/releases",
+          "source_type": "upstream-release-page",
+          "checked_date": "2026-12-24",
+          "supports": "SuperCollider 3.14.1 release dated 2026-11-24."
+        },
+        {
+          "source_url": "https://github.com/supercollider/supercollider",
+          "source_type": "upstream-project-documentation",
+          "checked_date": "2026-12-24",
+          "supports": "Project components include scsynth, supernova, sclang, scide and Quarks."
+        }
+      ]
     },
     {
       "id": "AUD-002",
@@ -3073,27 +3116,11 @@
       "alternatives": [
         "Native exporters"
       ],
-      "notes": "Portable document production."
-    },
-    {
-      "id": "DOC-002",
-      "name": "Zotero",
-      "function_group": "documentation-provenance",
-      "primary_function": "Citation and source library management",
-      "pursuit_owner": [
-        "FELOH"
-      ],
-      "technology_type": "reference manager",
-      "adoption_status": "reference",
-      "maturity": "research",
-      "upstream_url": "https://www.zotero.org/",
-      "license": "AGPL-3.0 (client; verify)",
-      "evidence_date": "unknown",
-      "evidence_status": "NOT_REVALIDATED",
-      "alternatives": [
-        "JabRef"
-      ],
-      "notes": "Research source management."
+      "notes": "Portable document production.",
+      "secondary_functions": [
+        "operations-automation",
+        "publishing-web"
+      ]
     },
     {
       "id": "DOC-003",
