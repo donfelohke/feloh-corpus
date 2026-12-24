@@ -221,4 +221,15 @@ The substantive work in the earlier diverged branches has now been ported additi
 - [WARENA #111](https://github.com/donfelohke/WARENA/pull/111) — upstream review, governance/capability proposals, systems audit, MAVERIK, XR, African digital sovereignty and roadmap records.
 - [IKAI #75](https://github.com/donfelohke/Ikai/pull/75) — convergence research programme and additive current-main updates to its core documentation.
 
-These integration PRs preserve unique substantive files while avoiding force-pushes to the diverged source branches. The original PRs remain open pending validation and explicit supersession/closure after their replacement content passes checks.
+These integration PRs preserve unique substantive files while avoiding force-pushes to the diverged source branches. The original diverged PRs were subsequently closed as superseded after their unique substantive files and non-conflicting document updates were ported to the fresh-current-main integration branches. Their old branch refs were not force-pushed.
+
+
+### Supersession and closure record · 24 December 2026
+
+After porting the unique work to current-main integration branches, the following stale PRs were closed with a supersession comment:
+
+- FELOH Corpus: #202, #214 and #215 → [#217](https://github.com/donfelohke/feloh-corpus/pull/217).
+- WARENA: #98, #100, #101, #103, #104, #105, #106 and the intermediate index-only #110 → [#111](https://github.com/donfelohke/WARENA/pull/111).
+- IKAI: #71 and the intermediate index-only #74 → [#75](https://github.com/donfelohke/Ikai/pull/75).
+
+The current substantive integration PRs are therefore Corpus #217, WARENA #111 and IKAI #75. The shared portfolio register remains #216. Companion authority-routing PRs remain open in the website, Gallery, NAKEBUSEN, founder profile and GENJE repositories. Closing the stale PRs did not merge, delete or force-update their branches.
