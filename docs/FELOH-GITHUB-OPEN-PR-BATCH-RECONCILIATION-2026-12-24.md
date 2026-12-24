@@ -96,3 +96,17 @@ For each PR:
 This report records the 16 open PR search results returned on 24 December 2026. It does not claim all PRs are mergeable or current after the snapshot, nor does it inspect every workflow run, branch-protection rule, security alert, repository setting, commit or external dependency.
 
 **No merge, close, rebase, release or deployment is authorised by this report.**
+
+
+## 7. Follow-up PRs opened during the same 24 December batch
+
+After the initial 16-PR search snapshot, three additional documentation PRs were opened:
+
+| Repository | PR | Subject | State at follow-up |
+|---|---:|---|---|
+| FELOH Corpus | [#205](https://github.com/donfelohke/feloh-corpus/pull/205) | Free Software / Free Culture programme and PR batch reconciliation | OPEN |
+| Founder profile | [#55](https://github.com/donfelohke/donfelohke/pull/55) | Surface current FELOH systems and movement research | OPEN |
+| Public website | [#354](https://github.com/donfelohke/donfelohke.github.io/pull/354) | Add selected research navigation to website documentation | OPEN |
+
+The observed batch therefore contains **19 open PRs**: the original 16 plus these three follow-up documentation PRs. This count is a point-in-time search snapshot, not a statement that every PR is mergeable or approved. WARENA #105 was also updated to include the subsequently opened WARENA #106.
+
