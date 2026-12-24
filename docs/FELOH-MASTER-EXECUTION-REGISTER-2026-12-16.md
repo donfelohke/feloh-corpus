@@ -467,3 +467,19 @@ A fresh Corpus push validation is required after this register update to confirm
 The seven-PR queue recorded in the earlier snapshot is no longer current. Six PRs were merged (#51, #71, #68, #45, #196, #194). The comparative research is integrated on `main`; #191 and #199 were closed as superseded, not merged. The two new provenance-correction PRs (#52 and #96) were merged after their checks passed.
 
 **Reporting rule:** merged source changes are not deployment evidence. CI results apply only to the exact commit and job stated. Do not describe the Corpus ecosystem-link guard as green until the post-remediation run succeeds.
+
+
+## 2026-12-24 update — portfolio research and open PR batch
+
+This dated entry supplements the historical execution snapshot above. It does not silently rewrite the 16–19 December record.
+
+- **Current repository inventory:** eight owned portfolio repositories; the two Guile repositories under `engstrand-config` are external technical references. The eight are the public website, NAKEBUSEN, WARENA, FELOH Corpus, IKAI, GENJE, Gallery and the founder profile.
+- **Research consolidation:** the [FELOH Master Systems and Research Synthesis](FELOH-MASTER-SYSTEMS-AND-RESEARCH-SYNTHESIS-2026-12-24.md) connects the specialist programmes without replacing their authority.
+- **Movement + Compute:** WARENA's Movement + Compute research atlas and KineKit workbench architecture are on the current documentation baseline; GENJE's Kinetography Lab programme is separately documented and indexed. These remain research/specification, not implemented tooling.
+- **MAVERIK / XR / African digital sovereignty:** active WARENA PRs #103, #104 and #106 carry the specialist programme changes. Review their source evidence, overlap and maturity before merging. Do not treat PR presence as implementation.
+- **IKAI convergence:** PR #71 proposes the NAKEBUSEN + WARENA integration model and preserves IKAI participant safeguards.
+- **Software and cultural freedom:** the proposed FELOH programme maps FSF/FSFE campaigns, GPL and other licence families, GNU engineering standards, Free Culture, Creative Commons, Algorave/TOPLAP and historical LibreSource. Charter is not ratified.
+- **Open PR batch:** 16 open PRs were returned by GitHub search on 24 December across WARENA, IKAI, GENJE and the Corpus. See [FELOH GitHub Open PR Batch Reconciliation](FELOH-GITHUB-OPEN-PR-BATCH-RECONCILIATION-2026-12-24.md) for exact numbers, subjects, overlap groups and review sequence.
+- **Merge/deployment boundary:** no PR was merged, closed, rebased or approved as part of this documentation update. No installation, procurement, benchmark, participant-data capture, payment integration or deployment is claimed.
+- **Next acceptance:** refresh every PR's head/base SHA, diff, review threads, checks and conflicts; then record a human-approved disposition in the relevant specialist repository.
+
