@@ -180,6 +180,9 @@ These are research and proposals only; they do not imply programme launch, integ
 
 ## 7A. African civilisations, knowledge and historical representation — 2 December 2026
 
+- [Before Africa — Research Evidence Update · 24 December 2026](research/BEFORE-AFRICA-RESEARCH-EVIDENCE-UPDATE-2026-12-24.md) — selected recent scholarship on identity categories, naming, community epistemologies, state formation, metallurgy, historical linguistics and oral-performance governance. **RESEARCH / SELECTIVE LITERATURE UPDATE; not a completed regional history.**
+
+
 - [African Civilizations — Knowledge, Science, Technology and Historical Representation](AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) — source-led research synthesis covering Amenemope and Proverbs, Buganda caesarean evidence, Mungo Park's West African medical observations, metallurgy, Great Zimbabwe, manuscript cultures, ecological knowledge, cartographic representation and Kenya/Eastern Africa priorities.
 - [BLACK HINTERLAND — BEFORE AFRICA master dossier](BLACK-HINTERLAND-BEFORE-AFRICA-MASTER-DOSSIER-2026-11-22.md) — canonical deep-time, regional geography, populations, historical terminology and African futures framework.
 
