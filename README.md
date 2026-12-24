@@ -111,6 +111,7 @@ The [public page](https://donfelohke.github.io/) leads with NAKEBUSEN loc-care c
 - [The Land Before Kenya — Volume III](docs/land-before-kenya/README.md) — evidence atlas and source controls.
 - [Black International Solidarity](docs/BLACK-INTERNATIONAL-SOLIDARITY-RESEARCH-PROGRAMME-2026-12-09.md) — Track C research programme.
 - [World History and African Heritage](docs/research/WORLD-HISTORY-AFRICAN-HERITAGE-PROGRAMME-CHARTER.md) — programme architecture and Green Sahara dossier.
+- [Before Africa — Research Evidence Update · 24 December 2026](docs/research/BEFORE-AFRICA-RESEARCH-EVIDENCE-UPDATE-2026-12-24.md) — selected 2025–2026 scholarship on African self-naming, anthroponymy, Sudanese community epistemologies, Southern African state formation, Senegalese metallurgy, Bantu historical linguistics and Zarma oral historians. **RESEARCH / SELECTIVE LITERATURE UPDATE; not a comprehensive review.**
 - [World Today and Africa Today](docs/world-africa-today/README.md) — dated contemporary research atlas.
 - [Everything Thus Far](docs/EVERYTHING_THUS_FAR.md) — FELOH ecosystem navigation and current canon snapshot.
 
