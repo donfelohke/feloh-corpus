@@ -79,15 +79,15 @@ NAKEBUSEN remains the sole commercial transaction interface. Its README makes Wh
 ## 4. Atlas data-quality findings
 
 1. The 145-record register is a useful discovery baseline, not a complete technology inventory or SBOM.
-2. The current schema has no first-class fields for upstream version/tag/commit, release date, source URL per evidence item, package availability, dependency edges, security-advisory state or specialist canonical-document path.
+2. The 0.2.0 schema now supports optional upstream version, release date, source-level evidence and secondary functional roles. Package availability, dependency/interface edges, security-advisory state, specialist canonical-document paths and qualification-test references remain to be modelled.
 3. Several licence fields are necessarily provisional. A project-level licence must not be substituted for component, plugin, firmware or transitive-dependency licences.
-4. Maturity and adoption status are separate, but evidence links and named qualification tests are not yet machine-enforced.
+4. Maturity and adoption status are separate. Evidence sources are now recordable, but named qualification tests and specialist review gates are not yet machine-enforced.
 5. The operations-automation category has only one record in this initial set; operational monitoring, logging, service lifecycle, deployment, restore drills and configuration management require fuller coverage.
 6. The Atlas currently needs explicit entries or references for WARENA's Guix Home, Guix Shepherd, WM-NG, dwl-guile, Nix/Nixpkgs comparator, Magit, Eglot and native OpenXR implementation/runtime candidates.
 7. GENJE format coverage should include Benesh Movement Notation, Motif, C3D, BVH and FBX as distinct formats/methods, not collapse them into a generic motion-capture entry.
 8. IKAI's optical/display stack, camera interfaces, calibration, sensor synchronisation, local inference and privacy controls need to link to its M1 bench and research protocol.
 9. NAKEBUSEN operational tools must remain limited to documented customer communication, payments and records; no CRM/ERP or automated booking dependency is implied.
-10. Three canonical names are duplicated across primary functional groups: BagIt (STO-007 / OPS-005), Zotero (DB-005 / DOC-002) and Pandoc (OPS-004 / DOC-001). Select one primary record per technology and reference it from secondary functions, or add a controlled cross-functional relationship field; do not maintain duplicate identities.
+10. The initial duplicates for BagIt, Zotero and Pandoc have been consolidated into one canonical record per technology. Secondary functional roles now represent cross-category use without duplicate identities.
 
 ## 5. Recommended next changes
 
@@ -98,9 +98,8 @@ NAKEBUSEN remains the sole commercial transaction interface. Its README makes Wh
 - Remove any unsupported Guix 1.6.0, X.Org 26.1.0, RTAB-Map, libobjc2 or TidalCycles current-version/source-migration assertions.
 
 ### P1 — Data contract
-Add, in a reviewed schema revision, optional fields for:
-- upstream_version, upstream_ref, release_date;
-- evidence_sources[] with URL, source type, accessed date and claim supported;
+The 0.2.0 schema now adds optional upstream_version, release_date, evidence_sources[] and secondary_functions fields. Remaining fields for a reviewed future schema revision:
+- upstream_ref and immutable source commit/tag;
 - package_sources[] with distribution/channel and package revision;
 - dependencies[] and interfaces[];
 - security_status with advisory references and review date;
