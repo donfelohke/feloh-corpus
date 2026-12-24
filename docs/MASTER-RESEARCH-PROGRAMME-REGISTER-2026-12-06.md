@@ -310,3 +310,24 @@ Kinetography Lab TAM/SAM/SOM must be bottom-up by buyer segment, geography, budg
 | Date | Change |
 |---|---|
 | 2026-12-24 | Added cross-project systems, reflective computing, Kinetography Lab, movement interoperability, GNUnet/Taler, XR/OpenUSD/Omniverse and MAVERIK workstreams. Registered specialist programme records and explicit next gates. No implementation or deployment claims added. |
+
+
+## 11. Software and cultural freedom · 24 December 2026
+
+| Programme | Specialist authority | Current record | Status / next gate |
+|---|---|---|---|
+| Free Software and Free Culture | FELOH Corpus; WARENA and GENJE within specialist boundaries | [FELOH Free Software, Free Culture and Libre Infrastructure Research Programme](FELOH-FREE-SOFTWARE-FREE-CULTURE-AND-LIBRE-INFRASTRUCTURE-RESEARCH-PROGRAMME-2026-12-24.md) | RESEARCH / PROPOSED CHARTER; primary-source and community review |
+| FSF/FSFE campaigns | FELOH Corpus | Programme §3 | DATED CAMPAIGN MAP; verify current campaign status before any public claims |
+| GNU GPL and licence practice | WARENA technical review; Corpus shared evidence | Programme §2 | RESEARCH; distinguish software, documentation, data, music and visual works; legal review for consequential decisions |
+| GNU Coding Standards and maintainer practice | WARENA | Programme §3.3 | RESEARCH; apply selectively and verify current upstream revision |
+| Free Culture / Creative Commons | GENJE and Corpus | Programme §3.4 | RESEARCH; licence and consent are distinct; asset-specific rights review |
+| Algorave / TOPLAP | GENJE | Programme §3.5 | COMMUNITY RESEARCH; adapt upstream guidance through local consultation |
+| LibreSource | WARENA | Programme §3.6 | HISTORICAL CASE STUDY; maintenance/security status not established |
+
+### 11.1 Charter boundary
+
+The proposed FELOH Free Software & Free Culture Charter is a consultation draft. It does not amend the WARENA Technology Constitution, GENJE practice governance, Gallery asset-approval policy or any repository licence. Adoption requires explicit human review and a recorded decision.
+
+### 11.2 PR batch register
+
+See [FELOH GitHub Open PR Batch Reconciliation](FELOH-GITHUB-OPEN-PR-BATCH-RECONCILIATION-2026-12-24.md) for the 24 December open PR snapshot, overlap groups and proposed review sequence. Search status is not mergeability or approval evidence.

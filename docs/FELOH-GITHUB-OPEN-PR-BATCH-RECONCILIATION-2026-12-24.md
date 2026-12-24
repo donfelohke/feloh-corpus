@@ -104,14 +104,64 @@ After the initial 16-PR search snapshot, three additional documentation PRs were
 
 | Repository | PR | Subject | State at follow-up |
 |---|---:|---|---|
-| FELOH Corpus | [#205](https://github.com/donfelohke/feloh-corpus/pull/205) | Free Software / Free Culture programme and PR batch reconciliation | OPEN |
+| FELOH Corpus | [#207](https://github.com/donfelohke/feloh-corpus/pull/207) | Free Software / Free Culture research programme | OPEN |
 | Founder profile | [#55](https://github.com/donfelohke/donfelohke/pull/55) | Surface current FELOH systems and movement research | OPEN |
 | Public website | [#354](https://github.com/donfelohke/donfelohke.github.io/pull/354) | Add selected research navigation to website documentation | OPEN |
 
-The observed batch therefore contains **19 open PRs**: the original 16 plus these three follow-up documentation PRs. This count is a point-in-time search snapshot, not a statement that every PR is mergeable or approved. WARENA #105 was also updated to include the subsequently opened WARENA #106.
+The observed batch therefore contains **19 open PRs**: the original 16 plus three follow-up documentation PRs. The first Corpus attempt, #205, was closed as superseded by the clean-base replacement #207. This count is a point-in-time search snapshot, not a statement that every PR is mergeable or approved. WARENA #105 was also updated to include the subsequently opened WARENA #106.
 
 
 
 ### Search completeness note
 
-A subsequent broad open-PR search returned 18 results. Direct fetch of founder-profile PR [#55](https://github.com/donfelohke/donfelohke/pull/55) independently confirmed it remains open; it was omitted from that search response. The 19-PR total above therefore reflects the 16 initial search results plus three created PRs, cross-checked with direct fetch for #55. This illustrates why search results are an inventory aid rather than the sole authority for an individual PR's state.
+A later broad open-PR search returned 22 results after the four additional specialist PRs; direct fetch of profile PR #55 confirmed it remained open, bringing the known total to 23. Direct fetch of founder-profile PR [#55](https://github.com/donfelohke/donfelohke/pull/55) independently confirmed it remains open; it was omitted from that search response. The 19-PR total above therefore reflects the 16 initial search results plus three created PRs, cross-checked with direct fetch for #55. This illustrates why search results are an inventory aid rather than the sole authority for an individual PR's state.
+
+
+## 8. Additional specialist evidence PRs discovered in the follow-up audit
+
+A later GitHub search surfaced four additional open PRs not present in the initial 16-result snapshot:
+
+| Repository | PR | Subject | State at follow-up |
+|---|---:|---|---|
+| FELOH Corpus | [#206](https://github.com/donfelohke/feloh-corpus/pull/206) | 24 December cross-domain evidence update: PAPSS/Pesalink, GNU Taler/GNUnet, movement annotation tools, OpenXR and NVIDIA XR | OPEN |
+| GENJE | [#74](https://github.com/donfelohke/Genje/pull/74) | Microsoft LabanotationSuite and movement annotation tools | OPEN |
+| WARENA | [#107](https://github.com/donfelohke/WARENA/pull/107) | PAPSS, GNU Taler, GNUnet and XR evidence updates | OPEN |
+| IKAI | [#72](https://github.com/donfelohke/Ikai/pull/72) | OpenXR spatial interaction, hand-tracking permissions and participant authority | OPEN |
+
+The verified portfolio queue is now **23 open PRs** at this follow-up: the initial 16, three earlier documentation PRs (#207, profile #55 and website #354), and these four additional specialist evidence PRs. The superseded Corpus PR #205 is closed and is not counted. A broad search returned 22; direct fetch separately confirmed profile #55 remains open.
+
+### 8.1 Merge-order and overlap implications
+
+- **Corpus #206 / #207:** both touch `docs/README.md`. Review the evidence addendum (#206) and the free-software programme (#207) as separate documents; merge one, refresh the other against main, then verify both index entries remain.
+- **WARENA #106 / #107:** #106 is the broader African digital sovereignty programme; #107 is a narrower PAPSS/Taler/GNUnet and XR evidence update. Compare source overlap and shared `docs/README.md` edits. Avoid duplicate claims; preserve the more detailed source register and update the programme roadmap.
+- **WARENA #104 / #107:** both touch XR/OpenXR/Omniverse evidence. Reconcile version facts and licensing once, then link from the appropriate specialist records.
+- **GENJE #72 / #74:** both touch GENJE's documentation index. Preserve the editorial-standard changes and add the Microsoft tool evidence link without overwriting Kinetography Lab navigation.
+- **IKAI #71 / #72:** both touch IKAI documentation entry points. Keep the NAKEBUSEN + WARENA convergence proposition separate from the optional OpenXR/participant-authority addendum.
+
+These are file-overlap warnings, not evidence of actual merge conflicts. Fetch current diffs and compare after each merge. All four PRs were returned as mergeable in their individual fetch at this audit, but branch freshness and CI/review status still require inspection.
+
+
+## 9. Live portfolio refresh · 24 December 2026, 05:54 UTC
+
+A direct refresh across all eight owned repositories returned **29 open PRs**:
+
+| Repository | Open PRs | Current mergeability snapshot |
+|---|---:|---|
+| WARENA | 10 | 7 reported mergeable; 3 not mergeable |
+| IKAI | 3 | 2 reported mergeable; 1 not mergeable |
+| GENJE | 3 | 3 reported mergeable |
+| NAKEBUSEN | 2 | 2 reported mergeable |
+| FELOH Corpus | 6 | 5 reported mergeable; 1 not mergeable |
+| Gallery | 2 | 2 reported mergeable |
+| Public website | 1 | 1 reported mergeable |
+| Founder profile | 2 | 2 reported mergeable |
+| **Total** | **29** | **24 reported mergeable; 5 not mergeable** |
+
+Three PRs from the earlier snapshot are now confirmed merged:
+- WARENA #108 — GNU engineering and maintainer standards (merge commit `a42d6ebff6c3e505191925cf9fadc3546208ef31`).
+- GENJE #75 — Free Culture and live-coding practice (merge commit `c4ff756180acfb26d32785311dd774e876d11793`).
+- FELOH Corpus #208 — Free Culture / LibreSource research map (merge commit `e238bf0e34e7653a30eefb6fb0fd2748f0f31bdd`).
+
+NAKEBUSEN PR [#74](https://github.com/donfelohke/NAKEBUSEN/pull/74) was opened to state explicitly that WARENA payment research does not authorise checkout or service changes; it is documentation-only. FELOH Corpus PR [#209](https://github.com/donfelohke/feloh-corpus/pull/209) adds a dependency-ordered execution-register update and is included in the 29-PR total.
+
+The mergeability column is GitHub's point-in-time metadata, not a substitute for review, checks, conflict resolution, source verification or owner approval. The 29-PR inventory is a snapshot, not a merge instruction. No merge or deployment is authorised by this register.

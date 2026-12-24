@@ -45,6 +45,12 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 - [FELOH GitHub Ecosystem Map](FELOH-GITHUB-ECOSYSTEM-MAP-2026-12-14.md) — eight owned repositories plus two external references, authority boundaries, change routing and polyrepo coordination rules.
 - [Repository Ownership and Dependency Audit · 21 December 2026](REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md) — authenticated ownership reconciliation, external repository verification, stale PR-reference disposition and link-attribution rules.
 
+## Software and cultural freedom · 24 December 2026
+
+- [FELOH Free Software, Free Culture and Libre Infrastructure Research Programme](FELOH-FREE-SOFTWARE-FREE-CULTURE-AND-LIBRE-INFRASTRUCTURE-RESEARCH-PROGRAMME-2026-12-24.md) — FSF/FSFE campaigns, GNU freedoms and GPL family, GNU Coding Standards and maintainer practice, Free Culture, Creative Commons, Algorave/TOPLAP and historical LibreSource. Includes a proposed charter and African application work packages. RESEARCH / CHARTER PROPOSED; no licence adoption or campaign launch.
+- [FELOH GitHub Open PR Batch Reconciliation](FELOH-GITHUB-OPEN-PR-BATCH-RECONCILIATION-2026-12-24.md) — refreshed 24 December snapshot of 29 open PRs across eight owned repositories, with mergeability metadata, completed merges and dependency/overlap notes. READ-ONLY INVENTORY; no merge approval.
+- Completed upstream integrations: [WARENA #108](https://github.com/donfelohke/WARENA/pull/108) GNU engineering reference; [GENJE #75](https://github.com/donfelohke/Genje/pull/75) Free Culture/live-coding crosswalk; [Corpus #208](https://github.com/donfelohke/feloh-corpus/pull/208) Free Culture/LibreSource research map.
+
 ## Master systems and research synthesis · 24 December 2026
 
 - [FELOH Master Systems, Research and Programme Synthesis](FELOH-MASTER-SYSTEMS-AND-RESEARCH-SYNTHESIS-2026-12-24.md) — cross-project architecture and research register covering WARENA sovereign computing/Guix/XR, GNUnet/Taler, IKAI reflective computing, GENJE/Kinetography Lab, movement data interoperability, Microsoft annotation-tool identification, XR and MAVERIK. Research synthesis; no unverified implementation, market-size or deployment claims.
