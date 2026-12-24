@@ -27,6 +27,7 @@ This register reserves stable dossier identifiers C-01–C-18. IDs identify rese
 | C-16 | Economic & Knowledge Cooperation | Trade, investment, capital, education, research, publishing, technology and equitable value distribution. | PROPOSED |
 | C-17 | Solidarity, Conflict & Internal Accountability | Fragmentation, colourism, class, gender, religion, ethnicity, nationalism, elite capture, gatekeeping and dispute resolution. | PROPOSED |
 | C-18 | Institutional Futures & Evaluation | Durable governance, federations, networks, funding, metrics, succession, risks and comparative institutional design. | PROPOSED |
+| C-19 | [Harambee — Kenyan Collective Self-Help, Solidarity and the Politics of Development](research/BLACK-INTERNATIONAL-SOLIDARITY-C19-HARAMBEE-KENYAN-COLLECTIVE-SELF-HELP-2026-12-24.md) | Kenyan case study of communal work, nationalist mobilisation, post-independence development, citizenship, public responsibility, patronage and regional variation. | RESEARCH / INITIAL SOURCE-BOUNDED SYNTHESIS |
 
 ## Required dossier template
 
@@ -49,7 +50,7 @@ Each dossier must contain:
 
 **First tranche:** C-01, C-02, C-05, C-07, C-09, C-15 and C-17.  
 **Second tranche:** C-03, C-04, C-06, C-08, C-10, C-11, C-12, C-13 and C-14.  
-**Third tranche:** C-16 and C-18, developed from evidence gathered in the first two tranches.
+**Third tranche:** C-16 and C-18, developed from evidence gathered in the first two tranches. **Kenya comparative case:** C-19 is cross-cutting and should be read alongside C-08, C-16 and the Kenya Decolonisation programme; it does not replace those dossiers.
 
 Priority is a work sequence, not a ranking of historical importance.
 
