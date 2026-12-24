@@ -674,3 +674,40 @@ These claims are bounded to the source passages and records listed. They do not 
 - **Sources:** SRC-AFR-20261224-014.
 - **Editorial status:** VERIFIED AS DATASET METADATA.
 - **Scope/limits:** Not a complete 55-member AU dataset; variable definitions and country data quality may not be fully comparable.
+
+
+## CLM-AFR-20261224-014 — AfDB East Africa growth estimate
+- **Claim:** AfDB estimated East African growth at 6.6% in 2025 and forecast 5.9% for 2026 in its July 2026 regional outlook.
+- **Source:** SRC-AFR-20261224-015.
+- **Status:** SOURCE-VERIFIED / FORECAST.
+- **Limits:** Do not report the 2026 forecast as an actual outcome or compare it directly with Africa-wide or Sub-Saharan Africa forecasts without geography and vintage labels.
+
+## CLM-AFR-20261224-015 — Uganda growth and fiscal divergence
+- **Claim:** IMF's 2026 Uganda Article IV materials report growth momentum around 6%, FY2025/26 growth of 6.3% in Q1–Q3 in the front matter, and a marked deterioration in fiscal outcomes; the staff report states public debt exceeded 50% of GDP at end-2025.
+- **Source:** SRC-AFR-20261224-016.
+- **Status:** SOURCE-VERIFIED AT IMF STAFF-REPORT LEVEL.
+- **Limits:** Keep the specific fiscal-year period and report vintage attached. These are not a final outturn for the full fiscal year.
+
+## CLM-AFR-20261224-016 — Eastern Africa inflation divergence
+- **Claim:** UNECA reports September 2026 headline inflation of 6.8% in Kenya, 4.6% in Uganda, 4.3% in Tanzania, 15.1% in Ethiopia, 17.2% in Rwanda and 7.4% in Burundi.
+- **Source:** SRC-AFR-20261224-017.
+- **Status:** SOURCE-VERIFIED / REGIONAL SECONDARY COMPILATION.
+- **Limits:** Validate against each national statistical office and central bank before detailed country analysis; do not interpret the cross-country comparison as harmonised without checking definitions.
+
+## CLM-AFR-20261224-017 — Six-country IGAD acute food insecurity
+- **Claim:** IGAD/ICPAC reports 40.3 million people, 34% of the population analysed, facing high levels of acute food insecurity in six Member States in 2026: Djibouti, Kenya, Somalia, South Sudan, Sudan and Uganda.
+- **Source:** SRC-AFR-20261224-018.
+- **Status:** SOURCE-VERIFIED / REGIONAL HUMANITARIAN ESTIMATE.
+- **Limits:** Six-country coverage only; do not generalise to all Eastern Africa or all IGAD states.
+
+## CLM-AFR-20261224-018 — EAC Secretariat trade series and future target
+- **Claim:** The EAC Secretary General's 30 November 2026 statement reports total EAC trade at approximately USD 156.6bn in 2025 and intra-EAC trade at USD 19.52bn in 2025; the 7th EAC Development Strategy sets a future goal of raising intra-EAC trade share from 22.6% to at least 50% over five years.
+- **Source:** SRC-AFR-20261224-019.
+- **Status:** INSTITUTION-REPORTED; TARGET CLEARLY LABELLED.
+- **Limits:** Secretariat figures and targets require statistical-annex validation; the target is not an achieved result.
+
+## CLM-AFR-20261224-019 — OCHA Eastern Africa humanitarian snapshot
+- **Claim:** OCHA's October 2026 snapshot reports nearly 41 million people in Eastern Africa facing IPC Phase 3 or worse, alongside extensive displacement and major nutrition needs.
+- **Source:** SRC-AFR-20261224-021.
+- **Status:** SOURCE-VERIFIED / REGIONAL HUMANITARIAN SNAPSHOT.
+- **Limits:** Use the snapshot's own geography and reporting period; do not add this number to the IGAD six-country estimate.
