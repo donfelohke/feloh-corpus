@@ -34,6 +34,9 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 
 ## Portfolio architecture
 
+- [FELOH Technology & Systems Atlas (2026-12-24)](TECHNOLOGY-AND-SYSTEMS-ATLAS-2026-12-24.md) — function-first machine-readable register of 145 technologies, systems, tools, frameworks, protocols, standards and methods across 23 categories; proposed/research status, schema and evidence rules.
+
+
 - [FELOH GitHub Ecosystem Map](FELOH-GITHUB-ECOSYSTEM-MAP-2026-12-14.md) — eight owned repositories plus two external references, authority boundaries, change routing and polyrepo coordination rules.
 - [Repository Ownership and Dependency Audit · 21 December 2026](REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md) — authenticated ownership reconciliation, external repository verification, stale PR-reference disposition and link-attribution rules.
 
