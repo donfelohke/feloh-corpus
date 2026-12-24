@@ -384,7 +384,7 @@
       "technology_type": "desktop environment",
       "adoption_status": "candidate",
       "maturity": "research",
-      "upstream_url": "https://github.com/",
+      "upstream_url": null,
       "license": "unknown",
       "evidence_date": "unknown",
       "evidence_status": "NOT_REVALIDATED",
@@ -488,7 +488,7 @@
       "technology_type": "window manager",
       "adoption_status": "research",
       "maturity": "research",
-      "upstream_url": "https://github.com/",
+      "upstream_url": null,
       "license": "unknown",
       "evidence_date": "unknown",
       "evidence_status": "NOT_REVALIDATED",
@@ -1078,7 +1078,7 @@
     {
       "id": "DEV-009",
       "name": "Recoll",
-      "function_group": "knowledge-retrieval",
+      "function_group": "data-knowledge",
       "primary_function": "Full-text indexing and retrieval",
       "pursuit_owner": [
         "FELOH",
