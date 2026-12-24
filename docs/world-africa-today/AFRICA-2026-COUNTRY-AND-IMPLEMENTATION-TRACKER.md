@@ -137,3 +137,8 @@ Duplicate this block for each country; do not use it as a scorecard without comp
 - AU Executive Council, EX.CL/Dec.1360(XLIX), 29 July 2026: https://africanlii.org/en/akn/aa-au/doc/decision/2026-07-29/1360/eng%402026-07-29 — first biennial Agenda 2063 STYIP report, 53% score, reporting participation and implementation directions.
 - AU PRC 53rd Ordinary Session opening, 4 December 2026: https://au.int/en/pressreleases/20261204/african-union-permanent-representatives-committee-opens-53rd-ordinary — 2026 year-end leadership assessment, 44 Member States, 53% Agenda 2063 figure and 81% programme-budget partner-financing statement.
 - AU Executive Council 49th Ordinary Session decisions: https://au.int/en/decisions/decisions-forty-ninth-ordinary-session-executive-council — official decision collection; check instrument numbers and annexes before citing.
+
+
+## 3. Country evidence batches
+
+Country-level work is being added in dated, bounded batches. The first East Africa evidence batch contains country records for Kenya and Uganda, plus regional indicators whose geography and reference periods are kept explicit. See [East Africa country evidence batch — 24 December 2026](AFRICA-2026-EAST-AFRICA-COUNTRY-EVIDENCE-2026-12-24.md). Countries not covered by a source-backed record remain NOT ASSESSED; the batch is not a complete East Africa survey.
