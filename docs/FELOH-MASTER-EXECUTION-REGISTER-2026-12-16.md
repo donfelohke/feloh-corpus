@@ -467,3 +467,77 @@ A fresh Corpus push validation is required after this register update to confirm
 The seven-PR queue recorded in the earlier snapshot is no longer current. Six PRs were merged (#51, #71, #68, #45, #196, #194). The comparative research is integrated on `main`; #191 and #199 were closed as superseded, not merged. The two new provenance-correction PRs (#52 and #96) were merged after their checks passed.
 
 **Reporting rule:** merged source changes are not deployment evidence. CI results apply only to the exact commit and job stated. Do not describe the Corpus ecosystem-link guard as green until the post-remediation run succeeds.
+
+
+## 2026-12-24 execution reconciliation — research tranche and dependency queue
+
+**Update status:** PROPOSED / REVIEWABLE. This dated addendum supplements the historical 16 December register and the 21 December portfolio-integrity audit. It does not silently rewrite historical snapshots or replace specialist authorities.
+
+### 1. Current coordinated research PRs
+
+The following five PRs were re-fetched from GitHub on 24 December 2026. All were reported **OPEN, unmerged and mergeable** at inspection. Mergeability is a GitHub snapshot, not approval or validation.
+
+| Repository | PR | Scope | Review gate |
+|---|---:|---|---|
+| FELOH Corpus | [#206](https://github.com/donfelohke/feloh-corpus/pull/206) | Global monetary order, African sovereignty, technofeudalism; FSF/GNU/Free Culture/Algorave; master synthesis and index reconciliation | Check source quality, claim-level evidence, dated statistics, contested interpretations and links to specialist records |
+| WARENA | [#107](https://github.com/donfelohke/WARENA/pull/107) | PAPSS/Pesalink and GNU Taler/GNUnet boundaries; OpenXR/OVXR evidence | Verify Kenyan payment-regulatory claims, corridor operation vs announcement, exact standard/runtime versions and dependencies |
+| GENJE | [#74](https://github.com/donfelohke/Genje/pull/74) | Microsoft LabanotationSuite, LabanWriter, KineScribe and VideoAnnotator comparison | Verify tool status, platform compatibility, scope, licensing and practitioner workflow; do not infer full-body notation support |
+| IKAI | [#72](https://github.com/donfelohke/Ikai/pull/72) | OpenXR spatial interaction and participant authority | Verify permission semantics and retain non-sensing mode, granular consent, local-first and no-biometric-authority boundaries |
+| Gallery | [#48](https://github.com/donfelohke/Gallery/pull/48) | Navigation to shared Free Culture/rights framework | Confirm link and retain Gallery's item-level rights, consent, provenance and human approval as canonical |
+
+**Review protocol:** inspect complete diff and current base/head, validate every external source and material claim, check relative links and workflow results on the exact head, then record APPROVE / REQUEST CHANGES / HOLD. Do not merge on title, mergeability or PR age alone.
+
+### 2. Dependency-ordered execution queue
+
+| Order | ID | Work package | Lead authority | Prerequisite / acceptance evidence | Status |
+|---:|---|---|---|---|---|
+| 0 | X-00 | Review five 24 Dec research PRs; reconcile Corpus cross-links after specialist destinations exist | Corpus + specialist maintainers | Full diff/source review; current-head CI; links resolve after merges; human review recorded | IN PROGRESS |
+| 1 | X-01 | Refresh master programme/portfolio register and dated PR inventory | Corpus | Exact GitHub state, ownership boundaries, source and evidence maturity | READY after X-00 review |
+| 2 | X-02 | PAPSS/Pesalink operational evidence and Kenya payment-rail map | WARENA research | Identify live corridors, participants, settlement currencies, fees, volumes, failure/return rules, FX/liquidity and regulator status from primary evidence | RESEARCH GAP |
+| 3 | X-03 | GNUnet/Taler Kenya feasibility and regulatory boundary | WARENA research | Legal classification, exchange/PSP/banking obligations, AML/CFT, consumer protection, data protection, liquidity and interoperability assessment; no live funds | DEFERRED pending X-02 |
+| 4 | X-04 | Movement-data interoperability and KineKit requirements | GENJE with WARENA systems support | Practitioner requirements; compare Labanotation/Kinetography, Effort/Shape, video annotation, motion capture and interchange formats; preserve source/provenance and uncertainty | RESEARCH GAP |
+| 5 | X-05 | Kinetography Lab TAM/SAM/SOM and adoption evidence | GENJE / FELOH research | Segment buyers/users and budgets; distinguish institutions, researchers, educators, companies and independent practitioners; primary interviews and transparent assumptions | BLOCKED — MARKET EVIDENCE |
+| 6 | X-06 | Historical movement lineage and bibliography | GENJE research | Primary texts, archival catalogues and scholarly sources for Laban, Wigman, Bartenieff and related theatre/dance practices; separate biography, lineage and interpretation | RESEARCH GAP |
+| 7 | X-07 | OpenXR/Monado/OVXR technical qualification | WARENA | Device/runtime/driver/extension matrix, reproducible build/install evidence, performance and failure tests, licence/dependency audit; OVXR treated as early-access NVIDIA-dependent option | DEFERRED — HARDWARE EVIDENCE |
+| 8 | X-08 | IKAI spatial interaction research protocol | IKAI | Synthetic/self-authored data, sensor-off and permission-denied tests, data-flow/retention map, privacy threat model; no participant study without separate authorization | BLOCKED — PROTOCOL |
+| 9 | X-09 | Monetary order, BRICS, sanctions and technofeudalism comparative synthesis | FELOH research | Distinguish local-currency settlement, payment interoperability, reserve assets and common currency; compare competing causal explanations and dated data | IN PROGRESS |
+| 10 | X-10 | GNU/FSF/Free Culture standards crosswalk | FELOH Corpus + Gallery + GENJE | Map software, documentation, datasets, media, performance and community knowledge to distinct licences/permissions; avoid treating GPL as universal cultural licence | IN PROGRESS |
+| 11 | X-11 | WARENA Guix/MAVERIK feasibility continuation | WARENA | Historical source recovery, upstream provenance, buildability, hardware requirements, threat model and staged prototype gates; no revival or deployment implied | DEFERRED |
+| 12 | X-12 | Cross-project decision and evidence ledger | Corpus | Each decision has ID, authority, date, alternatives, evidence, reversibility, owner and review trigger | READY |
+
+### 3. Critical research distinctions
+
+- **PAPSS announcement ≠ proven active corridor.** Network membership, technical reach, corridor availability, actual transaction volume, settlement completion, price and customer outcome are separate evidence fields.
+- **Taler ≠ cryptocurrency and GNUnet ≠ payment switch.** Taler's exchange and merchant model requires jurisdiction-specific legal, banking, safeguarding and compliance assessment; GNUnet is a separate networking/security ecosystem.
+- **BRICS local-currency settlement ≠ common currency.** Track payment rails, clearing/settlement, currency swap arrangements, reserve assets and monetary union separately.
+- **Petrodollar is not a single treaty explanation.** Compare security arrangements, oil invoicing, Treasury recycling, global trade invoicing, capital markets and network effects; disclose competing interpretations.
+- **Technofeudalism is a contested thesis.** Compare it against platform capitalism, rentier capitalism, monopoly capitalism, surveillance capitalism and financialisation; label normative theory separately from empirical claims.
+- **Microsoft LabanotationSuite is not a complete digital Labanotation environment.** Its documented upper-torso/robot-gesture scope must not be inflated into full-body dance capture, complete notation authoring or practitioner adoption.
+- **OpenXR permission ≠ informed consent.** Runtime permission, lawful basis, purpose limitation, participant understanding, retention and withdrawal are distinct.
+- **GPL ≠ universal Free Culture licence.** Software, documentation, datasets, recordings, choreography, performances, trademarks and community knowledge require distinct rights analysis.
+
+### 4. Cross-project authority and change boundaries
+
+- **FELOH Corpus:** shared identity, governance, evidence rules, cross-project register and navigation. It does not supersede specialist technical or creative records.
+- **WARENA:** systems engineering, infrastructure, payment/compute/XR technical feasibility and reproducibility. No deployment, financial integration or hardware qualification is asserted.
+- **GENJE ZA WARENA:** creative/embodied practice, movement research, notation and livecoding. No commercial service or publication permission is implied.
+- **IKAI:** reflective-computing and spatial-interaction research. No face recognition, biometric authority, beauty scoring, emotion inference or default cloud sensing.
+- **Gallery:** asset provenance, rights, consent and publication approval.
+- **NAKEBUSEN:** sole commercial transaction authority. No NAKEBUSEN service, price, booking or payment workflow is changed by this research tranche.
+
+### 5. Evidence and release gates
+
+Every programme record must distinguish **VERIFIED FACT / PRIMARY SOURCE CLAIM / SECONDARY REPORT / INTERPRETATION / PROPOSAL / UNKNOWN**. Record source URL, publisher, publication date, access date, exact claim supported, geography, denominator, methodology and known limitations. For changing technical claims, pin release/tag/commit and hardware/software versions.
+
+No programme advances from research to prototype solely because a document or PR exists. A prototype requires a defined question, scope, test data, acceptance criteria, rollback and explicit authorization. Human-participant research, payment handling, production deployment, public asset release and destructive hardware operations remain separate approvals.
+
+### 6. Immediate next actions
+
+1. Review the five PRs listed above and request changes where source or cross-link evidence is incomplete.
+2. Complete PAPSS/Pesalink operational corridor research before recommending a Kenya payment architecture.
+3. Build the movement-data format and practitioner-workflow comparison before defining KineKit MVP scope or TAM.
+4. Complete the historical bibliography with primary and scholarly sources before writing a definitive lineage narrative.
+5. Reconcile all new findings into the Corpus source register and relevant specialist indexes; preserve dated snapshots.
+6. Re-run GitHub checks and link validation on exact PR heads; record results, not assumptions.
+
+**Current disposition:** documentation and research proposals are open for review. No PR merge, product launch, live payment integration, hardware qualification, participant capture or deployment is claimed.
