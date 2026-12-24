@@ -483,3 +483,9 @@ This dated entry supplements the historical execution snapshot above. It does no
 - **Merge/deployment boundary:** no PR was merged, closed, rebased or approved as part of this documentation update. No installation, procurement, benchmark, participant-data capture, payment integration or deployment is claimed.
 - **Next acceptance:** refresh every PR's head/base SHA, diff, review threads, checks and conflicts; then record a human-approved disposition in the relevant specialist repository.
 
+
+
+## 2026-12-24 follow-up — documentation PR batch
+
+Three additional documentation PRs were opened after the initial 16-PR search snapshot: FELOH Corpus #205 (free software/free culture and PR reconciliation), founder profile #55 (selected research navigation), and public website #354 (research navigation in contributor documentation). The follow-up inventory is now 19 open PRs at the time of this update. WARENA #105 was also updated to include #106. Refresh live PR states, head/base SHAs, checks and review threads before any merge decision. No PR merge, deployment or product release is claimed.
+
