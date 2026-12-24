@@ -8,7 +8,7 @@
 
 This standard makes FELOH public communication distinctive without allowing presentation to outrun evidence. It applies **BEAUTY × TECH × CREATIVE — SHOW, DON'T TELL** as a writing and information-design discipline: make the work desirable by making it visible, understandable and inspectable.
 
-The standard complements, and does not replace, the [FELOH Page-by-Page Editorial & Conversion Blueprint](https://github.com/donfelohke/donfelohke.github.io/pull/353) and [FELOH Eye-Candy Copy & Editorial System](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md). The website documents audience-facing presentation; this Corpus document defines the cross-repository editorial rules. Specialist repositories remain authoritative for their own facts, implementation, service offers, research, creative records and asset rights.
+The standard complements, and does not replace, the [FELOH Page-by-Page Editorial & Conversion Blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) and [FELOH Eye-Candy Copy & Editorial System](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-EYE-CANDY-COPY-DOCTRINE-2026-12-23.md). The website documents audience-facing presentation; this Corpus document defines the cross-repository editorial rules. Specialist repositories remain authoritative for their own facts, implementation, service offers, research, creative records and asset rights.
 
 ## 2. Identity and authority
 
@@ -123,7 +123,11 @@ Use the smallest truthful maturity label: **RESEARCH**, **PROPOSED**, **PROTOTYP
 - Keep specialist facts in the owning repository and link to the canonical record.
 - Preserve historical records; update current indexes and clearly label superseded material instead of silently rewriting provenance.
 
-## 9. Review checklist
+## 9. Technical documentation
+
+The companion [FELOH Technical Documentation & Evidence-Led Case Study Standard](FELOH-TECHNICAL-DOCUMENTATION-AND-CASE-STUDY-STANDARD-2026-12-24.md) defines reader-intent document types, reproducible examples, claim provenance, implementation records, case-study evidence and maintenance gates. It complements this editorial standard; specialist repositories retain technical authority.
+
+## 10. Review checklist
 
 Before publishing copy, verify:
 
