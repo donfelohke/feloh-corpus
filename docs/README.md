@@ -19,6 +19,7 @@
 
 The verified @donfelohke portfolio contains **eight owned repositories**. The two Guile projects under `engstrand-config` are external technical references, not owned repositories. The ten-source research scope means eight owned repositories plus two external references. Shared identity and cross-project governance belong to the FELOH Corpus; each specialist repository remains authoritative for its own work. **ONLY NAKEBUSEN TRANSACTS commercially.** See the [repository ownership and dependency audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
 
+
 ## GitHub repository quality · 24 December 2026
 
 - [FELOH GitHub Repository Quality Standard](FELOH-GITHUB-REPOSITORY-QUALITY-STANDARD-2026-12-24.md) — proposed eight-repository quality floor for README structure, navigation, provenance, PR discipline, proportionate CI, security, human approval and dated scorecards. **PROPOSED; portfolio-wide audit not yet completed.**
@@ -48,4 +49,248 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 
 ## 0. Research programme master · 6 December 2026
 
-- [FELOH Documentation Register — FELOH-MANIFEST-001](FELOH-DOCUMENTATION-REGISTER-2026-12-03.md) — ten-source recursive inventory baseline (eight owned repositories plus two external references), ownership, audit coverage and document routing.
+- [FELOH Documentation Register — FELOH-MANIFEST-001](FELOH-DOCUMENTATION-REGISTER-2026-12-03.md) — ten-source recursive inventory baseline (eight owned repositories plus two external references), ownership, audit boundaries and 12 December portfolio/research update.
+
+- [World & Africa Today — Geopolitics, Diplomacy and Global Africa (2026-12-11)](WORLD-AFRICA-GEOPOLITICS-AND-GLOBAL-AFRICA-RESEARCH-EXPANSION-2026-12-11.md) — cross-cutting research architecture for African country coverage, diplomacy, external powers, multipolarity, North Africa, Red Sea, migration, diaspora, political economy and technology. **RESEARCH / PROGRAMME EXPANSION; not a verified daily news digest.**
+- [AES Confederation, Sovereignty and Regional Integration Research Dossier (2026-12-12)](AES-CONFEDERATION-RESEARCH-DOSSIER-2026-12-12.md) — evidence-led study of treaty and ratification, institutions, ECOWAS/WAEMU relations, security, governance, economic sovereignty and public outcomes. RESEARCH / INITIAL EVIDENCE SYNTHESIS; not an endorsement or performance verdict.
+
+- [FELOH Research & Documentation Programme Master](FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md) — twelve research domains, Kenya Decolonisation Dossier, comprador/elite analysis, methodology, priorities and principles. **RESEARCH / PROGRAMME ARCHITECTURE.**
+- [Master Research Programme Register](MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md) — domain status, existing documentation map, open leads and execution priorities.
+- [Research programme update note](RESEARCH-PROGRAMME-UPDATE-2026-12-06.md) — what changed / what did not.
+- [Master Topic Register](MASTER-TOPIC-REGISTER.md) — detailed topic inventory linked to the programme.
+- [Master Topic Registry Operating Model](MASTER-TOPIC-REGISTRY-OPERATING-MODEL-2026-12-12.md) and [machine-readable record contract](topic-registry-record-contract.yml) — record fields, status separation, source requirements, exact-path rules and staged enrichment.
+- [Topic and Subject Atlas Reconciliation — Wave 0](TOPIC-ATLAS-RECONCILIATION-2026-12-12.md) — canonical counts, stale-ID correction and four missing Atlas routes reconciled; record-level evidence and path audits remain pending.
+
+Governing directive: **EVERYTHING. CONNECTED. DOCUMENTED.** No claim that research is complete or that repositories were restructured.
+
+## African technology sovereignty and industrial capacity · 12 December 2026
+
+- [African Technology Sovereignty & Industrial Capacity Research Programme](AFRICAN-TECHNOLOGY-SOVEREIGNTY-AND-INDUSTRIAL-CAPACITY-PROGRAMME-2026-12-12.md) — country-by-country and sector-by-sector research on local design, manufacturing, software, AI, electronics, communications, robotics, energy, industrial value chains and regional capability. Kenya OSPO, KenStack and Konza are initial case studies. RESEARCH / PROGRAMME ARCHITECTURE.
+
+## 0B. Turkana lexical records and NAKEBUSEN naming evidence · 12 December 2026
+
+- [Turkana Language, Lexical Records and NAKEBUSEN Naming Evidence](research/TURKANA-LANGUAGE-LEXICAL-AND-NAKEBUSEN-NAMING-EVIDENCE-2026-12-12.md) — compares Ohta (1989), African Storybook (2014), Kinyua (2020) and Dimmendaal (1983); separates written evidence, founder testimony and living-speaker validation. RESEARCH / VALIDATION OUTSTANDING.
+
+## 0A. The Land Before Kenya · 11 December 2026
+
+- **[THE LAND BEFORE KENYA — Master Synthesis](THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md)** — comprehensive historical, geographical, commercial and civilisational research framework for the lands now called Kenya, situated within wider African and Indian Ocean systems. Covers deep-time chronology, Turkana–Nile–Kush–Nubia connections, peoples and migrations, Indian Ocean commerce, railway and LAPSSET logistics, heritage sites, evidence methodology and publication architecture. **RESEARCH / WORKING FRAMEWORK.**
+
+- **[THE LAND BEFORE KENYA — In-depth Historical Research Programme](THE-LAND-BEFORE-KENYA-IN-DEPTH-RESEARCH-PROGRAMME-2026-12-11.md)** — expanded operational architecture that strengthens the master synthesis. Provides detailed treatment of geological and human-origins foundations, climate and water systems, peopling methodologies, Nile–Kush–Nubia, pastoralism and ironworking, Indian Ocean commerce, interior corridors, colonial transformation, modern infrastructure, a master chronological timeline, research-gaps analysis, claim-level evidence register, fifteen-volume publication structure and five sequential research programmes. **RESEARCH / OPERATIONAL PROGRAMME.**
+
+These documents operationalise the History & Human Civilisation and Kenya Decolonisation tracks of the master programme. They require multi-stream evidence (archaeology, aDNA, linguistics, oral history, palaeoenvironment, written records) and explicit status markers before civilisational or identity conclusions are drawn. Reconstruct the history first; explain the borders, states and economies afterwards.
+
+## 1. Current identity and authority
+- [Knowledge, Meaning & Systems Atlas (2026-12-02)](KNOWLEDGE-MEANING-SYSTEMS-ATLAS-2026-12-02.md) — shared interdisciplinary definitions, evidence boundaries, knowledge organisation and computing standards; specialist repositories retain domain authority.
+- [Core Glossary](glossary.md) · [Terminology, Naming & Translation Register](TERMINOLOGY-AND-TRANSLATION-REGISTER.md) · [Knowledge, Meaning Research Sources](KNOWLEDGE-MEANING-RESEARCH-SOURCES.md) — canonical terminology, translation-evidence protocol and curated scholarly/technical sources.
+- [NAKEBUSEN — Name, Meaning & Turkana Evidence](research-briefs/nakebusen-name-exploration-2026-11.md) — Ohta (1989), contemporary Ng'aturkana attestation, Kinyua (2020), morphology limits and speaker-validation programme.
+
+- [FELOH Canonical Research Synthesis · 27 November 2026](FELOH-CANONICAL-RESEARCH-SYNTHESIS-2026-11-27.md) — current shared identity, practice architecture, public boundaries and evidence vocabulary.
+- [Current identity clarification · 26 November 2026](IDENTITY-CANONICAL-CLARIFICATION-2026-11-26.md) — GRACE / GRIT / GLORY and the separate human-authorship role.
+- [FELOH Sovereign Master Corpus](FELOH-SOVEREIGN-MASTER-CORPUS-2026-11-20.md) — constitutional architecture and authority model.
+- [Cross-domain map](domain-map.md) · [Glossary](glossary.md) · [Four-domain decision](decisions/DEC-2026-11-20-001-four-domain-constitution.md).
+- [Technology Constitution](technology-policy-2026-11-17.md) — WARENA/IKAI native-first, libre-first, local-first and human-control policy.
+
+## 2. Software freedom and licensing
+
+- [Software Freedom and GPL Governance Decision · 29 November 2026](decisions/DEC-2026-11-29-002-GPL-SOFTWARE-FREEDOM-GOVERNANCE.md) — binding software-freedom baseline for controlled original software, with explicit upstream, mixed-licence, documentation, media and trademark boundaries.
+
+## 3. GitHub security and branch governance
+
+- [GitHub Repository Security and Branch Governance Audit · 29 November 2026](GITHUB-REPOSITORY-SECURITY-AND-BRANCH-GOVERNANCE-AUDIT-2026-11-29.md) — verified active rulesets, inaccessible legacy branch-protection endpoints, branch cleanup safeguards and recommended baseline. Read-only audit; no settings changed.
+
+## 4. Programme status and audit
+
+- [Repository Documentation Revamp · 27 November 2026](REPOSITORY-DOCUMENTATION-REVAMP-2026-11-27.md) — exact changed-file register across all ten repositories, price/canonical updates and workflow evidence.
+- [FELOH GitHub Ecosystem Master Audit · 27 November 2026](FELOH-GITHUB-ECOSYSTEM-MASTER-AUDIT-2026-11-27.md) — ten-repository inventory, alignment tranche, held PRs, website QA, technical validation and account-setting limits.
+- [Ecosystem revamp status · 27 November 2026](ECOSYSTEM-REVAMP-STATUS-2026-11-27.md) — merged website and repository work, manual account tasks and remaining validation.
+- [Ecosystem revamp execution register · 26 November 2026](ECOSYSTEM-REVAMP-EXECUTION-REGISTER-2026-11-26.md) — original programme scope and work packages.
+- [Deep-scope ecosystem audit](DEEP-SCOPE-ECOSYSTEM-AUDIT-2026-11-26.md) — workflow evidence, maturity gaps and priorities.
+- [Repository-wide baseline audit](REPOSITORY-WIDE-BASELINE-AUDIT-2026-11-21.md) · [Documentation reconciliation](ECOSYSTEM-DOCUMENTATION-RECONCILIATION-2026-11-18.md).
+- [Research programme: standards, evidence, benchmarks and local solutions](RESEARCH-PROGRAMME-STANDARDS-EVIDENCE-BENCHMARKS-LOCAL-SOLUTIONS-2026-11-24.md).
+
+## 4A. Imported technical/commercial report and specialist reconciliation · 6 December 2026
+
+- [FELOH Technical & Commercial Chat Import](FELOH-TECHNICAL-AND-COMMERCIAL-CHAT-IMPORT-2026-12-06.md) — partial-history source archive; historical tool inventory and unapproved service/pricing proposals.
+- [FELOH Chat Import Reconciliation](FELOH-CHAT-IMPORT-RECONCILIATION-2026-12-06.md) — resolves imported identity, architecture, technical and commercial conflicts against current Corpus and specialist authority.
+- [WARENA Capability & Service Claims Register](WARENA-CAPABILITY-AND-SERVICE-CLAIMS-REGISTER-2026-12-06.md) — evidence gates for technical capabilities and claims; historical prices are not approvals.
+- [FELOH Specialist Repository Reconciliation Audit](FELOH-SPECIALIST-REPOSITORY-RECONCILIATION-AUDIT-2026-12-06.md) — read-only review of WARENA, IKAI, GENJE and NAKEBUSEN source-of-truth documents, imported conflicts, evidence gaps and work programme.
+
+The imported report is historical input, not a current-state or deployment record. Specialist repositories retain their domain authority. **ONLY NAKEBUSEN TRANSACTS.**
+
+## 5. Current cross-domain research additions · 27 November 2026
+
+- [WARENA — Freedom in machine-learning applications](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-FREEDOM-IN-MACHINE-LEARNING-RESEARCH-2026-11-27.md) — user freedom across code, models, weights, data, training, inference, hardware and governance.
+- [WARENA — Utility Shell, Kernel Boundaries and Composable Systems](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-UTILITY-SHELL-KERNEL-AND-COMPOSABLE-SYSTEMS-RESEARCH-2026-11-27.md) — separates shell, kernel, service, IPC and I/O responsibilities; reuse-first feasibility agenda.
+
+These are research briefs, not implementation or product announcements. WARENA owns the technical records; the Corpus provides cross-project navigation and governance.
+
+## 6. Specialist workstreams
+
+- [GENJE TidalCycles, SuperCollider and live audiovisual research (2026-11-27)](https://github.com/donfelohke/Genje/blob/main/docs/TIDALCYCLES-SUPERCOLLIDER-LIVECODING-RESEARCH-2026-11-27.md) — proposed topology, editor roles, timing and reproducibility gates; no integrated rig is claimed.
+
+| Workstream | Canonical destination |
+|---|---|
+| **NAKEBUSEN · ROOT** | [Service catalogue](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/service-catalogue.md) · [Operating knowledge](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/locs-operating-knowledge.md) |
+| **WARENA · CAPABILITY** | [Technology Constitution](technology-policy-2026-11-17.md) · [Real-time bidirectional I/O standards update](https://github.com/donfelohke/WARENA/blob/main/docs/research/REALTIME-BIDIRECTIONAL-IO-REFERENCE-UPDATE-2026-11-27.md) |
+| **IKAI · MIRROR** | [Research protocol](https://github.com/donfelohke/Ikai/blob/main/docs/RESEARCH-PROTOCOL.md) · [M1 optical/display validation](https://github.com/donfelohke/Ikai/blob/main/docs/IKAI-M1-OPTICAL-AND-DISPLAY-BENCH-ADDENDUM-2026-11-24.md) |
+| **GENJE · EXPRESSION** | [Movement notation and interoperability validation](https://github.com/donfelohke/Genje/blob/main/docs/GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md) · [Creative provenance](https://github.com/donfelohke/Genje/blob/main/docs/creative-practice-and-provenance.md) |
+| **Gallery · Asset governance** | [Asset manifest](https://github.com/donfelohke/Gallery/blob/main/ASSET-MANIFEST.md) · [Approval workflow](https://github.com/donfelohke/Gallery/blob/main/ASSET-APPROVAL-WORKFLOW.md) |
+| **Public website** | [Editorial copy](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/WEBCOPY.md) · [Acceptance checklist](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/WEBSITE-ACCEPTANCE-CHECKLIST.md) |
+| **Profile** | [Profile README](https://github.com/donfelohke/donfelohke/blob/main/README.md) · [Manual account settings](GITHUB-ACCOUNT-REVAMP-MANUAL-SETTINGS-2026-11-24.md) |
+
+The four practice domains are distinct. **FELOH is the human author.** GENJE is not a WARENA subsidiary or product. “GENJE ZA WARENA” expresses creative/technical collaboration. **ONLY NAKEBUSEN TRANSACTS.**
+
+## 6A. Santuri East Africa case study — 30 November 2026
+
+- [Santuri East Africa — Case Study and GENJE Implementation Roadmap](research/SANTURI-EAST-AFRICA-CASE-STUDY-AND-GENJE-IMPLEMENTATION-2026-11-30.md) — institutional model, regional comparators, financing and due-diligence boundaries, cultural rights, programme portfolio and phased implementation.
+- Specialist implementation records: [GENJE programme framework](https://github.com/donfelohke/Genje/blob/main/docs/SANTURI-INSPIRED-GENJE-PROGRAMME-FRAMEWORK-2026-11-30.md) · [WARENA creative-technology reference architecture](https://github.com/donfelohke/WARENA/blob/main/docs/GENJE-CREATIVE-TECHNOLOGY-REFERENCE-ARCHITECTURE-2026-11-30.md).
+
+These are research and proposals only; they do not imply programme launch, integration, partnership or deployment.
+
+- [Repository governance](../GOVERNANCE.md) · [Contributing](../CONTRIBUTING.md) · [Security](../SECURITY.md).
+- [Evidence and editorial standards](../EVIDENCE-AND-EDITORIAL-STANDARDS.md) · [Evidence and provenance method](../EVIDENCE-AND-PROVENANCE-METHOD.md).
+- [Source register](source-register.md) · [Decision provenance](decision-provenance.md) · [Succession and stewardship](succession.md).
+- [Knowledge-entry template](../templates/knowledge-entry.md) · [Creative-work record template](templates/creative-work.md).
+
+## 7A. African civilisations, knowledge and historical representation — 2 December 2026
+
+- [African Civilizations — Knowledge, Science, Technology and Historical Representation](AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) — source-led research synthesis covering Amenemope and Proverbs, Buganda caesarean evidence, Mungo Park's West African medical observations, metallurgy, Great Zimbabwe, manuscript cultures, ecological knowledge, cartographic representation and Kenya/Eastern Africa priorities.
+- [BLACK HINTERLAND — BEFORE AFRICA master dossier](BLACK-HINTERLAND-BEFORE-AFRICA-MASTER-DOSSIER-2026-11-22.md) — canonical deep-time, regional geography, populations, historical terminology and African futures framework.
+
+The new dossier expands the master programme; it does not replace it. Historical accounts are bounded by their sources and contexts. No clinical comparison, fieldwork, new archaeological survey or community consultation is claimed.
+
+## 7B. Kenyan intellectual history and Turkana knowledge — 2 December 2026
+
+- [Henry Odera Oruka and Sage Philosophy — Primary Texts, Method and Critical Debates](research/ORUKA-SAGE-PHILOSOPHY-PRIMARY-TEXTS-AND-CRITICAL-DEBATES-2026-12-02.md) — primary-text reading path, philosophic-sagacity method, debate map, gender critique, translation and community-governed research agenda.
+- [Women, Epistemic Authority and Sage Philosophy](research/WOMEN-EPISTEMIC-AUTHORITY-AND-SAGE-PHILOSOPHY-2026-12-02.md) — gendered recognition, feminist philosophy, archival omissions and research design.
+- [Kenyan Intellectual Traditions — Philosophical History, Institutions and Debates](research/KENYAN-INTELLECTUAL-TRADITIONS-AND-PHILOSOPHICAL-HISTORY-2026-12-02.md) — Kenyan scholarly and community traditions beyond a single thinker or school.
+- [Research Method — Oral History, Translation and Knowledge Governance](research/RESEARCH-METHOD-ORAL-HISTORY-TRANSLATION-AND-KNOWLEDGE-GOVERNANCE-2026-12-02.md) — consent, attribution, translation, preservation, access and secondary-use controls.
+- [Turkana Intellectual History — Oral Knowledge, Pastoral Reasoning and Living Memory](research/TURKANA-INTELLECTUAL-HISTORY-ORAL-KNOWLEDGE-AND-PASTORAL-REASONING-2026-12-02.md) — oral history, pastoral ecology, institutions, language, proverbs, food/plant knowledge and consent-first research design.
+- [African Deep-Time Population Evidence Update — Takarkori and Southern African Genomes](research/AFRICAN-DEEP-TIME-POPULATION-EVIDENCE-UPDATE-TAKARKORI-SOUTHERN-AFRICA-2026-12-02.md) — integrates the 2025 Takarkori and 2025/2026 southern African ancient-genome studies with explicit sampling and identity limitations.
+
+These are research dossiers and literature syntheses, not fieldwork or community-authored records. The Corpus owns the shared historical framework; IKAI and GENJE retain bounded interpretive responsibilities.
+
+- [#NotYetUhuru — The Unfinished Independence](not-yet-uhuru/README.md) — research dossier, source register and editorial/visual system; baseline research, not a completed audit.
+
+- [Kenya 50-claim evidence review (2026-11-27)](KENYA-50-CLAIMS-EVIDENCE-REVIEW-2026-11-27.md) — initial review; empirical claims, metaphysical propositions and serious allegations are kept distinct.
+
+- [Comprehensive reference index](REFERENCE-INDEX.md) — all research programmes, topic archives, bibliographies and historical records.
+- [Documentation and repository map](../DOCUMENTATION-TREE.md) — ownership, authority and repository-level structure.
+
+Use the reference index for historical or specialist topic discovery. Use the current identity clarification and the specialist repository's current source record for decisions. A document's presence does not prove implementation, validation, deployment, approval or service availability.
+
+## Cooperative, federated computing and embodied interaction — 27 November 2026
+
+- [Cross-domain research synthesis](research/COOPERATIVE-FEDERATED-COMPUTING-AND-EMBODIED-INTERACTION-SYNTHESIS-2026-11-27.md) — Cathedral/Bazaar/Cooperative framework; GNU/Linux and GNU/Hurd service architecture; Guix; human-governed agents; spatial XR and real-time I/O; livecoding; Fediverse/federation; independent workers and cooperative infrastructure.
+- Specialist source records remain authoritative in [WARENA](https://github.com/donfelohke/WARENA), [IKAI](https://github.com/donfelohke/Ikai) and [GENJE](https://github.com/donfelohke/Genje). This synthesis does not create a new product, legal structure or implementation claim.
+
+## 2026-11-30 service and publication decision
+
+- [DEC-2026-11-30-001 — NAKEBUSEN public LOCS focus and private beauty extras](decisions/DEC-2026-11-30-001-NAKEBUSEN-PUBLIC-LOCS-AND-PRIVATE-EXTRAS.md)
+
+This decision governs the current public/private service boundary and records the historical BLACK PEARL distinction. The NAKEBUSEN repository remains the specialist operational authority.
+
+## 7C. Historical racial terminology and the politics of naming — 2 December 2026
+
+- [NEGRO / NEGROES — History, Racialisation and the Politics of Naming](research/NEGRO-NEGROES-HISTORY-RACIALISATION-AND-NAMING-2026-12-02.md) — etymology, US historical usage, Black self-designation and disagreement, the shift toward Black/African American, archival handling, contemporary editorial practice and global-scope safeguards.
+- [NEGRO / NEGROES — Deep Dive: Census, Self-Naming, Institutions and African Comparisons](research/NEGRO-NEGROES-DEEP-DIVE-CENSUS-SELF-NAMING-AND-AFRICAN-COMPARISONS-2026-12-02.md) — US census category changes, Black-led institution-building, internal naming debates, reparative archival description and a 2026 comparative study of 53 African countries.
+- [Core Glossary](glossary.md) — concise terminology record with a link to the main dossier.
+
+This is a bounded historical terminology study, not a universal identity taxonomy. It distinguishes archival language from present-day description and does not treat US naming history as a template for all African or diaspora communities. The companion deep dive is a research document, not a claim that every primary census instrument or regional case study has been exhaustively reviewed.
+
+## NAKEBUSEN background intelligence foundation · 9 December 2026
+
+- [NAKEBUSEN — Background Intelligence Atlas](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/BACKGROUND-INTELLIGENCE-ATLAS-2026-12-09.md) — foundational locality, historical, linguistic, demographic, economic, personal-care and evidence architecture. RESEARCH / INCOMPLETE; no local TAM is claimed.
+
+## NAKEBUSEN locality and market intelligence · 9 December 2026
+
+- [NAKEBUSEN — Locality, Language & Market Intelligence](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/LOCALITY-LANGUAGE-AND-MARKET-INTELLIGENCE-2026-12-09.md) — distinguishes Lodwar origin/honour from Eldoret operations; records Turkana lexical evidence, town/county population baselines, local economic context and a validation-led loc-care TAM method. **RESEARCH BASELINE; no numeric local TAM is claimed.**
+
+## Beauty × Movement ecosystem architecture · 2 December 2026
+
+- [Beauty × Movement — Ecosystem Architecture](BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md) — canonical Beauty/Movement matrix, specialist responsibilities, content and events, commercial boundaries, evidence states and research roadmap.
+
+## Portfolio-wide quality standard
+
+- [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared expectations for navigation, copy, design, accessibility, working interactions, engagement, security, verification and release evidence.
+
+## Release evidence
+
+- [Portfolio Quality Release Record · 2 December 2026](PORTFOLIO-QUALITY-RELEASE-RECORD-2026-12-02.md) — ten merged repository updates, main-branch CI, Pages deployment evidence and remaining manual account work.
+
+## 3A. GitHub Actions security review · 3 December 2026
+
+- [GitHub Actions Event and Token-Scope Review · 3 December 2026](GITHUB-ACTIONS-EVENT-AND-TOKEN-SCOPE-REVIEW-2026-12-03.md) — inspected ten workflow files across seven repositories; no `pull_request_target` trigger found. Static source review only; effective account/repository settings are not asserted.
+
+## Quality and assurance
+
+- [Project-specific quality and assurance review](QUALITY-AND-ASSURANCE-2026-12-03.md) — validation, publication, maintenance and evidence requirements for this repository.
+
+## GitHub account settings
+
+- [Canonical account and repository metadata settings](GITHUB-ACCOUNT-SETTINGS-CANONICAL-2026-12-03.md) — current profile copy, pinned order, repository descriptions, topics and manual verification checklist. This supersedes conflicting historical settings proposals.
+
+## Technology Atlas — 6 December 2026
+- **[FELOH Technology Atlas — Pursuit, Capability and Tool Architecture](FELOH-TECHNOLOGY-ATLAS-2026-12-06.md)** — canonical cross-pursuit map and register schema; FELOH governance, WARENA technical authority and specialist pursuit boundaries. WARENA Stage A–B foundation audit is the first detailed tranche.
+
+
+## Imported technical and commercial report reconciliation · 6 December 2026
+
+- [FELOH Technical & Commercial Chat Import](FELOH-TECHNICAL-AND-COMMERCIAL-CHAT-IMPORT-2026-12-06.md) — provenance-aware archive of the two partial-history assistant reports; tool inventory, proposed services, workflows, historical price ideas and unresolved claims. Not an implementation or commercial approval record.
+- [FELOH Chat Import Reconciliation](FELOH-CHAT-IMPORT-RECONCILIATION-2026-12-06.md) — resolves imported wording against the existing four-domain architecture, specialist ownership, technology policy and **ONLY NAKEBUSEN TRANSACTS** boundary.
+- [WARENA Capability & Service Claims Register](WARENA-CAPABILITY-AND-SERVICE-CLAIMS-REGISTER-2026-12-06.md) — evidence gates for deployment, rollback, savings, offline operation, testimonials and historical service-price proposals. No service offer or price is approved by this register.
+
+The imported report is a partial, assistant-generated account of prior conversations. It is preserved as historical source material; repeated statements are not independent corroboration. The Technology Atlas and Technology & Tooling Execution Register remain the existing cross-pursuit technical references. WARENA and other specialist repositories retain detailed domain authority.
+
+## Portfolio technology programme · 6 December 2026
+- [FELOH Technology & Tooling Execution Register](FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — cross-pursuit capability/tool register, repository ownership, adoption gates and evidence requirements.
+- [WARENA Desktop and Packaging Candidate Reconciliation](https://github.com/donfelohke/WARENA/blob/main/docs/WARENA-DESKTOP-AND-PACKAGING-CANDIDATE-RECONCILIATION-2026-12-06.md) — current desktop and package-management candidate boundaries.
+
+## Portfolio technology and execution · 6 December 2026
+- [FELOH Technology & Tooling Execution Register](FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — pursuit-to-capability mapping, portfolio ownership, shared technology inventory, adoption gates and specialist repository boundaries.
+
+
+## Cross-disciplinary coverage · 12 December 2026
+
+- [Expanded Cross-Disciplinary Subject Atlas](EXPANDED-CROSS-DISCIPLINARY-SUBJECT-ATLAS-2026-12-12.md) — 77-domain discovery and coverage map. Atlas headings are navigation labels, not claims of completed research.
+
+## Cross-project research work in review · 12 December 2026
+
+- [Corpus PR #164](https://github.com/donfelohke/feloh-corpus/pull/164) — Turkana lexical records and NAKEBUSEN naming evidence.
+- [Corpus PR #160](https://github.com/donfelohke/feloh-corpus/pull/160) — African technology sovereignty and industrial capacity.
+- [WARENA PR #89](https://github.com/donfelohke/WARENA/pull/89) — open AI/ML, decentralised networking and digital payment systems.
+- [NAKEBUSEN PR #66](https://github.com/donfelohke/NAKEBUSEN/pull/66) — loc-care hybrid access research.
+- [GENJE PR #63](https://github.com/donfelohke/Genje/pull/63) — Beauty Content & Experience programme.
+- [IKAI PR #59](https://github.com/donfelohke/Ikai/pull/59) — reflective surfaces, water mirrors and portal metaphors.
+
+These are review branches, not merged or deployed work. Review each specialist repository independently.
+
+## WARENA GNU Guix foundation research · 12 December 2026
+
+- [WARENA — GNU Guix Foundation, Security, Configuration and Extensibility Research](research/WARENA-GUIX-FOUNDATION-SECURITY-CONFIGURATION-EXTENSIBILITY-RESEARCH-2026-12-12.md) — source-backed research dossier covering the 2026 upstream security, configuration and extension articles; Guix architecture; comparison with Nix/NixOS and conventional distributions; threat model; hardware qualification; and a staged adoption roadmap. **RESEARCH / WORKING DOSSIER; no installation or deployment is claimed.**
+
+
+## Kenya local–regional–continental geopolitical atlas · 14 December 2026
+
+- [Kenya Local–Regional–Continental Geopolitical Atlas](research/KENYA-LOCAL-REGIONAL-CONTINENTAL-GEOPOLITICAL-ATLAS-2026-12-14.md) — connects the 47 counties to EAC, IGAD, COMESA, AU, trade, ports, corridors, energy interdependence, external partnerships and people-level outcomes. **INITIAL EVIDENCE-BASED ATLAS / RESEARCH.**
+- [47-county atlas coverage register](data/kenya-county-atlas-2026-12-14.csv) — machine-readable county coverage index; analytical clusters are not administrative regions and all profiles remain pending.
+- Canonical evidence: source-register.md records SRC-KRCLA-20261214-001–012; claim-register.md records CLM-KRCLA-20261214-001–011.
+
+
+## Research atlas reconciliation · 21 December 2026
+
+- [Research Atlas Reconciliation Register](research/RESEARCH-ATLAS-RECONCILIATION-2026-12-21.md) — integration map for Africa justice and sovereignty, The Land Before Kenya, Black International Solidarity, World History and African Heritage, and World Today / Africa Today. Records what was ported, what was deliberately not overwritten, and the evidence, taxonomy, manifest and validation gates still required before merge. **MERGED 21 December 2026** · all six source PRs reconciled; current-head documentation validation and ecosystem link-integrity checks passed.
+## FELOH ecosystem navigation and historical portfolio record · 21 December 2026
+
+- [Everything Thus Far](EVERYTHING_THUS_FAR.md) — current canon and ecosystem navigation; use specialist repositories for implementation status.
+- [FELOH portfolio consolidation snapshot (6 December 2026)](FELOH-EVERYTHING-THUS-FAR-RESEARCH-AND-REPOSITORY-CONSOLIDATION-2026-12-06.md) — preserved historical audit snapshot; not a current repository or PR inventory.
+- [African Economic Sovereignty workstream](research/african-economic-sovereignty/README.md) — dated comparative assessment and 13 December continental research supplement.
+
+
+## Kenya & Africa — Power, People and Sovereignty · 23 December 2026
+
+- [Kenya & Africa — Power, People and Sovereignty Research Update](KENYA-AFRICA-POWER-PEOPLE-SOVEREIGNTY-RESEARCH-UPDATE-2026-12-23.md) — integrated research layer connecting Kenya's state operations, Raila Odinga / Second Liberation, public finance, civic power and 2027 electoral administration with Martin Kimani and Sudan, Mahama and Ghana, Traoré and Burkina Faso, the AES, regional institutions and external relationships. **RESEARCH / INTEGRATED WORKING SYNTHESIS; bounded source checks, not a completed country audit or final political verdict.**
+- Canonical source records: [source-register.md](source-register.md), SRC-POPSOV-20261223-001–014.
+- Bounded claim records: [claim-register.md](claim-register.md), CLM-POPSOV-20261223-001–011.
+
+- [Regional Integration and Collective Sovereignty — Agenda 2063, Jumuiya and CARICOM (2026-12-23)](research/REGIONAL-INTEGRATION-COLLECTIVE-SOVEREIGNTY-AGENDA-2063-EAC-CARICOM-2026-12-23.md) — D-57 comparison of AU/REC architecture, EAC treaty integration and CARICOM/CSME; includes primary-source register, bounded claims and unresolved data gaps. RESEARCH / INITIAL COMPARATIVE BASELINE.
