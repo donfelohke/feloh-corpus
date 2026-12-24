@@ -229,6 +229,7 @@ The following current records extend the research map. Their status is stated in
 ## 20. Africa 2026 — Continental Strategic Review · 24 December 2026
 
 - [Africa 2026 — Continental Strategic Review](docs/world-africa-today/AFRICA-2026-CONTINENTAL-STRATEGIC-REVIEW-2026-12-24.md) — source-led year-end synthesis of continental governance, security, macroeconomics, finance, regional integration, water/climate, AI readiness, health security and East African priorities.
-- Evidence records: SRC-AFR-20261224-001–010; CLM-AFR-20261224-001–009 in the shared source and claim registers.
+- Evidence records: SRC-AFR-20261224-001–014; CLM-AFR-20261224-001–013 in the shared source and claim registers.
+- [Country and Continental Implementation Tracker](docs/world-africa-today/AFRICA-2026-COUNTRY-AND-IMPLEMENTATION-TRACKER.md) — country intake for all 55 AU Member States plus implementation tracking for Agenda 2063, NAFAD, water, AfCFTA, AI, peace/security and health.
 - **Evidence boundary:** institutional targets and announcements are not treated as delivered outcomes; IMF and World Bank estimates are not collapsed into one figure; dated health and conflict reporting retains its reporting-period limits.
 - Status: INITIAL YEAR-END SYNTHESIS; country audits and implementation tracking remain outstanding.
