@@ -332,3 +332,12 @@ The proposed FELOH Free Software & Free Culture Charter is a consultation draft.
 ### 11.2 PR batch register
 
 See [FELOH GitHub Open PR Batch Reconciliation](FELOH-GITHUB-OPEN-PR-BATCH-RECONCILIATION-2026-12-24.md) for the 24 December open PR snapshot, overlap groups and proposed review sequence. Search status is not mergeability or approval evidence.
+
+
+## 12. African Landmass Knowledge Atlas · 24 December 2026
+
+| Programme | Authority / route | Status | Next work |
+|---|---|---|---|
+| African Landmass Knowledge Atlas | [Master atlas dossier](research/AFRICAN-LANDMASS-KNOWLEDGE-ATLAS-2026-12-24.md); Corpus governs shared taxonomy and provenance; specialist records remain authoritative | RESEARCH / MASTER PROGRAMME ARCHITECTURE | Reconcile its 24 local divisions against T-01–T-48 and the 77-heading subject atlas; build geographic, island, historical-region, language/endonym and chronology indexes; then execute AL-01–AL-12 work packages with claim-level sources |
+
+**Boundary:** no new canonical topic or dossier IDs; the diaspora and global networks are linked but not conflated with the landmass. This programme is not an exhaustive inventory, completed literature review or verified continent-wide dataset. Presence in the register does not imply research completion.
