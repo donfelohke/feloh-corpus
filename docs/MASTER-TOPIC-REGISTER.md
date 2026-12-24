@@ -438,3 +438,14 @@ The [Kenya & Africa — Power, People and Sovereignty Research Update](KENYA-AFR
 ## 2026-12-24 — African Landmass Knowledge Atlas integration
 
 [ African Landmass Knowledge Atlas ](research/AFRICAN-LANDMASS-KNOWLEDGE-ATLAS-2026-12-24.md) is registered as an umbrella discovery and routing programme across existing canonical topics. Its 24 divisions are local navigation categories, not new T- or D-identifiers. Route relevant work through existing T-01–T-48 and D-49–D-75 records and the 77-heading Expanded Cross-Disciplinary Subject Atlas. Geographic, geological, ecological, human, language, philosophical, civilisational, scientific, technological, economic, cultural and contemporary coverage must retain subject-specific evidence methods. The diaspora remains connected but geographically distinct. **Status: RESEARCH / PROGRAMME ARCHITECTURE; coverage unassessed.**
+
+
+## 2026-12-24 — African intellectual history and sovereignty pathways
+
+The following research records extend existing canonical topics; they do not create new T- or D-identifiers:
+
+- **T-01 / T-02 / T-03 / T-15:** [African Self-Naming and Historical Geography Register](research/AFRICAN-SELF-NAMING-AND-HISTORICAL-GEOGRAPHY-REGISTER-2026-12-24.md) — endonyms, exonyms, historical names, geographical terminology and etymological evidence controls.
+- **T-02 / T-03 / T-04:** [African Philosophies and Intellectual Traditions Dossier](research/AFRICAN-PHILOSOPHIES-AND-INTELLECTUAL-TRADITIONS-DOSSIER-2026-12-24.md) — ancient texts, philosophical traditions, oral and manuscript knowledge, and contemporary debates.
+- **T-03 / T-14 / T-15 / T-17:** [Not Yet Uhuru — Independence, Liberation and Sovereignty](research/NOT-YET-UHURU-INDEPENDENCE-LIBERATION-SOVEREIGNTY-DOSSIER-2026-12-24.md) — formal independence, popular sovereignty, economic and technological autonomy, knowledge and ecological governance.
+
+These records route through existing topic authorities and the 77-heading Expanded Cross-Disciplinary Subject Atlas. Their work-package labels are local navigation labels, not canonical dossier IDs. Status: RESEARCH / INITIAL DOSSIERS; coverage and claim-level verification remain outstanding.
