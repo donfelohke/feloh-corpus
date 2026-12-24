@@ -611,7 +611,7 @@ These claims are bounded to the source passages and records listed. They do not 
 ### CLM-AFR-20261224-003 — AfDB identifies NAFAD and a large African institutional-investor asset base
 - **Claim:** The AfDB's 2026 year-end review cites approximately US$4 trillion in African institutional-investor assets and an annual development-financing gap exceeding US$400 billion; it identifies NAFAD as a principal initiative.
 - **Sources:** SRC-AFR-20261224-001.
-- **Editorial status:** VERIFIED AS ADB-REPORTED ESTIMATES AND INSTITUTIONAL PROGRAMME DESCRIPTION.
+- **Editorial status:** VERIFIED AS AfDB-REPORTED ESTIMATES AND INSTITUTIONAL PROGRAMME DESCRIPTION.
 - **Scope/limits:** Assets are not automatically deployable capital; financing gap is an estimate; NAFAD announcements are not proof of capital mobilisation or disbursement.
 
 ### CLM-AFR-20261224-004 — AU adopted a 2026 water and sanitation policy priority
