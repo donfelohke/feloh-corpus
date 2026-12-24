@@ -177,3 +177,12 @@ Ten substantive PRs remain open as drafts and currently report not mergeable aga
 The portfolio now has clean-base evidence-led PR templates in all eight owned repositories. The public website's pre-existing template was updated rather than duplicated. Relevant configured validation workflows passed for the merged template and research PRs; the founder profile template had no workflow run configured. This is not deployment, production validation or project capability evidence.
 
 See the current [Master Execution Register](FELOH-MASTER-EXECUTION-REGISTER-2026-12-16.md) for the dated per-PR dispositions. Historical 05:54 UTC counts remain as snapshots and are not current totals.
+## 11. Final current-state refresh · 24 December 2026
+
+The portfolio execution register received a further four merges after the prior 22-merge snapshot: Corpus #211 (execution register), Corpus #212 (PROPOSED repository quality standard), website #356 (canonical research links) and profile #57 (canonical research links). The cumulative update-cycle total is **26 merged documentation/research/workflow PRs**.
+
+Corpus #209 and #204 were closed without merge as superseded by clean-base replacements #211 and #212. The seven older PR-template branches were also closed without merge after replacements landed. All eight owned repositories now have evidence-led PR templates; the website's existing template was updated in place.
+
+The latest open-PR search across the eight owned repositories returned **nine substantive drafts**: WARENA #98, #100, #101, #103, #104, #105, #106; IKAI #71; Corpus #202. Eight currently report not mergeable; WARENA #105 reports mergeable metadata but remains draft. All require source, branch, overlap or validation review before readiness. The earlier 29-open-PR count is retained as a historical snapshot only.
+
+The quality standard is on Corpus main as PROPOSED; no portfolio-wide audit score or certification is claimed. No deployment or production capability is implied.
