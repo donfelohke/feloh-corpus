@@ -197,6 +197,76 @@
           },
           "notes": {
             "type": "string"
+          },
+          "upstream_version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "release_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "evidence_sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "source_url",
+                "source_type",
+                "checked_date",
+                "supports"
+              ],
+              "properties": {
+                "source_url": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "source_type": {
+                  "type": "string"
+                },
+                "checked_date": {
+                  "type": "string",
+                  "format": "date"
+                },
+                "supports": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "secondary_functions": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "system-foundation",
+                "hardware-compute",
+                "desktop-graphics",
+                "software-development",
+                "build-toolchain",
+                "developer-environment",
+                "source-control-collaboration",
+                "isolation-virtualisation",
+                "storage-recovery",
+                "data-knowledge",
+                "networking-communication",
+                "security-trust",
+                "publishing-web",
+                "operations-automation",
+                "research-computation",
+                "spatial-robotics",
+                "local-ai-inference",
+                "audio-music-livecoding",
+                "audiovisual-creative",
+                "movement-choreography",
+                "live-communication",
+                "commerce-operations",
+                "documentation-provenance"
+              ]
+            },
+            "uniqueItems": true
           }
         },
         "additionalProperties": false
