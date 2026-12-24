@@ -592,3 +592,60 @@ These claims are bounded to the source passages and records listed. They do not 
 - **Editorial status:** VERIFIED AS A DESCRIPTION OF THE UN HUMANITARIAN BRIEFING; underlying incident-level attribution remains subject to verification.
 - **Scope/limits:** This records what OCHA reported, not an independent adjudication of every incident or responsibility for individual attacks.
 - **Next check:** Acquire linked OHCHR incident reporting, humanitarian situation reports and corroborating field documentation.
+
+
+## Africa 2026 — continental strategic review claims · 24 December 2026
+
+### CLM-AFR-20261224-001 — IMF and World Bank publish distinct 2026 Sub-Saharan Africa growth estimates
+- **Claim:** The IMF October 2026 REO projects 4.5% growth for Sub-Saharan Africa in 2026; the World Bank October 2026 Africa Economic Update projects 4.3%.
+- **Sources:** SRC-AFR-20261224-002; SRC-AFR-20261224-003.
+- **Editorial status:** VERIFIED AS INSTITUTIONAL FORECASTS.
+- **Scope/limits:** Forecasts, not actual national accounts. Preserve source, vintage, geography and assumptions; do not collapse them into a single estimate.
+
+### CLM-AFR-20261224-002 — IMF identifies inflation and constrained fiscal buffers as material regional risks
+- **Claim:** The IMF projects median inflation of 4.3% in 2026 and 5.0% in 2027, and identifies high interest burdens, low reserves in many countries and falling aid as constraints.
+- **Sources:** SRC-AFR-20261224-002.
+- **Editorial status:** VERIFIED AS IMF FORECAST AND RISK ASSESSMENT.
+- **Scope/limits:** Regional median and institutional analysis; not a country-by-country inflation or fiscal assessment.
+
+### CLM-AFR-20261224-003 — AfDB identifies NAFAD and a large African institutional-investor asset base
+- **Claim:** The AfDB's 2026 year-end review cites approximately US$4 trillion in African institutional-investor assets and an annual development-financing gap exceeding US$400 billion; it identifies NAFAD as a principal initiative.
+- **Sources:** SRC-AFR-20261224-001.
+- **Editorial status:** VERIFIED AS ADB-REPORTED ESTIMATES AND INSTITUTIONAL PROGRAMME DESCRIPTION.
+- **Scope/limits:** Assets are not automatically deployable capital; financing gap is an estimate; NAFAD announcements are not proof of capital mobilisation or disbursement.
+
+### CLM-AFR-20261224-004 — AU adopted a 2026 water and sanitation policy priority
+- **Claim:** The AU designated 2026 as its Theme of the Year on sustainable water availability and safe sanitation; the Africa Water Vision 2063 and Policy provides the continental policy framework.
+- **Sources:** SRC-AFR-20261224-004; SRC-AFR-20261224-005.
+- **Editorial status:** VERIFIED AS OFFICIAL POLICY AND THEME.
+- **Scope/limits:** Adoption and publication do not establish country implementation or service-delivery outcomes.
+
+### CLM-AFR-20261224-005 — AU Executive Council records major water and sanitation access gaps and a financing objective
+- **Claim:** EX.CL/Dec.1353(XLIX) records more than 400 million people without safe drinking water and more than 800 million without safely managed sanitation, and calls for efforts towards US$30 billion annually in climate-resilient water investment by 2030.
+- **Sources:** SRC-AFR-20261224-006.
+- **Editorial status:** VERIFIED AS OFFICIAL DECISION TEXT.
+- **Scope/limits:** Preserve the decision's terminology and reference context. The annual financing figure is an objective, not evidence of funding mobilised.
+
+### CLM-AFR-20261224-006 — Africa's 2026 SDG report identifies uneven and insufficient progress
+- **Claim:** The 2026 Africa Sustainable Development Report focuses on SDGs 6, 7, 9, 11 and 17 and states that progress remains uneven and below the pace required to meet 2030 targets.
+- **Sources:** SRC-AFR-20261224-007.
+- **Editorial status:** VERIFIED AS JOINT REPORT FINDING.
+- **Scope/limits:** Use underlying indicator definitions, country coverage and data vintage before reproducing numerical performance claims.
+
+### CLM-AFR-20261224-007 — IISS reports regionalised conflicts and political-security instability
+- **Claim:** The IISS 2026 regional analysis describes persistent conflict dynamics in the Great Lakes and Horn, insurgent pressure in the Sahel, and election-related instability, repression and coup events during its reporting period.
+- **Sources:** SRC-AFR-20261224-008.
+- **Editorial status:** VERIFIED AS ATTRIBUTED SPECIALIST ASSESSMENT.
+- **Scope/limits:** Not a complete continent-wide political audit; incident-level attribution and legal status require primary corroboration.
+
+### CLM-AFR-20261224-008 — AfDB reports an AI investment initiative and projected job potential
+- **Claim:** The AfDB 2026 year-end review describes a “$10 Billion for AI” initiative, with an intended mobilisation of US$1 billion annually over ten years, deployment beginning in five countries and an expansion target of twenty countries by end-2027; it cites a potential 25 million jobs by 2035.
+- **Sources:** SRC-AFR-20261224-001.
+- **Editorial status:** VERIFIED AS INSTITUTIONAL PROGRAMME DESCRIPTION AND PROJECTION.
+- **Scope/limits:** Do not state that the full amount has been raised, deployed or that projected jobs have been created. Verify country-level commitments, disbursements and outputs.
+
+### CLM-AFR-20261224-009 — Bundibugyo outbreak reporting requires strict date and geography controls
+- **Claim:** Africa CDC's November 2026 continental response plan and WHO's 23 October 2026 report document a Bundibugyo outbreak centred in the DRC and cases reported in other countries, including Kenya and Nigeria, at their respective reporting cut-offs.
+- **Sources:** SRC-AFR-20261224-009; SRC-AFR-20261224-010.
+- **Editorial status:** VERIFIED AS DATED OFFICIAL SITUATION REPORTING.
+- **Scope/limits:** Does not establish each country's outbreak status on 24 December 2026. Later national Ministry of Health or Africa CDC closure notices are required before asserting outbreak termination.
