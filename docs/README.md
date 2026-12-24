@@ -35,6 +35,7 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 ## Portfolio architecture
 
 - [FELOH Technology & Systems Atlas (2026-12-24)](TECHNOLOGY-AND-SYSTEMS-ATLAS-2026-12-24.md) — function-first machine-readable register of 145 technologies, systems, tools, frameworks, protocols, standards and methods across 23 categories; proposed/research status, schema and evidence rules.
+- [Technology Atlas Specialist Reconciliation and Upstream Evidence (2026-12-24)](TECHNOLOGY-ATLAS-RECONCILIATION-AND-UPSTREAM-EVIDENCE-2026-12-24.md) — checks specialist authority, corrects unsupported upstream-version claims, records bounded release evidence and prioritises data-contract and coverage gaps; research only.
 
 
 - [FELOH GitHub Ecosystem Map](FELOH-GITHUB-ECOSYSTEM-MAP-2026-12-14.md) — eight owned repositories plus two external references, authority boundaries, change routing and polyrepo coordination rules.
