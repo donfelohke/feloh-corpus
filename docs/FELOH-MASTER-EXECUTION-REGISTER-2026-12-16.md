@@ -478,3 +478,71 @@ Three additional documentation PRs were opened after the initial 16-PR search sn
 ## 2026-12-24 additional evidence PRs
 
 A subsequent search identified Corpus #206 (cross-domain evidence update), GENJE #74 (Microsoft LabanotationSuite/tooling), WARENA #107 (PAPSS/Taler/GNUnet and XR), and IKAI #72 (OpenXR participant authority). These bring the known open queue to 23 after direct confirmation of profile #55. See the [PR batch reconciliation](FELOH-GITHUB-OPEN-PR-BATCH-RECONCILIATION-2026-12-24.md). The new PRs are source/documentation work; none demonstrates integration, deployment or participant testing.
+
+## 2026-12-24 portfolio execution refresh — post-merge reconciliation
+
+**Scope:** eight owned repositories plus two external Guile project references. **Change class:** documentation, research routing and repository workflow hygiene only. No product implementation, production configuration, payment integration, hardware qualification or deployment is claimed.
+
+### Confirmed merged documentation and research
+
+| Repository | PR | Result |
+|---|---:|---|
+| FELOH Corpus | #208 | Free Culture, LibreSource and open creative practice research map |
+| FELOH Corpus | #207 | Free Software, Free Culture and Libre Infrastructure research programme |
+| FELOH Corpus | #206 | Cross-domain evidence update and specialist routing |
+| FELOH Corpus | #210 | Evidence-led pull request template |
+| WARENA | #108 | GNU coding and maintainer-practice reference |
+| WARENA | #107 | PAPSS, GNU Taler, GNUnet and XR evidence update |
+| WARENA | #99 | Comparative technology research and benchmarking framework |
+| WARENA | #109 | Evidence-led pull request template |
+| NAKEBUSEN | #74 | Explicit boundary between WARENA payment research and NAKEBUSEN transactions |
+| NAKEBUSEN | #75 | Evidence-led pull request template |
+| IKAI | #72 | OpenXR spatial interaction and participant-authority research |
+| IKAI | #73 | Evidence-led pull request template |
+| GENJE | #75 | Free Culture and live-coding practice crosswalk |
+| GENJE | #74 | Microsoft LabanotationSuite and movement-tool evidence addendum |
+| GENJE | #72 | Public documentation aligned with FELOH editorial standard |
+| GENJE | #76 | Evidence-led pull request template |
+| Public website | #354 | Selected research navigation in contributor documentation |
+| Public website | #355 | Existing website PR template strengthened with Pages, accessibility and responsive checks |
+| Gallery | #48 | Shared Free Culture and rights framework navigation |
+| Gallery | #49 | Evidence-led pull request template |
+| Founder profile | #55 | Current FELOH systems and movement research navigation |
+| Founder profile | #56 | Evidence-led pull request template |
+
+All 22 listed PRs were confirmed merged by GitHub. The merge commits are retained in the PR records. Relevant documentation, site, repository and build workflows were inspected before merging where configured; the profile template PR had no workflow run configured. Merge is not evidence of deployment, research completion or capability qualification.
+
+### Superseded PRs
+
+The earlier template PRs were closed without merging after clean-base replacements were merged: Corpus #203, WARENA #102, NAKEBUSEN #73, GENJE #73, IKAI #70, Gallery #47 and founder profile #54. Their content was carried into the replacement PRs. This is not a loss of approved changes.
+
+### Remaining open research/governance PRs
+
+| Repository | PR | Status | Required next gate |
+|---|---:|---|---|
+| WARENA | #106 | DRAFT / RESEARCH | Reconcile African digital sovereignty programme against current main and source register; maintain regulated-payment and network deployment boundaries |
+| IKAI | #71 | DRAFT / RESEARCH | Reconcile convergence documentation with latest IKAI main; preserve IKAI = NAKEBUSEN + WARENA and participant authority |
+| FELOH Corpus | #202 | DRAFT / PROPOSAL | Validate 142-record atlas data, schema, duplicate handling, source evidence and specialist authority before readiness |
+| WARENA | #105 | DRAFT / PROPOSAL | Refresh portfolio roadmap against merged PRs and current research queue |
+| WARENA | #104 | DRAFT / RESEARCH | Reconcile XR master programme against merged OpenXR/OVXR evidence and IKAI/GENJE boundaries |
+| WARENA | #103 | DRAFT / FEASIBILITY + PROTOTYPE SCAFFOLD | Historical source recovery and provenance gates first; isolate and test any authorised prototype separately |
+| FELOH Corpus | #204 | DRAFT / PROPOSAL | Review proposed repository quality standard; do not call it adopted until separately ratified |
+| WARENA | #101 | DRAFT / RESEARCH | Reconcile systems/upstream audit with current WARENA main and record evidence gaps |
+| WARENA | #100 | DRAFT / PROPOSED CHARTER | Resolve overlap with existing Technology Constitution; no constitutional adoption implied |
+| WARENA | #98 | DRAFT / RESEARCH | Refresh upstream version/source claims and preserve exact accepted Guix baseline status |
+
+All ten remaining PRs were fetched after the merge batch. GitHub currently reports each as draft and not mergeable against the updated base. They require branch reconciliation and review; do not merge by force or describe them as ready.
+
+The earlier Corpus PR #209 execution-register branch is stale and conflicts with newer main navigation. It is superseded by this refreshed register and should be closed without merge after this replacement is integrated.
+
+### Portfolio controls retained
+
+- FELOH Corpus governs shared identity, research provenance, evidence and cross-project routing.
+- WARENA owns systems engineering and technical qualification; no deployment or baseline acceptance is inferred.
+- IKAI remains reflective-computing research, not a biometric authority or released product.
+- GENJE owns creative and embodied practice; no automatic conversion is treated as notation authority.
+- Gallery retains asset-specific rights, consent and publication approval.
+- NAKEBUSEN remains the sole commercial transaction point. Payment research does not change its customer journey.
+- External `engstrand-config` Guile repositories remain references, not owned repositories.
+
+**Current disposition:** 22 documentation/research/workflow PRs merged; 7 superseded template PRs closed without merge; 10 substantive draft PRs retained for evidence and branch reconciliation. No code deployment, payment integration, hardware qualification or public product release is claimed.
