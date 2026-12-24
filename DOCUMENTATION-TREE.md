@@ -224,3 +224,11 @@ The following current records extend the research map. Their status is stated in
 - [Regional Integration and Collective Sovereignty — Agenda 2063, Jumuiya and CARICOM](docs/research/REGIONAL-INTEGRATION-COLLECTIVE-SOVEREIGNTY-AGENDA-2063-EAC-CARICOM-2026-12-23.md) — D-57 comparative institutional baseline, including AU–REC architecture, EAC/Jumuiya treaty stages, CARICOM/CSME, regional courts, free movement, source register and bounded claim ledger.
 - Topic authority: T-03, T-14, T-15, T-16, T-17 and T-36. D-57 remains the existing canonical dossier; no new topic ID, repository or practice domain is created.
 - Evidence boundary: official instruments and institutional descriptions establish mandates and stated targets, not outcomes. EAC population figures remain unreconciled; CARICOM Enhanced Cooperation findings are limited to four participating states.
+
+
+## 20. Africa 2026 — Continental Strategic Review · 24 December 2026
+
+- [Africa 2026 — Continental Strategic Review](docs/world-africa-today/AFRICA-2026-CONTINENTAL-STRATEGIC-REVIEW-2026-12-24.md) — source-led year-end synthesis of continental governance, security, macroeconomics, finance, regional integration, water/climate, AI readiness, health security and East African priorities.
+- Evidence records: SRC-AFR-20261224-001–010; CLM-AFR-20261224-001–009 in the shared source and claim registers.
+- **Evidence boundary:** institutional targets and announcements are not treated as delivered outcomes; IMF and World Bank estimates are not collapsed into one figure; dated health and conflict reporting retains its reporting-period limits.
+- Status: INITIAL YEAR-END SYNTHESIS; country audits and implementation tracking remain outstanding.
