@@ -49,6 +49,16 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 
 - [FELOH Master Systems, Research and Programme Synthesis](FELOH-MASTER-SYSTEMS-AND-RESEARCH-SYNTHESIS-2026-12-24.md) — cross-project architecture and research register covering WARENA sovereign computing/Guix/XR, GNUnet/Taler, IKAI reflective computing, GENJE/Kinetography Lab, movement data interoperability, Microsoft annotation-tool identification, XR and MAVERIK. Research synthesis; no unverified implementation, market-size or deployment claims.
 
+## Specialist evidence updates · 24 December 2026
+
+- [WARENA #107 — PAPSS, GNU Taler, GNUnet and XR evidence](https://github.com/donfelohke/WARENA/pull/107) — focused payment-settlement and OpenXR/OVXR evidence addenda; includes unresolved PAPSS public timetable discrepancy.
+- [WARENA #108 — GNU engineering and maintainer standards](https://github.com/donfelohke/WARENA/pull/108) — GNU Coding Standards and maintainer guidance mapped to WARENA's existing controls; adopt selectively by reference.
+- [IKAI #72 — OpenXR and participant authority](https://github.com/donfelohke/Ikai/pull/72) — hand-tracking permission semantics remain distinct from informed consent and participant governance.
+- [GENJE #74 — Microsoft LabanotationSuite and movement tools](https://github.com/donfelohke/Genje/pull/74) — identifies the robotics-oriented Microsoft tool and compares annotation/notation tools; GENJE retains movement authorship.
+- [GENJE #75 — Free Culture and live-coding practice](https://github.com/donfelohke/Genje/pull/75) — closed in favour of the shared FELOH rights/culture consolidation; do not cite it as an open or merged change.
+
+All links above refer to review records unless explicitly stated otherwise. The Corpus index routes the work; it does not certify the specialist PRs or imply merge/deployment.
+
 ## Spatial XR and reflective computing cross-project update · 14 December 2026
 
 - [Spatial XR and Reflective Computing Cross-Project Update](SPATIAL-XR-REFLECTIVE-COMPUTING-CROSS-PROJECT-UPDATE-2026-12-14.md) — routes specialist WARENA, IKAI and GENJE records; preserves project authority, evidence maturity, participant privacy, cultural provenance and the NAKEBUSEN transaction boundary. RESEARCH / CROSS-PROJECT SYNTHESIS.
