@@ -20,6 +20,8 @@
 The verified @donfelohke portfolio contains **eight owned repositories**. The two Guile projects under `engstrand-config` are external technical references, not owned repositories. The ten-source research scope means eight owned repositories plus two external references. Shared identity and cross-project governance belong to the FELOH Corpus; each specialist repository remains authoritative for its own work. **ONLY NAKEBUSEN TRANSACTS commercially.** See the [repository ownership and dependency audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
 
 
+
+- [FELOH Research Evidence Update · 24 December 2026](FELOH-RESEARCH-EVIDENCE-UPDATE-2026-12-24.md) — cross-project evidence update for PAPSS/Pesalink, GNU Taler/GNUnet, Microsoft LabanotationSuite, movement tools, OpenXR/Monado and OVXR; issuer claims and implementation boundaries distinguished.
 ## Portfolio integrity update · 21 December 2026
 
 - [Portfolio Documentation and Data Integrity Audit · 21 December 2026](PORTFOLIO-DOCUMENTATION-AND-DATA-INTEGRITY-AUDIT-2026-12-21.md) — authenticated eight-repository ownership snapshot, current tree SHAs and file counts, navigation checks, open-PR inventory, confirmed stale references, workflow corrections and explicit review limits. This is a point-in-time evidence record, not a claim that every research statement has been revalidated.
