@@ -325,3 +325,8 @@ These are review branches, not merged or deployed work. Review each specialist r
 - [Free Culture, LibreSource and Open Creative Practice — Research Map](FREE-CULTURE-LIBRESOURCE-AND-OPEN-CREATIVE-PRACTICE-RESEARCH-2026-12-24.md) — adoption map for GNU Coding Standards, Free Cultural Works, CC licences, TOPLAP, Algorave, Libre Graphics, open hardware, REUSE/SPDX and Local Contexts. RESEARCH / NO NEW STANDARD OR LICENCE.
 - [Software Freedom and GPL Governance Decision](decisions/DEC-2026-11-29-002-GPL-SOFTWARE-FREEDOM-GOVERNANCE.md) — existing binding software policy; not extended to media or cultural works by assumption.
 - Specialist records: [WARENA engineering reference](https://github.com/donfelohke/WARENA/blob/main/docs/research/GNU-SOFTWARE-ENGINEERING-AND-MAINTAINER-PRACTICE-REFERENCE-2026-12-24.md) and [GENJE Free Culture / live-coding crosswalk](https://github.com/donfelohke/Genje/blob/main/docs/GENJE-FREE-CULTURE-AND-LIVE-CODING-PRACTICE-2026-12-24.md).
+
+## Portfolio execution status · 24 December 2026
+
+- [Master Execution Register — current portfolio reconciliation](FELOH-MASTER-EXECUTION-REGISTER-2026-12-16.md#2026-12-24-portfolio-execution-refresh--post-merge-reconciliation) — 22 confirmed documentation/research/workflow merges, superseded template PR dispositions and ten remaining substantive drafts with explicit next gates.
+- [Open PR Batch Reconciliation](FELOH-GITHUB-OPEN-PR-BATCH-RECONCILIATION-2026-12-24.md) — historical snapshots plus the latest post-merge status.
