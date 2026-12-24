@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/donfelohke/feloh-corpus/blob/main/schemas/technology-atlas.schema.json",
+  "title": "FELOH Technology Atlas",
+  "type": "object",
+  "required": [
+    "atlas_id",
+    "title",
+    "version",
+    "updated",
+    "status",
+    "authority",
+    "function_groups",
+    "status_vocabularies",
+    "record_fields",
+    "records"
+  ],
+  "properties": {
+    "atlas_id": {
+      "const": "FELOH-TECH-ATLAS-001"
+    },
+    "title": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "updated": {
+      "type": "string",
+      "format": "date"
+    },
+    "status": {
+      "type": "string"
+    },
+    "authority": {
+      "type": "object"
+    },
+    "principles": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "function_groups": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "status_vocabularies": {
+      "type": "object"
+    },
+    "record_fields": {
+      "type": "object"
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "function_group",
+          "primary_function",
+          "pursuit_owner",
+          "technology_type",
+          "adoption_status",
+          "maturity",
+          "upstream_url",
+          "license",
+          "evidence_date",
+          "evidence_status",
+          "alternatives",
+          "notes"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z]+-[0-9]{3}$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "function_group": {
+            "type": "string"
+          },
+          "primary_function": {
+            "type": "string"
+          },
+          "pursuit_owner": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "technology_type": {
+            "type": "string"
+          },
+          "adoption_status": {
+            "type": "string"
+          },
+          "maturity": {
+            "type": "string"
+          },
+          "upstream_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "license": {
+            "type": "string"
+          },
+          "evidence_date": {
+            "type": "string"
+          },
+          "evidence_status": {
+            "type": "string"
+          },
+          "alternatives": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "notes": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
