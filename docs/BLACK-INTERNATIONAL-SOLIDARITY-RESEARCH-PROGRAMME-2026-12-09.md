@@ -145,6 +145,12 @@ Evaluate observable activity and distribution, not rhetorical unity. Possible in
 
 Do not create a single “solidarity score” without a defensible measurement model. Report baselines, denominators, time periods, missing data and unintended consequences.
 
+### Kenya case study: Harambee
+
+Harambee is included as a historically specific Kenyan case study, not as a synonym for Black solidarity or Pan-Africanism. The dedicated [C-19 dossier](research/BLACK-INTERNATIONAL-SOLIDARITY-C19-HARAMBEE-KENYAN-COLLECTIVE-SELF-HELP-2026-12-24.md) examines communal work and self-help precedents, nationalist mobilisation, the post-1963 development programme, public responsibility, patronage, regional variation and contemporary cooperative possibilities. It distinguishes voluntary mutual aid from coercive contribution and treats claims about local origins as requiring primary-source corroboration.
+
+C-19 cross-references C-08 (labour, class and cooperative solidarity), C-16 (economic and knowledge cooperation) and the FELOH Kenya Decolonisation programme. It does not create a new practice domain, organisation or commercial activity.
+
 ## 10. Relationship to existing FELOH programme architecture
 
 Track C is a research track within the existing FELOH Corpus. It does not create a new practice domain, organisation, repository, brand or commercial activity. It cross-references:
