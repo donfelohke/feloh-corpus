@@ -54,6 +54,7 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 - [WARENA #107 — PAPSS, GNU Taler, GNUnet and XR evidence](https://github.com/donfelohke/WARENA/pull/107) — focused payment-settlement and OpenXR/OVXR evidence addenda; includes unresolved PAPSS public timetable discrepancy.
 - [WARENA #108 — GNU engineering and maintainer standards](https://github.com/donfelohke/WARENA/pull/108) — GNU Coding Standards and maintainer guidance mapped to WARENA's existing controls; adopt selectively by reference.
 - [IKAI #72 — OpenXR and participant authority](https://github.com/donfelohke/Ikai/pull/72) — hand-tracking permission semantics remain distinct from informed consent and participant governance.
+- [NAKEBUSEN #74 — Payment research boundary](https://github.com/donfelohke/NAKEBUSEN/pull/74) — explicitly prevents WARENA's GNUnet/Taler/PAPSS research from being mistaken for a NAKEBUSEN checkout, service or payment change.
 - [GENJE #74 — Microsoft LabanotationSuite and movement tools](https://github.com/donfelohke/Genje/pull/74) — identifies the robotics-oriented Microsoft tool and compares annotation/notation tools; GENJE retains movement authorship.
 - [GENJE #75 — Free Culture and live-coding practice](https://github.com/donfelohke/Genje/pull/75) — merged; canonical practice crosswalk: [GENJE Free Culture and Live-Coding Practice](https://github.com/donfelohke/Genje/blob/main/docs/GENJE-FREE-CULTURE-AND-LIVE-CODING-PRACTICE-2026-12-24.md).
 
