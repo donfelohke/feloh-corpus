@@ -1,0 +1,98 @@
+# FELOH GitHub — Open Pull Request Batch Reconciliation
+
+**Audit date:** 24 December 2026  
+**Status:** READ-ONLY PR INVENTORY / PROPOSED REVIEW ORDER  
+**Scope:** Eight owned repositories. Search snapshot of open pull requests returned by the connected GitHub account.  
+**Authority:** Each repository retains its own merge authority; this report coordinates dependencies only.
+
+## 1. Summary
+
+The portfolio currently has a substantial active review queue. The 24 December search returned 16 open pull requests across WARENA, FELOH Corpus, IKAI and GENJE. This is not a complete code, CI, security, licence or deployment audit. “Open” does not mean reviewed, approved, conflict-free or mergeable.
+
+No PR is merged, closed, rebased or approved by this report. No branch is considered safe to merge solely from its title or search result.
+
+## 2. Active pull-request inventory
+
+| Repository | PR | Subject | State at audit |
+|---|---:|---|---|
+| WARENA | [#106](https://github.com/donfelohke/WARENA/pull/106) | African digital sovereignty: GNUnet, GNU Taler, community networks, payments, PAPSS, BRICS and technofeudalism | OPEN |
+| IKAI | [#71](https://github.com/donfelohke/Ikai/pull/71) | NAKEBUSEN + WARENA convergence research and authority boundaries | OPEN |
+| WARENA | [#105](https://github.com/donfelohke/WARENA/pull/105) | Portfolio roadmap and reconciliation of WARENA PRs #98–104 | OPEN |
+| WARENA | [#104](https://github.com/donfelohke/WARENA/pull/104) | WARENA-XR-01: XR, OpenXR/Monado, OpenUSD, movement data, Microsoft LabanotationSuite and Omniverse | OPEN |
+| WARENA | [#103](https://github.com/donfelohke/WARENA/pull/103) | GNU/MAVERIK historical revival and feasibility | OPEN |
+| FELOH Corpus | [#204](https://github.com/donfelohke/feloh-corpus/pull/204) | Portfolio-wide GitHub repository quality standard | OPEN — DRAFT |
+| GENJE | [#73](https://github.com/donfelohke/Genje/pull/73) | Evidence-led pull request template | OPEN |
+| IKAI | [#70](https://github.com/donfelohke/Ikai/pull/70) | Evidence-led pull request template | OPEN |
+| FELOH Corpus | [#203](https://github.com/donfelohke/feloh-corpus/pull/203) | Evidence-led pull request template | OPEN |
+| WARENA | [#102](https://github.com/donfelohke/WARENA/pull/102) | Evidence-led pull request template | OPEN |
+| FELOH Corpus | [#202](https://github.com/donfelohke/feloh-corpus/pull/202) | Proposed function-first FELOH Technology & Systems Atlas | OPEN |
+| WARENA | [#101](https://github.com/donfelohke/WARENA/pull/101) | Existing systems and upstream technology audit | OPEN |
+| WARENA | [#99](https://github.com/donfelohke/WARENA/pull/99) | Comparative technology research and benchmarking framework | OPEN |
+| WARENA | [#100](https://github.com/donfelohke/WARENA/pull/100) | Proposed first-principles WARENA charter and capability architecture | OPEN |
+| WARENA | [#98](https://github.com/donfelohke/WARENA/pull/98) | Upstream developments review, 24 December 2026 | OPEN |
+| GENJE | [#72](https://github.com/donfelohke/Genje/pull/72) | Align GENJE public documentation with FELOH editorial standard | OPEN |
+
+The search result did not return open PRs for NAKEBUSEN, Gallery, the public website or the profile repository. This does not mean those repositories have no historical, closed or draft work outside the returned result set.
+
+## 3. Dependency and overlap groups
+
+### A. Portfolio governance and change control
+- FELOH Corpus #204 proposes a shared repository-quality floor and is still draft.
+- FELOH Corpus #203, WARENA #102, IKAI #70 and GENJE #73 add evidence-led PR templates.
+- These changes are complementary but require repository-specific review. A template does not retroactively validate any existing PR.
+- Adopt the shared standard only after human review; do not report an eight-repository scorecard until each repository is inspected.
+
+### B. WARENA foundations and portfolio reconciliation
+- #100 proposes a charter and capability architecture. The existing Technology Constitution remains binding until a separate explicit adoption decision.
+- #101 audits existing systems and upstream status.
+- #98 adds dated upstream research.
+- #99 adds comparative research and benchmarking methodology.
+- #105 is the roadmap/reconciliation document for #98–104 and should be used to resolve shared-file overlap before those PRs are integrated.
+- These PRs share README, documentation index and stack/evidence/architecture surfaces. Inspect branch/base SHAs and full diffs before selecting merge order.
+
+### C. WARENA specialist programmes
+- #103 preserves and investigates historical GNU/MAVERIK.
+- #104 establishes XR/spatial computing research, including movement data and Microsoft LabanotationSuite.
+- #106 establishes African digital sovereignty research, including GNUnet, GNU Taler, PAPSS and monetary/political economy context.
+- Keep these specialist workstreams separate. Each needs source review and its own acceptance criteria; none implies a qualified build, network, payment system, XR device or revived kernel.
+
+### D. Cross-project practice alignment
+- IKAI #71 aligns IKAI with NAKEBUSEN + WARENA while retaining participant authority, privacy and GENJE's independent creative domain.
+- GENJE #72 aligns editorial and documentation standards.
+- The Corpus remains the shared governance and evidence layer; it does not replace specialist authority.
+
+### E. Technology atlas
+- FELOH Corpus #202 is a proposed function-first systems atlas.
+- Reconcile its taxonomy with WARENA's technology inventory and the portfolio master synthesis; avoid a second competing technology register.
+
+## 4. Proposed review sequence
+
+1. **Read-only reconciliation:** fetch every current PR head, base, changed-file list, diff, review threads and CI checks. Refresh this inventory before any merge action.
+2. **Change-control foundation:** review #204 and the four template PRs; verify each template fits its repository and does not contradict local governance.
+3. **WARENA roadmap:** review #105 and agree an explicit disposition for #98–104; preserve source provenance and resolve overlapping index/stack changes.
+4. **WARENA foundation:** review #100, #101, #98 and #99 as a coordinated set; do not adopt the proposed charter by implication.
+5. **Specialist programmes:** review #103, #104 and #106 against their primary sources, licence claims, dependency boundaries and evidence maturity.
+6. **Cross-project alignment:** review IKAI #71 and GENJE #72 after shared Corpus standards and source links are stable.
+7. **Atlas reconciliation:** review Corpus #202 against the accepted WARENA taxonomy and the Corpus's existing master registers.
+8. **Merge gate:** only after review threads, conflicts, checks, branch freshness and human approval are satisfied.
+
+This sequence is a proposal, not an instruction to merge all PRs. A PR may be revised, split, superseded or closed after its unique evidence and history are preserved.
+
+## 5. Batch acceptance checklist
+
+For each PR:
+- Confirm exact repository, head branch, base branch and head SHA.
+- Inspect full diff and every changed path.
+- Compare with current main and all overlapping PRs.
+- Verify citations, source dates, licences and provenance.
+- Separate source inspection from builds, tests, benchmarks and deployment.
+- Inspect CI jobs and workflow permissions; a green status proves only the executed checks.
+- Read unresolved and resolved review threads.
+- Confirm specialist ownership, human approval and release boundaries.
+- Record disposition and merge order in the Corpus register.
+
+## 6. Scope limitations
+
+This report records the 16 open PR search results returned on 24 December 2026. It does not claim all PRs are mergeable or current after the snapshot, nor does it inspect every workflow run, branch-protection rule, security alert, repository setting, commit or external dependency.
+
+**No merge, close, rebase, release or deployment is authorised by this report.**
