@@ -55,6 +55,16 @@ The claims below are deliberately narrow and source-bounded. They are not a subs
 | CL-C-009 | Scholarship has identified the marginalisation of Black women's intellectual and organisational work in some histories of Black internationalism. | SRC-C-013 | CORROBORATED | Historiographical argument; further regional studies required. |
 | CL-C-010 | A monograph documents radical Black networks connecting Harlem and London from 1917 to 1939 and examines race, class, colonialism and political autonomy. | SRC-C-014 | CORROBORATED | Specific networks and period; not representative of all Black internationalist activity. |
 
+| CL-C-011 | *Harambee* is a Kiswahili-derived expression commonly glossed as pulling or working together. | SRC-C-016, SRC-C-017 | CORROBORATED | Common lexical and scholarly gloss; not a complete etymology. |
+| CL-C-012 | Kenyan collective self-help practices predate national adoption of Harambee in 1963. | SRC-C-017, SRC-C-018 | CORROBORATED | Earlier cooperative work parties and independent-school initiatives are documented; regional case evidence remains necessary. |
+| CL-C-013 | A scholarly study reports nationalist organisers in Nyanza used the term in the mid-1950s. | SRC-C-020 | DOCUMENTED / VERIFY PRIMARY RECORDS | Locate named organisers and contemporary records before treating this as a definitive origin. |
+| CL-C-014 | Kenyatta used “HARAMBEE!” in a public call on 1 June 1963, the date of internal self-government. | SRC-C-019 | CORROBORATED | Reproduced in open-access historical scholarship; acquire and compare original speech record. |
+| CL-C-015 | Sessional Paper No. 10 of 1965 formalised a role for community self-help in national development policy. | SRC-C-017 | CORROBORATED | Cambridge historical overview; inspect original paper and implementation record. |
+| CL-C-016 | Harambee projects contributed to local education, health and other public-goods provision. | SRC-C-017, SRC-C-018, SRC-C-021 | CORROBORATED | Outcomes varied; quantify by sector, location and period. |
+| CL-C-017 | Some contributions operated coercively or as patronage rather than voluntary mutual aid. | SRC-C-017, SRC-C-024 | CORROBORATED | Documented in historical scholarship; do not generalise to all projects. |
+| CL-C-018 | Kenya's 2010 Constitution establishes governance values relevant to evaluating contemporary community development. | SRC-C-022 | VERIFIED (constitutional text) | Normative framework; does not prove how any Harambee project performs. |
+| CL-C-019 | Harambee is inscribed on the banner of Kenya's coat of arms. | SRC-C-022, SRC-C-023 | VERIFIED (official constitutional presentation) | The coat of arms is a national symbol under Article 9 and the Second Schedule. |
+
 ## 3. Evidence handling
 
 Use the Corpus [Evidence & Editorial Standards](../EVIDENCE-AND-EDITORIAL-STANDARDS.md) and [Evidence & Provenance Method](../EVIDENCE-AND-PROVENANCE-METHOD.md).
@@ -81,6 +91,7 @@ For each new claim record:
 4. Current African Union policy, ECOSOCC records, diaspora engagement reports and relevant national diaspora policies.
 5. UN programme-of-activities reporting and evidence of implementation under A/RES/79/193.
 6. Community-produced sources with consent, attribution and preservation protocols.
+7. Acquire the original 1 June 1963 speech record, the 1963 National Policy of Community Development and Sessional Paper No. 10 of 1965; verify the mid-1950s Nyanza usage claim against contemporary records.
 
 ## 5. Open research gaps
 
