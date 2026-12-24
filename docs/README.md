@@ -41,6 +41,15 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 - [FELOH GitHub Ecosystem Map](FELOH-GITHUB-ECOSYSTEM-MAP-2026-12-14.md) — eight owned repositories plus two external references, authority boundaries, change routing and polyrepo coordination rules.
 - [Repository Ownership and Dependency Audit · 21 December 2026](REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md) — authenticated ownership reconciliation, external repository verification, stale PR-reference disposition and link-attribution rules.
 
+## Specialist research refresh · 24 December 2026
+
+- [WARENA-XR-01 — Extended Reality and Spatial Computing Master Research Programme](https://github.com/donfelohke/WARENA/pull/104) — movement-centred spatial computing, OpenXR/Monado qualification, OpenUSD/glTF, IKAI RSI, GENJE workloads and a source-bounded Microsoft LabanotationSuite audit. Research only.
+- [WARENA African Digital Sovereignty Programme](https://github.com/donfelohke/WARENA/pull/106) — GNUnet/GNS, GNU Taler, African community networks, PAPSS, Kenyan payment rails, regulatory feasibility and monetary-sovereignty analysis. Research only; no financial or network deployment.
+- [IKAI convergence research](https://github.com/donfelohke/Ikai/pull/71) — IKAI = NAKEBUSEN + WARENA, with explicit transaction, technical, participant and creative authority boundaries.
+- [GENJE editorial and practice documentation alignment](https://github.com/donfelohke/Genje/pull/72) — shared editorial standard while preserving GENJE's independent creative and embodied practice authority.
+
+These are specialist PRs under review, not merged decisions. The Corpus routes shared concepts and evidence; it does not supersede specialist records.
+
 ## Spatial XR and reflective computing cross-project update · 14 December 2026
 
 - [Spatial XR and Reflective Computing Cross-Project Update](SPATIAL-XR-REFLECTIVE-COMPUTING-CROSS-PROJECT-UPDATE-2026-12-14.md) — routes specialist WARENA, IKAI and GENJE records; preserves project authority, evidence maturity, participant privacy, cultural provenance and the NAKEBUSEN transaction boundary. RESEARCH / CROSS-PROJECT SYNTHESIS.
