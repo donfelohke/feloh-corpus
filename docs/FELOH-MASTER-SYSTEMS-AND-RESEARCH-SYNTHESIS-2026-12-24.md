@@ -260,7 +260,7 @@ Benchmarks must disclose hardware, software revision, configuration, dataset, sa
 
 This document does not:
 - select a final movement notation or universal movement ontology;
-- identify the exact Microsoft suite without further evidence;
+- treat Microsoft's LabanotationSuite as a complete dance-notation or full-body capture solution; its identity is verified, but its documented robotics/upper-torso scope is limited;
 - establish a verified Kinetography Lab TAM/SAM/SOM;
 - authorise a commercial launch or product pricing;
 - select a final IKAI hardware platform;
@@ -283,3 +283,55 @@ Review this synthesis against the specialist repositories after each material re
 
 **THE ROOT BECOMES THE RUNTIME.**  
 **AI suggests. The human decides.**
+
+
+## 10. Evidence tranche — monetary sovereignty, software freedom and standards updates · 24 December 2026
+
+This section records new evidence and routes readers to specialist addenda. It does not replace the specialist records.
+
+### 10.1 African payment infrastructure and monetary order
+
+- PAPSS announced a Pesalink technical connectivity partnership in Kenya on 26 February 2026, describing 80+ Pesalink participants connected to 160+ PAPSS participants and cross-border local-currency payment reach. Treat this as a network/partnership announcement, not proof of active transaction volume, universal coverage or measured customer savings.
+- PAPSS's public [Get connected](https://papss.com/get-connected/) page distinguishes Central Bank Settlement Model (SSA-1) from Commercial Bank Settlement Model (SSA-3), and states T+1 settlement for both. Its [How it works](https://papss.com/how-it-works/) page separately describes local-currency central-bank net positions, an equivalent hard-currency instruction to Afreximbank and an 11:00 UTC daily net-settlement cycle. These published descriptions do not fully reconcile; preserve the discrepancy rather than asserting one universal settlement timetable or claiming every corridor avoids hard-currency legs.
+- Kenya-corridor impact remains unverified until participant operating procedures establish the active corridor, applicable model, payer/beneficiary currencies, FX/liquidity path, settlement asset, finality, fees, limits, reversals and measured transaction data.
+- PAPSS's July and September 2026 public statements report further network expansion. Participant and country counts are issuer-reported snapshots; transaction growth percentages lack absolute denominators in the cited release.
+- GNU Taler remains a conventional-money, exchange-based privacy-preserving payment system, not a cryptocurrency or central-bank settlement system. Operating an exchange is a regulated financial-service activity and requires jurisdiction-specific legal and banking analysis.
+- BRICS public statements in September 2026 distinguish local-currency settlement and payment interoperability from a common currency; India's MEA stated there was no BRICS currency proposal at that time. Reuters' October 2026 reporting similarly describes payment-system work as more feasible than a common currency.
+- Petrodollar analysis must distinguish dollar oil invoicing, surplus recycling, US–Gulf security/financial arrangements and the broader dollar-centred system. The 2026 Bibi working paper advances a statecraft interpretation; CFR's 2026 analysis challenges overstatement of oil's causal role. Treat these as competing arguments requiring primary archival and market-data review.
+- Technofeudalism remains a contested analytical thesis. Compare it with platform capitalism, monopoly capitalism, rentier capitalism and financialisation; test mechanisms such as cloud rents, switching costs, enclosure and control of discovery/identity.
+
+See:
+- [Global Monetary Order, African Sovereignty and the Politics of Digital Infrastructure](GLOBAL-MONETARY-ORDER-AFRICAN-SOVEREIGNTY-AND-TECHNOFEUDALISM-2026-12-24.md)
+- [FELOH Consolidation Addendum](FELOH-CONSOLIDATION-ADDENDUM-2026-12-24.md)
+- [FELOH Research Evidence Update](FELOH-RESEARCH-EVIDENCE-UPDATE-2026-12-24.md)
+- [WARENA African Payment Infrastructure and GNU Taler/GNUnet research](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-AFRICAN-PAYMENTS-GNUTALER-GNUNET-RESEARCH-2026-12-24.md)
+
+### 10.2 Software freedom and cultural rights
+
+- The current FSF campaigns page groups campaigns across digital rights, privacy/surveillance, software freedom and hardware freedom. Examples include LibrePhone, Email Self-Defense, Freedom Ladder, LibreLocal, Fight to Repair, Defective by Design, End Software Patents, Free JavaScript, High Priority Projects, Respects Your Freedom and Free BIOS.
+- GNU Coding Standards remain an engineering reference for portable, robust, reliable and maintainable software; the surfaced official PDF reports a 5 July 2025 update. Check the live GNU source for later revisions before applying specific rules.
+- Software licensing does not automatically license documentation, datasets, media, choreography, performance, trademarks, personal information or community-held knowledge. The existing GPL governance decision remains unchanged.
+- GENJE's Algorave/livecoding practice must separately account for code, samples, composition, performance, recording, visuals, audience capture and performer consent.
+
+See [Software Freedom, Free Culture, GNU Standards and Algorithmic Performance](SOFTWARE-FREEDOM-FSF-GNU-CULTURE-AND-ALGORAVE-2026-12-24.md).
+
+### 10.3 Movement tooling correction
+
+The exact Microsoft project is [Microsoft Applied Robotics Research Library — LabanotationSuite](https://github.com/microsoft/LabanotationSuite). Its repository documents a Kinect/joint-CSV robotics gesture-authoring workflow and states that the current capture scope is upper torso. It is not a full-body dance notation editor. LabanWriter, KineScribe and VideoAnnotator are distinct tools with different roles and support status.
+
+See [GENJE's Microsoft LabanotationSuite and movement-tool addendum](https://github.com/donfelohke/Genje/blob/main/docs/research/GENJE-MICROSOFT-LABANOTATION-SUITE-AND-ANNOTATION-TOOLS-2026-12-24.md).
+
+### 10.4 XR and participant authority
+
+- Khronos' public changelog records OpenXR 1.1.65 on 16 October 2026, including ratified extensions and a permission string for detailed hand-tracking data.
+- Monado remains a standards-based open-source runtime candidate, subject to hardware, driver, compositor and extension qualification.
+- NVIDIA announced OVXR 0.1 early access on 27 October 2026 as an Omniverse RTX-to-OpenXR integration. It introduces NVIDIA-specific hardware/package dependencies and is not a WARENA foundation.
+- IKAI's new participant-authority addendum treats runtime permissions as insufficient by themselves: purpose limitation, granular consent, visible sensing state, local processing, minimisation and revocation remain necessary.
+
+See:
+- [WARENA OpenXR and OVXR evidence update](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-OPENXR-OVXR-EVIDENCE-UPDATE-2026-12-24.md)
+- [IKAI OpenXR and participant-authority addendum](https://github.com/donfelohke/Ikai/blob/main/docs/IKAI-OPENXR-SPATIAL-INTERACTION-AND-PARTICIPANT-AUTHORITY-2026-12-24.md)
+
+### 10.5 Maturity and authority
+
+All additions above are RESEARCH / EVIDENCE UPDATES. They do not authorise payment integration, new commercial services, procurement, XR device qualification, participant sensing, movement capture, licensing changes, or implementation. NAKEBUSEN remains the sole commercial transaction point. WARENA, IKAI and GENJE retain their specialist authority boundaries.

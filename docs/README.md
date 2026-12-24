@@ -11,6 +11,8 @@
 **Purpose:** a concise entry point to the shared constitution, programme status, evidence rules and specialist work. This page is navigation, not a second canonical source.
 
 ## Public copy and editorial governance · 23 December 2026
+- [Software Freedom, Free Culture, GNU Standards and Algorithmic Performance](SOFTWARE-FREEDOM-FSF-GNU-CULTURE-AND-ALGORAVE-2026-12-24.md) — current FSF campaign map, GNU Coding Standards, rights by work type, data governance and GENJE livecoding/Algorave boundaries.
+- [Global Monetary Order, African Sovereignty and the Politics of Digital Infrastructure](GLOBAL-MONETARY-ORDER-AFRICAN-SOVEREIGNTY-AND-TECHNOFEUDALISM-2026-12-24.md) — claim-led analysis of dollar functions, petrodollar history, BRICS payment proposals, sanctions, multilateralism and contested technofeudalism.
 
 - [FELOH Public Copy & Editorial Standard](FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — shared editorial voice, Show Don't Tell, maturity labels, practice-specific copy rules, accessibility, search and publication checks.
 - [Public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/pull/353) — implementation hierarchy and acceptance criteria for the website.
@@ -20,7 +22,13 @@
 The verified @donfelohke portfolio contains **eight owned repositories**. The two Guile projects under `engstrand-config` are external technical references, not owned repositories. The ten-source research scope means eight owned repositories plus two external references. Shared identity and cross-project governance belong to the FELOH Corpus; each specialist repository remains authoritative for its own work. **ONLY NAKEBUSEN TRANSACTS commercially.** See the [repository ownership and dependency audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
 
 
+
+
 ## Portfolio integrity update · 21 December 2026
+
+- [Consolidation Addendum — Monetary Sovereignty, Software Freedom and Creative Practice](FELOH-CONSOLIDATION-ADDENDUM-2026-12-24.md) — routes PAPSS, African payment sovereignty, monetary political economy, FSF/GNU, Free Culture and Algorave into the cross-project programme.
+
+- [FELOH Research Evidence Update · 24 December 2026](FELOH-RESEARCH-EVIDENCE-UPDATE-2026-12-24.md) — cross-project evidence update for PAPSS/Pesalink, GNU Taler/GNUnet, Microsoft LabanotationSuite, movement tools, OpenXR/Monado and OVXR; issuer claims and implementation boundaries distinguished.
 
 - [Portfolio Documentation and Data Integrity Audit · 21 December 2026](PORTFOLIO-DOCUMENTATION-AND-DATA-INTEGRITY-AUDIT-2026-12-21.md) — authenticated eight-repository ownership snapshot, current tree SHAs and file counts, navigation checks, open-PR inventory, confirmed stale references, workflow corrections and explicit review limits. This is a point-in-time evidence record, not a claim that every research statement has been revalidated.
 
@@ -40,6 +48,17 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 ## Master systems and research synthesis · 24 December 2026
 
 - [FELOH Master Systems, Research and Programme Synthesis](FELOH-MASTER-SYSTEMS-AND-RESEARCH-SYNTHESIS-2026-12-24.md) — cross-project architecture and research register covering WARENA sovereign computing/Guix/XR, GNUnet/Taler, IKAI reflective computing, GENJE/Kinetography Lab, movement data interoperability, Microsoft annotation-tool identification, XR and MAVERIK. Research synthesis; no unverified implementation, market-size or deployment claims.
+
+## Specialist evidence updates · 24 December 2026
+
+- [WARENA #107 — PAPSS, GNU Taler, GNUnet and XR evidence](https://github.com/donfelohke/WARENA/pull/107) — focused payment-settlement and OpenXR/OVXR evidence addenda; includes unresolved PAPSS public timetable discrepancy.
+- [WARENA #108 — GNU engineering and maintainer standards](https://github.com/donfelohke/WARENA/pull/108) — GNU Coding Standards and maintainer guidance mapped to WARENA's existing controls; adopt selectively by reference.
+- [IKAI #72 — OpenXR and participant authority](https://github.com/donfelohke/Ikai/pull/72) — hand-tracking permission semantics remain distinct from informed consent and participant governance.
+- [NAKEBUSEN #74 — Payment research boundary](https://github.com/donfelohke/NAKEBUSEN/pull/74) — explicitly prevents WARENA's GNUnet/Taler/PAPSS research from being mistaken for a NAKEBUSEN checkout, service or payment change.
+- [GENJE #74 — Microsoft LabanotationSuite and movement tools](https://github.com/donfelohke/Genje/pull/74) — identifies the robotics-oriented Microsoft tool and compares annotation/notation tools; GENJE retains movement authorship.
+- [GENJE #75 — Free Culture and live-coding practice](https://github.com/donfelohke/Genje/pull/75) — merged; canonical practice crosswalk: [GENJE Free Culture and Live-Coding Practice](https://github.com/donfelohke/Genje/blob/main/docs/GENJE-FREE-CULTURE-AND-LIVE-CODING-PRACTICE-2026-12-24.md).
+
+All links above refer to review records unless explicitly stated otherwise. The Corpus index routes the work; it does not certify the specialist PRs or imply merge/deployment.
 
 ## Spatial XR and reflective computing cross-project update · 14 December 2026
 
