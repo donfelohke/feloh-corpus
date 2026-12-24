@@ -344,3 +344,8 @@ These are review branches, not merged or deployed work. Review each specialist r
 ## African Landmass Knowledge Atlas · 24 December 2026
 
 - [African Landmass Knowledge Atlas](research/AFRICAN-LANDMASS-KNOWLEDGE-ATLAS-2026-12-24.md) — continent-scale research architecture for geology, climate, water, biodiversity, human origins, languages, philosophy, civilisations, sciences, technologies, economies, cultures, colonial/global connections and contemporary futures. Includes geographic and conceptual boundaries, 24 discovery divisions, regional and chronological coverage, evidence controls, source gateways and 12 proposed work packages. **RESEARCH / MASTER PROGRAMME ARCHITECTURE; not exhaustive or completed research.**
+
+
+## Portfolio research and documentation reconciliation · 24 December 2026
+
+- [FELOH Portfolio — Research and Documentation Reconciliation](FELOH-PORTFOLIO-RESEARCH-AND-DOCUMENTATION-RECONCILIATION-2026-12-24.md) — source-backed cross-project evidence update, eight-repository ownership map, current PR inventory, maturity boundaries and dependency-ordered integration gates. Documentation/research only; specialist repositories remain authoritative.
