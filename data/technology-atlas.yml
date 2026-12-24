@@ -112,7 +112,7 @@
       ],
       "technology_type": "operating-system ecosystem",
       "adoption_status": "reference",
-      "maturity": "reference",
+      "maturity": "research",
       "upstream_url": "https://www.kernel.org/",
       "license": "unknown",
       "evidence_date": "unknown",
@@ -993,7 +993,9 @@
       "pursuit_owner": [
         "FELOH",
         "WARENA",
-        "all pursuits"
+        "NAKEBUSEN",
+        "IKAI",
+        "GENJE"
       ],
       "technology_type": "version-control system",
       "adoption_status": "reference",
@@ -1015,7 +1017,9 @@
       "pursuit_owner": [
         "FELOH",
         "WARENA",
-        "all pursuits"
+        "NAKEBUSEN",
+        "IKAI",
+        "GENJE"
       ],
       "technology_type": "hosting platform",
       "adoption_status": "reference",
@@ -1480,8 +1484,7 @@
       "function_group": "data-knowledge",
       "primary_function": "Portable plain-text documentation format",
       "pursuit_owner": [
-        "FELOH",
-        "all pursuits"
+        "FELOH"
       ],
       "technology_type": "document format",
       "adoption_status": "reference",
