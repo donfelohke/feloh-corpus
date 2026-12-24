@@ -72,6 +72,7 @@ This is an initial source-led baseline. It does not yet constitute a full 54-cou
 ## Africa 2026 — year-end strategic review · 24 December 2026
 
 - [Africa 2026 — Continental Strategic Review](AFRICA-2026-CONTINENTAL-STRATEGIC-REVIEW-2026-12-24.md) — dated synthesis across macroeconomics, NAFAD, governance, peace and security, AfCFTA/regional production, water and sanitation, climate, AI readiness, health security and East Africa.
-- Shared evidence intake: SRC-AFR-20261224-001–010 and CLM-AFR-20261224-001–009 in the Corpus source and claim registers.
+- Shared evidence intake: SRC-AFR-20261224-001–014 and CLM-AFR-20261224-001–013 in the Corpus source and claim registers.
+- [Country and Continental Implementation Tracker](AFRICA-2026-COUNTRY-AND-IMPLEMENTATION-TRACKER.md) — 55 AU Member State intake matrix, implementation register and repeatable country research template.
 - **Maturity:** INITIAL YEAR-END SOURCE-LED SYNTHESIS. Not a 54-country statistical dataset, final conflict chronology, national outbreak-status bulletin or institutional implementation audit.
 - **Method control:** forecasts are not actual outcomes; institutional self-reporting is attributed; announcements and targets are not disbursements; country conditions require country-level evidence; all time-sensitive health/security statements retain their reporting cut-off.
