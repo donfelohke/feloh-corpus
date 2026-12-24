@@ -334,3 +334,7 @@ These are review branches, not merged or deployed work. Review each specialist r
 ## Repository quality and maintenance · 24 December 2026
 
 - [FELOH GitHub Repository Quality Standard](FELOH-GITHUB-REPOSITORY-QUALITY-STANDARD-2026-12-24.md) — proposed quality floor and scorecard for the eight owned repositories, with repository-specific checks and evidence maturity. **PROPOSED; no portfolio-wide PASS or certification claimed.**
+## Final portfolio status · 24 December 2026
+
+- [Master Execution Register — final current-state refresh](FELOH-MASTER-EXECUTION-REGISTER-2026-12-16.md#2026-12-24-final-follow-up--current-portfolio-state-after-canonical-link-and-quality-updates) — 26 merged documentation/research/workflow PRs and nine remaining substantive drafts.
+- [FELOH GitHub Repository Quality Standard](FELOH-GITHUB-REPOSITORY-QUALITY-STANDARD-2026-12-24.md) — proposed quality floor for all eight owned repositories; no portfolio-wide certification claimed.
