@@ -141,12 +141,12 @@ This is a research sampling plan, not a claim that every region has an equivalen
 
 | Claim ID | Bounded claim | Current status | Limitation / next check |
 |---|---|---|---|
-| CL-C-017 | *Harambee* is a Kiswahili-derived expression commonly glossed as pulling or working together. | CORROBORATED | Common dictionary and scholarly gloss; not a complete etymology. |
-| CL-C-018 | Kenyan collective self-help practices predate national adoption of Harambee in 1963. | CORROBORATED | Historical overview cites earlier cooperative work parties and independent-school initiatives; regional case evidence required. |
-| CL-C-019 | A scholarly study reports nationalist organisers in Nyanza used the term in the mid-1950s. | DOCUMENTED / VERIFY PRIMARY RECORDS | Locate the named organisers and contemporary records before treating as definitive origin. |
-| CL-C-017 | Kenyatta used “HARAMBEE!” in a public call on 1 June 1963, the date of internal self-government. | CORROBORATED | Reproduced in open-access historical scholarship; acquire and compare the original speech record. |
-| CL-C-018 | Sessional Paper No. 10 of 1965 formalised a role for community self-help in national development policy. | CORROBORATED | Cambridge historical overview; inspect the original paper and implementation record. |
-| CL-C-019 | Harambee projects contributed to local education, health and other public-goods provision. | CORROBORATED | Outcomes varied; quantify by sector, location and period. |
+| CL-C-011 | *Harambee* is a Kiswahili-derived expression commonly glossed as pulling or working together. | CORROBORATED | Common dictionary and scholarly gloss; not a complete etymology. |
+| CL-C-012 | Kenyan collective self-help practices predate national adoption of Harambee in 1963. | CORROBORATED | Historical overview cites earlier cooperative work parties and independent-school initiatives; regional case evidence required. |
+| CL-C-013 | A scholarly study reports nationalist organisers in Nyanza used the term in the mid-1950s. | DOCUMENTED / VERIFY PRIMARY RECORDS | Locate the named organisers and contemporary records before treating as definitive origin. |
+| CL-C-014 | Kenyatta used “HARAMBEE!” in a public call on 1 June 1963, the date of internal self-government. | CORROBORATED | Reproduced in open-access historical scholarship; acquire and compare the original speech record. |
+| CL-C-015 | Sessional Paper No. 10 of 1965 formalised a role for community self-help in national development policy. | CORROBORATED | Cambridge historical overview; inspect the original paper and implementation record. |
+| CL-C-016 | Harambee projects contributed to local education, health and other public-goods provision. | CORROBORATED | Outcomes varied; quantify by sector, location and period. |
 | CL-C-017 | Some contributions operated coercively or as patronage rather than voluntary mutual aid. | CORROBORATED | Documented in historical scholarship; do not generalise to all projects. |
 | CL-C-018 | Kenya's 2010 Constitution establishes governance values relevant to evaluating contemporary community development. | VERIFIED (constitutional text) | Normative framework; does not itself prove how any Harambee project performs. |
 | CL-C-019 | Harambee is inscribed on the banner of Kenya's coat of arms. | VERIFIED (official constitutional presentation) | The coat of arms is a national symbol under Article 9 and the Second Schedule. |
