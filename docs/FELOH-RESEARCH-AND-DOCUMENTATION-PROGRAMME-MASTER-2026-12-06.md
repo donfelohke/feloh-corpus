@@ -288,3 +288,10 @@ Subject status labels: `LIVE` · `PROTOTYPE` · `RESEARCH` · `PROPOSED` · `UNK
 **Date:** 06 December 2026  
 **Status:** RESEARCH / PROGRAMME ARCHITECTURE — working edition  
 **Limitation:** Consolidation of programme and prior decisions; not a claim of completed research, verified sources for every domain, or GitHub structural change.
+
+
+## African Landmass Knowledge Atlas · 24 December 2026
+
+A continent-scale research architecture has been registered in the [African Landmass Knowledge Atlas](research/AFRICAN-LANDMASS-KNOWLEDGE-ATLAS-2026-12-24.md). It expands the programme's connected coverage across geology, climate, water, landscapes, biodiversity, human origins, populations, languages, philosophy, religion, societies, governance, economies, science, technology, food systems, health, arts, performance, gender, environment, colonial/global connections and contemporary futures. It includes mainland Africa and relevant islands; diasporic histories and global networks remain connected but geographically distinct.
+
+The atlas is a discovery and routing architecture, not a competing taxonomy. Its 24 divisions do not create new canonical topic IDs or research domains. Existing T/D identifiers, the 12 programme domains, the 77-heading subject atlas and specialist repository authority remain in force. The next gates are geographic and language/endonym indexing, chronology/source mapping, and claim-level regional research. **Status: RESEARCH / PROGRAMME ARCHITECTURE; not exhaustive or completed research.**
