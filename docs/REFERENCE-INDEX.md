@@ -241,3 +241,10 @@ The linked documents are proposed research/validation work. They do not claim th
 - Evidence intake: SRC-POPSOV-20261223-001–014 in [source-register.md](source-register.md); CLM-POPSOV-20261223-001–011 in [claim-register.md](claim-register.md).
 
 - [Regional Integration and Collective Sovereignty — Agenda 2063, Jumuiya and CARICOM](research/REGIONAL-INTEGRATION-COLLECTIVE-SOVEREIGNTY-AGENDA-2063-EAC-CARICOM-2026-12-23.md) — D-57 comparative institutional baseline with source and claim registers.
+
+
+## Africa 2026 — Continental Strategic Review · 24 December 2026
+
+- [Africa 2026 — Continental Strategic Review](world-africa-today/AFRICA-2026-CONTINENTAL-STRATEGIC-REVIEW-2026-12-24.md) — year-end synthesis with macroeconomic forecast comparison, NAFAD, AU water policy, sustainable development, regional security, AI readiness, health-security evidence and East Africa research priorities.
+- Source intake: SRC-AFR-20261224-001–010 in [source-register.md](source-register.md).
+- Claim intake: CLM-AFR-20261224-001–009 in [claim-register.md](claim-register.md).
