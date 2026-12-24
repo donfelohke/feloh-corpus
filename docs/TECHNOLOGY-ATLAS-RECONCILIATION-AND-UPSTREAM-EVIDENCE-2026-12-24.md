@@ -87,6 +87,7 @@ NAKEBUSEN remains the sole commercial transaction interface. Its README makes Wh
 7. GENJE format coverage should include Benesh Movement Notation, Motif, C3D, BVH and FBX as distinct formats/methods, not collapse them into a generic motion-capture entry.
 8. IKAI's optical/display stack, camera interfaces, calibration, sensor synchronisation, local inference and privacy controls need to link to its M1 bench and research protocol.
 9. NAKEBUSEN operational tools must remain limited to documented customer communication, payments and records; no CRM/ERP or automated booking dependency is implied.
+10. Three canonical names are duplicated across primary functional groups: BagIt (STO-007 / OPS-005), Zotero (DB-005 / DOC-002) and Pandoc (OPS-004 / DOC-001). Select one primary record per technology and reference it from secondary functions, or add a controlled cross-functional relationship field; do not maintain duplicate identities.
 
 ## 5. Recommended next changes
 
