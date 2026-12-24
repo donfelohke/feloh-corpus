@@ -84,7 +84,32 @@
             "minLength": 1
           },
           "function_group": {
-            "type": "string"
+            "type": "string",
+            "enum": [
+              "system-foundation",
+              "hardware-compute",
+              "desktop-graphics",
+              "software-development",
+              "build-toolchain",
+              "developer-environment",
+              "source-control-collaboration",
+              "isolation-virtualisation",
+              "storage-recovery",
+              "data-knowledge",
+              "networking-communication",
+              "security-trust",
+              "publishing-web",
+              "operations-automation",
+              "research-computation",
+              "spatial-robotics",
+              "local-ai-inference",
+              "audio-music-livecoding",
+              "audiovisual-creative",
+              "movement-choreography",
+              "live-communication",
+              "commerce-operations",
+              "documentation-provenance"
+            ]
           },
           "primary_function": {
             "type": "string"
@@ -92,20 +117,58 @@
           "pursuit_owner": {
             "type": "array",
             "items": {
-              "type": "string"
-            }
+              "type": "string",
+              "enum": [
+                "FELOH",
+                "WARENA",
+                "NAKEBUSEN",
+                "IKAI",
+                "GENJE"
+              ]
+            },
+            "uniqueItems": true
           },
           "technology_type": {
             "type": "string"
           },
           "adoption_status": {
-            "type": "string"
+            "type": "string",
+            "enum": [
+              "reference",
+              "preferred-candidate",
+              "candidate",
+              "comparison",
+              "research",
+              "exception-path",
+              "preference",
+              "alternative",
+              "external-reference",
+              "policy",
+              "rejected",
+              "deferred",
+              "unknown"
+            ]
           },
           "maturity": {
-            "type": "string"
+            "type": "string",
+            "enum": [
+              "concept",
+              "research",
+              "specified",
+              "implemented",
+              "built",
+              "prototype",
+              "qualified",
+              "live",
+              "deployed",
+              "unknown"
+            ]
           },
           "upstream_url": {
-            "type": "string",
+            "type": [
+              "string",
+              "null"
+            ],
             "format": "uri"
           },
           "license": {
@@ -115,7 +178,16 @@
             "type": "string"
           },
           "evidence_status": {
-            "type": "string"
+            "type": "string",
+            "enum": [
+              "UPSTREAM_VERIFIED",
+              "PARTIAL_UPSTREAM_CHECK",
+              "UPSTREAM_REPOSITORY_CHECKED",
+              "NOT_REVALIDATED",
+              "UNKNOWN",
+              "REFERENCE_HARDWARE_CONTEXT",
+              "ACCOUNT_CONNECTED_REPOSITORIES_AUDITED"
+            ]
           },
           "alternatives": {
             "type": "array",
