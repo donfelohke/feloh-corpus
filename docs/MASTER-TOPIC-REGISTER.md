@@ -415,6 +415,7 @@ These records extend existing topics and do not create new taxonomy IDs:
 - **T-02 / T-03 / T-14 / T-17:** [Africa justice, sovereignty and self-determination baseline](research/africa-justice-sovereignty/AFRICA-JUSTICE-SOVEREIGNTY-RESEARCH-BASELINE-2026-12-13.md).
 - **T-01 / T-02 / T-03 / T-15:** [The Land Before Kenya Volume III atlas](land-before-kenya/README.md); site-level and linguistic attribution limits remain explicit.
 - **T-03 / T-14 / T-16 / T-17:** [Black International Solidarity programme](BLACK-INTERNATIONAL-SOLIDARITY-RESEARCH-PROGRAMME-2026-12-09.md).
+- **T-03 / T-15 / T-17:** [C-19 — Harambee: Kenyan Collective Self-Help, Solidarity and the Politics of Development](research/BLACK-INTERNATIONAL-SOLIDARITY-C19-HARAMBEE-KENYAN-COLLECTIVE-SELF-HELP-2026-12-24.md) — Kenya case study; communal self-help, nationalism, public provision, citizenship, patronage and regional variation.
 - **T-01 / T-02 / T-03 / T-14 / T-15 / T-16 / T-17:** [World History and African Heritage programme](research/WORLD-HISTORY-AFRICAN-HERITAGE-PROGRAMME-CHARTER.md).
 - **T-13 / T-14 / T-15 / T-16 / T-17:** [World Today and Africa Today atlas](world-africa-today/README.md).
 
