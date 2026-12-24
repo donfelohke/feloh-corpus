@@ -143,6 +143,16 @@ Research:
 
 GENJE retains creative authorship and cultural direction. WARENA may qualify the technical infrastructure; it does not own or define the creative practice. Do not claim community representation, event affiliation or cultural legitimacy without evidence.
 
+### 3.5 Free Culture, LibreSource and upstream practice map
+
+The detailed adoption and source map is maintained in [Free Culture, LibreSource and Open Creative Practice — Research Map](FREE-CULTURE-LIBRESOURCE-AND-OPEN-CREATIVE-PRACTICE-RESEARCH-2026-12-24.md).
+
+It distinguishes free software, Free Culture, open access, open data, open hardware, live coding and community protocols. It adopts GNU Coding Standards, Free Cultural Works, Creative Commons, TOPLAP, Algorave, REUSE/SPDX, OSHWA/CERN OHL, Libre Graphics and Local Contexts rather than creating replacement standards.
+
+LibreSource is a FELOH working concept for practical source availability, rights, usability and continuity; it is not represented as an established international standard or as the historical LibreSource platform.
+
+GENJE remains creative authority; WARENA remains engineering authority. Community-held knowledge, participant data and third-party assets remain subject to rights, consent, privacy and appropriate community authority.
+
 ## 4. Integration with the existing programme architecture
 
 | Research domain | Specialist authority | Cross-project relationship |
