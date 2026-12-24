@@ -34,7 +34,7 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 
 ## Portfolio architecture
 
-- [FELOH Technology & Systems Atlas (2026-12-24)](TECHNOLOGY-AND-SYSTEMS-ATLAS-2026-12-24.md) — function-first machine-readable register of 145 technologies, systems, tools, frameworks, protocols, standards and methods across 23 categories; proposed/research status, schema and evidence rules.
+- [FELOH Technology & Systems Atlas (2026-12-24)](TECHNOLOGY-AND-SYSTEMS-ATLAS-2026-12-24.md) — function-first machine-readable register of 142 unique canonical technologies, systems, tools, frameworks, protocols, standards and methods across 23 categories; v0.2.0 adds source-level evidence and secondary functional roles.
 - [Technology Atlas Specialist Reconciliation and Upstream Evidence (2026-12-24)](TECHNOLOGY-ATLAS-RECONCILIATION-AND-UPSTREAM-EVIDENCE-2026-12-24.md) — checks specialist authority, corrects unsupported upstream-version claims, records bounded release evidence and prioritises data-contract and coverage gaps; research only.
 
 
