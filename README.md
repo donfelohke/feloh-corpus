@@ -120,3 +120,11 @@ The [public page](https://donfelohke.github.io/) leads with NAKEBUSEN loc-care c
 ## African Landmass Knowledge Atlas · 24 December 2026
 
 - [African Landmass Knowledge Atlas](docs/research/AFRICAN-LANDMASS-KNOWLEDGE-ATLAS-2026-12-24.md) — umbrella research architecture for the African landmass and associated islands across natural, human, historical, intellectual, scientific, technological, cultural, political, economic and contemporary domains. The African diaspora and global networks are connected but analytically distinct. **RESEARCH / INITIAL SOURCE MAP; not exhaustive or completed research.**
+
+
+## Africa 2026 — Continental Strategic Review · 24 December 2026
+
+- [Africa 2026 — Continental Strategic Review](docs/world-africa-today/AFRICA-2026-CONTINENTAL-STRATEGIC-REVIEW-2026-12-24.md) — year-end source-led synthesis across governance, peace and security, macroeconomics, development finance, regional integration, water and climate, digital infrastructure, health security and East Africa.
+- Evidence records: SRC-AFR-20261224-001–010 in `docs/source-register.md`; CLM-AFR-20261224-001–009 in `docs/claim-register.md`.
+- **Evidence boundary:** IMF and World Bank growth estimates are retained separately; institutional announcements and targets are not treated as disbursements or outcomes; country conditions are not inferred from regional averages; outbreak status is tied to dated source cut-offs.
+- Status: YEAR-END SOURCE-LED SYNTHESIS / INITIAL REVIEW; not a complete country audit or official AU performance assessment.
