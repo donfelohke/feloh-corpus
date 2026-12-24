@@ -433,3 +433,8 @@ The [Kenya & Africa — Power, People and Sovereignty Research Update](KENYA-AFR
 - **T-17:** public finance, debt, ownership, resource value capture, industrialisation and political economy.
 - **Evidence:** SRC-POPSOV-20261223-001–014; CLM-POPSOV-20261223-001–011. Claim maturity is bounded to the source level stated in each record.
 - **Status:** RESEARCH / INTEGRATED WORKING SYNTHESIS. Primary-source acquisition, claim verification and outcome evaluation remain outstanding.
+
+
+## 2026-12-24 — African Landmass Knowledge Atlas integration
+
+[ African Landmass Knowledge Atlas ](research/AFRICAN-LANDMASS-KNOWLEDGE-ATLAS-2026-12-24.md) is registered as an umbrella discovery and routing programme across existing canonical topics. Its 24 divisions are local navigation categories, not new T- or D-identifiers. Route relevant work through existing T-01–T-48 and D-49–D-75 records and the 77-heading Expanded Cross-Disciplinary Subject Atlas. Geographic, geological, ecological, human, language, philosophical, civilisational, scientific, technological, economic, cultural and contemporary coverage must retain subject-specific evidence methods. The diaspora remains connected but geographically distinct. **Status: RESEARCH / PROGRAMME ARCHITECTURE; coverage unassessed.**
