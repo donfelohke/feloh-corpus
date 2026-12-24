@@ -12,7 +12,7 @@
 This update consolidates the portfolio's current cross-domain evidence and corrects several maturity distinctions that matter to future decisions:
 
 1. **GNU Guix 1.6.0:** the 1.6.0 release process and toolchain/transition freeze are evidenced in upstream mailing-list records. The material reviewed here does not establish that a final 1.6.0 release has shipped. WARENA must retain the release state as *release preparation / verification pending* until an official release artefact and authenticated source reference are checked.
-2. **GNU Guile:** 3.0.12 is the latest stable 3.0.x release observed in the GNU download information and corroborating distribution package records. Its availability in a particular Guix revision is a separate package-inventory question; do not infer it from the upstream release alone.
+2. **GNU Guile:** the exact latest upstream release and the version packaged by a selected Guix revision must be verified independently. Guix build-farm records sampled in December 2026 show Guile 3.0.9 in particular derivations; that is not a complete package inventory or proof that 3.0.9 is the newest upstream release.
 3. **GNUnet:** 0.29.0 is a real upstream release, but GNUnet's own 0.29 status page describes the project as early-stage. GNS is the most mature component; other applications and network subsystems have mixed development/experimental status. Small network size, major-version incompatibility and mobile privacy issues remain material limitations.
 4. **PAPSS–PesaLink:** a public partnership announcement establishes a Kenyan technical-connectivity initiative, not proof of universal participant enablement, transaction scale, finality, lower customer cost or live use by every institution named in network totals.
 5. **OpenXR / Monado:** OpenXR 1.1.65 adds ratified spatial extensions and a detailed hand-tracking permission string. Monado's 22 December development changelog shows active runtime work. Neither source establishes target-device compatibility or a qualified WARENA/IKAI system.
@@ -25,8 +25,8 @@ This update consolidates the portfolio's current cross-domain evidence and corre
 
 **Observed evidence**
 - The Guix release team announced the 1.6.0 toolchain/transition freeze for 2 November 2026 and later confirmed that the freeze was in effect on master. The release process is therefore materially underway, but these messages are not a final release announcement.
-- The 1.6.0 minimal-manifest update was committed to the Guix master branch in November 2026. It is a source-tree change, not evidence that a WARENA package set or host has been qualified.
-- GNU Guile 3.0.12 is the latest stable 3.0.x version observed in the GNU download information. WARENA must separately establish whether the selected Guix revision packages it, which build inputs are available, and whether the package is reproducible at the accepted source pin.
+- The Guix Data Service recorded `master` at commit `a0440f3422ce07055065c62d7de38ed5395bb960` on 22 December 2026. This is a useful newer upstream snapshot than the third-party mirror candidate in WGRP-001, but it is not itself an authenticated channel pin or a release tag. The 1.6.0 minimal-manifest update is a source-tree change, not evidence that a WARENA package set or host has been qualified.
+- The latest GNU Guile release was not independently confirmed from the GNU archive in this pass. Guix build-farm snapshots dated 13–17 December show `guile-3.0.9` among inputs for selected derivations; this only establishes those derivation inputs, not the latest upstream release or the full Guix package definition state. Record the exact Guix revision and package source before stating a Guile version.
 
 **Disposition**
 - Keep Guix as WARENA's reference foundation by architectural decision, not as an assertion of completed deployment.
@@ -38,7 +38,8 @@ This update consolidates the portfolio's current cross-domain evidence and corre
 - [Guix 1.6.0 release-team freeze announcement, 4 October 2026](https://www.mail-archive.com/guix-devel%40gnu.org/msg76332.html)
 - [Guix 1.6.0 freeze in effect, 9 November 2026](https://www.mail-archive.com/guix-devel%40gnu.org/msg76518.html)
 - [Guix 1.6.0 minimal-manifest update, 15 November 2026](https://mid.mail-archive.com/guix-commits%40gnu.org/msg405959.html)
-- [GNU Guile download and release information](https://www.gnu.org/software/guile/download/)
+- [GNU Guile download and release information](https://www.gnu.org/software/guile/download/) — primary-source check still required for the exact latest release.
+- [Guix Data Service — master snapshot, 22 December 2026](https://data.guix.gnu.org/) — reports commit `a0440f3422ce07055065c62d7de38ed5395bb960`; use as an upstream observation, not as authenticated WGRP baseline.
 
 ### 2.2 GNUnet: maturity must be assessed by component
 
@@ -138,42 +139,53 @@ The Microsoft Labanotation Suite is a robotics-oriented gesture-authoring resear
 | [IKAI](https://github.com/donfelohke/Ikai) | Reflective-computing research and participant safeguards | Preserve "a mirror, not a judge"; no biometric authority or implied participant consent |
 | [GENJE](https://github.com/donfelohke/Genje) | Creative, movement, sound and performance practice | Preserve practitioner authorship, cultural specificity and notation distinctions |
 
-## 4. Pull-request integration register
+## 4. Pull-request and integration disposition — refreshed 24 December 2026, 11:18 EAT
 
-Repository state was checked against GitHub's current open-PR search during this review. This is a point-in-time inventory, not a statement that any branch has passed review.
+This section supersedes the earlier open-PR snapshot in the original research pass. The current GitHub open-pull-request endpoint returned **zero open PRs across the eight owned repositories** at this refresh. This is a state snapshot, not evidence that every proposed change was merged.
 
 ### FELOH Corpus
-- [#215 — Before Africa evidence update](https://github.com/donfelohke/feloh-corpus/pull/215): draft; selective literature update. Preserve evidence-stream distinctions and full-text review status for unresolved leads.
-- [#214 — 2026 working-notes compendium](https://github.com/donfelohke/feloh-corpus/pull/214): open; chronology/navigation layer. Verify dates, links and source coverage; do not reconstruct missing January–August records.
-- [#202 — proposed Technology & Systems Atlas](https://github.com/donfelohke/feloh-corpus/pull/202): draft; shared taxonomy and structured data. Validate schema, canonical identity, specialist ownership and all source/version fields before adoption.
+- [#216 — Research and reconcile the FELOH portfolio documentation](https://github.com/donfelohke/feloh-corpus/pull/216): **merged** on 24 December 2026. It is the current shared portfolio reconciliation record.
+- [#214 — 2026 working notes compendium](https://github.com/donfelohke/feloh-corpus/pull/214): **closed, not merged**.
+- [#215 — Before Africa evidence update](https://github.com/donfelohke/feloh-corpus/pull/215): **closed, not merged**.
+- [#202 — proposed Technology & Systems Atlas](https://github.com/donfelohke/feloh-corpus/pull/202): **closed, not merged**.
+
+The unique research in #214, #215 and #202 must not be described as part of `main` merely because the PRs existed. Any content still wanted should be re-reviewed and ported in focused proposals from current `main`.
 
 ### WARENA
-- [#98 — upstream developments review](https://github.com/donfelohke/WARENA/pull/98): draft; keep Guix release state and Guile package availability distinct.
-- [#100 — first-principles charter and capability architecture](https://github.com/donfelohke/WARENA/pull/100): draft; WARENA-00 remains proposed. The existing Technology Constitution remains binding.
-- [#101 — existing systems and upstream audit](https://github.com/donfelohke/WARENA/pull/101): draft; distinguish repository research from workstation inventory and qualification.
-- [#103 — GNU/MAVERIK historical revival](https://github.com/donfelohke/WARENA/pull/103): draft; historical recovery only, pending authentic source acquisition and verification.
-- [#104 — WARENA-XR-01 master programme](https://github.com/donfelohke/WARENA/pull/104): draft; keep master architecture and specialist XR release-note updates distinct.
-- [#105 — portfolio roadmap and PR reconciliation](https://github.com/donfelohke/WARENA/pull/105): draft; refresh against current main and record merged #99 and #107, closed-not-merged #102, and merged #108.
-- [#106 — African digital sovereignty programme](https://github.com/donfelohke/WARENA/pull/106): draft; research only; preserve regulatory, payment and community-fieldwork gates.
+- [#99 — comparative technology research and benchmarking framework](https://github.com/donfelohke/WARENA/pull/99): **merged**.
+- [#107 — PAPSS, GNU Taler, GNUnet and XR updates](https://github.com/donfelohke/WARENA/pull/107): **merged**.
+- [#108 — GNU engineering and maintainer standards](https://github.com/donfelohke/WARENA/pull/108): **merged**.
+- [#98](https://github.com/donfelohke/WARENA/pull/98), [#100](https://github.com/donfelohke/WARENA/pull/100), [#101](https://github.com/donfelohke/WARENA/pull/101), [#103](https://github.com/donfelohke/WARENA/pull/103), [#104](https://github.com/donfelohke/WARENA/pull/104), [#105](https://github.com/donfelohke/WARENA/pull/105), and [#106](https://github.com/donfelohke/WARENA/pull/106): **closed, not merged**.
+- [#102 — evidence-led pull request template](https://github.com/donfelohke/WARENA/pull/102): **closed, not merged**. Do not assume the template change is on `main`.
+- [#110 — portfolio reconciliation and upstream status index](https://github.com/donfelohke/WARENA/pull/110): **closed, not merged**.
 
-**Merged WARENA records:** [#99](https://github.com/donfelohke/WARENA/pull/99), [#107](https://github.com/donfelohke/WARENA/pull/107) and [#108](https://github.com/donfelohke/WARENA/pull/108).  
-**Closed, not merged:** #102. If its PR template remains desirable, propose it afresh from current main rather than treating the closed branch as integrated.
+The current WARENA `main` already contains substantial specialist research including WGRP-001–004, the movement/compute atlas, KineKit architecture, OpenXR/OVXR research and Kenya payments research. These current files—not the closed PR branches—are the authoritative starting point for further work.
 
 ### IKAI
-- [#71 — NAKEBUSEN + WARENA convergence](https://github.com/donfelohke/Ikai/pull/71): draft; preserve the proposition as domain integration, not a merger, separate business or transaction channel.
+- [#75 — convergence research ported from current main](https://github.com/donfelohke/Ikai/pull/75): **merged** on 24 December 2026.
+- [#71 — earlier convergence branch](https://github.com/donfelohke/Ikai/pull/71): **closed, not merged**; its substantive changes were ported into #75.
+- [#74 — portfolio index routing](https://github.com/donfelohke/Ikai/pull/74): **closed, not merged**.
 
-### No open PRs in the current inventory
-At the initial inventory cut, the website, Gallery, NAKEBUSEN, founder profile and GENJE returned no open PRs. This reconciliation subsequently opened companion documentation PRs in those repositories; see the following register. The initial zero-PR observation is historical, not the current state.
+### Other specialist repositories
+- [Website #357](https://github.com/donfelohke/donfelohke.github.io/pull/357): **merged**.
+- [Gallery #50](https://github.com/donfelohke/Gallery/pull/50): **merged**.
+- [NAKEBUSEN #76](https://github.com/donfelohke/NAKEBUSEN/pull/76): **merged**.
+- [Founder profile #58](https://github.com/donfelohke/donfelohke/pull/58): **merged**.
+- [GENJE #77](https://github.com/donfelohke/Genje/pull/77): **merged**.
 
-## 5. Integration sequence and acceptance gates
+### Integration interpretation
 
-1. **Refresh shared baselines.** Recheck current `main`, branch divergence, changed files and source links before updating any PR. Do not force-push stale branches or overwrite main history.
-2. **Resolve WARENA roadmap first.** Correct #105's inventory and dependency model, then sequence #98–#106 by shared-file overlap and evidence dependency. Treat merged #99/#107/#108 as integrated baseline and #102 as closed-not-merged.
-3. **Review governance and audit together.** Review #100 and #101 as separate proposals with explicit overlap analysis. Do not adopt WARENA-00 without a distinct adoption decision.
-4. **Reconcile Corpus records.** Validate #214 chronology, #215 literature citations and #202 atlas schema/taxonomy against current specialist repositories.
-5. **Reconcile IKAI.** Review #71 against the updated WARENA runtime evidence and participant-authority requirements. Keep GENJE independent.
-6. **Run specialist documentation checks.** Verify every relative link, cross-repository target, source date, version claim, licence note and maturity label. Check structured data against its schema.
-7. **Review before merge.** Require a final diff inspection and available CI/documentation checks. A merge is not a deployment or qualification.
+A closed, unmerged PR is not an integrated change. Merged documentation is not proof of technical qualification. Current `main` is authoritative; branch history, PR title and review comments are not substitutes for checking the files that actually landed.
+
+## 5. Revised integration and research sequence
+
+1. **Current-main audit:** retain the zero-open-PR snapshot, then verify the current tree and CI state before making additional proposals.
+2. **WARENA upstream evidence:** reconcile the Guix 1.6.0 release state, exact Guile package revision, GNUnet component maturity, OpenXR conformance/runtime matrix and PAPSS November participant evidence in WARENA's specialist records.
+3. **Corpus synthesis:** keep #216 as the shared entry point, correct its historical PR register and route to specialist records rather than duplicating their full technical content.
+4. **GENJE research:** use ICKL and Dance Notation Bureau as specialist authorities for notation practice; keep robotics gesture authoring, video annotation and formal notation separate.
+5. **IKAI research:** tie OpenXR extension claims to actual runtime/extension availability and preserve participant authority, consent separation, revocation and non-sensing modes.
+6. **NAKEBUSEN and public surfaces:** preserve the existing customer-facing transaction boundary; do not add payment integrations or public claims based on infrastructure research.
+7. **Review and merge:** all new work should be focused, based on current `main`, source-linked and checked for link integrity. A merge does not authorise deployment or qualify hardware/software.
 
 ## 6. Explicit non-authorisations
 
