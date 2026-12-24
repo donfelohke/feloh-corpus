@@ -278,3 +278,35 @@ Integration record: [Research Atlas Reconciliation Register](research/RESEARCH-A
 - **Topic routing:** T-03 (Pan-Africanism and self-determination); T-14 (Africa Today / AU and RECs); T-15 (Kenya and East Africa / EAC); T-16 and T-36 (regional legal institutions and treaty accountability); T-17 (political economy, trade and distribution).
 - **Status:** RESEARCH / INITIAL COMPARATIVE BASELINE. The dossier does not rank the institutions or claim their mandates are fully implemented. It records the unresolved EAC population-source discrepancy and distinguishes CARICOM's four-state Enhanced Cooperation regime from Community-wide CSME arrangements.
 - **Next gates:** authenticate treaty/protocol texts and ratification tables; verify EAC trade-series denominator and baseline; reconcile population vintages; collect AU/STYIP and CARICOM implementation indicators; review EACJ/CCJ judgments and compliance; add independent scholarship and affected-community evidence.
+
+
+## 10. Systems, embodied computing and creative technology expansion · 24 December 2026
+
+This addition registers the 24 December cross-project synthesis and its specialist programme records. It does not imply that research is complete or that prototypes have been executed.
+
+| Programme | Specialist authority | Current record | Status / next gate |
+|---|---|---|---|
+| FELOH master systems and research synthesis | FELOH Corpus | [Master synthesis](FELOH-MASTER-SYSTEMS-AND-RESEARCH-SYNTHESIS-2026-12-24.md) | CROSS-PROJECT RESEARCH SYNTHESIS; maintain links and maturity distinctions |
+| Kinetography Lab | GENJE | [Kinetography Lab programme](https://github.com/donfelohke/Genje/blob/main/docs/KINETOGRAPHY-LAB-RESEARCH-PROGRAMME-2026-12-24.md) | RESEARCH; bibliography, practitioner evidence, tool identification, Movement IR and bottom-up market validation |
+| Movement IR and notation interoperability | GENJE | Existing Movement IR, Labanotation and interoperability records | RESEARCH; preserve notation/measurement/annotation/authorship distinctions; expert review before implementation |
+| Microsoft annotation suite identification | GENJE / WARENA technical review | Kinetography Lab programme §5 | UNRESOLVED PRODUCT IDENTITY; verify exact suite before comparative claims |
+| Reflective computing and spatial interfaces | IKAI | IKAI specialist index and RSI architecture | RESEARCH / WIP; privacy, participant authority and physical-mirror independence |
+| GNU Guix and sovereign computing | WARENA | WGRP-001–004 and qualification records | RESEARCH SPECIFICATIONS; authentication, inventory and execution gates remain separate |
+| OpenUSD, Omniverse and XR | WARENA | 24 December Omniverse/OpenUSD/XR addendum | RESEARCH ONLY; no installation, device test, procurement or deployment claim |
+| GNUnet and GNU Taler in African contexts | WARENA | Open networking/payment research | RESEARCH; verify African case studies, regulatory context and merchant economics |
+| MAVERIK historical revival | WARENA | [MAVERIK feasibility programme](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-MAVERIK-HISTORICAL-REVIVAL-AND-VR-MICROKERNEL-FEASIBILITY-2026-12-24.md) | HISTORICAL RESEARCH; prototype only after separate authorisation and feasibility gate |
+| XR / embodied spatial computing | WARENA, IKAI and GENJE within their respective boundaries | Cross-project synthesis and specialist records | RESEARCH; embodiment before immersion; no single runtime or data format presumed |
+
+### 10.1 Cross-project data architecture
+
+Movement and spatial research may share acquisition, representation, semantics, temporal models, storage, analysis, rendering and embodied practice layers. Preserve the difference between authored, observed, measured, inferred and generated artefacts. No shared data model may erase cultural context, rights, uncertainty or provenance.
+
+### 10.2 Market research rule
+
+Kinetography Lab TAM/SAM/SOM must be bottom-up by buyer segment, geography, budget owner, procurement cycle, existing spend and willingness to pay. No global creative-industry figure is accepted as a proxy. MVP remains a testable hypothesis, not an approved product launch.
+
+### 10.3 Change log
+
+| Date | Change |
+|---|---|
+| 2026-12-24 | Added cross-project systems, reflective computing, Kinetography Lab, movement interoperability, GNUnet/Taler, XR/OpenUSD/Omniverse and MAVERIK workstreams. Registered specialist programme records and explicit next gates. No implementation or deployment claims added. |
