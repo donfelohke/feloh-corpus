@@ -190,3 +190,12 @@ These sources do not constitute a completed literature review. Their scope and l
 | 5 — Synthesis | Write findings, disagreements, risks and future questions | Reviewable synthesis with limitations |
 
 **Current maturity:** RESEARCH / PROGRAMME ARCHITECTURE. No completed global census, exhaustive bibliography, fieldwork, institutional endorsement or operational network is claimed.
+
+
+## 2026-12-24 — Not Yet Uhuru and sovereignty research integration
+
+The programme now cross-references [Not Yet Uhuru — Independence, Liberation and Sovereignty](research/NOT-YET-UHURU-INDEPENDENCE-LIBERATION-SOVEREIGNTY-DOSSIER-2026-12-24.md). It treats the phrase as a historically situated Kenyan political-literary lens and a comparative research question, not as a universal diagnosis. The dossier distinguishes independence, liberation, sovereignty, self-determination, popular sovereignty, economic autonomy, knowledge sovereignty and technological sovereignty.
+
+It connects to the existing Harambee C-19 case study while preserving the distinction between voluntary collective self-help, public responsibility, patronage and state obligations. It also cross-references African self-naming and philosophical traditions without conflating solidarity with achieved sovereignty.
+
+The African Union Constitutive Act is a primary institutional source for the Union's stated objectives concerning unity, solidarity, sovereignty, integration, peace and governance: https://www.au.int/en/constitutive-act. These stated objectives are not evidence by themselves that the objectives have been achieved. Status remains RESEARCH / INITIAL DOSSIER.
