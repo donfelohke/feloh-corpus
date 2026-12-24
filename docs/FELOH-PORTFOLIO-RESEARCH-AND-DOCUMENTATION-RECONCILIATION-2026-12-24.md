@@ -17,7 +17,7 @@ This update consolidates the portfolio's current cross-domain evidence and corre
 4. **PAPSS–PesaLink:** a public partnership announcement establishes a Kenyan technical-connectivity initiative, not proof of universal participant enablement, transaction scale, finality, lower customer cost or live use by every institution named in network totals.
 5. **OpenXR / Monado:** OpenXR 1.1.65 adds ratified spatial extensions and a detailed hand-tracking permission string. Monado's 22 December development changelog shows active runtime work. Neither source establishes target-device compatibility or a qualified WARENA/IKAI system.
 6. **Movement tooling:** notation, annotation, observation, motion capture, pose estimation, kinematics, choreography and interpretation remain distinct record classes. A robotics gesture editor or generic video annotator must not be represented as a complete Kinetography/Labanotation authoring system.
-7. **Portfolio integration:** the current documentation set is substantial, but several open pull requests are based on branches that have diverged from current `main`. The correct next step is controlled integration from current baselines—not blanket merging.
+7. **Portfolio integration:** several proposals were divergent during the earlier review cycle. The refreshed 24 December 11:18 EAT GitHub endpoint check recorded zero open PRs across the eight owned repositories. Closed-but-unmerged proposals remain excluded from `main`; any wanted content must be re-proposed from the current baseline.
 
 ## 2. Source-backed research updates
 
@@ -32,7 +32,7 @@ This update consolidates the portfolio's current cross-domain evidence and corre
 - Keep Guix as WARENA's reference foundation by architectural decision, not as an assertion of completed deployment.
 - Preserve an explicit candidate commit, authenticated channel history, signer trust, substitute policy and anti-rollback checks before accepting a source baseline.
 - Do not update the WARENA stack register to say "Guix 1.6.0 released" without a final upstream release artefact.
-- Treat Guile 3.0.12 as an upstream version observation; Guix package availability remains a separate, revision-specific fact.
+- Do not present Guile 3.0.12 as the verified latest upstream release. The latest upstream version was not established in this review; any version claim requires a dated primary-source archive check. Guix package availability remains a separate, revision-specific fact.
 
 **Sources**
 - [Guix 1.6.0 release-team freeze announcement, 4 October 2026](https://www.mail-archive.com/guix-devel%40gnu.org/msg76332.html)
