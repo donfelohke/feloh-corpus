@@ -80,6 +80,7 @@ All links above refer to review records unless explicitly stated otherwise. The 
 - [AES Confederation, Sovereignty and Regional Integration Research Dossier (2026-12-12)](AES-CONFEDERATION-RESEARCH-DOSSIER-2026-12-12.md) — evidence-led study of treaty and ratification, institutions, ECOWAS/WAEMU relations, security, governance, economic sovereignty and public outcomes. RESEARCH / INITIAL EVIDENCE SYNTHESIS; not an endorsement or performance verdict.
 
 - [FELOH Research & Documentation Programme Master](FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md) — twelve research domains, Kenya Decolonisation Dossier, comprador/elite analysis, methodology, priorities and principles. **RESEARCH / PROGRAMME ARCHITECTURE.**
+- [C-19 — Harambee: Kenyan Collective Self-Help, Solidarity and the Politics of Development](research/BLACK-INTERNATIONAL-SOLIDARITY-C19-HARAMBEE-KENYAN-COLLECTIVE-SELF-HELP-2026-12-24.md) — source-bounded Kenya case study linked to Black International Solidarity and Kenya decolonisation; separates mutual aid, public responsibility, patronage and coercion. **RESEARCH / INITIAL SYNTHESIS; not a completed regional history.**
 - [Master Research Programme Register](MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md) — domain status, existing documentation map, open leads and execution priorities.
 - [Research programme update note](RESEARCH-PROGRAMME-UPDATE-2026-12-06.md) — what changed / what did not.
 - [Master Topic Register](MASTER-TOPIC-REGISTER.md) — detailed topic inventory linked to the programme.
