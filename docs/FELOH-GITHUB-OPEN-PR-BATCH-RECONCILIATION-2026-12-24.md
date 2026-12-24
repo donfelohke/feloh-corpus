@@ -139,3 +139,30 @@ The verified portfolio queue is now **23 open PRs** at this follow-up: the initi
 - **IKAI #71 / #72:** both touch IKAI documentation entry points. Keep the NAKEBUSEN + WARENA convergence proposition separate from the optional OpenXR/participant-authority addendum.
 
 These are file-overlap warnings, not evidence of actual merge conflicts. Fetch current diffs and compare after each merge. All four PRs were returned as mergeable in their individual fetch at this audit, but branch freshness and CI/review status still require inspection.
+
+
+## 9. Live portfolio refresh · 24 December 2026, 05:53 UTC
+
+A direct refresh across all eight owned repositories returned **28 open PRs**:
+
+| Repository | Open PRs | Current mergeability snapshot |
+|---|---:|---|
+| WARENA | 10 | 3 reported mergeable; 7 not mergeable |
+| IKAI | 3 | 2 reported mergeable; 1 not mergeable |
+| GENJE | 3 | 1 reported mergeable; 2 not mergeable |
+| NAKEBUSEN | 2 | 2 reported mergeable |
+| FELOH Corpus | 5 | 2 reported mergeable; 3 not mergeable |
+| Gallery | 2 | 2 reported mergeable |
+| Public website | 1 | 1 reported mergeable |
+| Founder profile | 2 | 2 reported mergeable |
+| **Total** | **28** | **15 reported mergeable; 13 not mergeable** |
+
+Three PRs from the earlier snapshot are now confirmed merged:
+- WARENA #108 — GNU engineering and maintainer standards (merge commit `a42d6ebff6c3e505191925cf9fadc3546208ef31`).
+- GENJE #75 — Free Culture and live-coding practice (merge commit `c4ff756180acfb26d32785311dd774e876d11793`).
+- FELOH Corpus #208 — Free Culture / LibreSource research map (merge commit `e238bf0e34e7653a30eefb6fb0fd2748f0f31bdd`).
+
+NAKEBUSEN PR #74 was opened to state explicitly that WARENA payment research does not authorise checkout or service changes; it is documentation-only.
+
+The mergeability column is GitHub's point-in-time metadata, not a substitute for review, checks, conflict resolution, source verification or owner approval. The 28-PR inventory is a snapshot, not a merge instruction. No merge or deployment is authorised by this register.
+
