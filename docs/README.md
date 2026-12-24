@@ -55,7 +55,7 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 - [WARENA #108 — GNU engineering and maintainer standards](https://github.com/donfelohke/WARENA/pull/108) — GNU Coding Standards and maintainer guidance mapped to WARENA's existing controls; adopt selectively by reference.
 - [IKAI #72 — OpenXR and participant authority](https://github.com/donfelohke/Ikai/pull/72) — hand-tracking permission semantics remain distinct from informed consent and participant governance.
 - [GENJE #74 — Microsoft LabanotationSuite and movement tools](https://github.com/donfelohke/Genje/pull/74) — identifies the robotics-oriented Microsoft tool and compares annotation/notation tools; GENJE retains movement authorship.
-- [GENJE #75 — Free Culture and live-coding practice](https://github.com/donfelohke/Genje/pull/75) — closed in favour of the shared FELOH rights/culture consolidation; do not cite it as an open or merged change.
+- [GENJE #75 — Free Culture and live-coding practice](https://github.com/donfelohke/Genje/pull/75) — merged; canonical practice crosswalk: [GENJE Free Culture and Live-Coding Practice](https://github.com/donfelohke/Genje/blob/main/docs/GENJE-FREE-CULTURE-AND-LIVE-CODING-PRACTICE-2026-12-24.md).
 
 All links above refer to review records unless explicitly stated otherwise. The Corpus index routes the work; it does not certify the specialist PRs or imply merge/deployment.
 
