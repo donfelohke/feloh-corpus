@@ -349,3 +349,16 @@ These are review branches, not merged or deployed work. Review each specialist r
 ## Portfolio research and documentation reconciliation · 24 December 2026
 
 - [FELOH Portfolio — Research and Documentation Reconciliation](FELOH-PORTFOLIO-RESEARCH-AND-DOCUMENTATION-RECONCILIATION-2026-12-24.md) — source-backed cross-project evidence update, eight-repository ownership map, current PR inventory, maturity boundaries and dependency-ordered integration gates. Documentation/research only; specialist repositories remain authoritative.
+
+
+## Research integration from current main · 24 December 2026
+
+- [Before Africa research evidence update](research/BEFORE-AFRICA-RESEARCH-EVIDENCE-UPDATE-2026-12-24.md) — selective regional literature update with geographic, linguistic, chronological and methodological limits.
+- [FELOH Working Notes 2026](FELOH-WORKING-NOTES-2026.md) — dated institutional chronology and decision register; source coverage gaps remain explicit.
+- [Technology and Systems Atlas](TECHNOLOGY-AND-SYSTEMS-ATLAS-2026-12-24.md) — proposed function-first shared taxonomy; specialist repositories remain authoritative.
+- [Technology Atlas reconciliation and upstream evidence](TECHNOLOGY-ATLAS-RECONCILIATION-AND-UPSTREAM-EVIDENCE-2026-12-24.md) — evidence provenance, version observations and specialist alignment.
+- [Technology Atlas data](../data/technology-atlas.yml) · [JSON Schema](../schemas/technology-atlas.schema.json) — structured records and validation contract; adoption remains pending review.
+
+The files above port the unique substantive additions from the earlier Before Africa, working-notes and Technology Atlas branches onto the current main baseline. Shared README/index edits are reconciled here; the earlier diverged branches are not force-pushed.
+
+- [FELOH Portfolio — Research and Documentation Reconciliation](FELOH-PORTFOLIO-RESEARCH-AND-DOCUMENTATION-RECONCILIATION-2026-12-24.md) — cross-project source evidence, authority map, current integration register and non-authorisations.

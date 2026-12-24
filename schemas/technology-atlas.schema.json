@@ -1,0 +1,277 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/donfelohke/feloh-corpus/blob/main/schemas/technology-atlas.schema.json",
+  "title": "FELOH Technology Atlas",
+  "type": "object",
+  "required": [
+    "atlas_id",
+    "title",
+    "version",
+    "updated",
+    "status",
+    "authority",
+    "function_groups",
+    "status_vocabularies",
+    "record_fields",
+    "records"
+  ],
+  "properties": {
+    "atlas_id": {
+      "const": "FELOH-TECH-ATLAS-001"
+    },
+    "title": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "updated": {
+      "type": "string",
+      "format": "date"
+    },
+    "status": {
+      "type": "string"
+    },
+    "authority": {
+      "type": "object"
+    },
+    "principles": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "function_groups": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "status_vocabularies": {
+      "type": "object"
+    },
+    "record_fields": {
+      "type": "object"
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "function_group",
+          "primary_function",
+          "pursuit_owner",
+          "technology_type",
+          "adoption_status",
+          "maturity",
+          "upstream_url",
+          "license",
+          "evidence_date",
+          "evidence_status",
+          "alternatives",
+          "notes"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z]+-[0-9]{3}$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "function_group": {
+            "type": "string",
+            "enum": [
+              "system-foundation",
+              "hardware-compute",
+              "desktop-graphics",
+              "software-development",
+              "build-toolchain",
+              "developer-environment",
+              "source-control-collaboration",
+              "isolation-virtualisation",
+              "storage-recovery",
+              "data-knowledge",
+              "networking-communication",
+              "security-trust",
+              "publishing-web",
+              "operations-automation",
+              "research-computation",
+              "spatial-robotics",
+              "local-ai-inference",
+              "audio-music-livecoding",
+              "audiovisual-creative",
+              "movement-choreography",
+              "live-communication",
+              "commerce-operations",
+              "documentation-provenance"
+            ]
+          },
+          "primary_function": {
+            "type": "string"
+          },
+          "pursuit_owner": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "FELOH",
+                "WARENA",
+                "NAKEBUSEN",
+                "IKAI",
+                "GENJE"
+              ]
+            },
+            "uniqueItems": true
+          },
+          "technology_type": {
+            "type": "string"
+          },
+          "adoption_status": {
+            "type": "string",
+            "enum": [
+              "reference",
+              "preferred-candidate",
+              "candidate",
+              "comparison",
+              "research",
+              "exception-path",
+              "preference",
+              "alternative",
+              "external-reference",
+              "policy",
+              "rejected",
+              "deferred",
+              "unknown"
+            ]
+          },
+          "maturity": {
+            "type": "string",
+            "enum": [
+              "concept",
+              "research",
+              "specified",
+              "implemented",
+              "built",
+              "prototype",
+              "qualified",
+              "live",
+              "deployed",
+              "unknown"
+            ]
+          },
+          "upstream_url": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "uri"
+          },
+          "license": {
+            "type": "string"
+          },
+          "evidence_date": {
+            "type": "string"
+          },
+          "evidence_status": {
+            "type": "string",
+            "enum": [
+              "UPSTREAM_VERIFIED",
+              "PARTIAL_UPSTREAM_CHECK",
+              "UPSTREAM_REPOSITORY_CHECKED",
+              "NOT_REVALIDATED",
+              "UNKNOWN",
+              "REFERENCE_HARDWARE_CONTEXT",
+              "ACCOUNT_CONNECTED_REPOSITORIES_AUDITED"
+            ]
+          },
+          "alternatives": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "notes": {
+            "type": "string"
+          },
+          "upstream_version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "release_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "evidence_sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "source_url",
+                "source_type",
+                "checked_date",
+                "supports"
+              ],
+              "properties": {
+                "source_url": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "source_type": {
+                  "type": "string"
+                },
+                "checked_date": {
+                  "type": "string",
+                  "format": "date"
+                },
+                "supports": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "secondary_functions": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "system-foundation",
+                "hardware-compute",
+                "desktop-graphics",
+                "software-development",
+                "build-toolchain",
+                "developer-environment",
+                "source-control-collaboration",
+                "isolation-virtualisation",
+                "storage-recovery",
+                "data-knowledge",
+                "networking-communication",
+                "security-trust",
+                "publishing-web",
+                "operations-automation",
+                "research-computation",
+                "spatial-robotics",
+                "local-ai-inference",
+                "audio-music-livecoding",
+                "audiovisual-creative",
+                "movement-choreography",
+                "live-communication",
+                "commerce-operations",
+                "documentation-provenance"
+              ]
+            },
+            "uniqueItems": true
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
