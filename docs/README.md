@@ -37,6 +37,10 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 - [FELOH GitHub Ecosystem Map](FELOH-GITHUB-ECOSYSTEM-MAP-2026-12-14.md) — eight owned repositories plus two external references, authority boundaries, change routing and polyrepo coordination rules.
 - [Repository Ownership and Dependency Audit · 21 December 2026](REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md) — authenticated ownership reconciliation, external repository verification, stale PR-reference disposition and link-attribution rules.
 
+## Master systems and research synthesis · 24 December 2026
+
+- [FELOH Master Systems, Research and Programme Synthesis](FELOH-MASTER-SYSTEMS-AND-RESEARCH-SYNTHESIS-2026-12-24.md) — cross-project architecture and research register covering WARENA sovereign computing/Guix/XR, GNUnet/Taler, IKAI reflective computing, GENJE/Kinetography Lab, movement data interoperability, Microsoft annotation-tool identification, XR and MAVERIK. Research synthesis; no unverified implementation, market-size or deployment claims.
+
 ## Spatial XR and reflective computing cross-project update · 14 December 2026
 
 - [Spatial XR and Reflective Computing Cross-Project Update](SPATIAL-XR-REFLECTIVE-COMPUTING-CROSS-PROJECT-UPDATE-2026-12-14.md) — routes specialist WARENA, IKAI and GENJE records; preserves project authority, evidence maturity, participant privacy, cultural provenance and the NAKEBUSEN transaction boundary. RESEARCH / CROSS-PROJECT SYNTHESIS.
