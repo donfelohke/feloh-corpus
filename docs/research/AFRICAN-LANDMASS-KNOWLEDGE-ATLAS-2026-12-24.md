@@ -287,3 +287,18 @@ Recover overlooked records. Preserve original names. Examine inherited narrative
 **Maintainer:** FELOH Corpus  
 **Status:** RESEARCH / MASTER PROGRAMME ARCHITECTURE AND INITIAL SOURCE MAP  
 **Limitations:** Not exhaustive; no claim of completed continent-wide research, full country coverage, universal consultation, source verification or new canonical topic IDs.
+
+
+## 2026-12-24 — Research integration: self-naming, philosophy and liberation
+
+The atlas now routes to three bounded research records:
+
+- [African Self-Naming and Historical Geography Register](AFRICAN-SELF-NAMING-AND-HISTORICAL-GEOGRAPHY-REGISTER-2026-12-24.md): endonyms, exonyms, historical toponyms, contested continental naming and evidence controls. This is an initial register, not an exhaustive inventory or settled etymology.
+- [African Philosophies and Intellectual Traditions Dossier](AFRICAN-PHILOSOPHIES-AND-INTELLECTUAL-TRADITIONS-DOSSIER-2026-12-24.md): primary texts, philosophical clusters, living traditions, translation and historiographical safeguards. Ptahhotep is treated with the distinction between traditional setting/attribution, Middle Kingdom composition and surviving manuscript evidence.
+- [Not Yet Uhuru — Independence, Liberation and Sovereignty](NOT-YET-UHURU-INDEPENDENCE-LIBERATION-SOVEREIGNTY-DOSSIER-2026-12-24.md): a comparative analytical lens across political, economic, knowledge, technological, cultural, ecological and international sovereignty.
+
+**Source update:** UNESCO announced completion of Volumes IX–XI of the General History of Africa on 17 October 2025; its Volume XI page was updated 16 March 2026. The programme should treat the 11-volume project as a core historiographical resource while still checking individual chapters and claims. See [UNESCO's completion announcement](https://www.unesco.org/en/articles/general-history-africa-unesco-completes-pioneering-historical-oeuvre-and-launches-new-educational) and [Volume XI: Global Africa Today](https://www.unesco.org/en/articles/general-history-africa-xi-global-africa-today).
+
+**Evidence note:** James P. Allen's Cambridge edition identifies the surviving Ptahhotep and Kagemni instructions as Middle Kingdom compositions preserved on Papyrus Prisse, despite their Old Kingdom literary settings. See [Cambridge University Press](https://www.cambridge.org/core/books/abs/middle-egyptian-literature/instructions-of-kagemnis-father-and-ptahhotep/A582F52AE87A4B0CB60D10B20FDF2C84) and [UCL Digital Egypt](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/ptahhotep.html).
+
+No new canonical T/D identifiers or practice domains are created. Status remains RESEARCH / INITIAL DOSSIERS; no claim of exhaustive coverage or completed literature review is made.
