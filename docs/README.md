@@ -330,3 +330,7 @@ These are review branches, not merged or deployed work. Review each specialist r
 
 - [Master Execution Register — current portfolio reconciliation](FELOH-MASTER-EXECUTION-REGISTER-2026-12-16.md#2026-12-24-portfolio-execution-refresh--post-merge-reconciliation) — 22 confirmed documentation/research/workflow merges, superseded template PR dispositions and ten remaining substantive drafts with explicit next gates.
 - [Open PR Batch Reconciliation](FELOH-GITHUB-OPEN-PR-BATCH-RECONCILIATION-2026-12-24.md) — historical snapshots plus the latest post-merge status.
+
+## Repository quality and maintenance · 24 December 2026
+
+- [FELOH GitHub Repository Quality Standard](FELOH-GITHUB-REPOSITORY-QUALITY-STANDARD-2026-12-24.md) — proposed quality floor and scorecard for the eight owned repositories, with repository-specific checks and evidence maturity. **PROPOSED; no portfolio-wide PASS or certification claimed.**
