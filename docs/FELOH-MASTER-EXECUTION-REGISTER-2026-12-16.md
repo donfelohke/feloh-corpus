@@ -473,3 +473,8 @@ The seven-PR queue recorded in the earlier snapshot is no longer current. Six PR
 
 Three additional documentation PRs were opened after the initial 16-PR search snapshot: FELOH Corpus #207 (free software/free culture research programme), founder profile #55 (selected research navigation), and public website #354 (research navigation in contributor documentation). The follow-up inventory is 19 open PRs at the time of this update. Initial Corpus PR #205 was closed as superseded by clean-base replacement #207. WARENA #105 was also updated to include #106. A subsequent broad search returned 18; direct fetch confirmed profile #55 remained open. Refresh live PR states, head/base SHAs, checks and review threads before any merge decision. No PR merge, deployment or product release is claimed.
 
+
+
+## 2026-12-24 additional evidence PRs
+
+A subsequent search identified Corpus #206 (cross-domain evidence update), GENJE #74 (Microsoft LabanotationSuite/tooling), WARENA #107 (PAPSS/Taler/GNUnet and XR), and IKAI #72 (OpenXR participant authority). These bring the known open queue to 23 after direct confirmation of profile #55. See the [PR batch reconciliation](FELOH-GITHUB-OPEN-PR-BATCH-RECONCILIATION-2026-12-24.md). The new PRs are source/documentation work; none demonstrates integration, deployment or participant testing.
