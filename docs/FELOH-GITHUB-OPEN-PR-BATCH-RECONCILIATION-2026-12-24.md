@@ -104,11 +104,11 @@ After the initial 16-PR search snapshot, three additional documentation PRs were
 
 | Repository | PR | Subject | State at follow-up |
 |---|---:|---|---|
-| FELOH Corpus | [#205](https://github.com/donfelohke/feloh-corpus/pull/205) | Free Software / Free Culture programme and PR batch reconciliation | OPEN |
+| FELOH Corpus | [#207](https://github.com/donfelohke/feloh-corpus/pull/207) | Free Software / Free Culture research programme | OPEN |
 | Founder profile | [#55](https://github.com/donfelohke/donfelohke/pull/55) | Surface current FELOH systems and movement research | OPEN |
 | Public website | [#354](https://github.com/donfelohke/donfelohke.github.io/pull/354) | Add selected research navigation to website documentation | OPEN |
 
-The observed batch therefore contains **19 open PRs**: the original 16 plus these three follow-up documentation PRs. This count is a point-in-time search snapshot, not a statement that every PR is mergeable or approved. WARENA #105 was also updated to include the subsequently opened WARENA #106.
+The observed batch therefore contains **19 open PRs**: the original 16 plus three follow-up documentation PRs. The first Corpus attempt, #205, was closed as superseded by the clean-base replacement #207. This count is a point-in-time search snapshot, not a statement that every PR is mergeable or approved. WARENA #105 was also updated to include the subsequently opened WARENA #106.
 
 
 
