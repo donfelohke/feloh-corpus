@@ -241,3 +241,10 @@ The linked documents are proposed research/validation work. They do not claim th
 - Evidence intake: SRC-POPSOV-20261223-001–014 in [source-register.md](source-register.md); CLM-POPSOV-20261223-001–011 in [claim-register.md](claim-register.md).
 
 - [Regional Integration and Collective Sovereignty — Agenda 2063, Jumuiya and CARICOM](research/REGIONAL-INTEGRATION-COLLECTIVE-SOVEREIGNTY-AGENDA-2063-EAC-CARICOM-2026-12-23.md) — D-57 comparative institutional baseline with source and claim registers.
+
+
+## AU governance and peace-security research · 24 December 2026
+
+- [Johannesburg Declaration and AU–REC Governance Research](JOHANNESBURG-DECLARATION-AND-AU-RECS-GOVERNANCE-RESEARCH-2026-12-24.md) — 4th African Union Studies Annual Symposium; APRM/APSA/AGA and Continental Early Warning System baseline; peace financing, philanthropy, early action and Kenya/East Africa questions.
+- Evidence intake: SRC-AUSYM-20261224-001–003 in [source-register.md](source-register.md); CLM-AUSYM-20261224-001–004 in [claim-register.md](claim-register.md).
+- **Primary-source gap:** the announced Johannesburg Declaration has not been acquired. APRM's event report refers to a proposed Johannesburg Consensus Communiqué; equivalence and adoption status remain UNKNOWN.
