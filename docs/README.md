@@ -338,3 +338,8 @@ These are review branches, not merged or deployed work. Review each specialist r
 
 - [Master Execution Register — final current-state refresh](FELOH-MASTER-EXECUTION-REGISTER-2026-12-16.md#2026-12-24-final-follow-up--current-portfolio-state-after-canonical-link-and-quality-updates) — 26 merged documentation/research/workflow PRs and nine remaining substantive drafts.
 - [FELOH GitHub Repository Quality Standard](FELOH-GITHUB-REPOSITORY-QUALITY-STANDARD-2026-12-24.md) — proposed quality floor for all eight owned repositories; no portfolio-wide certification claimed.
+
+
+## Chronological working notes · 2026
+
+- [FELOH 2026 Working Notes Compendium](FELOH-WORKING-NOTES-2026.md) — dated research and governance chronology, programme decisions, cross-project links, evidence boundaries and unresolved archival coverage. This is an index/synthesis layer; specialist repositories remain authoritative. Current identified coverage is strongest from September–December 2026; earlier months are not fabricated.
