@@ -339,3 +339,8 @@ These are review branches, not merged or deployed work. Review each specialist r
 
 - [Master Execution Register — final current-state refresh](FELOH-MASTER-EXECUTION-REGISTER-2026-12-16.md#2026-12-24-final-follow-up--current-portfolio-state-after-canonical-link-and-quality-updates) — 26 merged documentation/research/workflow PRs and nine remaining substantive drafts.
 - [FELOH GitHub Repository Quality Standard](FELOH-GITHUB-REPOSITORY-QUALITY-STANDARD-2026-12-24.md) — proposed quality floor for all eight owned repositories; no portfolio-wide certification claimed.
+
+
+## African Landmass Knowledge Atlas · 24 December 2026
+
+- [African Landmass Knowledge Atlas](research/AFRICAN-LANDMASS-KNOWLEDGE-ATLAS-2026-12-24.md) — continent-scale research architecture for geology, climate, water, biodiversity, human origins, languages, philosophy, civilisations, sciences, technologies, economies, cultures, colonial/global connections and contemporary futures. Includes geographic and conceptual boundaries, 24 discovery divisions, regional and chronological coverage, evidence controls, source gateways and 12 proposed work packages. **RESEARCH / MASTER PROGRAMME ARCHITECTURE; not exhaustive or completed research.**
