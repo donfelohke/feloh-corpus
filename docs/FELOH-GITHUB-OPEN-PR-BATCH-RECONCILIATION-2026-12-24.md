@@ -165,3 +165,15 @@ Three PRs from the earlier snapshot are now confirmed merged:
 NAKEBUSEN PR [#74](https://github.com/donfelohke/NAKEBUSEN/pull/74) was opened to state explicitly that WARENA payment research does not authorise checkout or service changes; it is documentation-only. FELOH Corpus PR [#209](https://github.com/donfelohke/feloh-corpus/pull/209) adds a dependency-ordered execution-register update and is included in the 29-PR total.
 
 The mergeability column is GitHub's point-in-time metadata, not a substitute for review, checks, conflict resolution, source verification or owner approval. The 29-PR inventory is a snapshot, not a merge instruction. No merge or deployment is authorised by this register.
+
+## 10. Final merge and open-queue refresh · 24 December 2026
+
+The latest authenticated reconciliation supersedes the earlier 05:54 UTC 29-PR snapshot. Since that snapshot, the following 22 documentation/research/workflow PRs were confirmed merged: FELOH Corpus #206, #207, #208, #210; WARENA #99, #107, #108, #109; NAKEBUSEN #74, #75; IKAI #72, #73; GENJE #72, #74, #75, #76; public website #354, #355; Gallery #48, #49; founder profile #55, #56.
+
+Seven older evidence-led template PRs were closed without merging after clean-base replacements landed: Corpus #203, WARENA #102, NAKEBUSEN #73, GENJE #73, IKAI #70, Gallery #47 and profile #54.
+
+Ten substantive PRs remain open as drafts and currently report not mergeable against the updated main branches: WARENA #98, #100, #101, #103, #104, #105, #106; IKAI #71; FELOH Corpus #202, #204. Their branch freshness, overlapping README/index changes and source evidence require reconciliation. Do not force-merge. Corpus #209 is a stale execution-register branch and is superseded by the current refresh.
+
+The portfolio now has clean-base evidence-led PR templates in all eight owned repositories. The public website's pre-existing template was updated rather than duplicated. Relevant configured validation workflows passed for the merged template and research PRs; the founder profile template had no workflow run configured. This is not deployment, production validation or project capability evidence.
+
+See the current [Master Execution Register](FELOH-MASTER-EXECUTION-REGISTER-2026-12-16.md) for the dated per-PR dispositions. Historical 05:54 UTC counts remain as snapshots and are not current totals.
