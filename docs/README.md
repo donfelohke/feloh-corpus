@@ -40,7 +40,7 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 ## Software and cultural freedom · 24 December 2026
 
 - [FELOH Free Software, Free Culture and Libre Infrastructure Research Programme](FELOH-FREE-SOFTWARE-FREE-CULTURE-AND-LIBRE-INFRASTRUCTURE-RESEARCH-PROGRAMME-2026-12-24.md) — FSF/FSFE campaigns, GNU freedoms and GPL family, GNU Coding Standards and maintainer practice, Free Culture, Creative Commons, Algorave/TOPLAP and historical LibreSource. Includes a proposed charter and African application work packages. RESEARCH / CHARTER PROPOSED; no licence adoption or campaign launch.
-- [FELOH GitHub Open PR Batch Reconciliation](FELOH-GITHUB-OPEN-PR-BATCH-RECONCILIATION-2026-12-24.md) — 19 open PRs across the portfolio at the follow-up snapshot, grouped by dependency and overlap with a proposed review sequence. READ-ONLY SNAPSHOT; no merge approval.
+- [FELOH GitHub Open PR Batch Reconciliation](FELOH-GITHUB-OPEN-PR-BATCH-RECONCILIATION-2026-12-24.md) — 23 known open PRs across the portfolio at the latest follow-up snapshot, grouped by dependency and overlap with a proposed review sequence. READ-ONLY SNAPSHOT; no merge approval.
 
 ## Master systems and research synthesis · 24 December 2026
 
