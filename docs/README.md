@@ -11,6 +11,8 @@
 **Purpose:** a concise entry point to the shared constitution, programme status, evidence rules and specialist work. This page is navigation, not a second canonical source.
 
 ## Public copy and editorial governance · 23 December 2026
+- [Software Freedom, Free Culture, GNU Standards and Algorithmic Performance](SOFTWARE-FREEDOM-FSF-GNU-CULTURE-AND-ALGORAVE-2026-12-24.md) — current FSF campaign map, GNU Coding Standards, rights by work type, data governance and GENJE livecoding/Algorave boundaries.
+- [Global Monetary Order, African Sovereignty and the Politics of Digital Infrastructure](GLOBAL-MONETARY-ORDER-AFRICAN-SOVEREIGNTY-AND-TECHNOFEUDALISM-2026-12-24.md) — claim-led analysis of dollar functions, petrodollar history, BRICS payment proposals, sanctions, multilateralism and contested technofeudalism.
 
 - [FELOH Public Copy & Editorial Standard](FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — shared editorial voice, Show Don't Tell, maturity labels, practice-specific copy rules, accessibility, search and publication checks.
 - [Public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/pull/353) — implementation hierarchy and acceptance criteria for the website.
