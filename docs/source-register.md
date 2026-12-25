@@ -806,3 +806,80 @@ These records support the integrated research update [Kenya & Africa — Power, 
 | SRC-POPSOV-20261223-013 | Associated Press, Burkina Faso's first gold refinery, 29 Sep 2026. https://apnews.com/article/f39f714232e1784bb5051cdf44f0b992 | Independent reporting on refinery inauguration and context | Not an operational, financial or environmental audit |
 | SRC-POPSOV-20261223-014 | Capital FM, Linda Mwananchi nomination-rules certification, 22 Dec 2026. https://capitalfm.africa/iebc-certifies-linda-mwananchi-movements-nomination-rules-ahead-of-2027-elections/ | Secondary reporting on compliance certificate | Obtain certificate and direct IEBC/Registrar records |
 
+
+
+## Epistemic sovereignty and colonial knowledge hierarchies — 25 December 2026
+
+These records support the initial D-60 synthesis [Epistemic Sovereignty: Colonial Knowledge Hierarchies, African Intellectual Traditions and Scientific Authority](EPISTEMIC-SOVEREIGNTY-COLONIAL-KNOWLEDGE-HIERARCHIES-AFRICAN-INTELLECTUAL-TRADITIONS-2026-12-25.md). Screening levels are stated per source; a source record is not proof that every underlying argument has been independently validated.
+
+### SRC-EPI-20261225-001 — Quijano, “Coloniality of Power and Eurocentrism in Latin America”
+- **Date:** 2000.
+- **Type:** Peer-reviewed theoretical article, *International Sociology*, 15(2), 215–232.
+- **URL:** https://doi.org/10.1177/0268580900015002005
+- **Use:** Theoretical foundation for examining how colonial relations and Eurocentric rationality may persist beyond formal colonial administration.
+- **Limitations:** The article is grounded in Latin American history. Application to African contexts requires independent regional evidence; it is not an Africa-specific empirical study.
+- **Review status:** Bibliographic and abstract-level screening.
+
+### SRC-EPI-20261225-002 — Linda Tuhiwai Smith, *Decolonizing Methodologies: Research and Indigenous Peoples*, 3rd edition
+- **Date:** 2021 (third-edition publication details vary by regional imprint; verify the edition in the consulted copy).
+- **Type:** Scholarly monograph, Bloomsbury Academic.
+- **URL:** https://www.bloomsbury.com/us/decolonizing-methodologies-9781350346086/
+- **Use:** Research methodology, imperialism in knowledge disciplines, indigenous research agendas, research authority and community-centred methods.
+- **Limitations:** Māori and wider Indigenous contexts inform the book; African applications require locally grounded adaptation and cannot be assumed equivalent.
+- **Review status:** Publisher metadata and contents screened; full-text chapter-level review pending.
+
+### SRC-EPI-20261225-003 — “Bibliometric Analysis and Systematic Review of Indigenous Knowledge from a Comparative African Perspective: 1990–2020”
+- **Date:** 2022.
+- **Type:** Peer-reviewed systematic and bibliometric review, *Land*, 11(8), 1167.
+- **URL:** https://doi.org/10.3390/land11081167
+- **Use:** African research coverage, publication patterns and the authors' assessment of gaps in African-centred knowledge production.
+- **Limitations:** Bibliometric coverage depends on databases, search terms, language and inclusion criteria; it does not measure all community knowledge or prove that African authorship is absent across all fields.
+- **Review status:** Abstract and article metadata screened; methods, dataset and supplementary material review pending.
+
+### SRC-EPI-20261225-004 — UNESCO LINKS, “Knowledge transmission”
+- **Date:** Page last updated 6 July 2023.
+- **Type:** UNESCO programme guidance.
+- **URL:** https://www.unesco.org/en/links/transmission
+- **Use:** Community-led research and documentation, intergenerational transmission, indigenous languages and protection of knowledge that communities may not wish to disclose publicly.
+- **Limitations:** Programme guidance does not independently establish the outcomes of every UNESCO or partner project.
+- **Review status:** Official page screened.
+
+### SRC-EPI-20261225-005 — IPBES, “Approach to recognizing and working with Indigenous and local knowledge”
+- **Date:** Adopted as Annex II to IPBES-5/1 in 2017.
+- **Type:** Intergovernmental methodological guidance.
+- **URL:** https://www.ipbes.net/sites/default/files/downloads/IPBES-4-7_EN.pdf
+- **Use:** Definitions and principles for participation, context-specific knowledge, consent, reciprocity, capacity-building and respect for rights.
+- **Limitations:** IPBES guidance is designed for its own assessment processes; national legal obligations and community protocols may differ.
+- **Review status:** Official document search result and text screened; full annex review pending.
+
+### SRC-EPI-20261225-006 — Kenya, Protection of Traditional Knowledge and Cultural Expressions Act, 2016 (Act No. 33 of 2016)
+- **Date:** 2016.
+- **Type:** Kenyan statute reproduced in WIPO Lex.
+- **URL:** https://www.wipo.int/wipolex/en/legislation/details/16294
+- **Use:** Sections 6–11 on protection criteria, voluntary registration, prior informed consent, holder rights, authorisation, prevention of exploitation and acknowledgement.
+- **Limitations:** WIPO Lex provides an accessible legislative record; current amendments, subsidiary rules, case law, county implementation and legal interpretation require separate verification against current Kenyan legal sources.
+- **Review status:** Statutory text screened at relevant sections.
+
+### SRC-EPI-20261225-007 — WIPO Treaty on Intellectual Property, Genetic Resources and Associated Traditional Knowledge
+- **Date:** Adopted 24 May 2024.
+- **Type:** International treaty and official WIPO treaty record.
+- **URL:** https://www.wipo.int/en/web/treaties/ip/gratk/index
+- **Use:** Treaty framework for patent disclosure when claimed inventions are materially/directly based on genetic resources and/or associated traditional knowledge; treaty entry into force is subject to its ratification/accession threshold.
+- **Limitations:** Adoption is not entry into force, national implementation or a complete remedy for misappropriation. Current contracting-party status must be checked before making a status claim.
+- **Review status:** Official treaty page and summary screened.
+
+### SRC-EPI-20261225-008 — WHO, *Global Traditional Medicine Strategy 2025–2034*
+- **Date:** 30 October 2025.
+- **Type:** World Health Assembly-adopted global health strategy.
+- **URL:** https://www.who.int/publications/i/item/9789240113176
+- **Use:** Global policy framework covering evidence, safety, regulation, health-system integration and cross-sectoral value.
+- **Limitations:** A global strategy does not establish the safety, efficacy, regulation or implementation status of any particular practice or national health system.
+- **Review status:** Official publication page screened.
+
+### SRC-EPI-20261225-009 — WHO, *Global research priorities and agenda for traditional, complementary and integrative medicine 2025–2034*
+- **Date:** 16 September 2026.
+- **Type:** WHO research-priority publication.
+- **URL:** https://www.who.int/publications/i/item/9789240124738
+- **Use:** Research-priority framework and WHO's reported estimate that traditional, complementary and integrative medicine receives less than 1% of global health research funding.
+- **Limitations:** The funding statement is global, not an Africa-specific estimate; detailed methods and underlying funding dataset require review.
+- **Review status:** Official publication page screened.
