@@ -240,3 +240,14 @@ Only after that pass should file-creation PRs be proposed. Prefer correcting nav
 **Closing rule:** Audit the evidence, not the impression. Improve existing authority before creating another document. Preserve provenance.
 
 **ROOTED · SOVEREIGN · OPEN**
+
+
+## 10. Live index recheck · 26 December 2026
+
+A fresh read of `docs/README.md` on `main` in all eight owned repositories supersedes part of the initial index-level findings:
+
+- **GAP-001 is resolved at the documentation-index layer.** PR #353 is merged (merge commit `f19bb7038e25b9de7a663e985b9c540d3b8b246d`), and zero of the eight current `docs/README.md` files contain a `/pull/353` link. The earlier observation is retained as historical provenance. This does not prove that no other file links to a PR; a recursive link audit remains open.
+- **GAP-004 is confirmed more narrowly.** The current indexes contain empty or orphaned section headings in WARENA (`XR and reflective spatial computing`), GENJE (`Spatial movement and reflective computing`) and IKAI (`Ecosystem`). Remove or populate these headings only after checking the relevant current documents. Do not classify document-title H1 headings as empty sections.
+- All eight repositories still have a `docs/README.md` index. The present pass remains an index-level audit, not a full recursive documentation, source, code, workflow or operations audit.
+
+The current open PR inventory is eight: Corpus #220, #222, #224, #225, #226, #227, #228 and IKAI #79. IKAI #80 has merged. PR #353 has merged. These counts are a dated snapshot and must be re-fetched before integration decisions.
