@@ -7,7 +7,7 @@
 
 ## Executive proposition
 
-The question raised by Lana Nusseibeh's CNBC Africa article, “The UN must be a partner in Africa's ambitions” (24 December 2026), is larger than whether the United Nations should improve its development cooperation with African countries. It concerns the distribution of authority in the international system: who sets priorities, who writes rules, who finances implementation, who controls knowledge and technology, and who is accountable for outcomes.
+The question raised by Lana Nusseibeh's CNBC Africa article, “The UN must be a partner in Africa's ambitions” (25 December 2026), is larger than whether the United Nations should improve its development cooperation with African countries. It concerns the distribution of authority in the international system: who sets priorities, who writes rules, who finances implementation, who controls knowledge and technology, and who is accountable for outcomes.
 
 A credible partnership must move beyond consultation and declarations. It should strengthen African capacity to coordinate, negotiate, finance, research, produce and evaluate its own priorities while enabling fair and effective cooperation with international institutions.
 
