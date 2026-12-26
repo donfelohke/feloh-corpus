@@ -449,3 +449,18 @@ The following research records extend existing canonical topics; they do not cre
 - **T-03 / T-14 / T-15 / T-17:** [Not Yet Uhuru — Independence, Liberation and Sovereignty](research/NOT-YET-UHURU-INDEPENDENCE-LIBERATION-SOVEREIGNTY-DOSSIER-2026-12-24.md) — formal independence, popular sovereignty, economic and technological autonomy, knowledge and ecological governance.
 
 These records route through existing topic authorities and the 77-heading Expanded Cross-Disciplinary Subject Atlas. Their work-package labels are local navigation labels, not canonical dossier IDs. Status: RESEARCH / INITIAL DOSSIERS; coverage and claim-level verification remain outstanding.
+
+
+## 2026-12-26 — African Union institutional capacity and productive transformation
+
+The [African Union Institutional Capacity dossier](research/AFRICAN-UNION-INSTITUTIONAL-CAPACITY-KNOWLEDGE-FINANCING-YOUTH-INDUSTRIALISATION-2026-12-26.md) extends existing topic authorities; it creates **no new T- or D-identifiers**.
+
+- **T-03 / T-14:** Pan-Africanism, continental institutions, AU financing, Agenda 2063 and institutional reform.
+- **T-02 / T-04:** African intellectual traditions, research sovereignty, African-language publishing and knowledge governance.
+- **T-14 / T-15:** AU/REC implementation, Pan-African University, cross-border research and youth cooperation, with Kenya/East Africa as a country and regional evidence layer.
+- **T-17:** public finance, development finance, AfCFTA, industrialisation, regional value chains and productive capacity.
+- **T-22 / T-25:** computing, digital infrastructure and technology capabilities only where sector-specific evidence supports inclusion.
+- **Canonical evidence:** SRC-AUIC-20261226-001–009; CLM-AUIC-20261226-001–008.
+- **Status:** RESEARCH / SOURCE-BOUNDED INSTITUTIONAL DESIGN. Existing mandates and official announcements are distinguished from actual financing, operational delivery and proposals. AESTIF capitalisation, audited AU financing, youth-facility inventory and industrial outcomes remain open research gates.
+
+The proposed endowment, youth facility and intellectual cooperation network are design options, not existing AU institutions or adopted policy. See the dossier for evidence limitations and priority primary-document requests.
