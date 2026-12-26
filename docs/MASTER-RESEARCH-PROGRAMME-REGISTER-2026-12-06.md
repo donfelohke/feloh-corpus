@@ -341,3 +341,19 @@ See [FELOH GitHub Open PR Batch Reconciliation](FELOH-GITHUB-OPEN-PR-BATCH-RECON
 | African Landmass Knowledge Atlas | [Master atlas dossier](research/AFRICAN-LANDMASS-KNOWLEDGE-ATLAS-2026-12-24.md); Corpus governs shared taxonomy and provenance; specialist records remain authoritative | RESEARCH / MASTER PROGRAMME ARCHITECTURE | Reconcile its 24 local divisions against T-01–T-48 and the 77-heading subject atlas; build geographic, island, historical-region, language/endonym and chronology indexes; then execute AL-01–AL-12 work packages with claim-level sources |
 
 **Boundary:** no new canonical topic or dossier IDs; the diaspora and global networks are linked but not conflated with the landmass. This programme is not an exhaustive inventory, completed literature review or verified continent-wide dataset. Presence in the register does not imply research completion.
+
+
+## Epistemic sovereignty and colonial knowledge hierarchies · 25 December 2026
+
+The [D-60 Epistemic Sovereignty dossier](EPISTEMIC-SOVEREIGNTY-COLONIAL-KNOWLEDGE-HIERARCHIES-AFRICAN-INTELLECTUAL-TRADITIONS-2026-12-25.md) extends existing programme domains; it creates no new topic or dossier identifier.
+
+- **I. History & Human Civilisation / T-01, T-02:** colonial knowledge institutions, archives, scientific collections, African civilisations and historical representation.
+- **III. Philosophy & Intellectual History / T-07:** coloniality of knowledge, epistemic injustice, African philosophies and scientific authority.
+- **VIII. Colonialism, Imperialism & Liberation / T-03:** epistemic domination, research extraction, intellectual liberation and self-determination.
+- **IV / T-18 / T-19:** education, language policy, oral knowledge transmission and intellectual authority.
+- **T-04 / T-20 / T-21:** African science and technology, medicine, agriculture, pastoralism and ecological knowledge.
+- **T-15:** Kenya Constitution Article 11 and the Protection of Traditional Knowledge and Cultural Expressions Act, 2016; implementation remains unassessed.
+- **Sources and claims:** SRC-EPI-20261225-001–009 and CLM-EPI-20261225-001–010.
+- **Next gates:** full-text and methods review; country-specific colonial education and scientific-collection case studies; Kenyan statutory implementation research; community-led East African case studies; Africa-specific research funding and publication analysis.
+
+**Status:** RESEARCH / INITIAL SOURCE-BOUNDED SYNTHESIS. The existence of this dossier does not establish completion of any case study or implementation programme.

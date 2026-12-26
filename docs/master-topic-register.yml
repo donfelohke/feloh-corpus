@@ -2,7 +2,7 @@ schema_version: 2
 manifest_id: FELOH-MTR-2026-12-06
 title: "FELOH Master Topic Register"
 status: LIVE_INDEX
-updated: "2026-12-06"
+updated: "2026-12-25"
 authority:
   programme_master: "docs/FELOH-RESEARCH-AND-DOCUMENTATION-PROGRAMME-MASTER-2026-12-06.md"
   programme_register: "docs/MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md"

@@ -592,3 +592,79 @@ These claims are bounded to the source passages and records listed. They do not 
 - **Editorial status:** VERIFIED AS A DESCRIPTION OF THE UN HUMANITARIAN BRIEFING; underlying incident-level attribution remains subject to verification.
 - **Scope/limits:** This records what OCHA reported, not an independent adjudication of every incident or responsibility for individual attacks.
 - **Next check:** Acquire linked OHCHR incident reporting, humanitarian situation reports and corroborating field documentation.
+
+
+## Epistemic sovereignty and colonial knowledge hierarchies — 25 December 2026
+
+These claims are bounded to the sources and screening levels recorded below. They support the initial D-60 synthesis; they do not establish a complete history of colonial science or a continent-wide account of African knowledge systems.
+
+### CLM-EPI-20261225-001 — Quijano's coloniality framework
+- **Claim:** Aníbal Quijano's 2000 article analyses coloniality of power and Eurocentrism as structures whose influence can persist beyond formal colonial administration.
+- **Sources:** SRC-EPI-20261225-001.
+- **Editorial status:** VERIFIED AS AN ATTRIBUTED THEORETICAL ARGUMENT.
+- **Scope/limits:** The article's empirical and historical focus is Latin America. African applications are interpretive extensions requiring region-specific evidence.
+- **Next check:** Compare with African decolonial scholarship and bounded national case studies.
+
+### CLM-EPI-20261225-002 — Decolonising research methods
+- **Claim:** Linda Tuhiwai Smith's *Decolonizing Methodologies* examines the relationship between imperialism and research and argues for indigenous control over research agendas and methods.
+- **Sources:** SRC-EPI-20261225-002.
+- **Editorial status:** VERIFIED AT PUBLISHER-METADATA / CONTENTS LEVEL.
+- **Scope/limits:** Publisher metadata and contents establish the book's stated scope, not a full chapter-by-chapter assessment.
+- **Next check:** Review relevant chapters and record page-level support from the consulted edition.
+
+### CLM-EPI-20261225-003 — African indigenous-knowledge publication review
+- **Claim:** A 2022 systematic and bibliometric review examined African indigenous-knowledge research from 1990 to 2020 and reported gaps in the African narrative and concentration in selected research areas and regions.
+- **Sources:** SRC-EPI-20261225-003.
+- **Editorial status:** VERIFIED AT ABSTRACT / ARTICLE-METADATA LEVEL.
+- **Scope/limits:** Findings depend on the review's database coverage, search strategy, languages and inclusion criteria. They do not describe all African knowledge production.
+- **Next check:** Reproduce the search protocol and inspect supplementary data before using quantitative results.
+
+### CLM-EPI-20261225-004 — IPBES characterisation of indigenous and local knowledge
+- **Claim:** IPBES guidance characterises indigenous and local knowledge systems as diverse, dynamic and context-grounded; it recognises that many are empirically tested, applied, contested and validated through different means.
+- **Sources:** SRC-EPI-20261225-005.
+- **Editorial status:** VERIFIED IN OFFICIAL INTERGOVERNMENTAL GUIDANCE.
+- **Scope/limits:** The definition does not make every claim within every knowledge system empirically established, nor does it prescribe one universal validation method.
+- **Next check:** Review the full methodological annex and apply its principles to one bounded African case study.
+
+### CLM-EPI-20261225-005 — UNESCO community-led knowledge transmission
+- **Claim:** UNESCO's LINKS programme describes methodologies that place research and documentation in the hands of knowledge-holding communities and supports intergenerational transmission and indigenous languages.
+- **Sources:** SRC-EPI-20261225-004.
+- **Editorial status:** VERIFIED AS A DESCRIPTION OF UNESCO PROGRAMME GUIDANCE.
+- **Scope/limits:** Programme description is not independent evidence of the outcomes of every supported project.
+- **Next check:** Select evaluated projects and review community-defined outcomes.
+
+### CLM-EPI-20261225-006 — Kenya's statutory protections for traditional knowledge
+- **Claim:** Kenya's Protection of Traditional Knowledge and Cultural Expressions Act, 2016 includes protection criteria, voluntary registration, prior informed consent, holder rights and acknowledgement provisions in sections 6–11.
+- **Sources:** SRC-EPI-20261225-006.
+- **Editorial status:** VERIFIED AGAINST THE ACCESSIBLE STATUTORY TEXT.
+- **Scope/limits:** Does not establish the extent of implementation, enforcement, county registration or compliance in any specific case.
+- **Next check:** Verify current text and regulations against Kenya Law; review county implementation records and relevant decisions.
+
+### CLM-EPI-20261225-007 — WIPO treaty adoption and conditional entry into force
+- **Claim:** WIPO member states adopted the Treaty on Intellectual Property, Genetic Resources and Associated Traditional Knowledge on 24 May 2024; its entry into force is conditional on the treaty's ratification/accession threshold.
+- **Sources:** SRC-EPI-20261225-007.
+- **Editorial status:** VERIFIED AT OFFICIAL WIPO SOURCE LEVEL.
+- **Scope/limits:** This claim does not assert that the Treaty is currently in force in any particular jurisdiction or that it resolves all traditional-knowledge rights questions.
+- **Next check:** Check the current contracting-party list, entry-into-force date and any Kenyan signature, ratification or accession record.
+
+### CLM-EPI-20261225-008 — WHO global traditional-medicine strategy
+- **Claim:** WHO's Global Traditional Medicine Strategy 2025–2034 identifies evidence, safety, regulation, integration into health systems and cross-sectoral value as strategic objectives.
+- **Sources:** SRC-EPI-20261225-008.
+- **Editorial status:** VERIFIED AT OFFICIAL WHO PUBLICATION-PAGE LEVEL.
+- **Scope/limits:** A strategy is not proof of national adoption, clinical efficacy or implementation.
+- **Next check:** Compare the strategy with African regional and national policies and measurable implementation reports.
+
+### CLM-EPI-20261225-009 — WHO global traditional-medicine research funding estimate
+- **Claim:** WHO's 16 September 2026 research-priorities publication states that traditional, complementary and integrative medicine receives less than 1% of global health research funding.
+- **Sources:** SRC-EPI-20261225-009.
+- **Editorial status:** VERIFIED AS A STATEMENT REPORTED BY WHO.
+- **Scope/limits:** This is a global estimate, not an Africa-specific funding share; the underlying funding methodology has not been independently reproduced here.
+- **Next check:** Review the publication's methods and identify Africa-specific funder and expenditure data.
+
+### CLM-EPI-20261225-010 — Epistemic equality is not truth equivalence
+- **Claim:** Fair consideration of knowledge producers does not require treating every proposition as equally supported; evaluation should use methods appropriate to the claim and disclose institutional power, context and uncertainty.
+- **Sources:** SRC-EPI-20261225-001–005.
+- **Editorial status:** INTERPRETATION / CORPUS METHODOLOGICAL POSITION.
+- **Rationale:** This is a synthesis and normative research position, not a verbatim statement from a single source.
+- **Scope/limits:** The appropriate evidence standard varies across empirical, historical, legal, ethical, cultural and spiritual questions.
+- **Next check:** Test the framework against one empirical, one historical and one community-governance case study.

@@ -364,3 +364,10 @@ These are review branches, not merged or deployed work. Review each specialist r
 The files above port the unique substantive additions from the earlier Before Africa, working-notes and Technology Atlas branches onto the current main baseline. Shared README/index edits are reconciled here; the earlier diverged branches are not force-pushed.
 
 - [FELOH Portfolio — Research and Documentation Reconciliation](FELOH-PORTFOLIO-RESEARCH-AND-DOCUMENTATION-RECONCILIATION-2026-12-24.md) — cross-project source evidence, authority map, current integration register and non-authorisations.
+
+
+## Epistemic sovereignty and African knowledge · 25 December 2026
+
+- [Epistemic Sovereignty: Colonial Knowledge Hierarchies, African Intellectual Traditions and Scientific Authority](EPISTEMIC-SOVEREIGNTY-COLONIAL-KNOWLEDGE-HIERARCHIES-AFRICAN-INTELLECTUAL-TRADITIONS-2026-12-25.md) — initial D-60 synthesis on colonial knowledge hierarchies, epistemicide, African knowledge systems, scientific authority, Kenya's statutory framework, community-led research and knowledge governance. **RESEARCH / INITIAL SOURCE-BOUNDED SYNTHESIS; full-text, archival, community and implementation research remain outstanding.**
+- Source records: SRC-EPI-20261225-001–009 in [source register](source-register.md); bounded claims CLM-EPI-20261225-001–010 in [claim register](claim-register.md).
+- Existing topic authority retained: **D-60**, routed through T-01, T-02, T-03, T-04, T-07, T-15, T-18, T-19, T-20 and T-21. No new topic or dossier ID is created.

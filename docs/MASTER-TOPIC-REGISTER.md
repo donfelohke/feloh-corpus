@@ -449,3 +449,19 @@ The following research records extend existing canonical topics; they do not cre
 - **T-03 / T-14 / T-15 / T-17:** [Not Yet Uhuru — Independence, Liberation and Sovereignty](research/NOT-YET-UHURU-INDEPENDENCE-LIBERATION-SOVEREIGNTY-DOSSIER-2026-12-24.md) — formal independence, popular sovereignty, economic and technological autonomy, knowledge and ecological governance.
 
 These records route through existing topic authorities and the 77-heading Expanded Cross-Disciplinary Subject Atlas. Their work-package labels are local navigation labels, not canonical dossier IDs. Status: RESEARCH / INITIAL DOSSIERS; coverage and claim-level verification remain outstanding.
+
+
+## 2026-12-25 — D-60 epistemic sovereignty and colonial knowledge hierarchies
+
+[Epistemic Sovereignty: Colonial Knowledge Hierarchies, African Intellectual Traditions and Scientific Authority](EPISTEMIC-SOVEREIGNTY-COLONIAL-KNOWLEDGE-HIERARCHIES-AFRICAN-INTELLECTUAL-TRADITIONS-2026-12-25.md) advances the existing **D-60 — Indigenous knowledge & intellectual sovereignty** dossier; it creates no new topic or dossier ID.
+
+- **T-01 / T-02:** African civilisations, historical representation, colonial archives and knowledge displacement.
+- **T-03:** intellectual liberation and African self-determination.
+- **T-04 / T-07:** African ingenuity, science, philosophy, epistemology and knowledge validation.
+- **T-15:** Kenya's constitutional and statutory framework, including the Protection of Traditional Knowledge and Cultural Expressions Act, 2016.
+- **T-18 / T-19:** education, language, oral transmission and living memory.
+- **T-20 / T-21:** health, ethnobotany, pastoral/ecological knowledge and environmental governance.
+- **Evidence:** SRC-EPI-20261225-001–009; CLM-EPI-20261225-001–010. The records distinguish attributed theory, official policy, statutory text, source-page screening and Corpus interpretation.
+- **Status:** RESEARCH / INITIAL SOURCE-BOUNDED SYNTHESIS. Full-text review, archival case studies, community-led research and legal implementation assessment remain outstanding.
+
+**Method control:** epistemic equality is not truth equivalence. Claims must be assessed with methods appropriate to their subject, while recording institutional power, provenance, consent, uncertainty and knowledge-holder authority.
