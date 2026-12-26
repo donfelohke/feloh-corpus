@@ -216,7 +216,7 @@ A merged PR is not proof of successful deployment, usability or experimental val
 
 ### Immediate next actions
 
-1. Re-fetch all 16 PRs, changed-file lists, exact head/base SHAs and workflow runs before integration.
+1. Re-fetch all 19 PRs, changed-file lists, exact head/base SHAs and workflow runs before integration.
 2. Inspect and correct supply-chain pins in each of the four CI-hardening drafts; verify upstream tags, comments, permissions and Dependabot configuration.
 3. Reconcile #227 and #228 into distinct, non-overlapping roles and correct stale inventory text in both.
 4. Refresh Corpus research branches serially and resolve shared-register overlap before reviewing claims.
@@ -227,3 +227,23 @@ A merged PR is not proof of successful deployment, usability or experimental val
 **Change log:** This live snapshot replaces the prior append-only status paragraphs, whose counts and membership became stale as new PRs were opened and focused fixes were prepared.
 
 **ROOTED · SOVEREIGN · OPEN**
+
+
+## 13. Live portfolio correction · 26 December 2026
+
+The current repository-wide inventory is **19 open PRs**. This supersedes all earlier 8-, 9-, 10-, 11- and 16-PR point-in-time counts for current execution:
+
+- Website: [#360](https://github.com/donfelohke/donfelohke.github.io/pull/360)
+- FELOH Corpus: [#230](https://github.com/donfelohke/feloh-corpus/pull/230), [#228](https://github.com/donfelohke/feloh-corpus/pull/228), [#227](https://github.com/donfelohke/feloh-corpus/pull/227), [#226](https://github.com/donfelohke/feloh-corpus/pull/226), [#225](https://github.com/donfelohke/feloh-corpus/pull/225), [#224](https://github.com/donfelohke/feloh-corpus/pull/224), [#222](https://github.com/donfelohke/feloh-corpus/pull/222)
+- WARENA: [#115](https://github.com/donfelohke/WARENA/pull/115), [#114](https://github.com/donfelohke/WARENA/pull/114)
+- GENJE: [#82](https://github.com/donfelohke/Genje/pull/82), [#81](https://github.com/donfelohke/Genje/pull/81)
+- IKAI: [#82](https://github.com/donfelohke/Ikai/pull/82), [#81](https://github.com/donfelohke/Ikai/pull/81), [#79](https://github.com/donfelohke/Ikai/pull/79)
+- NAKEBUSEN: [#79](https://github.com/donfelohke/NAKEBUSEN/pull/79)
+- Gallery: [#54](https://github.com/donfelohke/Gallery/pull/54), [#53](https://github.com/donfelohke/Gallery/pull/53)
+- Founder profile: [#61](https://github.com/donfelohke/donfelohke/pull/61)
+
+Eight new supply-chain PRs (#360, #230, #115, GENJE #82, IKAI #82, NAKEBUSEN #79, Gallery #54 and profile #61) add SHA-pinned Actions where changes were needed and weekly Dependabot configuration where absent. Exact-head checks were successful for Website, Corpus, WARENA, GENJE, NAKEBUSEN, Gallery and profile; IKAI validation and Dependabot configuration passed while the Pages build was still running at the last check. Website Pages build/deploy jobs are intentionally skipped for pull requests.
+
+The IKAI #79 master dossier was corrected so its roadmap accurately acknowledges that the companion optical architecture, camera/projector, MK1 and experimental-protocol records are included in the same research batch. The work remains proposed research; no prototype or measured result is claimed.
+
+The 19-PR list is a live snapshot, not a merge instruction. Draft state, content review, current-head CI, dependency ordering and human review remain required before integration.
