@@ -673,3 +673,67 @@ Profile PR #64 is merged, as recorded in the 26 December issue #229 execution up
 ### Acceptance boundary
 
 This authorisation permits focused implementation through reviewable branches and PRs. It does not mark the recursive audit complete, approve every open PR for merge, ratify the proposed Charter, clear Gallery assets, change payment arrangements, or establish live deployment or technical qualification. No history was rewritten, no repository was deleted, and no secrets, permissions, branch protections or deployment settings were changed.
+
+
+## Execution addendum — 27 December 2026, implementation tranche
+
+**Status:** OWNER-AUTHORISED IMPLEMENTATION · PARTIALLY INTEGRATED · VERIFICATION CONTINUES
+
+This update reconciles the implementation activity after the authorisation recorded in [FELOH Execution Authorisation and Implementation Plan](FELOH-EXECUTION-AUTHORIZATION-AND-IMPLEMENTATION-PLAN-2026-12-27.md). It records merged work, superseded branches, the live PR inventory and remaining publication/qualification gates. It does not declare the portfolio transformation complete.
+
+### Integrated changes
+
+| Repository | PR | Integrated change | Verification / boundary |
+|---|---:|---|---|
+| FELOH Corpus | #238 | Owner authorisation, architecture boundaries and dependency-ordered implementation plan | Knowledge-base and cross-repository link checks passed before merge |
+| FELOH Corpus | #239 | Current-mainline execution-register reconciliation | Knowledge-base and cross-repository link checks passed before merge |
+| WARENA | #121 | Reconciled WARENA roadmap with merged PR history, supersession decisions and qualification gaps | Documentation-baseline check passed |
+| IKAI | #87 | Current-mainline foundations-aware Compute Mirror dossier, six research records and navigation | Build and validation passed; deployment skipped |
+| NAKEBUSEN | #83 | Canonical Payments & Support record, customer safeguards and workflow assertions | Documentation-baseline check passed |
+| Gallery | #57 | Independent lifecycle, rights/consent and channel-specific publication state model | Documentation-baseline check passed; no asset approved |
+| GENJE | #84 | Replaced superseded WARENA XR PR link with canonical merged research record | Documentation-baseline check passed |
+| Profile | #65 | Updated public research highlights and replaced closed/superseded source links | Source targets verified; no CI workflow was returned |
+| Public website | #366 | Updated public IKAI highlight to passive-first Compute Mirror and corrected research/payment source links | Site, static validation and publication regression checks passed; PR not merged |
+
+### Superseded PR branches
+
+- Corpus #237 was closed after #239 integrated its execution-register addendum onto current main; the original branch was preserved.
+- IKAI #79 was closed after #87 integrated the Compute Mirror research onto current foundations.
+- Gallery #53 was closed after #57 carried the asset state model onto current main and preserved the navigation change from #56.
+
+No branch was force-pushed and no historical source record was deleted.
+
+### Current open pull-request inventory
+
+A direct per-repository query returned **eight open PRs**:
+
+- **FELOH Corpus — seven drafts:** #222, #224, #225, #226, #228, #231 and #232.
+- **Public website — one ready-for-review PR:** #366.
+- **WARENA, GENJE, IKAI, NAKEBUSEN, Gallery and profile — zero open PRs returned.**
+
+The seven Corpus drafts remain research/documentation dependency work. In particular, the research branches #222/#224/#225/#226 and dependent #232 require source/claim reconciliation and serial integration; #228/#231 require documentation and source-link reconciliation.
+
+### Website publication boundary
+
+PR #366 has passed its exact-head static site validation and publication regression tests. Its Pages workflow explicitly deploys on a push to main; therefore the PR is ready, but its merge/publication remains a separate release action. The source update is not represented as live. Website issue #187 remains open for deployed-commit, clean-browser, responsive, keyboard and accessibility acceptance.
+
+### Specialist maturity and remaining gates
+
+- **NAKEBUSEN:** the canonical owner-approved Buy Goods and independent-support instructions are now in docs/payments-and-support.md. The workflow validates the canonical record and keeps payment identifiers out of the service catalogue. No M-PESA API, STK push or automated verification is claimed.
+- **IKAI:** the foundations hierarchy and passive-first Compute Mirror research are integrated. CLASSIC mirror operation remains independent of digital power; A/B/C are distinct research architectures. No assembled prototype, calibrated pipeline, accuracy result or participant study is claimed.
+- **Gallery:** lifecycle, rights/consent and publication decision are separate. The manifest remains a candidate intake register; no asset was admitted or published by PR #57.
+- **WARENA:** the read-only GNU/MAVERIK archive metadata auditor remains the bounded executable demonstration. Original archive authentication, workstation qualification, Guix reproducibility, recovery tests and production deployments remain open.
+- **GENJE:** its creative authorship, movement research, notation interoperability and cultural/participant consent remain specialist authority. No parser, converter or production movement-capture pipeline is inferred.
+- **Profile:** current Compute Mirror and African Digital Sovereignty links now point to specialist source records rather than superseded PRs.
+
+### Programme-wide outstanding work
+
+1. Complete the recursive path-level audit of all eight repositories, including source/claim traceability, licences, dependency provenance, workflow semantics and historical branch/tag disposition.
+2. Reconcile the seven open Corpus drafts and their dependencies without flattening distinct research domains.
+3. Complete website issue #187's human acceptance on the deployed commit after any separately authorised publication.
+4. Inspect branch protections/security controls through an authorised route; previous branch-protection inspection returned 403 and remains NOT VERIFIED.
+5. Establish actual host/workload baselines and reproducible build/restore evidence before WARENA qualification claims.
+6. Keep Gallery rights and consent decisions asset-specific and keep all public claims within their evidence maturity.
+7. Keep proposed charters and frameworks labelled proposed until adopted through the proper authority.
+
+**Acceptance consequence:** this tranche integrates focused, reviewable changes across the specialist repositories. It does not complete the full portfolio audit, qualify untested systems, approve Gallery assets, ratify institutional instruments or establish a new live website deployment.
