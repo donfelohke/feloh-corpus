@@ -285,7 +285,7 @@ This doctrine consolidates and supersedes overlapping guidance; it does not eras
 
 ### External reading that informed the discussion
 
-- Patrick McCormack, [Good Copy is Good Design](https://medium.com/) (25 May 2018; user-supplied article text; exact article URL was not supplied).
+- Patrick McCormack, “Good Copy is Good Design” (25 May 2018; article text supplied in the working discussion; exact article URL not supplied).
 - [TechCopy](https://www.techcopy.net/) — technology messaging and copywriting.
 - [12 Tech Copywriting Techniques to Copy](https://medium.com/startup-grind/12-tech-copywriting-techniques-to-copy-bbb899b8cc1f).
 - [Tech Copywriting: Everything You Need to Know](https://www.copycatcopywriters.com/blog/tech-copywriting-everything-you-need-to-know).
