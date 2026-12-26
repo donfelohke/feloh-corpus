@@ -10,11 +10,12 @@ The FELOH Corpus is the shared source of record for identity, terminology, gover
 **Founder and author:** Don Feloh · [@donfelohke](https://github.com/donfelohke)  
 **Public entry:** [donfelohke.github.io](https://donfelohke.github.io/) · [GitHub portfolio](https://github.com/donfelohke?tab=repositories)
 
-## Public copy and editorial governance
+## Communication and editorial governance
 
-- [FELOH Public Copy & Editorial Standard](docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — active cross-repository standard for Beauty × Tech × Creative, Show Don't Tell, practice-specific voice, evidence-led project summaries, accessibility and publication review. The website's [page-by-page editorial blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) governs the actual public-site hierarchy.
-- [Proposed FELOH Technical Documentation & Evidence-Led Case Study Standard](docs/FELOH-TECHNICAL-DOCUMENTATION-AND-CASE-STUDY-STANDARD-2026-12-24.md) — reader-intent documentation, reproducible examples, claim provenance, implementation records and evidence-led case studies; proposed for review, not yet adopted.
-- [Proposed FELOH Designcopy, Techcopy, Webcopy & Adcopy Playbook](docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — practical rules for functional eyecandy, technical proof, audience-led web journeys and evidence-based campaigns; proposed companion guidance for review.
+- [FELOH Communication & Design Doctrine](docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) — consolidated cross-disciplinary framework for Designcopy, Techcopy, technical communication, Adcopy, UX microcopy and research communication. Defines content/audience/voice foundations, outcome → mechanism → evidence messaging, claim maturity, accessibility, quality gates and specialist-repository authority boundaries. **Owner-directed working standard; formal institutional ratification pending.**
+- [FELOH Public Copy & Editorial Standard](docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — existing active public editorial baseline; remains in force pending formal adoption of the consolidated doctrine.
+- [Technical Documentation & Evidence-Led Case Study Standard](docs/FELOH-TECHNICAL-DOCUMENTATION-AND-CASE-STUDY-STANDARD-2026-12-24.md) — detailed Diátaxis-informed technical writing, reproducible examples and case-study guidance; proposal status retained.
+- [Designcopy, Techcopy, Webcopy & Adcopy Playbook](docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — dated practical companion and source lineage for the consolidated doctrine; consult the doctrine for the unified framework.
 
 ## Public platform
 

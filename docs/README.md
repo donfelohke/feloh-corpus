@@ -15,14 +15,14 @@
 
 **Purpose:** a concise entry point to the shared constitution, programme status, evidence rules and specialist work. This page is navigation, not a second canonical source.
 
-## Public copy and editorial governance · 23 December 2026
-- [Software Freedom, Free Culture, GNU Standards and Algorithmic Performance](SOFTWARE-FREEDOM-FSF-GNU-CULTURE-AND-ALGORAVE-2026-12-24.md) — current FSF campaign map, GNU Coding Standards, rights by work type, data governance and GENJE livecoding/Algorave boundaries.
-- [Global Monetary Order, African Sovereignty and the Politics of Digital Infrastructure](GLOBAL-MONETARY-ORDER-AFRICAN-SOVEREIGNTY-AND-TECHNOFEUDALISM-2026-12-24.md) — claim-led analysis of dollar functions, petrodollar history, BRICS payment proposals, sanctions, multilateralism and contested technofeudalism.
+## Communication and design doctrine · 27 December 2026
 
-- [FELOH Public Copy & Editorial Standard](FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — shared editorial voice, Show Don't Tell, maturity labels, practice-specific copy rules, accessibility, search and publication checks.
-- [Proposed FELOH Technical Documentation & Evidence-Led Case Study Standard](FELOH-TECHNICAL-DOCUMENTATION-AND-CASE-STUDY-STANDARD-2026-12-24.md) — Diátaxis-informed reader journeys, reproducible examples, claim/evidence traceability, implementation records and portfolio case studies; proposed for review.
-- [Proposed FELOH Designcopy, Techcopy, Webcopy & Adcopy Playbook](FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — functional eyecandy, evidence-led engineering communication, audience routing, search copy and campaign production; proposed companion guidance for review.
-- [Public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) — implementation hierarchy and acceptance criteria for the website.
+- [FELOH Communication & Design Doctrine](FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) — consolidated framework for Designcopy, Techcopy, technical communication, Adcopy, UX microcopy and research communication; defines shared content/audience/voice foundations, outcome → mechanism → evidence messaging, claim maturity, accessibility, production workflow, specialist authority boundaries and quality acceptance. **OWNER-DIRECTED WORKING STANDARD; formal institutional ratification pending.**
+- [FELOH Public Copy & Editorial Standard](FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — existing active public editorial baseline pending formal adoption of the consolidated doctrine.
+- [Technical Documentation & Evidence-Led Case Study Standard](FELOH-TECHNICAL-DOCUMENTATION-AND-CASE-STUDY-STANDARD-2026-12-24.md) — detailed technical-writing and case-study companion; proposal status retained.
+- [Designcopy, Techcopy, Webcopy & Adcopy Playbook](FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — dated practical companion and source lineage; use the consolidated doctrine as the shared framework.
+- [Public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) — website-specific hierarchy and acceptance criteria. The website repository remains authoritative for rendered copy, browser behaviour, accessibility testing and deployment evidence.
+
 
 ## Portfolio ownership and authority · 21 December 2026
 
