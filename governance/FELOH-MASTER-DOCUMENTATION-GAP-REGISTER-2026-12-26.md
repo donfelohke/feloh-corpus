@@ -251,3 +251,8 @@ A fresh read of `docs/README.md` on `main` in all eight owned repositories super
 - All eight repositories still have a `docs/README.md` index. The present pass remains an index-level audit, not a full recursive documentation, source, code, workflow or operations audit.
 
 The current open PR inventory is eight: Corpus #220, #222, #224, #225, #226, #227, #228 and IKAI #79. IKAI #80 has merged. PR #353 has merged. These counts are a dated snapshot and must be re-fetched before integration decisions.
+
+
+## 11. Current PR follow-up
+
+Following the index recheck, two focused cleanup PRs were opened: WARENA #114 removes the empty XR/reflective-spatial heading; GENJE #81 removes the empty spatial-movement heading. The current open-PR inventory is therefore 10: Corpus #220/#222/#224/#225/#226/#227/#228, IKAI #79, WARENA #114 and GENJE #81. These PRs do not alter substantive research or implementation. Keep them draft until checks and diffs are reviewed.
