@@ -341,3 +341,14 @@ See [FELOH GitHub Open PR Batch Reconciliation](FELOH-GITHUB-OPEN-PR-BATCH-RECON
 | African Landmass Knowledge Atlas | [Master atlas dossier](research/AFRICAN-LANDMASS-KNOWLEDGE-ATLAS-2026-12-24.md); Corpus governs shared taxonomy and provenance; specialist records remain authoritative | RESEARCH / MASTER PROGRAMME ARCHITECTURE | Reconcile its 24 local divisions against T-01–T-48 and the 77-heading subject atlas; build geographic, island, historical-region, language/endonym and chronology indexes; then execute AL-01–AL-12 work packages with claim-level sources |
 
 **Boundary:** no new canonical topic or dossier IDs; the diaspora and global networks are linked but not conflated with the landmass. This programme is not an exhaustive inventory, completed literature review or verified continent-wide dataset. Presence in the register does not imply research completion.
+
+
+## 13. African Union institutional capacity · 26 December 2026
+
+| Programme | Authority / route | Status | Next work |
+|---|---|---|---|
+| African Union institutional capacity: knowledge financing, youth organisation, intellectual cooperation and productive transformation | [Dossier](research/AFRICAN-UNION-INSTITUTIONAL-CAPACITY-KNOWLEDGE-FINANCING-YOUTH-INDUSTRIALISATION-2026-12-26.md); T-03, T-14, T-15, T-17, T-02/T-04 and bounded T-22/T-25 links | RESEARCH / SOURCE-BOUNDED INSTITUTIONAL DESIGN | Acquire audited AU budgets and country levy records; verify AESTIF legal and financial status; map youth funding facilities, PAU institute performance and cross-border research networks; review AfCFTA-linked value chains and project finance |
+
+**Boundary:** This programme does not establish a new canonical topic or dossier ID, assert that proposed facilities exist, or claim that announced funding has been disbursed. Existing AU, REC, PAU, AfDB, Afreximbank, national research-council and specialist mandates remain distinct. Canonical records: SRC-AUIC-20261226-001–009 and CLM-AUIC-20261226-001–008.
+
+| 2026-12-26 | Added source-bounded African Union institutional-capacity dossier covering AU financing, STISA-2034/AESTIF, youth organisation support, PAU and intellectual cooperation, AfCFTA-linked industrialisation, knowledge governance and implementation controls. Registered existing-topic routes, sources and bounded claims. |
