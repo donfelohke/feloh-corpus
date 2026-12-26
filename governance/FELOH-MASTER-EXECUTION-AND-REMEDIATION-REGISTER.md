@@ -174,9 +174,9 @@ A merged PR is not proof of successful deployment, usability or experimental val
 
 **Closing rule:** Preserve provenance. Reconcile before merging. Demonstrate before claiming. Build only where necessary.
 
-**2026-12-26 audit update:** Repository identity and the initial 17 open PRs were re-verified. The profile repository is `donfelohke`. Ten PRs have since merged; seven remain open. See the linked PR disposition for exact SHAs, remaining conflicts and revised sequencing. Branch protection and repository metadata settings remain to be independently verified.
+**2026-12-26 audit update:** Repository identity and the initial 17 open PRs were re-verified. The profile repository is `donfelohke`. Ten PRs have since merged; eight are currently open, including #228. See the linked PR disposition for exact SHAs, remaining conflicts and revised sequencing. Branch protection and repository metadata settings remain to be independently verified.
 
-**2026-12-26 integration update:** Shared editorial/technical standards and seven downstream editorial-link/portfolio PRs were merged after current-head checks. Africa 2026 (#223) and IKAI foundations (#80) were then merged. The dependent East Africa batch (#224), Johannesburg research (#222), epistemic sovereignty (#225), AU institutional capacity (#226) and Compute Mirror (#79) require conflict-aware refreshes; #225, #226 and #79 remain drafts. Website issue #187 remains open for real-browser acceptance.
+**2026-12-26 integration update:** Shared editorial/technical standards and seven downstream editorial-link/portfolio PRs were merged after current-head checks. Africa 2026 (#223) and IKAI foundations (#80) were then merged. The dependent East Africa batch (#224), Johannesburg research (#222), epistemic sovereignty (#225), AU institutional capacity (#226) and Compute Mirror (#79) require conflict-aware refreshes; #225, #226 and #79 remain drafts. Documentation gap register #228 is a new draft audit record, not an implementation task. Website issue #187 remains open for real-browser acceptance.
 
 **ROOTED · SOVEREIGN · OPEN**
 
