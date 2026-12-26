@@ -1,0 +1,285 @@
+# FELOH Master Execution and Remediation Register
+
+**Baseline:** 2026-12-26  
+**Status:** Proposed for review  
+**Governance:** This register does not ratify the proposed FELOH Corpus Charter or confer unapproved authority.  
+**Principle:** ROOTED · SOVEREIGN · OPEN
+
+## 1. Purpose and scope
+
+This is the cross-repository execution-control document for the FELOH GitHub ecosystem. FELOH Corpus maintains the programme-level register; each repository retains ownership of its implementation and local records. This is a federated model: central coordination, distributed execution.
+
+The initial baseline is derived from the portfolio audit supplied for 2026-12-26. Repository states, PR numbers, branch protections, issue states and acceptance results must be re-verified against GitHub before execution decisions. Nothing is complete merely because it appears here.
+
+## 2. Governance rules
+
+1. **No implied ratification.** The proposed Charter remains proposed until a proper ratification process is completed and recorded.
+2. **Evidence before completion.** Every completed item links to implementation and verification evidence.
+3. **Reconcile before merge.** Overlapping research registers must be reconciled before dependent work is integrated.
+4. **Preserve provenance.** Retain dated snapshots and historical PR/branch records. Supersede and cross-reference; do not silently erase history.
+5. **No maturity inflation.** Distinguish proposed, research-only, implemented, tested, released and independently verified.
+6. **No implicit mutation authority.** This register does not itself authorise merges, settings changes or releases.
+7. **Repository autonomy.** Local maintainers execute local work and maintain local evidence.
+
+## 3. Controlled vocabularies
+
+**Status:** Proposed · Ready · Active · Blocked · In review · Verified · Deferred · Superseded.
+
+**Priority:** P0 integrity/release safety; P1 discoverability and high-leverage consistency; P2 documentation/research integrity; P3 evidence and longer-horizon assurance.
+
+A task is **Verified** only when its acceptance criteria pass and evidence is linked.
+
+## 4. Dependency-ordered programme
+
+### Phase 0 — Integrity and trustworthy baselines (P0)
+
+**0.1 Branch protection and CI**
+- Re-verify default branch and protection/ruleset state for all eight repositories.
+- Identify actual CI checks before configuring required checks; do not require a check that does not exist or report consistently.
+- Confirm pull-request requirements, force-push restrictions and branch-deletion restrictions.
+- Record exceptions and rationale.
+- **Acceptance:** an eight-repository protection matrix links to verified settings and active checks; every exception has a follow-up.
+
+**0.2 Website release acceptance**
+- Keep website issue #187 open until acceptance evidence is recorded.
+- Test the deployed build in real desktop and mobile browsers.
+- Verify EN/SW toggle, keyboard navigation, accessible names and focus order, screen-reader landmarks, contrast, responsive layout, and call/WhatsApp hand-off paths.
+- Record the exact tested commit and deployment.
+- **Acceptance:** dated test report identifies devices/browsers, commit, pass/fail results, defects and retest evidence. Close #187 only after agreed criteria pass.
+
+**0.3 Corpus shared-register baseline**
+- Inspect shared-file overlap and current diffs in #222, #223, #225 and #226.
+- Produce one reconciled baseline preserving citations, evidence labels, terminology and dated provenance.
+- Record contradictions and dispositions explicitly.
+- **Acceptance:** reviewed conflict/disposition log and internally consistent baseline. No overlapping PR merges before this gate.
+
+### Phase 1 — Research and standards integration (P1/P2)
+
+**1.1 Stacked continental review**
+- Re-evaluate #224 only after dependency #223 and the shared-register baseline are settled.
+- Confirm its base branch and diff; identify duplicate or superseded material.
+- **Acceptance:** dependency satisfied; diff reviewed against reconciled baseline; citations and evidence classifications pass.
+
+**1.2 Editorial / technical / creative standards**
+- Review #221 for consistency with evidence rules, terminology, accessibility and designcopy/techcopy/adcopy doctrine.
+- **Acceptance:** standards are actionable, non-contradictory and linked from relevant documentation.
+
+**1.3 Gallery asset governance**
+- Establish one asset lifecycle vocabulary, with rights clearance and publication approval tracked independently.
+- Proposed lifecycle: proposed → received → under_review → approved_for_use → published → archived; rejected and withdrawn are explicit dispositions.
+- Track provenance, creator/rights holder, permission basis, consent scope, attribution, expiry/review date and publication decision separately.
+- **Acceptance:** documented schema, migration map from legacy terms and examples for cleared, uncleared, restricted, withdrawn and archived assets.
+
+### Phase 2 — Repository-local integration and discoverability (P1/P2)
+
+**2.1 Specialist documentation links**
+- Review website #359, profile #60, Gallery #52, NAKEBUSEN #78, Genje #80 and WARENA #113.
+- Verify every destination exists, is canonical and represents the current authority.
+- **Acceptance:** links resolve, labels reflect destination status, and no stale or circular navigation is introduced.
+
+**2.2 IKAI research drafts**
+- Review IKAI #79 (Compute Mirror programme) and #80 (systems foundations) against existing M1 / REFLECTION± records and the current master dossier.
+- Inventory companion specifications as present, forthcoming, superseded or out of scope.
+- Preserve draft/research-only status until technical review and evidence requirements are met.
+- **Acceptance:** no duplicate authority; master dossier includes a companion-document map, unresolved questions and maturity labels.
+
+**2.3 Repository metadata**
+- Audit descriptions, topics and homepage fields for all eight repositories. The audit reports seven incomplete repository cards; verify which seven remain incomplete before editing.
+- Do not describe proposed institutions or research prototypes as ratified or released products.
+- **Acceptance:** metadata is applied through reviewed, repository-scoped changes and all links resolve.
+
+**2.4 Profile presentation**
+- After destinations and metadata stabilise, order profile pins: website → NAKEBUSEN → WARENA → feloh-corpus → Ikai → Genje.
+- **Acceptance:** pinned repositories exist, are public, accurately described and reflect current priorities.
+
+### Phase 3 — Evidence and continuity (P3)
+
+**3.1 IKAI bounded optical experiment**
+- Select one experiment after reviewing optical feasibility and safety.
+- Write the protocol and measurable acceptance criteria before hardware claims.
+- Candidate measures include visible-area uniformity, ambient-light readability, reflected-image quality, digital-output legibility, switching behaviour, thermal behaviour and power consumption. Select only those relevant to the chosen configuration.
+- Record equipment, geometry, environment, calibration, raw observations, uncertainty, failures and reproduction steps.
+- **Acceptance:** repeatable experiment report with raw evidence, limitations and clear separation of measurement from interpretation.
+
+**3.2 Engineering assurance**
+- Inventory existing CI before adding checks.
+- Prioritise dependency pinning/update policy, basic secret and vulnerability scanning, appropriate static checks and reproducibility records.
+- Avoid tools that create noise or cannot be maintained.
+- **Acceptance:** each check has documented scope, owner, failure policy and successful run evidence; exceptions are recorded.
+
+**3.3 Living review**
+- Review this register on a defined cadence; update status only with evidence.
+- Record decisions, blockers, scope changes and supersession history.
+- **Acceptance:** every active/blocked item has a next action and dependency; verified items link to evidence.
+
+## 5. Eight repository workstreams
+
+Repository identifiers below follow the supplied audit and must be checked against GitHub before changes. Workstream ownership defaults to the repository maintainers; no individual owner is invented.
+
+| ID | Repository | Accountable scope | Dependencies |
+|---|---|---|---|
+| WS-01 | donfelohke.github.io | Release QA, #187, metadata, #359, customer hand-offs | Phase 0; Corpus link baseline |
+| WS-02 | feloh-corpus | Shared registers, master registers, evidence rules, programme governance | Phase 0 |
+| WS-03 | WARENA | Engineering doctrine, reproducibility, CI assurance, #113 | Phase 0 |
+| WS-04 | Ikai | Compute-mirror dossier, #79/#80, experiment protocol | Research reconciliation |
+| WS-05 | NAKEBUSEN | Accurate service/location/payment copy, links, metadata | Website content baseline |
+| WS-06 | Genje | Creative records, documentation links, maturity labels | Canonical link map |
+| WS-07 | Gallery | Rights, consent, provenance, publication lifecycle, #52 | Taxonomy decision |
+| WS-08 | donfelohke | Profile README, pin order, #60, canonical links | Metadata and destination stability |
+
+## 6. Metadata proposals (not yet applied)
+
+| Repository | Proposed description | Suggested topics |
+|---|---|---|
+| Website | Public website for NAKEBUSEN loc-care services in Eldoret and the FELOH portfolio. Static, accessible and tracking-free. | static-site, nakebusen, portfolio, kenya |
+| feloh-corpus | Shared governance, evidence, terminology and research records for the FELOH ecosystem. Proposed institutional framework; not yet ratified. | governance, research, african-studies, evidence |
+| WARENA | Libre-first systems engineering and infrastructure practice focused on reproducible, local-first, inspectable computing. | gnu, guix, systems-engineering, reproducible-builds |
+| Ikai | Reflective-computing research integrating human practice and sovereign systems. Passive-first; research programme, not a released product. | research, optics, human-computer-interaction, privacy |
+| NAKEBUSEN | Specialist loc-care enterprise. Beautiful Roots. Considered Loc Care. Eldoret, Kenya. | locs, beauty, kenya, craft |
+| Genje | Creative practice for sound, movement, live coding and Genge-rooted expression. | live-coding, movement, creative-coding, genge |
+| Gallery | Asset rights, consent, provenance and publication governance for the FELOH ecosystem. | governance, assets, rights, provenance |
+| Profile | Public profile and navigation hub for FELOH projects and work. | Confirm repository purpose before applying topics |
+
+Homepage fields should point to the public website or the repository's own documentation index according to purpose. Do not point every repository to the same homepage merely for uniformity.
+
+## 7. PR sequencing and verified disposition
+
+The complete 26 December 2026 open-PR recount, changed-file inventory, workflow observations, dependencies, recommended merge order and acceptance checklist are maintained in [FELOH Open Pull Request Disposition](FELOH-OPEN-PR-DISPOSITION-2026-12-26.md). That report supersedes the preliminary sequencing snapshot in earlier audit notes. Re-fetch PR state and head SHA immediately before every integration decision.
+
+The initial audit snapshot found 17 open PRs across eight repositories. Ten have since been integrated in dependency order; seven remain open. See the linked disposition's post-audit integration log for exact merge SHAs and current blockers. Baseline CI/mergeability observations are historical and do not constitute browser acceptance, deployment, research validation or policy ratification.
+
+This register authorises no merge. Apply each repository's actual review policy, dependency gates and current PR head SHA.
+
+## 8. Required task record
+
+Every task must record: stable ID; exact repository; priority/status; verified baseline and date; dependencies; bounded change; observable acceptance criteria; evidence links (PR, commit, workflow, issue, test or source register); decision and rationale; one concrete next action.
+
+A merged PR is not proof of successful deployment, usability or experimental validity.
+
+## 9. Immediate next actions
+
+1. Re-fetch all eight repository identities, default branches, protection settings and listed open PRs.
+2. Confirm the exact profile repository name and verify the reported seven metadata gaps.
+3. Refresh Corpus #222/#224/#225/#226 against current main serially; preserve shared registers and keep #225/#226 draft pending source/governance review.
+4. Inspect issue #187 and define browser acceptance against the current deployed commit.
+5. Review Gallery's current asset vocabularies and draft a migration table.
+6. Reconcile IKAI #79/#80 with the master dossier and companion specifications.
+7. Only after review, open focused repository-scoped PRs for agreed changes.
+
+## 10. Change log
+
+| Date | Change |
+|---|---|
+| 2026-12-26 | Initial proposed cross-repository execution and remediation register based on the portfolio audit and yearbook synthesis. |
+
+**Closing rule:** Preserve provenance. Reconcile before merging. Demonstrate before claiming. Build only where necessary.
+
+**2026-12-26 audit update:** Repository identity and the initial 17 open PRs were re-verified. The profile repository is `donfelohke`. Ten PRs have since merged; eight are currently open, including #228. See the linked PR disposition for exact SHAs, remaining conflicts and revised sequencing. Branch protection and repository metadata settings remain to be independently verified.
+
+**2026-12-26 integration update:** Shared editorial/technical standards and seven downstream editorial-link/portfolio PRs were merged after current-head checks. Africa 2026 (#223) and IKAI foundations (#80) were then merged. The dependent East Africa batch (#224), Johannesburg research (#222), epistemic sovereignty (#225), AU institutional capacity (#226) and Compute Mirror (#79) require conflict-aware refreshes; #225, #226 and #79 remain drafts. Documentation gap register #228 is a new draft audit record, not an implementation task. Website issue #187 remains open for real-browser acceptance.
+
+**ROOTED · SOVEREIGN · OPEN**
+
+
+## 11. Live portfolio reconciliation · 26 December 2026
+
+**Verified snapshot:** 16 open pull requests across eight repositories, re-fetched from GitHub on 26 December 2026. This inventory supersedes every earlier open-PR count and membership list in this document.
+
+| Repository | Open pull requests |
+|---|---|
+| `donfelohke.github.io` | #360 |
+| `feloh-corpus` | #222, #224, #225, #226, #227, #228, #230 |
+| `WARENA` | #114, #115 |
+| `Ikai` | #79, #81, #82 |
+| `NAKEBUSEN` | none |
+| `Genje` | #81, #82 |
+| `Gallery` | #53 |
+| `donfelohke` | none |
+
+### Current integrity and review notes
+
+- **Website #360:** supply-chain hardening draft. Review identified incorrect action-pin comments and two action references that did not match the stated upstream release tags. The branch has been corrected: checkout v7.0.1, setup-python v7, upload-pages-artifact v5, deploy-pages v5 and checkout v4 now use SHAs verified against the corresponding upstream Git tag refs. Re-run and inspect CI before review; this does not establish overall workflow security.
+- **Corpus #227/#228:** both remain draft governance records. Reconcile their scope before either is treated as the single programme authority. #227 is the execution/remediation register; #228 is the evidence-based documentation audit. The latter must remain a finding register, not become a second execution register.
+- **Corpus #230, WARENA #115, IKAI #82 and GENJE #82:** CI supply-chain hardening drafts. Verify every SHA against the exact upstream tag or release and inspect resulting workflow behaviour before merging. A pinned SHA is not inherently correct merely because it is immutable.
+- **Corpus #222/#224/#225/#226:** research drafts. Inspect branch divergence, shared-register overlap, sources and claim-level evidence serially. Green CI does not resolve content conflicts or establish research validity.
+- **IKAI #79:** Compute Mirror research draft. Reconcile with the merged foundations work and existing M1 / reflective-computing records. Keep research-only until optical and systems claims have reproducible evidence.
+- **IKAI #81, WARENA #114 and GENJE #81:** focused documentation-index corrections. Review exact section hierarchy and link placement, then validate.
+- **Gallery #53:** proposed asset governance model. Lifecycle, rights/consent and publication approval are independent dimensions. The proposal grants no rights, creates no consent and approves no asset; migration against actual records remains a human review gate.
+- **Website issue #187:** remains open for deployed-commit and real-browser acceptance. CI, deployment success or text extraction alone does not establish browser/accessibility acceptance.
+
+### Assurance boundaries
+
+- Workflow results must be re-fetched for each exact current PR head before integration; earlier run IDs are historical observations.
+- Repository branch protection and rulesets remain **unverified** where the available integration lacks permission to inspect them.
+- No PR is authorised to merge by this register. No proposed Corpus Charter is ratified.
+- No release, deployment, experimental result, rights clearance or independent verification is implied by a documentation change or successful workflow.
+
+### Immediate next actions
+
+1. Re-fetch all 19 PRs, changed-file lists, exact head/base SHAs and workflow runs before integration.
+2. Review five workflow-pin PRs and three Dependabot-only configuration PRs; verify upstream tags, comments, permissions, nested action dependencies and Dependabot configuration.
+3. Reconcile #227 and #228 into distinct, non-overlapping roles and correct stale inventory text in both.
+4. Refresh Corpus research branches serially and resolve shared-register overlap before reviewing claims.
+5. Review IKAI #79 against the canonical foundations and optical research records.
+6. Complete Gallery #53's migration review against candidate and admitted asset records.
+7. Complete issue #187's real-browser acceptance against the exact deployed commit.
+
+**Change log:** This live snapshot replaces the prior append-only status paragraphs, whose counts and membership became stale as new PRs were opened and focused fixes were prepared.
+
+**ROOTED · SOVEREIGN · OPEN**
+
+
+## 13. Live portfolio correction · 26 December 2026
+
+The current repository-wide inventory is **19 open PRs**. This supersedes all earlier 8-, 9-, 10-, 11- and 16-PR point-in-time counts for current execution:
+
+- Website: [#360](https://github.com/donfelohke/donfelohke.github.io/pull/360)
+- FELOH Corpus: [#230](https://github.com/donfelohke/feloh-corpus/pull/230), [#228](https://github.com/donfelohke/feloh-corpus/pull/228), [#227](https://github.com/donfelohke/feloh-corpus/pull/227), [#226](https://github.com/donfelohke/feloh-corpus/pull/226), [#225](https://github.com/donfelohke/feloh-corpus/pull/225), [#224](https://github.com/donfelohke/feloh-corpus/pull/224), [#222](https://github.com/donfelohke/feloh-corpus/pull/222)
+- WARENA: [#115](https://github.com/donfelohke/WARENA/pull/115), [#114](https://github.com/donfelohke/WARENA/pull/114)
+- GENJE: [#82](https://github.com/donfelohke/Genje/pull/82), [#81](https://github.com/donfelohke/Genje/pull/81)
+- IKAI: [#82](https://github.com/donfelohke/Ikai/pull/82), [#81](https://github.com/donfelohke/Ikai/pull/81), [#79](https://github.com/donfelohke/Ikai/pull/79)
+- NAKEBUSEN: [#79](https://github.com/donfelohke/NAKEBUSEN/pull/79)
+- Gallery: [#54](https://github.com/donfelohke/Gallery/pull/54), [#53](https://github.com/donfelohke/Gallery/pull/53)
+- Founder profile: [#61](https://github.com/donfelohke/donfelohke/pull/61)
+
+Eight new supply-chain PRs (#360, #230, #115, GENJE #82, IKAI #82, NAKEBUSEN #79, Gallery #54 and profile #61) add SHA-pinned Actions in five repositories and weekly Dependabot configuration where absent in three. Upstream action.yml files were compared at the pinned commits and matching release refs for checkout v7.0.1, setup-python v7.1.0, Jekyll build-pages v1.0.13, lychee-action v2.9.0, configure-pages v6.0.0, upload-pages-artifact v3.0.1/v5.0.1 and deploy-pages v4.0.5/v5.0.1. The upload-pages-artifact v5.0.1 composite also pins its nested upload-artifact dependency to v7.0.1. Exact-head checks: WARENA #115, GENJE #82, NAKEBUSEN #79 and Gallery #54 passed; Website #360 had Static site validation and GitHub Pages checks passed while Site checks remained in progress; Corpus #230 documentation validation passed while ecosystem-link integrity remained in progress; IKAI #82 validation was queued; profile #61 has a Dependabot-only configuration diff and no associated workflow run was returned. Website Pages build/deploy jobs are intentionally skipped for pull requests.
+
+The IKAI #79 master dossier was corrected so its roadmap accurately acknowledges that the companion optical architecture, camera/projector, MK1 and experimental-protocol records are included in the same research batch. The work remains proposed research; no prototype or measured result is claimed.
+
+The 19-PR list is a live snapshot, not a merge instruction. Draft state, content review, current-head CI, dependency ordering and human review remain required before integration.
+
+
+## 14. Owner-side GitHub portfolio settings · administrative actions
+
+The connected GitHub workflow can create reviewable repository commits and PRs, but the available integration does not expose write operations for repository metadata, profile pins, branch protection or rulesets. These settings therefore remain owner-side actions; do not represent them as completed.
+
+### Repository descriptions and topics proposed for the owner
+
+| Repository | Proposed description | Suggested topics |
+|---|---|---|
+| Website | NAKEBUSEN · LOCS · ELDORET, KENYA — public service, contact and portfolio front door. | `nakebusen`, `loc-care`, `eldoret`, `kenya`, `static-site`, `portfolio` |
+| NAKEBUSEN | Independent loc-care practice in Eldoret, Kenya; services, care knowledge and customer pathways. | `loc-care`, `dreadlocks`, `eldoret`, `kenya`, `hair-care`, `enterprise` |
+| WARENA | Libre-first GNU/Linux systems engineering, reproducibility, infrastructure and user-owned computing. | `gnu-linux`, `guix`, `free-software`, `reproducible-systems`, `local-first`, `infrastructure` |
+| FELOH Corpus | Shared FELOH governance, research, evidence, provenance and cross-project documentation. | `research`, `governance`, `documentation`, `evidence`, `provenance`, `africa` |
+| IKAI | Reflective-computing research: optics, local perception systems, privacy and embodied interfaces. | `reflective-computing`, `optics`, `computer-vision`, `privacy`, `local-first`, `research` |
+| GENJE | Genge-rooted creative practice: sound, livecoding, choreography, movement and cultural research. | `genge`, `livecoding`, `choreography`, `movement-research`, `creative-technology`, `music` |
+| Gallery | FELOH asset provenance, rights, consent, curation and publication governance. | `asset-governance`, `provenance`, `rights-management`, `consent`, `curation`, `publishing` |
+| Founder profile | Source-linked portfolio of loc care, libre systems engineering, reflective research and creative practice. | `portfolio`, `free-software`, `creative-technology`, `kenya`, `research`, `engineering` |
+
+Suggested homepage field: use the public website URL only where it is the actual public entry point; do not assign a misleading product homepage to research or governance repositories. The website repository may use its canonical Pages URL as its homepage.
+
+### Profile pins
+
+Recommended order: public website → NAKEBUSEN → WARENA → FELOH Corpus → IKAI → GENJE. Gallery remains a supporting governance repository; the founder profile README should explain all eight repositories and their distinct authority. Profile pins are a GitHub profile setting and were not changed by these repository PRs.
+
+### Branch protection and rulesets
+
+Previously observed state: website and FELOH Corpus main branches reported protected; WARENA, GENJE, IKAI, NAKEBUSEN, Gallery and founder profile main branches reported unprotected. The protection detail endpoint was not readable with the current integration permissions. Owner actions:
+
+1. Inspect existing protection/ruleset settings on every default branch.
+2. Require pull requests for main; prohibit force-push and branch deletion.
+3. Require the repository's validation checks before merge; add required independent approval where the owner can maintain a practical review path.
+4. Apply equivalent controls to all eight repositories, adjusting required checks to each repository's actual workflow names.
+5. Verify settings after saving; do not assume a green workflow means protection is enabled.
+
+This section is an actionable configuration proposal, not evidence that any setting has been changed.
