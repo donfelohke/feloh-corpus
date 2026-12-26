@@ -15,7 +15,9 @@
 - [Global Monetary Order, African Sovereignty and the Politics of Digital Infrastructure](GLOBAL-MONETARY-ORDER-AFRICAN-SOVEREIGNTY-AND-TECHNOFEUDALISM-2026-12-24.md) — claim-led analysis of dollar functions, petrodollar history, BRICS payment proposals, sanctions, multilateralism and contested technofeudalism.
 
 - [FELOH Public Copy & Editorial Standard](FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — shared editorial voice, Show Don't Tell, maturity labels, practice-specific copy rules, accessibility, search and publication checks.
-- [Public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/pull/353) — implementation hierarchy and acceptance criteria for the website.
+- [Proposed FELOH Technical Documentation & Evidence-Led Case Study Standard](FELOH-TECHNICAL-DOCUMENTATION-AND-CASE-STUDY-STANDARD-2026-12-24.md) — Diátaxis-informed reader journeys, reproducible examples, claim/evidence traceability, implementation records and portfolio case studies; proposed for review.
+- [Proposed FELOH Designcopy, Techcopy, Webcopy & Adcopy Playbook](FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — functional eyecandy, evidence-led engineering communication, audience routing, search copy and campaign production; proposed companion guidance for review.
+- [Public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) — implementation hierarchy and acceptance criteria for the website.
 
 ## Portfolio ownership and authority · 21 December 2026
 
@@ -31,6 +33,11 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 - [FELOH Research Evidence Update · 24 December 2026](FELOH-RESEARCH-EVIDENCE-UPDATE-2026-12-24.md) — cross-project evidence update for PAPSS/Pesalink, GNU Taler/GNUnet, Microsoft LabanotationSuite, movement tools, OpenXR/Monado and OVXR; issuer claims and implementation boundaries distinguished.
 
 - [Portfolio Documentation and Data Integrity Audit · 21 December 2026](PORTFOLIO-DOCUMENTATION-AND-DATA-INTEGRITY-AUDIT-2026-12-21.md) — authenticated eight-repository ownership snapshot, current tree SHAs and file counts, navigation checks, open-PR inventory, confirmed stale references, workflow corrections and explicit review limits. This is a point-in-time evidence record, not a claim that every research statement has been revalidated.
+
+## Current portfolio execution and audit controls · 26 December 2026
+
+- [Proposed FELOH Master Execution and Remediation Register](../governance/FELOH-MASTER-EXECUTION-AND-REMEDIATION-REGISTER.md) — current eight-repository coordination, dependencies, acceptance gates and verified PR inventory; proposed for review, not ratified.
+- [Complete documentation, workflow and evidence audit](https://github.com/donfelohke/feloh-corpus/issues/229) — recursive audit tracker; findings require exact file/line evidence and specialist review.
 
 ## Historical execution register · 16 December 2026
 
@@ -362,3 +369,11 @@ These are review branches, not merged or deployed work. Review each specialist r
 The files above port the unique substantive additions from the earlier Before Africa, working-notes and Technology Atlas branches onto the current main baseline. Shared README/index edits are reconciled here; the earlier diverged branches are not force-pushed.
 
 - [FELOH Portfolio — Research and Documentation Reconciliation](FELOH-PORTFOLIO-RESEARCH-AND-DOCUMENTATION-RECONCILIATION-2026-12-24.md) — cross-project source evidence, authority map, current integration register and non-authorisations.
+
+
+## Africa 2026 — Continental Strategic Review · 24 December 2026
+
+- [Africa 2026 — Continental Strategic Review](world-africa-today/AFRICA-2026-CONTINENTAL-STRATEGIC-REVIEW-2026-12-24.md) — source-led year-end synthesis covering governance, peace and security, macroeconomics, NAFAD, AfCFTA/integration, water and climate, AI readiness, health security and East Africa.
+- Evidence records: SRC-AFR-20261224-001–014 in [source-register.md](source-register.md); CLM-AFR-20261224-001–013 in [claim-register.md](claim-register.md).
+- [Africa 2026 Country and Continental Implementation Tracker](world-africa-today/AFRICA-2026-COUNTRY-AND-IMPLEMENTATION-TRACKER.md) — 55-country intake scaffold and programme delivery tracker; NOT ASSESSED is the default until sourced.
+- **Status boundary:** forecast vintages remain distinct; policy announcements are not implementation evidence; country-level conclusions require country-level sources; the dossier is not a complete 54-country audit.
