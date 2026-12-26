@@ -146,7 +146,7 @@ Homepage fields should point to the public website or the repository's own docum
 
 The complete 26 December 2026 open-PR recount, changed-file inventory, workflow observations, dependencies, recommended merge order and acceptance checklist are maintained in [FELOH Open Pull Request Disposition](FELOH-OPEN-PR-DISPOSITION-2026-12-26.md). That report supersedes the preliminary sequencing snapshot in earlier audit notes. Re-fetch PR state and head SHA immediately before every integration decision.
 
-The audit found 17 open PRs across eight repositories. All inspected heads reported successful completed workflows and mergeable status at the time of inspection. These facts do not constitute approval to merge, browser acceptance, deployment, research validation or policy ratification.
+The initial audit snapshot found 17 open PRs across eight repositories. Ten have since been integrated in dependency order; seven remain open. See the linked disposition's post-audit integration log for exact merge SHAs and current blockers. Baseline CI/mergeability observations are historical and do not constitute browser acceptance, deployment, research validation or policy ratification.
 
 This register authorises no merge. Apply each repository's actual review policy, dependency gates and current PR head SHA.
 
@@ -160,7 +160,7 @@ A merged PR is not proof of successful deployment, usability or experimental val
 
 1. Re-fetch all eight repository identities, default branches, protection settings and listed open PRs.
 2. Confirm the exact profile repository name and verify the reported seven metadata gaps.
-3. Inspect Corpus #222/#223/#225/#226 shared-file diffs and prepare a conflict/disposition matrix.
+3. Refresh Corpus #222/#224/#225/#226 against current main serially; preserve shared registers and keep #225/#226 draft pending source/governance review.
 4. Inspect issue #187 and define browser acceptance against the current deployed commit.
 5. Review Gallery's current asset vocabularies and draft a migration table.
 6. Reconcile IKAI #79/#80 with the master dossier and companion specifications.
@@ -174,6 +174,8 @@ A merged PR is not proof of successful deployment, usability or experimental val
 
 **Closing rule:** Preserve provenance. Reconcile before merging. Demonstrate before claiming. Build only where necessary.
 
-**2026-12-26 audit update:** Repository identity and all 17 open PRs were re-verified. The profile repository is `donfelohke`. See the linked PR disposition for current sequencing. Branch protection and repository metadata settings remain to be independently verified.
+**2026-12-26 audit update:** Repository identity and the initial 17 open PRs were re-verified. The profile repository is `donfelohke`. Ten PRs have since merged; seven remain open. See the linked PR disposition for exact SHAs, remaining conflicts and revised sequencing. Branch protection and repository metadata settings remain to be independently verified.
+
+**2026-12-26 integration update:** Shared editorial/technical standards and seven downstream editorial-link/portfolio PRs were merged after current-head checks. Africa 2026 (#223) and IKAI foundations (#80) were then merged. The dependent East Africa batch (#224), Johannesburg research (#222), epistemic sovereignty (#225), AU institutional capacity (#226) and Compute Mirror (#79) require conflict-aware refreshes; #225, #226 and #79 remain drafts. Website issue #187 remains open for real-browser acceptance.
 
 **ROOTED · SOVEREIGN · OPEN**
