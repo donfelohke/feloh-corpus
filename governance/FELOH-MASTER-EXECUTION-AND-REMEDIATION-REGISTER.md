@@ -617,3 +617,59 @@ No licences, security settings, branch rulesets, repository history, payment ide
 - No release was created, no tag was moved, and no historical branch or commit was deleted or rewritten.
 
 **Acceptance consequence:** the deliverable is an interim, reproducible integrity baseline and first remediation wave, not the requested final eight-repository audit. P0 source/CI and high-confidence publication corrections are integrated; P1/P2/P3 work remains open until the remaining branch/history, research-provenance, accessibility, performance, rights and operational checks are complete.
+
+## Execution addendum — 26 December 2026, post-consolidation integration
+
+This addendum supersedes earlier in-document snapshots for the specific integrations listed here. It does not claim that the full portfolio audit is complete.
+
+### Integrated changes
+
+- FELOH 347-question architecture consolidation merged through PR #235; merge commit `cb4b40feb944f60b070500bf9b40250699fa940b`.
+- Master execution/remediation register and open-PR disposition merged through PR #234; merge commit `ef3d347987af36745d2c5bf7fcc1daa645c5948c`.
+- Dated portfolio integrity baseline and its navigation entry merged through PR #236; merge commit `2760ee61e7ff4f1e50ea9157e4788a034838bb9a`. The document explicitly preserves its original point-in-time counts and warns against treating them as current.
+- The canonical architecture consolidation was linked from the documentation indexes of the profile, website, WARENA, GENJE, IKAI, NAKEBUSEN and Gallery. These documentation-only PRs passed their exact-head repository workflows before merge: profile #63, website #365, WARENA #120, GENJE #83, IKAI #86, NAKEBUSEN #82 and Gallery #56.
+- Duplicate/stale execution-register PR #227 was closed after its content was superseded by #234. Stale baseline PR #233 was closed after its audit document was preserved and re-indexed through #236. No history was rewritten or deleted.
+
+### Remaining live gates
+
+- File-level documentation, workflow, research-evidence and operational audit remains open under [Corpus issue #229](https://github.com/donfelohke/feloh-corpus/issues/229).
+- Documentation-gap register PR #228 and source-link register PR #231 remain review/reconciliation work; historical source recovery and link-health limitations remain explicit.
+- Research PRs #222, #224, #225 and #226 share research-register dependencies and must be integrated serially after source/claim reconciliation; dependent PR #232 must follow its parent research work.
+- IKAI Compute Mirror PR #79 and Gallery asset-governance PR #53 remain specialist review work. Their research, consent, rights and publication boundaries are not waived by general approval of this execution programme.
+- Website issue #187 remains open for deployed-commit, clean-browser, keyboard and accessibility acceptance. Source merge and CI do not establish live deployment or real-device behaviour.
+- Profile README identity refinement is proposed in profile PR #64; account bio, pinned repositories and account-level settings are not writable through the available GitHub integration and require manual account UI changes.
+
+### Governance and safety boundary
+
+The owner's approval authorises coordinated repository documentation and implementation work within the established project boundaries. It does not make unverified research claims true, grant rights to publish assets, ratify the proposed Corpus Charter, authorise a new payment rail, or establish that a prototype is released. No repository security settings, branch protections, secrets, payment identifiers, licences, releases, tags or deployments were changed in this tranche.
+
+
+## Execution addendum — 27 December 2026, owner-authorised implementation
+
+The owner explicitly authorised the necessary focused changes and updates across the eight owned FELOH repositories. The authorisation and dependency-ordered plan are recorded in [FELOH Execution Authorisation and Implementation Plan](FELOH-EXECUTION-AUTHORIZATION-AND-IMPLEMENTATION-PLAN-2026-12-27.md) through [PR #238](https://github.com/donfelohke/feloh-corpus/pull/238).
+
+### Refreshed live inventory
+
+A direct per-repository open-pulls query returned ten open PRs:
+- FELOH Corpus: #237, #232, #231, #228, #226, #225, #224 and #222.
+- IKAI: #79.
+- Gallery: #53.
+
+The direct issue search returned four open programme/release issues: Corpus #78 and #229; website #35 and #187. These are dated observations, not a complete historical issue/PR inventory.
+
+### Current disposition
+
+- PR #237 remains the active non-draft execution-register update; its checks must be re-run after this addendum.
+- PR #238 records implementation authorisation and the current execution plan; it remains a separate draft pending its own checks and review.
+- Corpus #228/#231 remain documentation and source-link reconciliation drafts.
+- Corpus #222/#224/#225/#226 are interdependent research drafts; #232 is stacked on #226. Review and integrate serially after claim/source reconciliation.
+- IKAI #79 and Gallery #53 remain specialist review items with their respective research, privacy, rights and consent gates.
+- Website #187 remains open for deployed-commit, clean-browser, keyboard and accessibility acceptance.
+
+### Correction to earlier snapshot
+
+Profile PR #64 is merged, as recorded in the 26 December issue #229 execution update. The older statement that profile PR #64 remains proposed is superseded. Profile account bio, pin order and account-level settings still require separate verification where the connector cannot write them.
+
+### Acceptance boundary
+
+This authorisation permits focused implementation through reviewable branches and PRs. It does not mark the recursive audit complete, approve every open PR for merge, ratify the proposed Charter, clear Gallery assets, change payment arrangements, or establish live deployment or technical qualification. No history was rewritten, no repository was deleted, and no secrets, permissions, branch protections or deployment settings were changed.
