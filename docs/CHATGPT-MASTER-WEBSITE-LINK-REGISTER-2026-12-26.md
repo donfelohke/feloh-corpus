@@ -20,7 +20,7 @@ A durable, provenance-aware inventory of exact web URLs and repository reference
 
 ## Recovery snapshot
 
-The CSV now contains **102 URL-bearing records** and **102 distinct exact URL strings** at this snapshot. The count is reproducible from the CSV by counting non-empty URL fields and then distinct exact URL strings. These are record and string counts, not a count of independently verified live websites.
+The CSV now contains **103 URL-bearing records** and **103 distinct exact URL strings** at this snapshot. The count is reproducible from the CSV by counting non-empty URL fields and then distinct exact URL strings. These are record and string counts, not a count of independently verified live websites.
 
 Record groups:
 - RES — 29 URLs previously extracted from the FELOH resource register.
