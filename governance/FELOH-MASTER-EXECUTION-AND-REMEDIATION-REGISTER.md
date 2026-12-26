@@ -606,3 +606,14 @@ GitHub search returns 11 open PRs: Corpus #227, #228, #233, #231, #232, #226, #2
 - Full branch, tag, release, closed-issue, code-history, claim-level citation, external-link, accessibility, performance, rights and operational audit remains open.
 
 No licences, security settings, branch rulesets, repository history, payment identifiers or publication assets were changed.
+
+
+## 24. Release and historical-scope boundary — 26 December 2026
+
+- The GitHub Releases API returned an empty release collection for all eight owned repositories. No formal GitHub Release is currently evidenced in this snapshot.
+- Tag enumeration was not completed: the connected fetch route rejected the tags collection endpoint. Do not infer that no tags exist.
+- Branch enumeration is partial. The first branch pages and all relevant open PR heads were inspected, but every historical branch and subsequent page has not yet been reconciled.
+- All 11 currently open PRs were individually reviewed at least at metadata/diff level. The four open issues were read. The complete closed-issue history, every historical PR, all release assets and every commit on all branches have not been audited.
+- No release was created, no tag was moved, and no historical branch or commit was deleted or rewritten.
+
+**Acceptance consequence:** the deliverable is an interim, reproducible integrity baseline and first remediation wave, not the requested final eight-repository audit. P0 source/CI and high-confidence publication corrections are integrated; P1/P2/P3 work remains open until the remaining branch/history, research-provenance, accessibility, performance, rights and operational checks are complete.
