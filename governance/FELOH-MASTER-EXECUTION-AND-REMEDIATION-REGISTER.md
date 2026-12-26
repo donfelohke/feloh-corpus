@@ -578,22 +578,22 @@ The ecosystem remains documentation- and research-heavy. WARENA now exposes its 
 - IKAI #85: clarified ecosystem hierarchy and WARENA systems-engineering role; merge 49f5656c1438b591cf50d4fd19f22872ae7d3767.
 - Gallery #55: corrected stale plus-suffixed campaign prices against the controlling NAKEBUSEN service catalogue; merge 3bd8c679b4cc1f2f034d224a88b5a68918e4f008. No assets were added, approved or published.
 
-Superseded PRs Website #360, NAKEBUSEN #79, WARENA #114 and IKAI #81 were closed after rebased replacements merged. Historical review records remain.
+Superseded PRs Website #360 → #362, NAKEBUSEN #79 → #81, WARENA #114 → #119, WARENA #116 → #117, IKAI #81 → #85 and Corpus #227 → #234 were closed after their replacements integrated or entered the focused replacement path. Historical review records and branches remain.
 
 ### Current live work inventory
 
-GitHub search returns 11 open PRs: Corpus #227, #228, #233, #231, #232, #226, #225, #224 and #222; Gallery #53; IKAI #79. Four issues remain open: Corpus #229 and #78; Website #187 and #35.
+A fresh per-repository GitHub API listing returns 11 open PRs: Corpus #234, #233, #232, #231, #228, #226, #225, #224 and #222; IKAI #79; Gallery #53. Four open issues remain: Corpus #229 and #78; Website #187 and #35.
 
 ### Latest main-branch validation
 
-- Profile: documentation-link validation passed.
-- Website: Site checks, Static site validation and GitHub Pages deployment passed on current main.
-- Corpus: knowledge-base validation passed; ecosystem-link integrity was still in progress at the latest check.
-- WARENA: repository validation passed.
-- IKAI: portal validation/build was still in progress at the latest check; the PR head passed before merge.
-- NAKEBUSEN: repository baseline validation passed.
-- GENJE: repository validation passed.
-- Gallery: governance validation passed.
+- Profile: documentation-link validation passed on current main (run 60).
+- Website: Site checks (run 590), Static site validation (run 1708) and GitHub Pages (run 1405) passed on current main.
+- Corpus: knowledge-base validation passed (run 1044); ecosystem-link integrity run 564 remained in progress at capture.
+- WARENA: repository validation passed on current main (run 459).
+- IKAI: portal validation/build passed on current main (run 259).
+- NAKEBUSEN: repository baseline validation passed on current main (run 260).
+- GENJE: repository validation passed on current main (run 268).
+- Gallery: governance validation passed on current main (run 115).
 
 ### Unresolved assurance and governance
 
@@ -602,7 +602,7 @@ GitHub search returns 11 open PRs: Corpus #227, #228, #233, #231, #232, #226, #2
 - Active main-branch rulesets were found only on Website and Corpus. Each currently enforces deletion and non-fast-forward restrictions, with unconditional admin bypass. Required reviews and status checks are not configured in those rulesets. Classic protection on all repositories remains NOT ASSESSED.
 - Limited code search found no matches for common token prefixes ghp_, github_pat_, AKIA, xoxb- or sk_live_. The broad private-key search returned documentation-text false positives; no actual key material was identified in those snippets. This is not a Git-history scan or proof that secret scanning is enabled.
 - Gallery asset candidates remain proposed; source bytes, provenance, rights and consent are not verified.
-- Corpus research PRs #222, #224, #225 and #226 remain blocked on shared source/claim/register/index reconciliation; #232 is dependent.
+- Corpus research PRs #222, #224, #225 and #226 remain four commits behind current main and blocked on shared source/claim/register/index reconciliation; #232 is stacked on #226. IKAI #79 is six commits behind main; Gallery #53 is two commits behind after #55's manifest/queue correction.
 - Full branch, tag, release, closed-issue, code-history, claim-level citation, external-link, accessibility, performance, rights and operational audit remains open.
 
 No licences, security settings, branch rulesets, repository history, payment identifiers or publication assets were changed.
@@ -617,111 +617,3 @@ No licences, security settings, branch rulesets, repository history, payment ide
 - No release was created, no tag was moved, and no historical branch or commit was deleted or rewritten.
 
 **Acceptance consequence:** the deliverable is an interim, reproducible integrity baseline and first remediation wave, not the requested final eight-repository audit. P0 source/CI and high-confidence publication corrections are integrated; P1/P2/P3 work remains open until the remaining branch/history, research-provenance, accessibility, performance, rights and operational checks are complete.
-
-
-## 23. Live portfolio reconciliation — 26 December 2026, 12:52 UTC
-
-This section supersedes earlier point-in-time repository, PR-count and review-state snapshots in this register. It is based on fresh GitHub owner-affiliation, repository metadata, exact default-branch commits, recursive Git trees, current open-PR listings, workflow runs and ruleset reads.
-
-### 23.1 Ownership and current default-branch baseline
-
-The authenticated owner account is `donfelohke`. The owner-affiliation listing returns the eight repositories below and no additional owned repositories in that listing. All are public, non-archived and grant the authenticated account admin-level permissions.
-
-| Repository | Current `main` HEAD | Git tree blobs | Tree truncated |
-|---|---|---:|---|
-| `donfelohke/donfelohke` | `6963615099cc6659adffcf5ae025e1301f773085` | 26 | No |
-| `donfelohke/donfelohke.github.io` | `d307884a4b533c0594d6fb5bcb75f24dee5fd25b` | 145 | No |
-| `donfelohke/feloh-corpus` | `a8ec02bf74c2e84ebead2d2a96bc0f669762688c` | 297 | No |
-| `donfelohke/WARENA` | `13b9dd03efc36175f55afd234fa95d31554d53a0` | 143 | No |
-| `donfelohke/Ikai` | `805a316a3622bc75138b3a2985a9e27a3f404a5e` | 88 | No |
-| `donfelohke/NAKEBUSEN` | `a28240e56f62859225a43fed83409698d6a78b19` | 58 | No |
-| `donfelohke/Genje` | `2440d19981d437f748c5fcd882d65fd9b228cdf4` | 57 | No |
-| `donfelohke/Gallery` | `89fc5de4dcf50e291cec78282cd0dda2f1c53113` | 29 | No |
-| **Total** | | **843** | |
-
-Counts are Git tree blob entries, not content-review counts. All eight recursive trees returned `truncated: false`. All eight repositories contain root `README.md`, `docs/README.md` and `SECURITY.md`. A full file-by-file content audit remains open.
-
-Branch pagination, ancestry mapping and historical branch classification are not yet complete. No branch is authorised for deletion on the basis of age, count or naming alone.
-
-### 23.2 Current open pull requests
-
-A fresh per-repository open-PR listing returned **13 open PRs**:
-
-- FELOH Corpus: #222, #224, #225, #226, #228, #231, #232, #233 and this focused replacement register PR #234.
-- IKAI: #79 and #85.
-- Gallery: #53 and #55.
-- Profile, website, WARENA, NAKEBUSEN and GENJE: no open PRs at this capture.
-
-The former master-register PR #227 is superseded by #234 and is closed without merge. Its 51-commit, 16-file branch is retained as historical review context; the replacement contains only the two register documents and the documentation-index link.
-
-### 23.3 Verified integrations since the earlier snapshot
-
-The following changes are merged on the recorded default branches:
-
-- Profile #61 — Dependabot weekly GitHub Actions updates.
-- Website #361 — correct public service boundary: NAKEBUSEN does not offer braiding.
-- Website #362 — immutable action pins and checkout credential minimisation.
-- Website #363 — removed Dependabot labels that did not exist in the repository.
-- Corpus #230 — immutable action pins, weekly Dependabot and read-only checkout hardening.
-- WARENA #115 — immutable action pin, Dependabot and read-only checkout.
-- WARENA #117 — standard-library regression tests for the MAVERIK archive metadata utility.
-- WARENA #119 — removed the empty documentation-index heading.
-- IKAI #82 — workflow hardening.
-- IKAI #84 — Dependabot update of Upload Pages Artifact to v5.0.1.
-- NAKEBUSEN #80 — corrected its source-of-truth service catalogue: no braiding.
-- NAKEBUSEN #81 — Dependabot and read-only checkout hardening.
-- GENJE #81 — documentation-index hierarchy correction.
-- GENJE #82 — workflow hardening.
-- Gallery #54 — Dependabot and read-only checkout hardening.
-
-Superseded, closed-unmerged branches are retained rather than silently erased: Website #360 → #362; NAKEBUSEN #79 → #81; WARENA #114 → #119; WARENA #116 → #117; IKAI #81 → #85; and Corpus #227 → #234. These closures do not discard unique merged changes.
-
-### 23.4 CI and supply-chain baseline
-
-Fresh inspection covered all 11 workflow files across the eight current default branches.
-
-- Every current `uses:` reference is pinned to a 40-character commit SHA; no floating action tags were found in those workflow files.
-- Every `actions/checkout` step sets `persist-credentials: false`.
-- Weekly GitHub Actions Dependabot configuration exists in all eight repositories.
-- The website's two configured Dependabot labels were absent from its actual repository label inventory; Website #363 removed them and merged.
-- The website mainline's latest Site checks, Static site validation and GitHub Pages workflows passed on the recorded mainline workflow run set.
-- WARENA's new standard-library archive-audit regression suite passed on its exact merged head (Validate repository baseline run 454; subsequent mainline run 455).
-- IKAI's latest portal validation/build passed on mainline run 256.
-- NAKEBUSEN, GENJE and Gallery repository validation passed on their recorded mainline heads.
-- Corpus documentation validation passed on mainline run 1044; Ecosystem link integrity run 564 was still in progress at capture.
-- The profile repository has no workflow run on its current head; its current contribution is profile content and dependency automation, not an application build.
-
-CI success validates only the jobs and exact commit tested. It is not proof of production correctness, source authenticity, research validity, accessibility conformance, rights clearance, Guix reproducibility or operational deployment.
-
-### 23.5 Security, licensing and repository governance
-
-- All eight repositories have a `SECURITY.md` policy.
-- Seven repositories have a root GNU GPL version 3 licence text. The profile repository has no root `LICENSE`. Do not add or change its licence without an explicit decision on the scope of personal prose, code and other material.
-- Website and FELOH Corpus expose an active `protect-main` repository ruleset. The observed rules restrict deletion and non-fast-forward updates; the bypass role is repository admin with `always` bypass mode. These rules do not, by themselves, establish required review or status-check enforcement.
-- No repository rulesets were returned for profile, WARENA, IKAI, NAKEBUSEN, GENJE or Gallery.
-- Classic branch-protection reads returned HTTP 403 from the connected integration for all eight repositories. Classic branch-protection settings therefore remain **NOT ASSESSED**; an empty ruleset list is not proof that classic protection is absent.
-- Secret-scanning and Dependabot-alert inventories were not available through the connected GitHub read surface. Open alert counts and secret exposure are **NOT ASSESSED**. Do not report zero alerts.
-- No repository settings, licences, secrets, credentials or branch protections were changed by this audit.
-
-### 23.6 Implementation and maturity evidence
-
-- Website: static HTML/CSS publication with dependency-free Python tests and a verified Pages workflow.
-- WARENA: a metadata-only Python archive audit utility now has a standard-library regression suite. The current tracked source scan did not establish a Guix channel, pinned Guix environment, qualified host, reproducible build or deployed systems service.
-- FELOH Corpus: extensive Markdown research, YAML/JSON structured registers and documentation/link workflows. It has no dedicated tests directory at this capture; prose validation must not be treated as claim-level research validation.
-- IKAI: static research portal and detailed proposed Compute Mirror/optical research. No assembled optical prototype, participant study or validated mirror system is established.
-- NAKEBUSEN: service and human-operated commercial process; no separate application source or automated booking/payment system is established.
-- GENJE: creative practice and research/documentation; no software product or runtime implementation is established by the current tree.
-- Gallery: asset provenance, curation and rights-governance records; no asset is approved or published merely because a manifest or PR exists.
-- Profile: public identity and discovery entry point; not a software product.
-
-### 23.7 Remaining P0/P1 gates
-
-1. Keep Website issue #187 open until the deployed commit is identified and real-browser, mobile, accessibility and enquiry-path acceptance are recorded.
-2. Reconcile the Corpus research PRs serially. #222, #224, #225 and #226 each compare four commits behind current `main`; they overlap shared claim/source/master registers. #232 is stacked on #226 and must not merge independently.
-3. Refresh Corpus #231 (one commit behind), #228 (three behind) and #233 against current main before merge. The #233 audit is a dated baseline, not a live current-head certificate.
-4. Review IKAI #79 after #85's index correction; #79 is five commits behind main and also changes the documentation index. It remains research-only; its exact-head CI does not establish a prototype.
-5. Review Gallery #55's fixed-price correction before merging; Gallery #53 overlaps its manifest and curation-queue files and should be rebased after #55 is integrated. The asset-state model remains a proposal, not rights clearance or publication approval.
-6. Complete full issue/closed-PR history, releases/tags, licence compatibility, asset rights/consent, code scanning, secret scanning and full browser/accessibility audits.
-7. Add fixture-based tests to Corpus validators; continue engineering work in WARENA only against demonstrated requirements and measured results.
-
-**Governance status:** This register and the FELOH Corpus Charter remain proposals. This document coordinates work; it does not ratify policy or authorise merges, releases, asset publication or settings changes.
