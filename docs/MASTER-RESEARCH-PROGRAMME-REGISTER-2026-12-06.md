@@ -341,3 +341,12 @@ See [FELOH GitHub Open PR Batch Reconciliation](FELOH-GITHUB-OPEN-PR-BATCH-RECON
 | African Landmass Knowledge Atlas | [Master atlas dossier](research/AFRICAN-LANDMASS-KNOWLEDGE-ATLAS-2026-12-24.md); Corpus governs shared taxonomy and provenance; specialist records remain authoritative | RESEARCH / MASTER PROGRAMME ARCHITECTURE | Reconcile its 24 local divisions against T-01–T-48 and the 77-heading subject atlas; build geographic, island, historical-region, language/endonym and chronology indexes; then execute AL-01–AL-12 work packages with claim-level sources |
 
 **Boundary:** no new canonical topic or dossier IDs; the diaspora and global networks are linked but not conflated with the landmass. This programme is not an exhaustive inventory, completed literature review or verified continent-wide dataset. Presence in the register does not imply research completion.
+
+
+## 13. Africa Today — 2026 continental strategic review · 24 December 2026
+
+| Programme | Authority / route | Status | Next work |
+|---|---|---|---|
+| Africa 2026 — Continental Strategic Review | [Dated year-end synthesis](world-africa-today/AFRICA-2026-CONTINENTAL-STRATEGIC-REVIEW-2026-12-24.md) and [55-country / implementation tracker](world-africa-today/AFRICA-2026-COUNTRY-AND-IMPLEMENTATION-TRACKER.md); WATA-001 governs the contemporary atlas; country and specialist dossiers remain authoritative | RESEARCH / INITIAL YEAR-END SYNTHESIS + TRACKER SCAFFOLD | Acquire full Agenda 2063 STYIP report and country annexes; reconcile AU programme-budget financing; populate IMF 45-country macro series with country metadata; add national statistical actuals; track NAFAD, water, AfCFTA and AI programme delivery; assess security/health/climate from primary country sources; build East Africa water/food/climate evidence atlas |
+
+**Boundary:** this synthesis does not create a new canonical topic ID or replace existing country, regional, security, economic-sovereignty or digital-sovereignty authorities. Regional forecasts, institutional targets and dated event reports must retain their source and scope.

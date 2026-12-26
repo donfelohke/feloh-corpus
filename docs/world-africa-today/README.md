@@ -67,3 +67,12 @@ This is an initial source-led baseline. It does not yet constitute a full 54-cou
 
 - [Kenya & Africa — Power, People and Sovereignty Research Update](../KENYA-AFRICA-POWER-PEOPLE-SOVEREIGNTY-RESEARCH-UPDATE-2026-12-23.md) — Kenya as primary case; comparative work on Martin Kimani/Sudan, Mahama/Ghana and Traoré/Burkina Faso; regional institutions, external relationships and popular sovereignty. This is an integrated research route, not a live news feed or final leader assessment.
 - Dated source and claim records: SRC-POPSOV-20261223-001–014 and CLM-POPSOV-20261223-001–011 in the Corpus source and claim registers.
+
+
+## Africa 2026 — year-end strategic review · 24 December 2026
+
+- [Africa 2026 — Continental Strategic Review](AFRICA-2026-CONTINENTAL-STRATEGIC-REVIEW-2026-12-24.md) — dated synthesis across macroeconomics, NAFAD, governance, peace and security, AfCFTA/regional production, water and sanitation, climate, AI readiness, health security and East Africa.
+- Shared evidence intake: SRC-AFR-20261224-001–014 and CLM-AFR-20261224-001–013 in the Corpus source and claim registers.
+- [Country and Continental Implementation Tracker](AFRICA-2026-COUNTRY-AND-IMPLEMENTATION-TRACKER.md) — 55 AU Member State intake matrix, implementation register and repeatable country research template.
+- **Maturity:** INITIAL YEAR-END SOURCE-LED SYNTHESIS. Not a 54-country statistical dataset, final conflict chronology, national outbreak-status bulletin or institutional implementation audit.
+- **Method control:** forecasts are not actual outcomes; institutional self-reporting is attributed; announcements and targets are not disbursements; country conditions require country-level evidence; all time-sensitive health/security statements retain their reporting cut-off.

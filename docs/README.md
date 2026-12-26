@@ -364,3 +364,11 @@ These are review branches, not merged or deployed work. Review each specialist r
 The files above port the unique substantive additions from the earlier Before Africa, working-notes and Technology Atlas branches onto the current main baseline. Shared README/index edits are reconciled here; the earlier diverged branches are not force-pushed.
 
 - [FELOH Portfolio — Research and Documentation Reconciliation](FELOH-PORTFOLIO-RESEARCH-AND-DOCUMENTATION-RECONCILIATION-2026-12-24.md) — cross-project source evidence, authority map, current integration register and non-authorisations.
+
+
+## Africa 2026 — Continental Strategic Review · 24 December 2026
+
+- [Africa 2026 — Continental Strategic Review](world-africa-today/AFRICA-2026-CONTINENTAL-STRATEGIC-REVIEW-2026-12-24.md) — source-led year-end synthesis covering governance, peace and security, macroeconomics, NAFAD, AfCFTA/integration, water and climate, AI readiness, health security and East Africa.
+- Evidence records: SRC-AFR-20261224-001–014 in [source-register.md](source-register.md); CLM-AFR-20261224-001–013 in [claim-register.md](claim-register.md).
+- [Africa 2026 Country and Continental Implementation Tracker](world-africa-today/AFRICA-2026-COUNTRY-AND-IMPLEMENTATION-TRACKER.md) — 55-country intake scaffold and programme delivery tracker; NOT ASSESSED is the default until sourced.
+- **Status boundary:** forecast vintages remain distinct; policy announcements are not implementation evidence; country-level conclusions require country-level sources; the dossier is not a complete 54-country audit.
