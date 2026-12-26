@@ -1,8 +1,12 @@
 # FELOH Technical Documentation & Evidence-Led Case Study Standard
 
 **Issued:** 24 December 2026  
-**Status:** Proposed shared standard for review  
+**Status:** Proposed shared standard for review; remains non-binding after merge until separately ratified  
 **Scope:** WARENA, IKAI, GENJE, NAKEBUSEN, FELOH Corpus, Gallery, the founder profile and the public website, with specialist ownership preserved.
+
+## Governance boundary
+
+Merging this document only places the proposed text in the repository. It does not adopt or make it binding FELOH policy. Adoption requires a separate, recorded governance decision identifying the approving authority, scope, version and effective date.
 
 ## Governing rule
 
