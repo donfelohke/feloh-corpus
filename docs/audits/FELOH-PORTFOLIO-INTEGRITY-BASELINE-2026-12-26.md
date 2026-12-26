@@ -217,3 +217,44 @@ The other existing supply-chain PRs already add or preserve checkout credential 
 **Current-state boundary:** these improvements are proposed on open PR branches, not active default-branch controls until reviewed and merged. The PRs still require checks and final review. The NAKEBUSEN commit had no check run returned at the time of inspection; the Gallery validation job was queued. No security setting or repository ruleset was changed.
 
 This is a first-pass source review, not a complete workflow threat model. Remaining checks include action maintainer/commit provenance, untrusted PR input flows, artifact integrity and retention, Pages environment protection, deployment approvals, secret scanning and repository ruleset/bypass configuration.
+
+## 17. Post-integration verification · 26 December 2026
+
+**Snapshot time:** 2026-12-26 12:40 UTC (15:40 EAT)  
+**Status:** Interim live update; portfolio audit remains open.
+
+### Current default-branch heads after verified integrations
+
+| Repository | Current observed main HEAD |
+|---|---|
+| Profile | 6963615099cc6659adffcf5ae025e1301f773085 |
+| Website | 4bb56df637b8085dabc95f99e732014cd2cb7480 |
+| FELOH Corpus | a8ec02bf74c2e84ebead2d2a96bc0f669762688c |
+| WARENA | 4c3d853254cb4ba6162421de448bf5a155c4ad91 |
+| IKAI | ee8cc80c2191cd5e2dee126aac7be0c54ecc84a8 |
+| NAKEBUSEN | ae217336c529387743240593fcd84a199435698e |
+| GENJE | 9a3a8d994387c73da6ad36ae70be085772ac2948 |
+| Gallery | 89fc5de4dcf50e291cec78282cd0dda2f1c53113 |
+
+### Integrations completed in this execution
+
+- NAKEBUSEN #80: no-braiding commercial boundary correction.
+- Website #361: mirrored no-braiding copy, bilingual copy, documentation and regression test.
+- Profile #61, Corpus #230, WARENA #115, IKAI #82, GENJE #82 and Gallery #54: GitHub Actions dependency automation and/or action pinning and checkout credential minimisation, according to each reviewed diff.
+
+All listed merges used the expected PR head SHA. Website #361 passed its three PR checks and its post-merge validate, build and Pages deployment jobs. Post-merge default-branch validation succeeded for Corpus knowledge-base validation, WARENA, IKAI, NAKEBUSEN, GENJE and Gallery. Corpus ecosystem-link validation was still running at this snapshot. Profile #61 changed only Dependabot configuration; no workflow run was returned for that path-filtered change.
+
+### Current open work inventory
+
+Live GitHub search returned **16 open PRs**: Corpus #233, #228, #227, #231, #232, #226, #225, #224 and #222; NAKEBUSEN #79; Website #360; GENJE #81; Gallery #53; IKAI #79 and #81; WARENA #114.
+
+Four open programme/release issues remain: Corpus #229 and #78; Website #187 and #35.
+
+Website #360 and NAKEBUSEN #79 are one commit behind their updated default branches and have diverged comparisons; their workflow-only changes require fresh integration before merge. Corpus research PRs #222, #224, #225 and #226 have overlapping shared-register/index changes and report merge conflicts; review them as a dependency group, not as independent merges. Corpus #232 depends on the unresolved research sequence.
+
+### Security and publication qualifications
+
+- Branch-protection endpoint reads returned HTTP 403 Resource not accessible by integration for all eight main branches. Protection and ruleset state remain **NOT ASSESSED**.
+- Current website source no longer claims braiding is available; the post-merge Pages validate/build/deploy run succeeded. A web-extraction snapshot still returned the old sentence, so clean-browser publication acceptance remains **NOT VERIFIED**.
+- The website still presents independent-works voluntary support with a separate M-PESA payment path. Its compatibility with the literal principle **ONLY NAKEBUSEN TRANSACTS** requires an explicit governance decision; no payment identifiers were changed.
+- This addendum does not complete the recursive code, link, release, source/claim, asset-rights or operational audit.
