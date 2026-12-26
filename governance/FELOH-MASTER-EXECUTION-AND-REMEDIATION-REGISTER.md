@@ -393,3 +393,37 @@ Four open issues remain: Corpus #229 and #78; Website #187 and #35.
 - Website source now states that NAKEBUSEN does not offer braiding. Post-merge GitHub Pages validate, build and deploy all succeeded. Clean-browser publication acceptance remains open because an extraction snapshot still returned old wording.
 - The website's independent-works support panel still accepts a separate M-PESA payment. Its interpretation under **ONLY NAKEBUSEN TRANSACTS** requires an explicit governance decision; no payment identifier or financial instruction was modified.
 - This register remains an interim programme control. Recursive source, external-link, research claim, release, rights, operational and real-browser audits remain open.
+
+## 18. Further integration update · 26 December 2026
+
+**Snapshot:** 2026-12-26 12:45 UTC (15:45 EAT).
+
+### Additional integrations
+
+- GENJE #81 merged as 2440d19981d437f748c5fcd882d65fd9b228cdf4. The spatial-movement research link was moved beneath the Kinetography Lab section; the source document remains indexed.
+- IKAI #83 merged as 059fe801eb6aa33a01c82d4f9f9cbb605a38df34, updating the pinned deploy-pages action to v5.0.1.
+- IKAI #84 merged as 805a316a3622bc75138b3a2985a9e27a3f404a5e, updating the pinned upload-pages-artifact action to v5.0.1.
+- Both IKAI Dependabot PR heads passed the repository validation/build workflow before merge. The post-merge run for #83 was cancelled when the next update landed; no post-merge run was returned for #84 at this snapshot. Recheck the latest main workflow before treating post-merge validation as complete.
+
+### Current open PR inventory
+
+Live GitHub search returns **15 open PRs**:
+
+- Corpus: #227, #228, #233, #231, #232, #226, #225, #224, #222.
+- Website: #360.
+- NAKEBUSEN: #79.
+- WARENA: #114.
+- IKAI: #81, #79.
+- Gallery: #53.
+
+The four open issues remain Corpus #229 and #78; Website #187 and #35.
+
+### Remaining disposition
+
+- Website #360 and NAKEBUSEN #79 remain one commit behind their updated bases and have diverged comparisons. Rebase or recreate their narrow workflow changes.
+- WARENA #114 and IKAI #81 also report non-mergeable state after their respective repositories advanced. Reconcile their small documentation-index changes against current main before merge.
+- Corpus research PRs #222, #224, #225 and #226 still overlap shared registers and indexes and report conflicts. Corpus #232 remains dependent on the unresolved research sequence.
+- IKAI #79 and Gallery #53 remain draft research/asset-governance work; do not promote to implementation or publication without the relevant validation and rights/consent gates.
+- Corpus #227, #228, #231 and #233 remain draft governance/audit records. Proposed standards remain non-binding until a separate decision is recorded.
+
+This update supersedes the earlier 16- and 17-open-PR snapshots for current-state reporting. Earlier sections remain dated historical snapshots.
