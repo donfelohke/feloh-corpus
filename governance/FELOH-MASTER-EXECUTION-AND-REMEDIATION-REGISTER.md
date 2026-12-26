@@ -543,3 +543,66 @@ This matrix records file presence from current recursive Git trees and selected 
 - GENJE and Gallery are principally creative-research and asset-governance documentation repositories. A software installation guide is not automatically appropriate; document the actual contribution, validation and rights-review workflows instead.
 
 The next audit pass must read the full contents of each canonical architecture, setup, operations, governance and release document. This presence scan does not close that work.
+
+
+## 23. Current portfolio snapshot — 26 December 2026
+
+Snapshot time: 12:55 UTC (15:55 EAT). P0 first wave integrated; full integrity audit remains open.
+
+### Current default-branch HEADs
+
+| Repository | Current main HEAD |
+|---|---|
+| Profile | 21444f1e4f5b01b45d1e074daa25ba7e485942ca |
+| Website | 5302e578c6d2a5da3896bd140eaee86b78650d8a |
+| FELOH Corpus | a8ec02bf74c2e84ebead2d2a96bc0f669762688c |
+| WARENA | cc9701517b6e0d701a0171908772391e581e7c59 |
+| IKAI | 49f5656c1438b591cf50d4fd19f22872ae7d3767 |
+| NAKEBUSEN | a28240e56f62859225a43fed83409698d6a78b19 |
+| GENJE | 2440d19981d437f748c5fcd882d65fd9b228cdf4 |
+| Gallery | 3bd8c679b4cc1f2f034d224a88b5a68918e4f008 |
+
+### Current recursive source inventory
+
+The latest default-branch tree recount returns 844 blob files: Profile 26; Website 145; Corpus 297; WARENA 144; IKAI 88; NAKEBUSEN 58; GENJE 57; Gallery 29. Total Markdown files: 777.
+
+The ecosystem remains documentation- and research-heavy. WARENA now exposes its read-only MAVERIK archive auditor, regression tests and an engineering case study. The profile README features that verified tool separately from research and proposed work. No product, original archive revival or deployed system claim was added.
+
+### Further verified integrations
+
+- WARENA #118: README maturity correction, case study and documentation-index link; merge 6adee780bb61d14d3f4369ce8f95a417cccc50cc.
+- Profile #62: selected-work entry for the verified WARENA tool; merge 21444f1e4f5b01b45d1e074daa25ba7e485942ca.
+- WARENA #119: empty documentation-index heading removed; merge cc9701517b6e0d701a0171908772391e581e7c59.
+- Website #363: removed Dependabot labels absent from the repository label set; merge 8be163996eaa8f0a7fec1cc6603643c647d10344.
+- Website #364: pinned actions/checkout update to v7.0.1; merge 5302e578c6d2a5da3896bd140eaee86b78650d8a.
+- IKAI #85: clarified ecosystem hierarchy and WARENA systems-engineering role; merge 49f5656c1438b591cf50d4fd19f22872ae7d3767.
+- Gallery #55: corrected stale plus-suffixed campaign prices against the controlling NAKEBUSEN service catalogue; merge 3bd8c679b4cc1f2f034d224a88b5a68918e4f008. No assets were added, approved or published.
+
+Superseded PRs Website #360, NAKEBUSEN #79, WARENA #114 and IKAI #81 were closed after rebased replacements merged. Historical review records remain.
+
+### Current live work inventory
+
+GitHub search returns 11 open PRs: Corpus #227, #228, #233, #231, #232, #226, #225, #224 and #222; Gallery #53; IKAI #79. Four issues remain open: Corpus #229 and #78; Website #187 and #35.
+
+### Latest main-branch validation
+
+- Profile: documentation-link validation passed.
+- Website: Site checks, Static site validation and GitHub Pages deployment passed on current main.
+- Corpus: knowledge-base validation passed; ecosystem-link integrity was still in progress at the latest check.
+- WARENA: repository validation passed.
+- IKAI: portal validation/build was still in progress at the latest check; the PR head passed before merge.
+- NAKEBUSEN: repository baseline validation passed.
+- GENJE: repository validation passed.
+- Gallery: governance validation passed.
+
+### Unresolved assurance and governance
+
+- The independent-works voluntary-support payment panel remains a decision under the literal wording ONLY NAKEBUSEN TRANSACTS. No payment identifiers or support instructions were changed.
+- Website source now says NAKEBUSEN does not offer braiding. Pages deploy succeeded; real-browser acceptance remains NOT VERIFIED because crawler extraction returned stale copy.
+- Active main-branch rulesets were found only on Website and Corpus. Each currently enforces deletion and non-fast-forward restrictions, with unconditional admin bypass. Required reviews and status checks are not configured in those rulesets. Classic protection on all repositories remains NOT ASSESSED.
+- Limited code search found no matches for common token prefixes ghp_, github_pat_, AKIA, xoxb- or sk_live_. The broad private-key search returned documentation-text false positives; no actual key material was identified in those snippets. This is not a Git-history scan or proof that secret scanning is enabled.
+- Gallery asset candidates remain proposed; source bytes, provenance, rights and consent are not verified.
+- Corpus research PRs #222, #224, #225 and #226 remain blocked on shared source/claim/register/index reconciliation; #232 is dependent.
+- Full branch, tag, release, closed-issue, code-history, claim-level citation, external-link, accessibility, performance, rights and operational audit remains open.
+
+No licences, security settings, branch rulesets, repository history, payment identifiers or publication assets were changed.
