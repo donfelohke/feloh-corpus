@@ -247,3 +247,39 @@ Eight new supply-chain PRs (#360, #230, #115, GENJE #82, IKAI #82, NAKEBUSEN #79
 The IKAI #79 master dossier was corrected so its roadmap accurately acknowledges that the companion optical architecture, camera/projector, MK1 and experimental-protocol records are included in the same research batch. The work remains proposed research; no prototype or measured result is claimed.
 
 The 19-PR list is a live snapshot, not a merge instruction. Draft state, content review, current-head CI, dependency ordering and human review remain required before integration.
+
+
+## 14. Owner-side GitHub portfolio settings · administrative actions
+
+The connected GitHub workflow can create reviewable repository commits and PRs, but the available integration does not expose write operations for repository metadata, profile pins, branch protection or rulesets. These settings therefore remain owner-side actions; do not represent them as completed.
+
+### Repository descriptions and topics proposed for the owner
+
+| Repository | Proposed description | Suggested topics |
+|---|---|---|
+| Website | NAKEBUSEN · LOCS · ELDORET, KENYA — public service, contact and portfolio front door. | `nakebusen`, `loc-care`, `eldoret`, `kenya`, `static-site`, `portfolio` |
+| NAKEBUSEN | Independent loc-care practice in Eldoret, Kenya; services, care knowledge and customer pathways. | `loc-care`, `dreadlocks`, `eldoret`, `kenya`, `hair-care`, `enterprise` |
+| WARENA | Libre-first GNU/Linux systems engineering, reproducibility, infrastructure and user-owned computing. | `gnu-linux`, `guix`, `free-software`, `reproducible-systems`, `local-first`, `infrastructure` |
+| FELOH Corpus | Shared FELOH governance, research, evidence, provenance and cross-project documentation. | `research`, `governance`, `documentation`, `evidence`, `provenance`, `africa` |
+| IKAI | Reflective-computing research: optics, local perception systems, privacy and embodied interfaces. | `reflective-computing`, `optics`, `computer-vision`, `privacy`, `local-first`, `research` |
+| GENJE | Genge-rooted creative practice: sound, livecoding, choreography, movement and cultural research. | `genge`, `livecoding`, `choreography`, `movement-research`, `creative-technology`, `music` |
+| Gallery | FELOH asset provenance, rights, consent, curation and publication governance. | `asset-governance`, `provenance`, `rights-management`, `consent`, `curation`, `publishing` |
+| Founder profile | Source-linked portfolio of loc care, libre systems engineering, reflective research and creative practice. | `portfolio`, `free-software`, `creative-technology`, `kenya`, `research`, `engineering` |
+
+Suggested homepage field: use the public website URL only where it is the actual public entry point; do not assign a misleading product homepage to research or governance repositories. The website repository may use its canonical Pages URL as its homepage.
+
+### Profile pins
+
+Recommended order: public website → NAKEBUSEN → WARENA → FELOH Corpus → IKAI → GENJE. Gallery remains a supporting governance repository; the founder profile README should explain all eight repositories and their distinct authority. Profile pins are a GitHub profile setting and were not changed by these repository PRs.
+
+### Branch protection and rulesets
+
+Previously observed state: website and FELOH Corpus main branches reported protected; WARENA, GENJE, IKAI, NAKEBUSEN, Gallery and founder profile main branches reported unprotected. The protection detail endpoint was not readable with the current integration permissions. Owner actions:
+
+1. Inspect existing protection/ruleset settings on every default branch.
+2. Require pull requests for main; prohibit force-push and branch deletion.
+3. Require the repository's validation checks before merge; add required independent approval where the owner can maintain a practical review path.
+4. Apply equivalent controls to all eight repositories, adjusting required checks to each repository's actual workflow names.
+5. Verify settings after saving; do not assume a green workflow means protection is enabled.
+
+This section is an actionable configuration proposal, not evidence that any setting has been changed.
