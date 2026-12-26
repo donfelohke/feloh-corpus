@@ -464,3 +464,16 @@ The [African Union Institutional Capacity dossier](research/AFRICAN-UNION-INSTIT
 - **Status:** RESEARCH / SOURCE-BOUNDED INSTITUTIONAL DESIGN. Existing mandates and official announcements are distinguished from actual financing, operational delivery and proposals. AESTIF capitalisation, audited AU financing, youth-facility inventory and industrial outcomes remain open research gates.
 
 The proposed endowment, youth facility and intellectual cooperation network are design options, not existing AU institutions or adopted policy. See the dossier for evidence limitations and priority primary-document requests.
+
+
+## 2026-12-26 — Africa and the future international order
+
+The [Africa and the Future International Order dossier](research/AFRICA-AND-THE-INTERNATIONAL-ORDER-UN-PARTNERSHIP-REPRESENTATION-SOVEREIGNTY-2026-12-26.md) extends existing topic authorities and creates **no new T- or D-identifiers**.
+
+- **T-03:** Pan-Africanism, collective agency, self-determination and African negotiating power.
+- **T-13 / T-16:** UN system, Security Council reform, global governance, multilateralism and Global South cooperation.
+- **T-14:** AU, A3, AU–UN partnership, Agenda 2063 and continental institutions.
+- **T-17:** development finance, debt, illicit financial flows, industrialisation and productive capacity.
+- **Cross-reference:** [African Union Institutional Capacity dossier](research/AFRICAN-UNION-INSTITUTIONAL-CAPACITY-KNOWLEDGE-FINANCING-YOUTH-INDUSTRIALISATION-2026-12-26.md); [World & Africa Today research expansion](WORLD-AFRICA-GEOPOLITICS-AND-GLOBAL-AFRICA-RESEARCH-EXPANSION-2026-12-11.md).
+- **Canonical evidence:** SRC-UNAFR-20261226-001–007; CLM-UNAFR-20261226-001–008.
+- **Status:** RESEARCH / INITIAL SOURCE-BOUNDED SYNTHESIS. The African Model and UN Charter are documented at source level; Resolution 2719 implementation, financing estimates, programme disbursement and Accra Reset delivery remain bounded by the stated evidence and follow-up gates.
