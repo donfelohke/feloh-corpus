@@ -21,6 +21,8 @@ Do not interpret the domain-level gaps below as claims that no related documents
 
 ## 2. Audit coverage and confidence
 
+**26 December verification correction:** a second pass fetched all eight live `docs/README.md` files. Each has one reference to the canonical website blueprint filename; none contains a `pull/353` URL. PR #353 is confirmed merged. The initial PR-destination finding is therefore closed as a defect and retained only as a regression check. The same scan found no empty headings in any index; the initial GENJE empty-heading concern is withdrawn.
+
 | Repository | Index inspected | Index-level assessment | Confidence |
 |---|---|---|---|
 | `donfelohke.github.io` | `docs/README.md` | Rich platform, editorial and research navigation; verify canonical destinations and acceptance evidence | Medium |
@@ -34,16 +36,13 @@ Do not interpret the domain-level gaps below as claims that no related documents
 
 ## 3. Confirmed index-level findings
 
-### GAP-001 — Pull-request URLs used as documentation destinations
-**Severity:** P1  
-**Affected:** Website, FELOH Corpus, WARENA, IKAI, NAKEBUSEN, GENJE, Gallery, Profile  
-**Evidence:** The inspected `docs/README.md` indexes repeatedly link to `https://github.com/donfelohke/donfelohke.github.io/pull/353` as the public website blueprint.
+### GAP-001 — Pull-request destination concern closed by verification
+**Disposition:** Not a current defect; retain as a regression check only.  
+**Evidence:** GitHub confirms website PR #353 was merged on 23 December 2026. A fresh inspection of all eight live `docs/README.md` files on 26 December found zero occurrences of `pull/353`; each index contains one reference to the canonical `FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md` filename. The Corpus and GENJE indexes were checked directly and use canonical `blob/main/docs/...` links.
 
-**Problem:** A PR URL is mutable review context and may remain unmerged, be retargeted, or become stale. It should not be the default canonical documentation destination.
+**Action:** No corrective edit required. Keep a periodic check that indexes link to canonical merged files rather than review records.
 
-**Action:** Verify PR #353 state and destination. Once merged, replace index references with the canonical `blob/main/docs/<path>` URL. If not merged, label it explicitly as a proposal under review and link to the current approved blueprint separately.
-
-**Acceptance:** All eight indexes distinguish canonical approved documentation from proposed PRs; no index presents an unmerged PR as an established authority.
+**Acceptance:** Regression check remains clean: zero `pull/353` references in the eight documentation indexes.
 
 ### GAP-002 — Repeated portfolio ownership and authority boilerplate
 **Severity:** P2  
@@ -65,15 +64,15 @@ Do not interpret the domain-level gaps below as claims that no related documents
 
 **Acceptance:** Every index points to the same canonical version and accurately states its governance status.
 
-### GAP-004 — Uneven index structure and discoverability
+### GAP-004 — Index structure and discoverability review
 **Severity:** P2  
-**Affected:** Particularly GENJE; verify all indexes.
+**Affected:** All eight indexes; no empty heading confirmed in the 26 December heading scan.
 
-**Problem:** GENJE's inspected index includes a standalone "Spatial movement and reflective computing" heading with no immediately listed item beneath it, and its sections are less consistently organised than the detailed WARENA, NAKEBUSEN and Profile indexes.
+**Evidence:** The fresh scan found no empty headings in any of the eight live `docs/README.md` files. GENJE's "Spatial movement and reflective computing" heading is followed by a substantive linked document, so the earlier empty-heading concern was incorrect.
 
-**Action:** Audit every heading for at least one valid destination or remove/rename empty headings. Apply a consistent lightweight index pattern: Start here; current authority; foundations/research; specifications; implementation; validation; operations; governance/archive as applicable.
+**Action:** Do not delete or rename that GENJE heading. Continue checking heading-to-content relevance, stale dates, repeated sections and the clarity of current-authority pointers during the file-level audit.
 
-**Acceptance:** No empty or misleading headings; each index identifies the current authority and distinguishes active work from historical material.
+**Acceptance:** No empty-heading defect is reported without a verified heading/content mismatch.
 
 ## 4. Domain-specific documentation gaps to verify
 
@@ -191,7 +190,7 @@ Verify:
 
 | ID | Audit | Priority | Acceptance |
 |---|---|---|---|
-| X-01 | Validate every internal and external link in all eight indexes | P1 | Report of valid, broken, redirected and PR-only links |
+| X-01 | Validate every internal and external link in all eight indexes | P1 | Report of valid, broken, redirected and PR-only links; PR #353 check already passes |
 | X-02 | Identify duplicate documents and competing canonical authorities | P1 | Authority/supersession matrix |
 | X-03 | Check source citations and evidence labels in research dossiers | P1 | Sampled claim-to-source traceability report |
 | X-04 | Inspect workflows, tests and coverage against documented claims | P1 | Workflow-to-requirement matrix |
@@ -236,6 +235,7 @@ Only after that pass should file-creation PRs be proposed. Prefer correcting nav
 | Date | Change |
 |---|---|
 | 2026-12-26 | Initial evidence-based gap register from live `docs/README.md` indexes across all eight owned repositories. Domain-specific gaps are explicitly marked for verification. |
+| 2026-12-26 | Verification correction: PR #353 confirmed merged; all eight indexes point to the canonical blueprint filename and contain no PR #353 links. No empty index headings found; GENJE heading concern withdrawn. |
 
 **Closing rule:** Audit the evidence, not the impression. Improve existing authority before creating another document. Preserve provenance.
 
