@@ -547,7 +547,7 @@ The next audit pass must read the full contents of each canonical architecture, 
 
 ## 23. Current portfolio snapshot — 26 December 2026
 
-Snapshot time: 12:55 UTC (15:55 EAT). P0 first wave integrated; full integrity audit remains open.
+Snapshot time: 13:15 UTC (16:15 EAT). P0 first wave integrated; full integrity audit remains open.
 
 ### Current default-branch HEADs
 
@@ -578,7 +578,7 @@ The ecosystem remains documentation- and research-heavy. WARENA now exposes its 
 - IKAI #85: clarified ecosystem hierarchy and WARENA systems-engineering role; merge 49f5656c1438b591cf50d4fd19f22872ae7d3767.
 - Gallery #55: corrected stale plus-suffixed campaign prices against the controlling NAKEBUSEN service catalogue; merge 3bd8c679b4cc1f2f034d224a88b5a68918e4f008. No assets were added, approved or published.
 
-Superseded PRs Website #360 → #362, NAKEBUSEN #79 → #81, WARENA #114 → #119, WARENA #116 → #117 and IKAI #81 → #85 were closed after their replacements integrated. Corpus #227 remains open alongside #234; the two PRs contain competing versions of the master execution/disposition register. #227 has 50 commits/4 changed files; #234 has 8 commits/3 files. Do not merge both; owner selection is required. Historical review records and branches remain.
+Superseded PRs Website #360 → #362, NAKEBUSEN #79 → #81, WARENA #114 → #119, WARENA #116 → #117 and IKAI #81 → #85 were closed after their replacements integrated. Corpus #227 remains open alongside #234; the two PRs contain competing versions of the master execution/disposition register. #227 has 50 commits/4 changed files; #234 has a four-file diff based directly on current main. Do not merge both; owner selection is required. Historical review records and branches remain.
 
 ### Current live work inventory
 
