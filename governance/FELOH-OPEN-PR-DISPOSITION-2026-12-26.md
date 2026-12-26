@@ -177,3 +177,10 @@ All eight current open PR heads returned successful completed workflow runs in t
 ## 11. Live count correction — after index cleanup PRs
 
 The open-PR inventory is now **10** after opening two additional focused documentation PRs: WARENA #114 (remove the empty XR index heading) and GENJE #81 (remove the empty spatial-movement index heading). Current open PRs: Corpus #220, #222, #224, #225, #226, #227, #228; IKAI #79; WARENA #114; GENJE #81. This is a point-in-time count and supersedes the eight-open-PR count in §10. Both new PRs are drafts and require current workflow, diff and mergeability checks.
+
+
+## 12. Current open-PR inventory correction
+
+Corpus #220 has now merged as `fc868ece562145d95a1e95481f5eea191b5d6051`. Gallery #53 is open and adds a proposed multidimensional asset-state model. The current ten open PRs are: Corpus #222, #224, #225, #226, #227, #228; IKAI #79; WARENA #114; GENJE #81; Gallery #53. All earlier current-inventory lists in this document that include #220 are superseded.
+
+Gallery #53's current head returned one completed successful workflow and reports mergeable. Its seven-file diff separates asset class, lifecycle, rights/consent and publication decision, clarifies that the manifest is a candidate intake register, and corrects campaign pricing copy to the fixed approved NAKEBUSEN prices (KES 700 / 1,500 / 3,500 without plus signs). It does not publish or approve assets. Review transition semantics and legacy status migration before merging.
