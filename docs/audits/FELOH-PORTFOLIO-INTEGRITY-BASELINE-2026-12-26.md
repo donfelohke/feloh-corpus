@@ -1,0 +1,169 @@
+# FELOH Portfolio Integrity Baseline
+
+**Audit date:** 26 December 2026  
+**Account:** `@donfelohke` (authenticated through the connected GitHub account)  
+**Scope:** Eight owner repositories named in the FELOH portfolio mandate  
+**Status:** Initial live baseline; not a completed technical, security, research or release audit  
+**Purpose:** Preserve a dated, reproducible snapshot and distinguish observed facts from work still requiring inspection.
+
+## 1. Method and evidence boundary
+
+Repository metadata and selected repository resources were retrieved from GitHub on the audit date. Default-branch commit SHAs, root directory listings, README files, branch listings (where returned), open pull requests, open issues and workflow directory entries were inspected.
+
+This is a first-pass baseline, not proof that every file, branch, tag, release, workflow run, issue, historical record or pull-request dependency has been inspected. Branch-list results are paginated; counts marked as minimums must not be represented as totals. No conclusion about code quality, build reproducibility, deployment success, branch rulesets, vulnerability status or research validity follows from ownership or metadata alone.
+
+## 2. Ownership and default-branch baseline
+
+The authenticated account is `donfelohke`. The owner-repository query returned the following eight repositories, matching the portfolio scope supplied for this audit.
+
+| Repository | Default branch | Observed HEAD SHA |
+|---|---|---|
+| `donfelohke/donfelohke` | `main` | `e0bebf0df1dd7047964fb43597758374108eb926` |
+| `donfelohke/donfelohke.github.io` | `main` | `0866a920bb7c07d545b6632d9aeb7a997cf4a840` |
+| `donfelohke/feloh-corpus` | `main` | `fc868ece562145d95a1e95481f5eea191b5d6051` |
+| `donfelohke/WARENA` | `main` | `0c7b4080036a3cc70fa32927199c8364fedd5d4b` |
+| `donfelohke/Ikai` | `main` | `6ead29807450d05ddb066128e9ada89e127d7dd7` |
+| `donfelohke/NAKEBUSEN` | `main` | `6e53ab491971a7f2b2ce30b14add683b15d20017` |
+| `donfelohke/Genje` | `main` | `0c7feb48294f551f2d17f78d9b61eed20393d09e` |
+| `donfelohke/Gallery` | `main` | `327a84e31059ab638353659dced9271386bd2add` |
+
+All eight repositories were reported public and the authenticated account was reported to have administrative repository permissions. This does not establish ownership of every individual asset or third-party contribution.
+
+## 3. Branch inventory — pagination limits
+
+The following are observed returned counts, not necessarily complete totals:
+
+| Repository | Branches returned / inspected | Completeness |
+|---|---:|---|
+| Profile | 65 | One page returned |
+| Website | at least 200 | First two pages; more may exist |
+| FELOH Corpus | at least 200 | First two pages; more may exist |
+| WARENA | at least 100 | First page reached page limit |
+| IKAI | 86 | One page returned |
+| NAKEBUSEN | 83 | One page returned |
+| GENJE | 86 | One page returned |
+| Gallery | 57 | One page returned |
+
+No branch is classified as stale, safe to delete or superseded solely from its name or age. A complete paginated inventory, branch-to-PR association, commit ancestry and unique-work assessment remain required.
+
+The default-branch metadata reported `protected: false` for the inspected `main` branch records. This field alone is not a complete check of repository rulesets, classic protection settings, enforcement status or bypass permissions. Those settings remain **NOT ASSESSED**.
+
+## 4. Open pull-request baseline
+
+A live open-PR query returned 21 open pull requests across the eight repositories:
+
+| Repository | Open PRs | Observed PR numbers |
+|---|---:|---|
+| Profile | 1 | #61 |
+| Website | 1 | #360 |
+| FELOH Corpus | 9 | #232, #231, #230, #228, #227, #226, #225, #224, #222 |
+| WARENA | 2 | #115, #114 |
+| IKAI | 3 | #82, #81, #79 |
+| NAKEBUSEN | 1 | #79 |
+| GENJE | 2 | #82, #81 |
+| Gallery | 2 | #54, #53 |
+
+The following supply-chain PRs were inspected at diff level: profile #61, website #360, Corpus #230, WARENA #115, IKAI #82, NAKEBUSEN #79, GENJE #82 and Gallery #54. They propose GitHub Actions dependency automation and/or action pinning and reduced checkout credential persistence. Metadata reported these PRs open and mergeable at inspection time. **Mergeability is not approval.** Workflow-context review, validation results and dependency/security review are still required before disposition.
+
+Other open PRs were identified but not all their diffs were reviewed in this baseline. In particular, the nine Corpus PRs include overlapping research and governance work with non-identical bases; these require dependency and ancestry analysis before consolidation.
+
+## 5. Open issue baseline
+
+The open-issues query returned four non-PR issues:
+
+- Website #187 — post-deployment QA of the current Pages artifact in a real browser.
+- Website #35 — align public site with FELOH ecosystem architecture.
+- FELOH Corpus #229 — file-level documentation, workflow and evidence audit across eight repositories.
+- FELOH Corpus #78 — coordinated repositories, public page and GitHub account revamp.
+
+These existing issues are relevant execution records and should be updated rather than duplicated.
+
+## 6. Workflow inventory
+
+Workflow directory entries were returned for all eight repositories:
+
+| Repository | Workflow files observed |
+|---|---|
+| Profile | `.github/workflows/documentation-links.yml` |
+| Website | `html-check.yml`, `pages.yml`, `site-checks.yml` |
+| FELOH Corpus | `ecosystem-link-integrity.yml`, `knowledge-base-validation.yml` |
+| WARENA | `validate.yml` |
+| IKAI | `validate.yml` |
+| NAKEBUSEN | `validate.yml` |
+| GENJE | `validate.yml` |
+| Gallery | `validate.yml` |
+
+Workflow contents, triggers, permissions, action versions, secret exposure, artifact handling, concurrency, deployment environments and recent run outcomes are **NOT ASSESSED** in this inventory.
+
+## 7. Initial documentation and policy observations
+
+Root directory listings show that each repository has a README, contribution guidance, agent/development guidance and a security policy. Governance files are present in most specialist repositories; the profile and website also contain governance-related documentation. Presence does not establish completeness, correctness or operational adoption.
+
+A root `LICENSE` file was observed in the website, Corpus, WARENA, IKAI, NAKEBUSEN, GENJE and Gallery listings. No root `LICENSE` appeared in the profile repository listing. The profile repository's intended licensing and reuse terms require an explicit decision; no licence has been added or changed by this audit.
+
+README review confirms that the portfolio describes distinct authority boundaries: NAKEBUSEN is the only commercial transaction interface; WARENA is engineering capability; IKAI is research/work in progress; GENJE is creative expression; FELOH Corpus coordinates shared evidence and governance; Gallery governs asset provenance and publication approval. These are documented representations, not independently verified operational outcomes.
+
+## 8. Existing work to preserve and reconcile
+
+The active PR inventory already contains material relevant to this mandate:
+
+- Corpus #227: proposed master execution and remediation register.
+- Corpus #228: proposed documentation gap register.
+- Corpus #229 issue: cross-repository file-level audit.
+- Corpus #230 and the seven parallel repository PRs: Actions supply-chain maintenance.
+- WARENA #114 and IKAI #81: documentation index corrections.
+- GENJE #81: spatial research documentation hierarchy.
+- IKAI #79: passive-first Compute Mirror research.
+- Gallery #53: asset lifecycle, rights and publication approval.
+- Corpus #224–#226 and #232: country evidence, epistemic sovereignty, continental institutional capacity and international-order research.
+
+These must be reconciled with current main-branch content and one another. Their existence is not evidence that they have passed review or been adopted.
+
+## 9. Initial risk register
+
+| ID | Finding | Severity | Required action | Acceptance evidence |
+|---|---|---|---|---|
+| F-001 | Large branch inventories and parallel histories | High | Complete pagination; map branches to PRs, commits and unique work; classify without destructive cleanup | Dated branch/ancestry register with evidence-based disposition |
+| F-002 | 21 open PRs, including multiple Corpus PRs with different base branches | High | Review each head/base, changed files, dependencies, checks and overlap | Per-PR disposition register and verified dependency graph |
+| F-003 | Workflow files exist but workflow security and outcomes are not yet audited | High | Inspect every workflow and recent run; assess least privilege, pinning, credentials and artifacts | File-level workflow matrix and passing relevant checks |
+| F-004 | Profile root has no observed LICENSE file | Medium | Determine intended copyright and reuse policy before adding any licence | Explicit owner decision and documented terms |
+| F-005 | Branch protection/ruleset posture not established | Medium | Inspect rulesets, classic protections and bypass actors | Settings evidence with scope and date |
+| F-006 | Root README presence does not establish documentation quality | Medium | Audit indexes, internal links, examples, setup and maturity statements | Per-repository documentation matrix and link/test evidence |
+| F-007 | Portfolio claims require implementation-level verification | High | Map material public claims to code, records, deployment or explicit limitations | Claim-to-evidence register with status and source paths |
+
+Severity is an initial prioritisation, not a statement that a vulnerability or failure has been confirmed.
+
+## 10. Explicitly unassessed
+
+The following are not claimed complete:
+
+- All branches and historical refs, including complete pagination and ancestry.
+- Tags, releases, release assets, changelog consistency and versioning.
+- Full issue histories, closed PRs, review threads and check results.
+- Every changed file in every active PR.
+- Complete source-tree and documentation-index audit.
+- Link integrity and build/test execution.
+- Website browser QA, accessibility and performance measurement.
+- Secret scanning, dependency advisories, SBOM/provenance and licence compatibility.
+- Repository rulesets and branch protection settings.
+- Research claim-level citations, primary-source accuracy and consent.
+- Gallery asset rights and individual publication approvals.
+- Deployed behaviour and customer outcomes.
+
+## 11. Execution sequence and acceptance gates
+
+1. **P0 — Integrity:** complete repository/ref inventory; inspect critical workflows and security exposure; verify current publication and correct materially misleading claims.
+2. **P1 — Foundations:** finish file-level architecture/documentation audit; reconcile active PRs; establish claim, source, asset and decision registers.
+3. **P2 — Excellence:** implement focused tests, documentation, accessibility, performance and developer-experience improvements; build case studies only from verifiable work.
+4. **P3 — Differentiation:** publish reproducible demonstrations and cross-repository integration only when implementation and verification evidence exist.
+
+Each change should be made on a dedicated branch, tested, reviewed and submitted as a focused PR. Do not rewrite history, delete branches or repositories, change licences, alter security settings, merge PRs or publish assets without the required explicit decision and evidence.
+
+## 12. Audit record
+
+- **Baseline date:** 26 December 2026.
+- **Account:** `@donfelohke`.
+- **Repositories:** eight owner repositories in scope.
+- **Default-branch SHAs:** recorded in Section 2.
+- **Implementation status:** this document records the initial live baseline only.
+- **Next authority:** continue the existing FELOH Corpus issue #229 and proposed register PR #227; update their evidence rather than creating competing master registers.
