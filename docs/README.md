@@ -341,6 +341,11 @@ These are review branches, not merged or deployed work. Review each specialist r
 - [FELOH GitHub Repository Quality Standard](FELOH-GITHUB-REPOSITORY-QUALITY-STANDARD-2026-12-24.md) — proposed quality floor for all eight owned repositories; no portfolio-wide certification claimed.
 
 
+## African Union institutional capacity · 26 December 2026
+
+- [African Union Institutional Capacity — Knowledge Financing, Youth Organisation, Intellectual Cooperation and Productive Transformation](research/AFRICAN-UNION-INSTITUTIONAL-CAPACITY-KNOWLEDGE-FINANCING-YOUTH-INDUSTRIALISATION-2026-12-26.md) — source-bounded institutional design dossier connecting AU financing reform, STISA-2034/AESTIF, African Youth Charter implementation, PAU, intellectual networks, AfCFTA-linked industrialisation and knowledge sovereignty. **RESEARCH / PROPOSALS DISTINGUISHED FROM EXISTING MANDATES AND OPERATIONAL EVIDENCE.**
+
+
 ## African Landmass Knowledge Atlas · 24 December 2026
 
 - [African Landmass Knowledge Atlas](research/AFRICAN-LANDMASS-KNOWLEDGE-ATLAS-2026-12-24.md) — continent-scale research architecture for geology, climate, water, biodiversity, human origins, languages, philosophy, civilisations, sciences, technologies, economies, cultures, colonial/global connections and contemporary futures. Includes geographic and conceptual boundaries, 24 discovery divisions, regional and chronological coverage, evidence controls, source gateways and 12 proposed work packages. **RESEARCH / MASTER PROGRAMME ARCHITECTURE; not exhaustive or completed research.**
