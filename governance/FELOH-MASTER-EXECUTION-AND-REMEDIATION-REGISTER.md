@@ -125,7 +125,7 @@ Repository identifiers below follow the supplied audit and must be checked again
 | WS-05 | NAKEBUSEN | Accurate service/location/payment copy, links, metadata | Website content baseline |
 | WS-06 | Genje | Creative records, documentation links, maturity labels | Canonical link map |
 | WS-07 | Gallery | Rights, consent, provenance, publication lifecycle, #52 | Taxonomy decision |
-| WS-08 | Profile repository (exact repository name to confirm) | Profile README, pin order, #60, canonical links | Metadata and destination stability |
+| WS-08 | donfelohke | Profile README, pin order, #60, canonical links | Metadata and destination stability |
 
 ## 6. Metadata proposals (not yet applied)
 
@@ -142,20 +142,13 @@ Repository identifiers below follow the supplied audit and must be checked again
 
 Homepage fields should point to the public website or the repository's own documentation index according to purpose. Do not point every repository to the same homepage merely for uniformity.
 
-## 7. PR sequencing snapshot
+## 7. PR sequencing and verified disposition
 
-PR state and diffs must be re-fetched immediately before action. Numbers below reflect the supplied 2026-12-26 audit and are not independently re-verified in this document.
+The complete 26 December 2026 open-PR recount, changed-file inventory, workflow observations, dependencies, recommended merge order and acceptance checklist are maintained in [FELOH Open Pull Request Disposition](FELOH-OPEN-PR-DISPOSITION-2026-12-26.md). That report supersedes the preliminary sequencing snapshot in earlier audit notes. Re-fetch PR state and head SHA immediately before every integration decision.
 
-| Sequence | Repository | PRs | Required gate |
-|---|---|---|---|
-| 1 | feloh-corpus | #222, #223, #225, #226 | Reconcile shared registers and dispositions |
-| 2 | feloh-corpus | #224 | Wait for #223 and reconciled baseline |
-| 3 | feloh-corpus | #221 | Editorial standards review |
-| 4 | Specialist repositories | Website #359; profile #60; Gallery #52; NAKEBUSEN #78; Genje #80; WARENA #113 | Verify canonical destinations and local scope |
-| 5 | Ikai | #79, #80 | Compare with M1 / REFLECTION± and master dossier; retain draft pending review |
-| 6 | Website/profile | #359, #60 | Final presentation pass after destinations stabilise |
+The audit found 17 open PRs across eight repositories. All inspected heads reported successful completed workflows and mergeable status at the time of inspection. These facts do not constitute approval to merge, browser acceptance, deployment, research validation or policy ratification.
 
-This table authorises no merge. Apply each repository's actual review policy, required checks and current PR head SHA.
+This register authorises no merge. Apply each repository's actual review policy, dependency gates and current PR head SHA.
 
 ## 8. Required task record
 
@@ -177,8 +170,10 @@ A merged PR is not proof of successful deployment, usability or experimental val
 
 | Date | Change |
 |---|---|
-| 2026-12-26 | Initial proposed cross-repository execution and remediation register based on the supplied portfolio audit and yearbook synthesis. |
+| 2026-12-26 | Initial proposed cross-repository execution and remediation register based on the portfolio audit and yearbook synthesis. |
 
 **Closing rule:** Preserve provenance. Reconcile before merging. Demonstrate before claiming. Build only where necessary.
+
+**2026-12-26 audit update:** Repository identity and all 17 open PRs were re-verified. The profile repository is `donfelohke`. See the linked PR disposition for current sequencing. Branch protection and repository metadata settings remain to be independently verified.
 
 **ROOTED · SOVEREIGN · OPEN**
