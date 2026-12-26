@@ -219,3 +219,22 @@ Gallery #53 proposes independent lifecycle, rights/consent and channel-specific 
 GENJE #81 remains unresolved: the spatial-movement link is placed below the portfolio-ownership section, so deleting the earlier heading alone leaves the link misclassified. The review comments on #81 and #228 request moving the link to its proper section and correcting the audit record. WARENA #114 removes a genuinely empty heading.
 
 This is a point-in-time snapshot. Re-fetch the live inventory before any further integration decision.
+
+
+## 14. Live inventory correction — IKAI ecosystem index PR added · 26 December 2026
+
+The current open-PR inventory is **11**:
+
+- FELOH Corpus: #222, #224, #225, #226, #227, #228.
+- IKAI: #79, #81.
+- WARENA: #114.
+- GENJE: #81.
+- Gallery: #53.
+
+Corpus #220 is merged and excluded. The latest exact-head workflow check returned completed successes for #222, #224, #225, #226, #228, IKAI #79/#81, WARENA #114 and GENJE #81. Corpus #227's documentation validation passed while its ecosystem-link integrity workflow remained in progress at the time of this snapshot. Gallery #53's latest previously observed Gallery validation passed; re-fetch its head and checks before integration.
+
+Mergeability snapshot: Corpus #222/#224/#225/#226 report non-mergeable. Corpus #227/#228, IKAI #79/#81, WARENA #114, GENJE #81 and Gallery #53 report mergeable but remain drafts where applicable. All PRs remain subject to content review and current-head verification.
+
+IKAI #81 moves the Ecosystem relationship links above the consciousness/perception section, giving that section a proper hierarchy. GENJE #81 still needs correction: its spatial-movement link is below the portfolio-ownership section; deleting the heading alone is insufficient. Gallery #53 proposes separate lifecycle, rights/consent and channel-specific publication states; it does not approve assets or grant rights.
+
+The PR inventory changes as new drafts are opened. This is a point-in-time record, not a substitute for a fresh repository-wide query.
