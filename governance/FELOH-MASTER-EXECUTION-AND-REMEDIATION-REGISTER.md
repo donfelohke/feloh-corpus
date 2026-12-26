@@ -210,3 +210,6 @@ Gallery #53 has one successful completed governance-validation workflow and repo
 
 
 **2026-12-26 live inventory correction:** Corpus #220 was merged as `fc868ece562145d95a1e95481f5eea191b5d6051`. WARENA #114 and GENJE #81 were opened for index cleanup. The current open-PR inventory is **9**: Corpus #222/#224/#225/#226/#227/#228, IKAI #79, WARENA #114 and GENJE #81. WARENA #114 removes a genuinely empty index heading. GENJE #81 must be revised: its spatial-movement link is below the subsequent portfolio-ownership section, so deleting the heading alone leaves the link misplaced. Review comments on #81 and #228 request a structural correction before merge.
+
+
+**2026-12-26 live inventory correction after Gallery #53:** The current open-PR inventory is **10**: Corpus #222/#224/#225/#226/#227/#228, IKAI #79, WARENA #114, GENJE #81 and Gallery #53. Corpus #220 is merged and excluded. At the latest check, all ten open heads had successful relevant workflow runs; #222/#224/#225/#226 report non-mergeable, while the other six report mergeable but remain drafts. GENJE #81 requires a structural correction to relocate the spatial-movement link rather than merely deleting its heading. Gallery #53 proposes independent lifecycle, rights/consent and channel-publication states; it grants no asset permissions or approvals.
