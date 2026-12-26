@@ -382,3 +382,9 @@ The files above port the unique substantive additions from the earlier Before Af
 - Evidence records: SRC-AFR-20261224-001–014 in [source-register.md](source-register.md); CLM-AFR-20261224-001–013 in [claim-register.md](claim-register.md).
 - [Africa 2026 Country and Continental Implementation Tracker](world-africa-today/AFRICA-2026-COUNTRY-AND-IMPLEMENTATION-TRACKER.md) — 55-country intake scaffold and programme delivery tracker; NOT ASSESSED is the default until sourced.
 - **Status boundary:** forecast vintages remain distinct; policy announcements are not implementation evidence; country-level conclusions require country-level sources; the dossier is not a complete 54-country audit.
+
+## Portfolio audit records · 26 December 2026
+
+- [Portfolio Integrity Baseline](audits/FELOH-PORTFOLIO-INTEGRITY-BASELINE-2026-12-26.md) — dated, evidence-bounded metadata snapshot. Historical counts and PR states are not current inventory; recursive file-level review continues under issue #229.
+- [Master Execution and Remediation Register](../governance/FELOH-MASTER-EXECUTION-AND-REMEDIATION-REGISTER.md) — cross-repository work sequencing, dependencies and acceptance gates.
+- [Open Pull Request Disposition](../governance/FELOH-OPEN-PR-DISPOSITION-2026-12-26.md) — dated PR integration record; recheck live GitHub state before acting.
