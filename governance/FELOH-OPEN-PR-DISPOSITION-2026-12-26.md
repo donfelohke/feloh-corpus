@@ -153,3 +153,21 @@ This disposition verifies the currently returned open PR inventory, PR metadata,
 **Operating rule:** Reconcile before merging. Rebase after shared-register changes. Demonstrate before claiming.
 
 **ROOTED · SOVEREIGN · OPEN**
+
+
+## 10. Live correction · 26 December 2026
+
+The current open-PR inventory is **8**, not 17: Corpus #220, #222, #224, #225, #226, #227, #228 and IKAI #79. The earlier 17-PR table and merge-sequence sections above are retained as the initial audit snapshot and historical provenance only. They must not be used as current merge instructions.
+
+Since that snapshot, the following were merged: Corpus #221 and #223; website #359; IKAI #78 and #80; WARENA #113; NAKEBUSEN #78; GENJE #80; Gallery #52; founder profile #60. The merged commits are recorded in §7. IKAI #80 is now the merged foundations prerequisite for #79.
+
+Current branch/PR state from fresh individual metadata and compare results:
+- #227: draft; 2 commits behind `main`; currently non-mergeable.
+- #228: draft; 1 commit behind `main`; currently mergeable. The #353 pointer finding is superseded: PR #353 is merged and no current `docs/README.md` index links to it.
+- #222, #224, #225, #226: 2 commits behind `main`; currently non-mergeable; shared Corpus index/source/claim-register changes overlap. #224 now targets `main`, but includes parent-history overlap and requires a narrowed diff.
+- #220: open; current mergeability and dependency status should be re-fetched before action.
+- IKAI #79: draft; 1 commit behind `main` after #80 merged; currently mergeable, but must be refreshed and its workflow rerun.
+
+All eight current open PR heads returned successful completed workflow runs in the latest workflow-run query. Combined status endpoints returned no status entries. Branch protection could not be inspected through the available integration (403); no protection claim is made. Website issue #187 remains open for live publication and real-browser acceptance.
+
+**Integration order:** first refresh the IKAI #79 branch against foundations #80; then reconcile Corpus shared-register PRs serially, narrowing #224; update #227's execution register and PR inventory; retain #220 as a dated historical reconciliation. Do not merge solely on successful CI or a mergeable flag.
