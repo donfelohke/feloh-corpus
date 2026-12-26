@@ -21,7 +21,7 @@ Do not interpret the domain-level gaps below as claims that no related documents
 
 ## 2. Audit coverage and confidence
 
-**26 December verification correction:** a second pass fetched all eight live `docs/README.md` files. Each has one reference to the canonical website blueprint filename; none contains a `pull/353` URL. PR #353 is confirmed merged. The initial PR-destination finding is therefore closed as a defect and retained only as a regression check. A corrected Markdown section-boundary scan found two genuinely empty sections: WARENA's `XR and reflective spatial computing` and GENJE's `Spatial movement and reflective computing`. Existing focused draft PRs WARENA #114 and GENJE #81 address these. IKAI also has an empty `Ecosystem` heading; it needs a focused correction.
+**26 December verification correction:** a second pass fetched all eight live `docs/README.md` files. Each has one reference to the canonical website blueprint filename; none contains a `pull/353` URL. PR #353 is confirmed merged. The initial PR-destination finding is therefore closed as a defect and retained only as a regression check. A corrected Markdown section-boundary scan initially identified three index-hierarchy defects: WARENA's empty `XR and reflective spatial computing` heading; IKAI's `Ecosystem` links nested under the following consciousness/perception section; and GENJE's spatial-movement link misplaced below the portfolio-ownership section rather than under its own heading. The current focused draft PRs address these distinct defects: WARENA #114 removes the empty heading, IKAI #81 places ecosystem links under `## Ecosystem`, and GENJE #81 restores the dedicated spatial-movement heading and moves its research link directly beneath it.
 
 | Repository | Index inspected | Index-level assessment | Confidence |
 |---|---|---|---|
@@ -68,11 +68,11 @@ Do not interpret the domain-level gaps below as claims that no related documents
 **Severity:** P2  
 **Affected:** WARENA, IKAI, GENJE.
 
-**Evidence:** A corrected Markdown section-boundary scan of all eight live indexes on 26 December found three empty H2 sections: WARENA `XR and reflective spatial computing`; IKAI `Ecosystem`; GENJE `Spatial movement and reflective computing`. The WARENA and GENJE headings have dedicated draft cleanup PRs (#114 and #81). IKAI's `Ecosystem` heading is immediately followed by another H2; repository links currently sit under the subsequent consciousness/perception section, which is a misleading hierarchy.
+**Evidence:** The 26 December index audit found three hierarchy defects, not three equivalent empty sections: (1) WARENA's `XR and reflective spatial computing` heading had no section content; (2) IKAI's repository relationship links appeared under the subsequent consciousness/perception heading rather than `## Ecosystem`; and (3) GENJE's spatial-movement research link appeared below the intervening portfolio-ownership section, leaving its own heading empty. Current PR diffs confirm the corrections are distinct.
 
-**Action:** Review WARENA #114 and GENJE #81 as valid focused cleanups. In IKAI, move the repository relationship links under `## Ecosystem` and remove the duplicate/misplaced list from the consciousness section. Check other section boundaries and dates during recursive review.
+**Action / current draft fixes:** WARENA #114 removes the empty heading; IKAI #81 moves the repository relationship links beneath `## Ecosystem`; GENJE #81 preserves the spatial-movement heading and relocates the research link directly beneath it, immediately before `## Movement and interoperability`.
 
-**Acceptance:** Every H2 has relevant content before the next H2; repository relationship links sit under the Ecosystem heading; no substantive research material is deleted.
+**Acceptance:** WARENA has no orphaned XR heading; IKAI's repository links are under Ecosystem; GENJE's spatial-movement link is under its matching heading; no substantive research material is deleted.
 
 ## 4. Domain-specific documentation gaps to verify
 
