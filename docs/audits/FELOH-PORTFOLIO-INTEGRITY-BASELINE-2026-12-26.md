@@ -93,7 +93,7 @@ Workflow directory entries were returned for all eight repositories:
 | GENJE | `validate.yml` |
 | Gallery | `validate.yml` |
 
-Workflow contents, triggers, permissions, action versions, secret exposure, artifact handling, concurrency, deployment environments and recent run outcomes are **NOT ASSESSED** in this inventory.
+Workflow contents, triggers, permissions, action versions, secret exposure, artifact handling, concurrency and deployment-environment controls remain **NOT ASSESSED**. A separate push-run query for each captured default-branch HEAD returned completed/success conclusions for the workflow runs listed in Section 13. This confirms those specific runs only; it does not validate every trigger, workflow file or deployment state.
 
 ## 7. Initial documentation and policy observations
 
@@ -167,3 +167,30 @@ Each change should be made on a dedicated branch, tested, reviewed and submitted
 - **Default-branch SHAs:** recorded in Section 2.
 - **Implementation status:** this document records the initial live baseline only.
 - **Next authority:** continue the existing FELOH Corpus issue #229 and proposed register PR #227; update their evidence rather than creating competing master registers.
+
+
+## 13. Default-branch CI run snapshot
+
+A follow-up query inspected GitHub Actions runs associated with each captured default-branch HEAD, using the `push` event. All returned runs were completed with a `success` conclusion at inspection time:
+
+| Repository | Workflow run names returned | Result |
+|---|---|---|
+| Profile | Documentation link validation | SUCCESS |
+| Website | Site checks; Static site validation; GitHub Pages | SUCCESS |
+| FELOH Corpus | Knowledge base documentation validation; Ecosystem link integrity baseline | SUCCESS |
+| WARENA | Validate repository baseline | SUCCESS |
+| IKAI | Validate and build IKAI portal | SUCCESS |
+| NAKEBUSEN | Validate repository baseline | SUCCESS |
+| GENJE | Validate repository baseline | SUCCESS |
+| Gallery | Validate Gallery governance baseline | SUCCESS |
+
+**Interpretation boundary:** this is evidence of successful runs associated with the eight recorded HEAD SHAs, not proof of comprehensive test coverage, reproducible builds, vulnerability absence, production correctness, browser-level website QA or independently verified research. The website issue #187 remains open and its requested real-browser post-deployment QA is not satisfied by this CI result alone.
+
+The workflow source files still require a separate file-level review of least-privilege permissions, token persistence, third-party action pinning, untrusted input handling, artifact provenance, deployment approvals and secret exposure.
+
+## 14. Updated execution status
+
+- **Completed:** authenticated owner-scope baseline; eight default-branch HEAD captures; first-pass root/README/workflow-directory inspection; open-PR and non-PR issue inventory; push-run outcome snapshot for the captured HEADs.
+- **In progress:** full branch pagination and ancestry; all-PR file and dependency review; workflow source/security review; complete documentation tree and link audit.
+- **Not assessed:** comprehensive source/test quality, release/tag inventory, repository rulesets, secret/dependency scanning, full licence compatibility, research claim-level verification, Gallery per-asset rights and publication approvals, accessibility/performance measurements, and real-browser deployment QA.
+- **Next execution authority:** continue Corpus issue #229 and reconcile evidence into the existing proposed register PR #227. This audit snapshot supplements those records; it does not supersede them.
