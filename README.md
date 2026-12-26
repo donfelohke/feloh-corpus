@@ -117,6 +117,11 @@ The [public page](https://donfelohke.github.io/) leads with NAKEBUSEN loc-care c
 - [Regional Integration and Collective Sovereignty — Agenda 2063, Jumuiya and CARICOM](docs/research/REGIONAL-INTEGRATION-COLLECTIVE-SOVEREIGNTY-AGENDA-2063-EAC-CARICOM-2026-12-23.md) — D-57 comparative baseline; institutional mandates, treaty design, regional courts, free movement and implementation evidence. RESEARCH / INITIAL COMPARATIVE BASELINE.
 
 
+## African Union institutional capacity · 26 December 2026
+
+- [African Union Institutional Capacity — Knowledge Financing, Youth Organisation, Intellectual Cooperation and Productive Transformation](research/AFRICAN-UNION-INSTITUTIONAL-CAPACITY-KNOWLEDGE-FINANCING-YOUTH-INDUSTRIALISATION-2026-12-26.md) — source-bounded institutional design dossier connecting AU financing reform, STISA-2034/AESTIF, African Youth Charter implementation, PAU, intellectual networks, AfCFTA-linked industrialisation and knowledge sovereignty. **RESEARCH / PROPOSALS DISTINGUISHED FROM EXISTING MANDATES AND OPERATIONAL EVIDENCE.**
+
+
 ## African Landmass Knowledge Atlas · 24 December 2026
 
 - [African Landmass Knowledge Atlas](docs/research/AFRICAN-LANDMASS-KNOWLEDGE-ATLAS-2026-12-24.md) — umbrella research architecture for the African landmass and associated islands across natural, human, historical, intellectual, scientific, technological, cultural, political, economic and contemporary domains. The African diaspora and global networks are connected but analytically distinct. **RESEARCH / INITIAL SOURCE MAP; not exhaustive or completed research.**
