@@ -649,3 +649,59 @@ These bounded claims support the institutional-capacity dossier. They distinguis
 - **Editorial status:** VERIFIED AS AN INSTITUTIONAL REPORT SUMMARY.
 - **Scope/limits:** The chapter landing page is not a complete project-level evaluation or a substitute for national and sector-specific data.
 - **Next check:** Review the full chapter, project tables and country-level outcome evidence.
+
+
+## Africa and the international order claims · 26 December 2026
+
+### CLM-UNAFR-20261226-001 — Nusseibeh argues for a UN partnership aligned with African ambitions
+- **Claim:** In her 24 December 2026 CNBC Africa article, Lana Zaki Nusseibeh argues that the UN should act as a partner in Africa's ambitions and connect international cooperation and investment to African priorities.
+- **Sources:** SRC-UNAFR-20261226-001.
+- **Editorial status:** VERIFIED AS AN ATTRIBUTED ARTICLE POSITION; ARTICLE STATISTICS NOT INDEPENDENTLY VERIFIED.
+- **Scope/limits:** This records the author's argument, not proof that the UN has adopted the proposed approach or that every statistic in the article is accurate.
+- **Next check:** Acquire the complete article and independently verify each demographic, economic and institutional statistic.
+
+### CLM-UNAFR-20261226-002 — The African Model states the Common African Position on Security Council reform
+- **Claim:** The African Model submitted in April 2026 calls for at least two permanent African seats, five non-permanent seats, equal prerogatives including the veto if retained, and African Union authority to select Africa's representatives.
+- **Sources:** SRC-UNAFR-20261226-002.
+- **Editorial status:** VERIFIED IN THE SUBMITTED AFRICAN MODEL DOCUMENT.
+- **Scope/limits:** This is the African negotiating position, not an implemented change to the UN Charter or current Security Council composition.
+- **Next check:** Compare the model with current intergovernmental negotiation texts, other regional models and member-state positions.
+
+### CLM-UNAFR-20261226-003 — UN Charter amendments require the Article 108 adoption and ratification thresholds
+- **Claim:** Article 108 requires adoption by a two-thirds vote of the General Assembly and ratification by two-thirds of UN members, including all permanent members of the Security Council.
+- **Sources:** SRC-UNAFR-20261226-003.
+- **Editorial status:** VERIFIED IN THE CHARTER TEXT.
+- **Scope/limits:** The legal threshold does not predict whether the required political agreement will be achieved.
+
+### CLM-UNAFR-20261226-004 — Resolution 2719 provides case-by-case access to assessed contributions for qualifying AU-led peace support operations
+- **Claim:** Resolution 2719 provides a framework for qualifying AU-led peace support operations to access UN assessed contributions of up to 75% of annual budgets on a case-by-case basis, with the remaining resources to be jointly mobilised.
+- **Sources:** SRC-UNAFR-20261226-004.
+- **Editorial status:** VERIFIED IN THE RESOLUTION; IMPLEMENTATION STATUS REVIEWED THROUGH SECONDARY ANALYSIS.
+- **Scope/limits:** The framework is not automatic financing for every operation. Authorisation, compliance, planning and budget conditions apply.
+
+### CLM-UNAFR-20261226-005 — The Resolution 2719 framework had not been applied to a specific operation by the December 2026 review
+- **Claim:** Security Council Report's December 2026 review states that, despite joint AU–UN preparatory work, the Security Council had not yet applied Resolution 2719's financing framework to a specific operation.
+- **Sources:** SRC-UNAFR-20261226-004.
+- **Editorial status:** CORROBORATED AS A DATED SECONDARY IMPLEMENTATION ASSESSMENT.
+- **Scope/limits:** This is a status statement bounded to the review's publication date. It should be refreshed against the Secretary-General's 2026 report and subsequent Council decisions.
+
+### CLM-UNAFR-20261226-006 — UN OSAA reports estimates of a US$1.6 trillion development-financing gap and US$88.6 billion in annual illicit financial flows
+- **Claim:** UN OSAA's financing-for-development material reports an estimated US$1.6 trillion gap for achieving the SDGs and Agenda 2063 and cites an estimate of US$88.6 billion in annual illicit financial flows from Africa.
+- **Sources:** SRC-UNAFR-20261226-005.
+- **Editorial status:** VERIFIED AS FIGURES REPORTED IN UN OSAA MATERIAL.
+- **Scope/limits:** These are estimates with distinct definitions, methods and reference periods; they are not audited consolidated accounts and must not be added together or treated as directly comparable.
+- **Next check:** Review the underlying report and source methodology, including the reference period and coverage of the illicit-flow estimate.
+
+### CLM-UNAFR-20261226-007 — The AU announced the Africa Think Tank Platform grant agreements in April 2026
+- **Claim:** The AU Commission reported grant agreements with 13 African think tanks under a five-year US$50 million Africa Think Tank Platform funded by the World Bank Group, with US$24.2 million identified for phased disbursement.
+- **Sources:** SRC-UNAFR-20261226-006.
+- **Editorial status:** VERIFIED AS AN OFFICIAL AU LAUNCH ANNOUNCEMENT.
+- **Scope/limits:** The announcement does not establish that all funds have been disbursed, that all outputs have been delivered or that long-term sustainability is secured.
+- **Next check:** Obtain grant agreements, disbursement records, grantee outputs and independent programme evaluation.
+
+### CLM-UNAFR-20261226-008 — Ghana announced the signing of the Accra Reset Memoranda and a requested implementation-planning process
+- **Claim:** Ghana's Presidency reported that the Accra Reset Memoranda were signed on 4 December 2026, covering economic transformation, institutional capacity, global health sovereignty and human capital formation; signatories were asked to develop implementation strategies within 60 days.
+- **Sources:** SRC-UNAFR-20261226-007.
+- **Editorial status:** VERIFIED AS AN OFFICIAL GOVERNMENT ANNOUNCEMENT.
+- **Scope/limits:** The announcement does not prove implementation, secured financing, measurable outcomes or adoption by the African Union.
+- **Next check:** Obtain the memorandum text, signatory list, implementation plans, financing commitments and subsequent progress reports.
