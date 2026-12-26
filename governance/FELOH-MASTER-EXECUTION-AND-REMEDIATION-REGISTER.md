@@ -283,3 +283,12 @@ Previously observed state: website and FELOH Corpus main branches reported prote
 5. Verify settings after saving; do not assume a green workflow means protection is enabled.
 
 This section is an actionable configuration proposal, not evidence that any setting has been changed.
+
+
+## Supply-chain review correction — 26 December 2026
+
+The five workflow-pin PRs now set `persist-credentials: false` on read-only checkout steps where authenticated Git operations are not required: Website #360, Corpus #230, WARENA #115, IKAI #82 and GENJE #82. The Corpus ecosystem-link workflow already applied this setting to all of its cross-repository checkouts. This reduces unnecessary credential persistence without changing the declared token permissions.
+
+Custom `dependencies` and `automation` labels were removed from the seven new Dependabot configuration files because repository label availability was not verified. Dependabot will use its default labels instead of relying on potentially absent custom labels. Pinned action definitions were compared against their upstream release refs for the versions recorded in workflow comments; the upload-pages-artifact v5.0.1 composite's nested upload-artifact dependency is itself SHA-pinned.
+
+Latest exact-head workflow snapshot after the read-only checkout changes: WARENA #115 passed (451); Corpus #230 documentation validation passed (1007) while ecosystem-link integrity remained in progress (527); IKAI #82 was queued (251); GENJE #82 was running (266); Website #360 checks were queued (1397, 1700, 583). These are live snapshots, not merge approval. All five workflow-pin PRs are open and currently marked ready for review; re-fetch checks before integration.
