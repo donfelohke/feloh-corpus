@@ -118,9 +118,10 @@ The downstream repository links were updated from PR #221 URLs to canonical Corp
 
 ### Current remaining open work
 
-The initial 17-PR snapshot has reduced to **7 open PRs**:
+The initial 17-PR snapshot has reduced to **8 open PRs** after a further documentation-gap register PR was opened:
 
-- Corpus #227 — this governance/remediation register; remains draft and mergeable.
+- Corpus #227 — this governance/remediation register; remains draft and currently mergeable.
+- Corpus #228 — master documentation gap register; remains draft and mergeable; index-level findings are distinguished from unverified file-level audit questions.
 - Corpus #220 — historical portfolio/Guile evidence reconciliation; verify its dated 24 December snapshot language.
 - Corpus #222 — Johannesburg symposium / AU–REC governance; both checks passed, but shared-register conflicts arose after the Africa 2026 integration. Refresh against current `main`; retain the missing primary Declaration text as an explicit evidence gate.
 - Corpus #224 — East Africa country evidence; retargeted from the now-merged #223 branch to `main`, but the resulting diff includes parent-history overlap and is not mergeable. Reconstruct the PR so it contains only the country batch, then rerun checks.
@@ -141,13 +142,13 @@ PRs #222, #224, #225, #226 and IKAI #79 now have review comments describing the 
 
 ## 8. Audit limitations
 
-This disposition verifies the currently returned open PR inventory, PR metadata, changed-file lists and workflow runs. It does not establish that branch protections are configured, that every diff has been line-by-line reviewed, that a deployment is live, or that real-world acceptance tests have passed. The available workflow results show successful completed runs for all 17 PR heads at the time of inspection; any rebase or new commit requires fresh checks.
+This disposition verifies the currently returned open PR inventory, PR metadata, changed-file lists and workflow runs. It does not establish that branch protections are configured, that every diff has been line-by-line reviewed, that a deployment is live, or that real-world acceptance tests have passed. The initial audit's available workflow results showed successful completed runs for all 17 PR heads at that time. The subsequent PR #228 is a later addition; its workflow status is tracked separately. Any rebase or new commit requires fresh checks.
 
 ## 9. Audit correction log
 
 - Corrected the interim estimate from 18 to 17 open PRs after a complete recount across all eight repositories.
 - Confirmed the profile repository as `donfelohke`.
-- Confirmed all 17 listed PRs currently report mergeable and have successful completed workflow runs in the inspected results.
+- Confirmed all 17 PRs in the initial snapshot reported mergeable and had successful completed workflow runs at the time of that snapshot; later integrations and PR #228 are recorded separately.
 - Distinguished CI success from browser acceptance, deployment, research validation and policy ratification.
 
 **Operating rule:** Reconcile before merging. Rebase after shared-register changes. Demonstrate before claiming.
