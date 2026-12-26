@@ -200,3 +200,22 @@ Current metadata snapshot: #222, #224, #225 and #226 are open but non-mergeable;
 Review correction: WARENA #114 removes a genuinely empty “XR and reflective spatial computing” index heading. GENJE #81 removes a heading whose spatial-movement link is actually misplaced below the subsequent portfolio-ownership section; deleting the heading alone leaves the link under the wrong section. The review requested moving the link under its proper heading or another accurate section, and the documentation-gap register #228 was asked to correct its finding. Do not merge GENJE #81 until this is resolved.
 
 The #227 live inventory and #228 audit summary should be refreshed from the above state after any further PRs are opened, closed or merged. The historical 17-, 8- and 10-PR snapshots above remain dated records, not current instructions.
+
+
+## 13. Live inventory correction after Gallery lifecycle PR · 26 December 2026
+
+A new Gallery asset-governance PR #53 has been opened. The current open-PR inventory is **10**:
+
+- FELOH Corpus: #222, #224, #225, #226, #227, #228.
+- IKAI: #79.
+- WARENA: #114.
+- GENJE: #81.
+- Gallery: #53.
+
+Corpus #220 is merged and excluded from this count. At the latest metadata/workflow check, all ten open PR heads had successful completed relevant workflows. #222, #224, #225 and #226 still report non-mergeable; #227, #228, IKAI #79, WARENA #114, GENJE #81 and Gallery #53 report mergeable but remain drafts. Do not treat mergeability or green workflows as approval to remove draft status.
+
+Gallery #53 proposes independent lifecycle, rights/consent and channel-specific publication dimensions. It preserves the text-only public website restriction and does not grant rights or approve any asset. Review the existing manifest/queue migration carefully before ratification.
+
+GENJE #81 remains unresolved: the spatial-movement link is placed below the portfolio-ownership section, so deleting the earlier heading alone leaves the link misclassified. The review comments on #81 and #228 request moving the link to its proper section and correcting the audit record. WARENA #114 removes a genuinely empty heading.
+
+This is a point-in-time snapshot. Re-fetch the live inventory before any further integration decision.
