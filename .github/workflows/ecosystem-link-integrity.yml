@@ -77,7 +77,7 @@ jobs:
           persist-credentials: false
 
       - name: Build IKAI portal for link inspection
-        uses: actions/jekyll-build-pages@v1
+        uses: actions/jekyll-build-pages@44a6e6beabd48582f863aeeb6cb2151cc1716697 # v1.0.13
         with:
           source: repositories/Ikai
           destination: repositories/site-root/Ikai
