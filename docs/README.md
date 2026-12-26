@@ -34,6 +34,11 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 
 - [Portfolio Documentation and Data Integrity Audit · 21 December 2026](PORTFOLIO-DOCUMENTATION-AND-DATA-INTEGRITY-AUDIT-2026-12-21.md) — authenticated eight-repository ownership snapshot, current tree SHAs and file counts, navigation checks, open-PR inventory, confirmed stale references, workflow corrections and explicit review limits. This is a point-in-time evidence record, not a claim that every research statement has been revalidated.
 
+## Current portfolio execution and remediation · 26 December 2026
+
+- [FELOH Master Execution and Remediation Register](../governance/FELOH-MASTER-EXECUTION-AND-REMEDIATION-REGISTER.md) — proposed live eight-repository execution register, current baseline, dependency gates and evidence-backed acceptance criteria.
+- [FELOH Open Pull Request Disposition](../governance/FELOH-OPEN-PR-DISPOSITION-2026-12-26.md) — current per-PR state, exact-head checks, branch divergence, supersession and integration dependencies. **No blanket merge approval.**
+
 ## Historical execution register · 16 December 2026
 
 - [FELOH Master Execution Register](FELOH-MASTER-EXECUTION-REGISTER-2026-12-16.md) — dated priority queue for the ten-source research scope (eight owned repositories plus two external references), open PR dispositions, human/technical gates, evidence requirements and December execution cadence. Historical snapshot; consult the 21 December integrity audit for the current repository and open-PR inventory. **PROPOSED CONTROL DOCUMENT; programme issue #78 remains the coordination index.**
