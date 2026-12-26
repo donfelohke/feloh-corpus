@@ -430,20 +430,20 @@ This update supersedes the earlier 16- and 17-open-PR snapshots for current-stat
 
 ## 19. Implementation-evidence inventory · 26 December 2026
 
-A recursive Git tree recount of the current default branches returns **841 blob files** across the eight repositories (directories excluded). This supersedes the earlier 580-file estimate recorded in the audit issue.
+A recursive Git tree recount of the current default branches returns **844 blob files** across the eight repositories (directories excluded). This supersedes the earlier 580-file estimate recorded in the audit issue.
 
 | Repository | Blob files | Observed non-Markdown implementation / data surface |
 |---|---:|---|
 | Profile | 26 | 2 YAML workflows; profile and documentation files |
-| Website | 145 | Static HTML, 6 CSS files, Python test module, SVG assets, workflows |
+| Website | 145 | Static HTML, 6 CSS files, Python test module, 2 local SVG brand marks, workflows; no raster photo assets |
 | FELOH Corpus | 297 | YAML, CSV, TOML, JSON, research and governance documents |
-| WARENA | 142 | One Python read-only MAVERIK archive metadata-audit tool; documentation and setup/prototype records |
+| WARENA | 144 | Python read-only MAVERIK archive metadata-audit tool plus standard-library regression tests; documentation and setup/prototype records |
 | IKAI | 88 | Static HTML/CSS/SVG portal; no observed compute-mirror application source |
-| NAKEBUSEN | 57 | Documentation and validation workflow; no observed application source |
+| NAKEBUSEN | 58 | Documentation and validation workflow; no observed application source |
 | GENJE | 57 | Documentation and validation workflow; no observed application source |
 | Gallery | 29 | Asset-governance documentation and validation workflow; no observed application source |
 
-**Implementation-maturity finding:** this is currently a documentation-, research- and governance-heavy ecosystem. The website is the main executable public interface; IKAI has a static portal; WARENA has a read-only archive metadata tool. The current trees do not evidence released software products in NAKEBUSEN, GENJE, Gallery or the profile repository. FELOH Corpus is primarily research, data and governance infrastructure.
+**Implementation-maturity finding:** this is currently a documentation-, research- and governance-heavy ecosystem. The website is the main executable public interface; IKAI has a static portal; WARENA has a read-only archive metadata tool and a passing standard-library regression suite. The current trees do not evidence released software products in NAKEBUSEN, GENJE, Gallery or the profile repository. FELOH Corpus is primarily research, data and governance infrastructure.
 
 This finding is not a judgement on the founder's practical capability or on the value of the research. It is a publication boundary: architecture documents, research programmes, specifications and service descriptions must not be presented as implemented products or independently verified operating systems. P1/P2 work should add small reproducible demonstrations, tests, operational evidence and case studies tied to actual source code.
 
@@ -453,7 +453,7 @@ This finding is not a judgement on the founder's practical capability or on the 
 - WARENA capability claims need scoped, inspectable case studies or redacted evidence records where customer confidentiality applies.
 - IKAI should remain a research/static-portal presentation until an optical or reflective-computing prototype passes documented experimental gates.
 - GENJE should present movement notation, livecoding and performance as research/practice records unless executable tools or recorded works are actually published and rights-cleared.
-- NAKEBUSEN remains the only commercial transaction practice; its public site is the current customer-facing implementation.
+- NAKEBUSEN remains the only commercial transaction practice; its public site is the current customer-facing implementation. The website has no remote font/CDN imports or common analytics/tracker markers in the inspected HTML/CSS; it contains no raster photos or gallery assets, only two local SVG brand marks.
 - Gallery remains an asset-rights and publication-governance repository, not an image delivery product.
 
 ## 20. Latest integration and open-work state · 26 December 2026
@@ -597,7 +597,7 @@ A fresh per-repository GitHub API listing returns 11 open PRs: Corpus #234, #233
 
 ### Unresolved assurance and governance
 
-- The independent-works voluntary-support payment panel remains a decision under the literal wording ONLY NAKEBUSEN TRANSACTS. No payment identifiers or support instructions were changed.
+- The independent-works voluntary-support payment panel remains a decision under the literal wording ONLY NAKEBUSEN TRANSACTS. Current index.html contains a collapsed support panel with M-PESA payment instructions; no payment identifiers or support instructions were changed. Owner decision required before release acceptance.
 - Website source now says NAKEBUSEN does not offer braiding. Pages deploy succeeded; real-browser acceptance remains NOT VERIFIED because crawler extraction returned stale copy.
 - Active main-branch rulesets were found only on Website and Corpus. Each currently enforces deletion and non-fast-forward restrictions, with unconditional admin bypass. Required reviews and status checks are not configured in those rulesets. Classic protection on all repositories remains NOT ASSESSED.
 - Limited code search found no matches for common token prefixes ghp_, github_pat_, AKIA, xoxb- or sk_live_. The broad private-key search returned documentation-text false positives; no actual key material was identified in those snippets. This is not a Git-history scan or proof that secret scanning is enabled.
