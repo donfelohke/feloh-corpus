@@ -127,7 +127,7 @@ Kenyan history (precolonial–present); constitution and devolution; political e
 
 ### T-16 · United Nations & global governance
 UN system; Security Council and veto; ICJ/ICC; agencies; peacekeeping; Global South representation; reform proposals; multilateralism and alternatives; regional courts and treaty-enforcement systems.  
-**Status:** PROPOSED · **Cross-ref:** [EACJ / CCJ comparison](research/REGIONAL-INTEGRATION-COLLECTIVE-SOVEREIGNTY-AGENDA-2063-EAC-CARICOM-2026-12-23.md)
+**Status:** RESEARCH / INITIAL SOURCE-BOUNDED DOSSIER · **Docs:** [Africa and the Future International Order](research/AFRICA-AND-THE-INTERNATIONAL-ORDER-UN-PARTNERSHIP-REPRESENTATION-SOVEREIGNTY-2026-12-26.md) · **Cross-ref:** [EACJ / CCJ comparison](research/REGIONAL-INTEGRATION-COLLECTIVE-SOVEREIGNTY-AGENDA-2063-EAC-CARICOM-2026-12-23.md)
 
 ### T-17 · Political economy & development
 Capital, class, labour, production, distribution; industrial and trade policy; public finance; debt; FDI; dependency theory; economic sovereignty; cooperatives; informal economies; entrepreneurship; regional value chains and distributional outcomes.  
