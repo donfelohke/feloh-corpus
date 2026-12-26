@@ -654,7 +654,7 @@ These bounded claims support the institutional-capacity dossier. They distinguis
 ## Africa and the international order claims · 26 December 2026
 
 ### CLM-UNAFR-20261226-001 — Nusseibeh argues for a UN partnership aligned with African ambitions
-- **Claim:** In her 25 December 2026 CNBC Africa article, Lana Zaki Nusseibeh argues that the UN should act as a partner in Africa's ambitions and connect international cooperation and investment to African priorities.
+- **Claim:** In her 24 December 2026 CNBC Africa article, Lana Zaki Nusseibeh argues that the UN should act as a partner in Africa's ambitions and connect international cooperation and investment to African priorities.
 - **Sources:** SRC-UNAFR-20261226-001.
 - **Editorial status:** VERIFIED AS AN ATTRIBUTED ARTICLE POSITION; ARTICLE STATISTICS NOT INDEPENDENTLY VERIFIED.
 - **Scope/limits:** This records the author's argument, not proof that the UN has adopted the proposed approach or that every statistic in the article is accurate.
