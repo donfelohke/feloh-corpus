@@ -216,7 +216,7 @@ A merged PR is not proof of successful deployment, usability or experimental val
 
 ### Immediate next actions
 
-1. Re-fetch all 19 PRs, changed-file lists, exact head/base SHAs and workflow runs before integration.
+1. Re-fetch all 21 PRs, changed-file lists, exact head/base SHAs and workflow runs before integration.
 2. Review five workflow-pin PRs and three Dependabot-only configuration PRs; verify upstream tags, comments, permissions, nested action dependencies and Dependabot configuration.
 3. Reconcile #227 and #228 into distinct, non-overlapping roles and correct stale inventory text in both.
 4. Refresh Corpus research branches serially and resolve shared-register overlap before reviewing claims.
@@ -231,10 +231,10 @@ A merged PR is not proof of successful deployment, usability or experimental val
 
 ## 13. Live portfolio correction · 26 December 2026
 
-The current repository-wide inventory is **19 open PRs**. This supersedes all earlier 8-, 9-, 10-, 11- and 16-PR point-in-time counts for current execution:
+The current repository-wide inventory is **21 open PRs** as of the latest 26 December recount. This supersedes all earlier 8-, 9-, 10-, 11-, 16- and 19-PR point-in-time counts for current execution:
 
 - Website: [#360](https://github.com/donfelohke/donfelohke.github.io/pull/360)
-- FELOH Corpus: [#230](https://github.com/donfelohke/feloh-corpus/pull/230), [#228](https://github.com/donfelohke/feloh-corpus/pull/228), [#227](https://github.com/donfelohke/feloh-corpus/pull/227), [#226](https://github.com/donfelohke/feloh-corpus/pull/226), [#225](https://github.com/donfelohke/feloh-corpus/pull/225), [#224](https://github.com/donfelohke/feloh-corpus/pull/224), [#222](https://github.com/donfelohke/feloh-corpus/pull/222)
+- FELOH Corpus: [#232](https://github.com/donfelohke/feloh-corpus/pull/232), [#231](https://github.com/donfelohke/feloh-corpus/pull/231), [#230](https://github.com/donfelohke/feloh-corpus/pull/230), [#228](https://github.com/donfelohke/feloh-corpus/pull/228), [#227](https://github.com/donfelohke/feloh-corpus/pull/227), [#226](https://github.com/donfelohke/feloh-corpus/pull/226), [#225](https://github.com/donfelohke/feloh-corpus/pull/225), [#224](https://github.com/donfelohke/feloh-corpus/pull/224), [#222](https://github.com/donfelohke/feloh-corpus/pull/222)
 - WARENA: [#115](https://github.com/donfelohke/WARENA/pull/115), [#114](https://github.com/donfelohke/WARENA/pull/114)
 - GENJE: [#82](https://github.com/donfelohke/Genje/pull/82), [#81](https://github.com/donfelohke/Genje/pull/81)
 - IKAI: [#82](https://github.com/donfelohke/Ikai/pull/82), [#81](https://github.com/donfelohke/Ikai/pull/81), [#79](https://github.com/donfelohke/Ikai/pull/79)
@@ -246,7 +246,7 @@ Eight new supply-chain PRs (#360, #230, #115, GENJE #82, IKAI #82, NAKEBUSEN #79
 
 The IKAI #79 master dossier was corrected so its roadmap accurately acknowledges that the companion optical architecture, camera/projector, MK1 and experimental-protocol records are included in the same research batch. The work remains proposed research; no prototype or measured result is claimed.
 
-The 19-PR list is a live snapshot, not a merge instruction. Draft state, content review, current-head CI, dependency ordering and human review remain required before integration.
+The 21-PR list is a live snapshot, not a merge instruction. Draft state, content review, current-head CI, dependency ordering and human review remain required before integration.
 
 
 ## 14. Owner-side GitHub portfolio settings · administrative actions
@@ -312,4 +312,16 @@ The following workflow results were re-fetched for the current PR heads:
 - Gallery #54 passed (110); Gallery #53 passed (105).
 - Founder profile #61 is a Dependabot-only configuration change; no workflow run was returned for its head.
 
-All 19 PRs remain open. Seven supply-chain PRs are ready for review and Website #360 remains draft; the remaining documentation/research PRs retain their existing draft states. Workflow success is not a substitute for content review, branch-history reconciliation, browser acceptance, policy ratification, rights clearance or a merge decision. Re-fetch every head and workflow immediately before integration.
+All 21 PRs remain open at this recount. Seven supply-chain PRs are ready for review and Website #360 remains draft; documentation/research PRs retain their existing review states. Workflow success is not a substitute for content review, branch-history reconciliation, browser acceptance, policy ratification, rights clearance or a merge decision. Re-fetch every head and workflow immediately before integration.
+
+
+## 15. Latest portfolio recount and new research/link workstreams · 26 December 2026
+
+A fresh repository-by-repository query identifies **21 open PRs across eight owned repositories**. Two additional FELOH Corpus PRs were not present in the prior 19-PR inventory:
+
+- **Corpus #231 — ChatGPT master website/reference link register.** The branch is 10 commits ahead of `main` and 0 behind. It adds a 103-record CSV, a provenance/limitations guide and an index link. CSV parsing independently confirms 103 non-empty URL records and 103 distinct exact URL strings. This is not 103 live-checked websites: the register explicitly marks the historical corpus URLs as not live-checked and account-wide ChatGPT history as incomplete. Documentation validation passed (run 1024); the ecosystem link-integrity run was cancelled (544), so rerun it before review completion. Keep draft until the 127-source-ID / 133-URL workbook and wider source-universe reconciliation are resolved or explicitly retained as known gaps.
+- **Corpus #232 — Africa and the future international order.** This is a dependent research addition based on Corpus #226's research branch, not an independent main-branch change. It has eight files, 377 additions and two deletions. Documentation validation passed (run 1019); ecosystem link-integrity was cancelled (539). It remains draft and non-mergeable because the parent research branch is itself non-mergeable and diverged. Preserve source/claim verification gates; do not treat the CNBC policy argument as independent evidence for every numerical or institutional claim.
+
+The current 21-PR inventory is: Website #360; Corpus #232, #231, #230, #228, #227, #226, #225, #224, #222; WARENA #115/#114; IKAI #82/#81/#79; NAKEBUSEN #79; GENJE #82/#81; Gallery #54/#53; founder profile #61.
+
+Additional current branch facts: WARENA #114 (one commit ahead), IKAI #81 (one commit ahead) and GENJE #81 (two commits ahead) have successful validation and clean comparisons against `main`. Corpus #231 has a clean comparison; #228 is two commits behind/diverged; IKAI #79 is twelve ahead and two behind; Corpus #232 depends on #226. Do not merge dependent research branches until parent/main reconciliation is complete. The latest 21-PR recount supersedes the earlier 19-PR count in this document and in the gap/disposition registers.
