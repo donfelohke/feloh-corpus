@@ -578,11 +578,11 @@ The ecosystem remains documentation- and research-heavy. WARENA now exposes its 
 - IKAI #85: clarified ecosystem hierarchy and WARENA systems-engineering role; merge 49f5656c1438b591cf50d4fd19f22872ae7d3767.
 - Gallery #55: corrected stale plus-suffixed campaign prices against the controlling NAKEBUSEN service catalogue; merge 3bd8c679b4cc1f2f034d224a88b5a68918e4f008. No assets were added, approved or published.
 
-Superseded PRs Website #360 → #362, NAKEBUSEN #79 → #81, WARENA #114 → #119, WARENA #116 → #117, IKAI #81 → #85 and Corpus #227 → #234 were closed after their replacements integrated or entered the focused replacement path. Historical review records and branches remain.
+Superseded PRs Website #360 → #362, NAKEBUSEN #79 → #81, WARENA #114 → #119, WARENA #116 → #117 and IKAI #81 → #85 were closed after their replacements integrated. Corpus #227 remains open alongside #234; the two PRs contain competing versions of the master execution/disposition register. #227 has 50 commits/4 changed files; #234 has 6 commits/3 files. Do not merge both; owner selection is required. Historical review records and branches remain.
 
 ### Current live work inventory
 
-A fresh per-repository GitHub API listing returns 11 open PRs: Corpus #234, #233, #232, #231, #228, #226, #225, #224 and #222; IKAI #79; Gallery #53. Four open issues remain: Corpus #229 and #78; Website #187 and #35.
+A fresh per-repository GitHub API listing returns 12 open PRs: Corpus #227, #234, #233, #232, #231, #228, #226, #225, #224 and #222; IKAI #79; Gallery #53. Four open issues remain: Corpus #229 and #78; Website #187 and #35.
 
 ### Latest main-branch validation
 
@@ -613,7 +613,7 @@ No licences, security settings, branch rulesets, repository history, payment ide
 - The GitHub Releases API returned an empty release collection for all eight owned repositories. No formal GitHub Release is currently evidenced in this snapshot.
 - Tag enumeration was not completed: the connected fetch route rejected the tags collection endpoint. Do not infer that no tags exist.
 - Branch enumeration is partial. The first branch pages and all relevant open PR heads were inspected, but every historical branch and subsequent page has not yet been reconciled.
-- All 11 currently open PRs were individually reviewed at least at metadata/diff level. The four open issues were read. The complete closed-issue history, every historical PR, all release assets and every commit on all branches have not been audited.
+- All 12 currently open PRs were individually reviewed at least at metadata/diff level. The four open issues were read. The complete closed-issue history, every historical PR, all release assets and every commit on all branches have not been audited.
 - No release was created, no tag was moved, and no historical branch or commit was deleted or rewritten.
 
 **Acceptance consequence:** the deliverable is an interim, reproducible integrity baseline and first remediation wave, not the requested final eight-repository audit. P0 source/CI and high-confidence publication corrections are integrated; P1/P2/P3 work remains open until the remaining branch/history, research-provenance, accessibility, performance, rights and operational checks are complete.
