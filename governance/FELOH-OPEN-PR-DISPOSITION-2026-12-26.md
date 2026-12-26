@@ -172,3 +172,8 @@ Current branch/PR state from fresh individual metadata and compare results:
 All eight current open PR heads returned successful completed workflow runs in the latest workflow-run query. Combined status endpoints returned no status entries. Branch protection could not be inspected through the available integration (403); no protection claim is made. Website issue #187 remains open for live publication and real-browser acceptance.
 
 **Integration order:** first refresh the IKAI #79 branch against foundations #80; then reconcile Corpus shared-register PRs serially, narrowing #224; update #227's execution register and PR inventory; retain #220 as a dated historical reconciliation. Do not merge solely on successful CI or a mergeable flag.
+
+
+## 11. Live count correction — after index cleanup PRs
+
+The open-PR inventory is now **10** after opening two additional focused documentation PRs: WARENA #114 (remove the empty XR index heading) and GENJE #81 (remove the empty spatial-movement index heading). Current open PRs: Corpus #220, #222, #224, #225, #226, #227, #228; IKAI #79; WARENA #114; GENJE #81. This is a point-in-time count and supersedes the eight-open-PR count in §10. Both new PRs are drafts and require current workflow, diff and mergeability checks.
