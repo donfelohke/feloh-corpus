@@ -1,8 +1,10 @@
 # FELOH Designcopy, Techcopy, Webcopy & Adcopy Playbook
 
 **Issued:** 24 December 2026  
-**Status:** Proposed companion playbook for review  
+**Status:** Proposed companion playbook for review; remains non-binding after merge until separately ratified  
 **Applies to:** FELOH public website, founder profile, all owned repository front doors and documentation, NAKEBUSEN service and campaign copy, WARENA technical communication, IKAI research presentation, GENJE creative communication, and Gallery asset descriptions.
+
+**Governance boundary:** Merging this document only places the proposed text in the repository. It does not adopt or make it binding FELOH policy. Adoption requires a separate, recorded governance decision identifying the approving authority, scope, version and effective date.
 
 **Governing concept: BEAUTY × TECH × CREATIVE — SHOW, DON'T TELL.**
 
