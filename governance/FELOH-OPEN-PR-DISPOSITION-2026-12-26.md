@@ -287,3 +287,8 @@ A fresh repository-by-repository recount finds **21 open PRs across eight owned 
 8. Keep Website issue #187 open until deployed-commit identity, real-browser accessibility and conversion-path acceptance are evidenced.
 
 No PR is merged, closed or retargeted by this disposition update. `mergeable=true` and green CI are not substitutes for review. Branch protection/ruleset status remains unverified.
+
+
+### Review-state correction — 26 December 2026
+
+All 21 PRs remain open. **11 are now ready for review and 10 remain draft.** The eight supply-chain PRs (#360, #230, #115, IKAI #82, GENJE #82, NAKEBUSEN #79, Gallery #54 and profile #61) are ready for review. The three focused documentation-index PRs (WARENA #114, IKAI #81 and GENJE #81) are also ready for review; their branches compare cleanly against `main` and their repository validation passed. The remaining ten are intentionally draft: Corpus #232/#231/#228/#227/#226/#225/#224/#222, IKAI #79 and Gallery #53. Their draft status reflects unresolved research/source, branch-dependency, shared-register or asset-rights review gates. Ready-for-review is not merge approval.
