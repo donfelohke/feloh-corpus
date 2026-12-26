@@ -224,3 +224,10 @@ The following current records extend the research map. Their status is stated in
 - [Regional Integration and Collective Sovereignty — Agenda 2063, Jumuiya and CARICOM](docs/research/REGIONAL-INTEGRATION-COLLECTIVE-SOVEREIGNTY-AGENDA-2063-EAC-CARICOM-2026-12-23.md) — D-57 comparative institutional baseline, including AU–REC architecture, EAC/Jumuiya treaty stages, CARICOM/CSME, regional courts, free movement, source register and bounded claim ledger.
 - Topic authority: T-03, T-14, T-15, T-16, T-17 and T-36. D-57 remains the existing canonical dossier; no new topic ID, repository or practice domain is created.
 - Evidence boundary: official instruments and institutional descriptions establish mandates and stated targets, not outcomes. EAC population figures remain unreconciled; CARICOM Enhanced Cooperation findings are limited to four participating states.
+
+
+## Africa and the international order research · 26 December 2026
+
+- `docs/research/AFRICA-AND-THE-INTERNATIONAL-ORDER-UN-PARTNERSHIP-REPRESENTATION-SOVEREIGNTY-2026-12-26.md` — UN partnership, African representation, Security Council reform, Resolution 2719, development finance and Global South cooperation.
+- Evidence: `docs/source-register.md` (SRC-UNAFR-20261226-001–008); `docs/claim-register.md` (CLM-UNAFR-20261226-001–009).
+- Existing topic authorities: T-03, T-13, T-14, T-16 and T-17. No new canonical topic or dossier IDs.

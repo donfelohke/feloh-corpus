@@ -367,3 +367,11 @@ These are review branches, not merged or deployed work. Review each specialist r
 The files above port the unique substantive additions from the earlier Before Africa, working-notes and Technology Atlas branches onto the current main baseline. Shared README/index edits are reconciled here; the earlier diverged branches are not force-pushed.
 
 - [FELOH Portfolio — Research and Documentation Reconciliation](FELOH-PORTFOLIO-RESEARCH-AND-DOCUMENTATION-RECONCILIATION-2026-12-24.md) — cross-project source evidence, authority map, current integration register and non-authorisations.
+
+
+## Africa and the future international order · 26 December 2026
+
+- [Africa and the Future International Order — UN Partnership, Representation and Sovereignty](research/AFRICA-AND-THE-INTERNATIONAL-ORDER-UN-PARTNERSHIP-REPRESENTATION-SOVEREIGNTY-2026-12-26.md) — T-03/T-13/T-14/T-16/T-17 research on African representation, the African Model for Security Council reform, UN Charter amendment, Resolution 2719, development finance, research partnerships and the Accra Reset. **RESEARCH / INITIAL SOURCE-BOUNDED SYNTHESIS.**
+- Canonical source records: [source-register.md](source-register.md), SRC-UNAFR-20261226-001–008.
+- Bounded claim records: [claim-register.md](claim-register.md), CLM-UNAFR-20261226-001–009.
+- Related dossier: [African Union Institutional Capacity](research/AFRICAN-UNION-INSTITUTIONAL-CAPACITY-KNOWLEDGE-FINANCING-YOUTH-INDUSTRIALISATION-2026-12-26.md). The two dossiers address complementary levels: international governance and continental institutional capability.

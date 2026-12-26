@@ -113,7 +113,7 @@ This register maps research domains to existing documentation, status and next w
 
 | Subdomain | Existing documentation | Status | Priority notes |
 |-----------|------------------------|--------|----------------|
-| Geopolitics, UN, finance, AI, climate | Programme master §3C | PROPOSED | Connect to African realities |
+| Geopolitics, UN, finance, AI, climate | [Africa and the Future International Order dossier](research/AFRICA-AND-THE-INTERNATIONAL-ORDER-UN-PARTNERSHIP-REPRESENTATION-SOVEREIGNTY-2026-12-26.md); Programme master §3C | RESEARCH / INITIAL SOURCE-BOUNDED SYNTHESIS | Expand UN/global-governance coverage; verify African Model negotiations, Resolution 2719 implementation, international finance and country-level evidence |
 
 ### XII. Futures & Human Development
 
@@ -352,3 +352,14 @@ See [FELOH GitHub Open PR Batch Reconciliation](FELOH-GITHUB-OPEN-PR-BATCH-RECON
 **Boundary:** This programme does not establish a new canonical topic or dossier ID, assert that proposed facilities exist, or claim that announced funding has been disbursed. Existing AU, REC, PAU, AfDB, Afreximbank, national research-council and specialist mandates remain distinct. Canonical records: SRC-AUIC-20261226-001–009 and CLM-AUIC-20261226-001–008.
 
 | 2026-12-26 | Added source-bounded African Union institutional-capacity dossier covering AU financing, STISA-2034/AESTIF, youth organisation support, PAU and intellectual cooperation, AfCFTA-linked industrialisation, knowledge governance and implementation controls. Registered existing-topic routes, sources and bounded claims. |
+
+
+## 14. Africa and the future international order · 26 December 2026
+
+| Programme | Authority / route | Status | Next work |
+|---|---|---|---|
+| Africa and the future international order: UN partnership, representation and sovereignty | [Dossier](research/AFRICA-AND-THE-INTERNATIONAL-ORDER-UN-PARTNERSHIP-REPRESENTATION-SOVEREIGNTY-2026-12-26.md); T-03, T-13, T-14, T-16 and T-17; complements the African Union institutional-capacity dossier | RESEARCH / INITIAL SOURCE-BOUNDED SYNTHESIS | Acquire full CNBC Africa article and verify its statistics; compare African Model with current UN negotiation texts; review the Secretary-General's 2026 Resolution 2719 report; obtain AU–UN roadmap, A3 coordination records, ATTP disbursement/evaluation data and Accra Reset instruments; develop Kenya/East Africa country evidence |
+
+**Boundary:** The African Common Position is a documented negotiating position, not implemented Security Council reform. Resolution 2719 is an adopted case-by-case framework, not automatic funding. Official programme announcements are not proof of disbursement or outcomes. The proposed UN–Africa compact is analytical design, not an existing agreement or adopted policy. Canonical records: SRC-UNAFR-20261226-001–008 and CLM-UNAFR-20261226-001–009.
+
+| 2026-12-26 | Added a source-bounded T-16-centred dossier on African representation, UN Charter reform, Resolution 2719, development finance, research partnerships and the Accra Reset; routed it through existing T-03/T-13/T-14/T-16/T-17 authorities and registered sources and claims. | 
