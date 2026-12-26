@@ -427,3 +427,31 @@ The four open issues remain Corpus #229 and #78; Website #187 and #35.
 - Corpus #227, #228, #231 and #233 remain draft governance/audit records. Proposed standards remain non-binding until a separate decision is recorded.
 
 This update supersedes the earlier 16- and 17-open-PR snapshots for current-state reporting. Earlier sections remain dated historical snapshots.
+
+## 19. Implementation-evidence inventory · 26 December 2026
+
+A recursive Git tree recount of the current default branches returns **841 blob files** across the eight repositories (directories excluded). This supersedes the earlier 580-file estimate recorded in the audit issue.
+
+| Repository | Blob files | Observed non-Markdown implementation / data surface |
+|---|---:|---|
+| Profile | 26 | 2 YAML workflows; profile and documentation files |
+| Website | 145 | Static HTML, 6 CSS files, Python test module, SVG assets, workflows |
+| FELOH Corpus | 297 | YAML, CSV, TOML, JSON, research and governance documents |
+| WARENA | 142 | One Python read-only MAVERIK archive metadata-audit tool; documentation and setup/prototype records |
+| IKAI | 88 | Static HTML/CSS/SVG portal; no observed compute-mirror application source |
+| NAKEBUSEN | 57 | Documentation and validation workflow; no observed application source |
+| GENJE | 57 | Documentation and validation workflow; no observed application source |
+| Gallery | 29 | Asset-governance documentation and validation workflow; no observed application source |
+
+**Implementation-maturity finding:** this is currently a documentation-, research- and governance-heavy ecosystem. The website is the main executable public interface; IKAI has a static portal; WARENA has a read-only archive metadata tool. The current trees do not evidence released software products in NAKEBUSEN, GENJE, Gallery or the profile repository. FELOH Corpus is primarily research, data and governance infrastructure.
+
+This finding is not a judgement on the founder's practical capability or on the value of the research. It is a publication boundary: architecture documents, research programmes, specifications and service descriptions must not be presented as implemented products or independently verified operating systems. P1/P2 work should add small reproducible demonstrations, tests, operational evidence and case studies tied to actual source code.
+
+### Immediate portfolio implication
+
+- Public project cards must say what exists now, not what a research plan proposes.
+- WARENA capability claims need scoped, inspectable case studies or redacted evidence records where customer confidentiality applies.
+- IKAI should remain a research/static-portal presentation until an optical or reflective-computing prototype passes documented experimental gates.
+- GENJE should present movement notation, livecoding and performance as research/practice records unless executable tools or recorded works are actually published and rights-cleared.
+- NAKEBUSEN remains the only commercial transaction practice; its public site is the current customer-facing implementation.
+- Gallery remains an asset-rights and publication-governance repository, not an image delivery product.
