@@ -241,3 +241,10 @@ The linked documents are proposed research/validation work. They do not claim th
 - Evidence intake: SRC-POPSOV-20261223-001–014 in [source-register.md](source-register.md); CLM-POPSOV-20261223-001–011 in [claim-register.md](claim-register.md).
 
 - [Regional Integration and Collective Sovereignty — Agenda 2063, Jumuiya and CARICOM](research/REGIONAL-INTEGRATION-COLLECTIVE-SOVEREIGNTY-AGENDA-2063-EAC-CARICOM-2026-12-23.md) — D-57 comparative institutional baseline with source and claim registers.
+
+
+## African Union institutional capacity · 26 December 2026
+
+- [African Union Institutional Capacity — Knowledge Financing, Youth Organisation, Intellectual Cooperation and Productive Transformation](research/AFRICAN-UNION-INSTITUTIONAL-CAPACITY-KNOWLEDGE-FINANCING-YOUTH-INDUSTRIALISATION-2026-12-26.md) — AU financing autonomy, STISA-2034/AESTIF, African Youth Charter implementation, Pan-African University, intellectual cooperation, AfCFTA-linked industrialisation and knowledge governance.
+- Evidence intake: SRC-AUIC-20261226-001–009 in [source-register.md](source-register.md); CLM-AUIC-20261226-001–008 in [claim-register.md](claim-register.md).
+- **Status:** RESEARCH / SOURCE-BOUNDED INSTITUTIONAL DESIGN. Proposed facilities are not represented as existing AU institutions; financial and implementation gaps remain explicit.
