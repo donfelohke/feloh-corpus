@@ -113,7 +113,7 @@ This register maps research domains to existing documentation, status and next w
 
 | Subdomain | Existing documentation | Status | Priority notes |
 |-----------|------------------------|--------|----------------|
-| Geopolitics, UN, finance, AI, climate | Programme master §3C | PROPOSED | Connect to African realities |
+| Geopolitics, UN, finance, AI, climate | [Africa and the Future International Order dossier](research/AFRICA-AND-THE-INTERNATIONAL-ORDER-UN-PARTNERSHIP-REPRESENTATION-SOVEREIGNTY-2026-12-26.md); Programme master §3C | RESEARCH / INITIAL SOURCE-BOUNDED SYNTHESIS | Expand UN/global-governance coverage; verify African Model negotiations, Resolution 2719 implementation, international finance and country-level evidence |
 
 ### XII. Futures & Human Development
 
