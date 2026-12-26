@@ -39,13 +39,13 @@ jobs:
     timeout-minutes: 20
     steps:
       - name: Check out FELOH Corpus
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # 3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           path: repositories/feloh-corpus
           persist-credentials: false
 
       - name: Check out public website
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # 3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/donfelohke.github.io
           ref: main
@@ -53,7 +53,7 @@ jobs:
           persist-credentials: false
 
       - name: Check out NAKEBUSEN
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # 3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/NAKEBUSEN
           ref: main
@@ -61,7 +61,7 @@ jobs:
           persist-credentials: false
 
       - name: Check out WARENA
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # 3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/WARENA
           ref: main
@@ -69,7 +69,7 @@ jobs:
           persist-credentials: false
 
       - name: Check out IKAI
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # 3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/Ikai
           ref: main
@@ -83,7 +83,7 @@ jobs:
           destination: repositories/site-root/Ikai
 
       - name: Check out GENJE
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # 3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/Genje
           ref: main
@@ -91,7 +91,7 @@ jobs:
           persist-credentials: false
 
       - name: Check out Gallery
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # 3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/Gallery
           ref: main
@@ -99,7 +99,7 @@ jobs:
           persist-credentials: false
 
       - name: Check out profile README
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # 3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: donfelohke/donfelohke
           ref: main
