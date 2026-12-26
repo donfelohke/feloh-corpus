@@ -37,7 +37,7 @@ CHAT-0006,Website PR 1,https://github.com/donfelohke/donfelohke.github.io/pull/1
 CHAT-0007,Website PR 2,https://github.com/donfelohke/donfelohke.github.io/pull/2,ChatGPT conversation,Historical conversation 2026-10-24,2026-10-24,EXACT_URL_RECOVERED,Historical PR reference
 CHAT-0008,GNU GPL version 3.0,https://www.gnu.org/licenses/gpl-3.0.html,ChatGPT conversation,Historical conversation 2026-10-24,2026-10-24,EXACT_URL_RECOVERED,Licence link found in supplied website HTML
 CHAT-0009,GitHub profile,https://github.com/donfelohke,GitHub profile,GitHub repository metadata,2026-12-26,VERIFIED_CURRENT,Public profile
-CHAT-0010,GitHub repository portfolio,https://github.com/donfelohke?tab=repositories,GitHub profile README,Current feloh-corpus README,2026-12-26,VERIFIED_CURRENT,Repository portfolio listing
+CHAT-0010,GitHub repository portfolio,https://github.com/donfelohke?tab=repositories,GitHub profile README,Current feloh-corpus README,2026-12-26,PRESENT_IN_CURRENT_README_NOT_DESTINATION_CHECKED,Repository portfolio listing; destination not independently opened
 CHAT-0011,FELOH Corpus repository,https://github.com/donfelohke/feloh-corpus,GitHub repository,Current repository metadata,2026-12-26,VERIFIED_CURRENT,Main corpus repository
 CHAT-0012,NAKEBUSEN repository,https://github.com/donfelohke/NAKEBUSEN,GitHub repository,Installed repository search,2026-12-26,VERIFIED_CURRENT,Repository metadata retrieved
 CHAT-0013,WARENA repository,https://github.com/donfelohke/WARENA,GitHub repository,Installed repository search,2026-12-26,VERIFIED_CURRENT,Repository metadata retrieved
@@ -45,7 +45,7 @@ CHAT-0014,IKAI repository,https://github.com/donfelohke/Ikai,GitHub repository,I
 CHAT-0015,GENJE repository,https://github.com/donfelohke/Genje,GitHub repository,Installed repository search,2026-12-26,VERIFIED_CURRENT,Repository metadata retrieved
 CHAT-0016,Gallery repository,https://github.com/donfelohke/Gallery,GitHub repository,Installed repository search,2026-12-26,VERIFIED_CURRENT,Repository metadata retrieved
 CHAT-0017,Profile README repository,https://github.com/donfelohke/donfelohke,GitHub repository,Installed repository search,2026-12-26,VERIFIED_CURRENT,Profile README repository
-CHAT-0018,NAKEBUSEN public website,https://donfelohke.github.io/,Current feloh-corpus README,2026-12-26,VERIFIED_CURRENT,README names this as public entry
+CHAT-0018,NAKEBUSEN public website,https://donfelohke.github.io/,Current feloh-corpus README,2026-12-26,PRESENT_IN_CURRENT_README_NOT_LIVE_CHECKED,README names this as public entry; live destination not independently checked
 CHAT-0019,GitHub Codex Connector installation page,https://github.com/apps/chatgpt-codex-connector/installations,Historical conversation,Historical conversation context,2026-12-02,PRIOR_ASSISTANT_OUTPUT_UNVERIFIED,Prior assistant output; not verified as an official/current destination
 CHAT-0020,GitHub Codex Connector installation flow,https://github.com/apps/chatgpt-codex-connector/installations/new,Historical conversation,Historical conversation context,2026-12-02,PRIOR_ASSISTANT_OUTPUT_UNVERIFIED,Prior assistant output; not verified as an official/current destination
 "BIB-0001","Library of Congress — Archival Description","https://www.loc.gov/librarians/archival-description/","Corpus bibliography","research/bibliography/sources.csv · MB-ARCH-001","2026-10-25","LOCATED_DESCRIPTION_REVIEWED","Existing corpus status; no fresh HTTP check performed"
