@@ -475,5 +475,5 @@ The [Africa and the Future International Order dossier](research/AFRICA-AND-THE-
 - **T-14:** AU, A3, AU–UN partnership, Agenda 2063 and continental institutions.
 - **T-17:** development finance, debt, illicit financial flows, industrialisation and productive capacity.
 - **Cross-reference:** [African Union Institutional Capacity dossier](research/AFRICAN-UNION-INSTITUTIONAL-CAPACITY-KNOWLEDGE-FINANCING-YOUTH-INDUSTRIALISATION-2026-12-26.md); [World & Africa Today research expansion](WORLD-AFRICA-GEOPOLITICS-AND-GLOBAL-AFRICA-RESEARCH-EXPANSION-2026-12-11.md).
-- **Canonical evidence:** SRC-UNAFR-20261226-001–007; CLM-UNAFR-20261226-001–008.
+- **Canonical evidence:** SRC-UNAFR-20261226-001–008; CLM-UNAFR-20261226-001–009.
 - **Status:** RESEARCH / INITIAL SOURCE-BOUNDED SYNTHESIS. The African Model and UN Charter are documented at source level; Resolution 2719 implementation, financing estimates, programme disbursement and Accra Reset delivery remain bounded by the stated evidence and follow-up gates.
