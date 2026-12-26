@@ -321,3 +321,8 @@ The previous 19-PR snapshot is superseded. A fresh repository-by-repository reco
 **Branch integration:** WARENA #114, IKAI #81 and GENJE #81 compare cleanly against their respective `main` branches and their validation workflows passed. Corpus #228 is two commits behind/diverged; IKAI #79 is twelve commits ahead and two behind; Corpus #232 depends on #226. These are integration blockers, not documentation omissions to be hidden by changing PR descriptions.
 
 This recount does not close the previously identified recursive link/source/code/operations audit or Website issue #187 browser acceptance gate. Workflow success is not merge approval.
+
+
+## 16. PR review-state correction — 26 December 2026
+
+The latest inventory still contains 21 open PRs. Eleven are marked ready for review: eight supply-chain updates (Website #360, Corpus #230, WARENA #115, IKAI #82, GENJE #82, NAKEBUSEN #79, Gallery #54, founder profile #61) and three focused index corrections (WARENA #114, IKAI #81, GENJE #81). Ten remain draft: Corpus #232/#231/#228/#227/#226/#225/#224/#222, IKAI #79 and Gallery #53. This is a review-state classification, not evidence of merge approval. The remaining draft items correspond to unresolved research, source-recovery, branch-dependency, shared-register or asset-rights gates.
