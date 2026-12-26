@@ -323,7 +323,7 @@ This section supersedes earlier open-PR counts and dispositions. A fresh per-rep
 - NAKEBUSEN #80/#81 — no-braiding service-catalogue correction and workflow hardening.
 - GENJE #81/#82 — documentation-index hierarchy and workflow hardening.
 - Gallery #54/#55 — Dependabot hardening and fixed-price reconciliation; no assets were approved or published.
-- Corpus #227 remains open and competes with #234 on the same register documents. #227 has 50 commits/4 changed files; #234 has 6 commits/3 files. Do not merge both; owner selection is required.
+- Corpus #227 remains open and competes with #234 on the same register documents. #227 has 50 commits/4 changed files; #234 has 8 commits/3 files. Do not merge both; owner selection is required.
 - Old branches Website #360, NAKEBUSEN #79, WARENA #114/#116 and IKAI #81 were closed as superseded. No unique merged change was discarded.
 
 ### 16.2 Cross-PR dependencies and merge controls
