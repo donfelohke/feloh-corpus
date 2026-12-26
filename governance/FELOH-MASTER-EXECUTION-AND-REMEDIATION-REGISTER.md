@@ -195,3 +195,8 @@ Current constraints:
 - Website issue #187 remains open: the recorded live-publication mismatch and real-browser acceptance are unresolved. The merged website PR and successful Pages workflow do not close this gate.
 
 The eight-open-PR inventory is a point-in-time snapshot. Re-fetch PR state, head SHA, base SHA and workflows immediately before any integration decision.
+
+
+### Live count correction — after repository index cleanup PRs
+
+The live open-PR count is now **10** after opening WARENA #114 and GENJE #81 for two verified empty-index-heading cleanups. The current list is Corpus #220, #222, #224, #225, #226, #227, #228; IKAI #79; WARENA #114; and GENJE #81. This supersedes the immediately preceding eight-open-PR snapshot above. Both new cleanup PRs are documentation-only drafts and remain subject to workflow and diff review.
