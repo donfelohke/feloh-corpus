@@ -277,3 +277,23 @@ The current open-PR inventory is **11**: Corpus #222/#224/#225/#226/#227/#228; I
 Gallery #53's governance validation passed (run 105), but its proposed lifecycle/rights/consent/publication schema remains subject to migration review against existing records. IKAI #79's portal validation passed (run 244), but passing CI does not resolve branch drift. Branch protection remains unverified through the available integration (403). Website issue #187 remains open for live deployment and real-browser acceptance.
 
 **Next acceptance step:** re-fetch exact PR heads and current workflows, review each changed-file diff, then integrate only after base/history conflicts and domain-specific review are resolved. No PR is considered complete because its workflow passes.
+
+
+## 14. Portfolio-wide inventory correction — 26 December 2026
+
+The current repository-wide open-PR inventory is **19**, superseding the earlier 11-PR snapshot above:
+
+- Website: #360.
+- FELOH Corpus: #230, #228, #227, #226, #225, #224, #222.
+- WARENA: #115, #114.
+- IKAI: #82, #81, #79.
+- NAKEBUSEN: #79.
+- GENJE: #82, #81.
+- Gallery: #54, #53.
+- Founder profile: #61.
+
+Eight new supply-chain PRs were opened: five workflow-pin updates (Website #360, Corpus #230, WARENA #115, IKAI #82, GENJE #82) and three Dependabot-only configuration updates (NAKEBUSEN #79, Gallery #54, profile #61). The pinned upstream action definitions were checked against release refs for the action versions recorded in their workflow comments. This does not replace review of workflow permissions, event triggers, secrets exposure, nested dependencies or runtime behaviour.
+
+At the latest exact-head check, WARENA #115, GENJE #82, NAKEBUSEN #79 and Gallery #54 passed their repository validation; Website #360 had two checks passed and Site checks in progress; Corpus #230 documentation validation passed while ecosystem-link integrity was in progress; IKAI #82 validation was queued; profile #61 returned no workflow run for its Dependabot-only change. Website Pages deployment is not run from pull requests. These statuses are point-in-time observations, not merge approval.
+
+GAP-004 remains open on `main`: WARENA #114, GENJE #81 and IKAI #81 are draft fixes and have not been integrated. The recursive link/source/code/workflow/operations audit and website issue #187 browser acceptance remain outstanding.
