@@ -21,7 +21,7 @@ Do not interpret the domain-level gaps below as claims that no related documents
 
 ## 2. Audit coverage and confidence
 
-**26 December verification correction:** a second pass fetched all eight live `docs/README.md` files. Each has one reference to the canonical website blueprint filename; none contains a `pull/353` URL. PR #353 is confirmed merged. The initial PR-destination finding is therefore closed as a defect and retained only as a regression check. The same scan found no empty headings in any index; the initial GENJE empty-heading concern is withdrawn.
+**26 December verification correction:** a second pass fetched all eight live `docs/README.md` files. Each has one reference to the canonical website blueprint filename; none contains a `pull/353` URL. PR #353 is confirmed merged. The initial PR-destination finding is therefore closed as a defect and retained only as a regression check. A corrected Markdown section-boundary scan found two genuinely empty sections: WARENA's `XR and reflective spatial computing` and GENJE's `Spatial movement and reflective computing`. Existing focused draft PRs WARENA #114 and GENJE #81 address these. IKAI also has an empty `Ecosystem` heading; it needs a focused correction.
 
 | Repository | Index inspected | Index-level assessment | Confidence |
 |---|---|---|---|
@@ -64,15 +64,15 @@ Do not interpret the domain-level gaps below as claims that no related documents
 
 **Acceptance:** Every index points to the same canonical version and accurately states its governance status.
 
-### GAP-004 — Index structure and discoverability review
+### GAP-004 — Empty and misleading index sections
 **Severity:** P2  
-**Affected:** All eight indexes; no empty heading confirmed in the 26 December heading scan.
+**Affected:** WARENA, IKAI, GENJE.
 
-**Evidence:** The fresh scan found no empty headings in any of the eight live `docs/README.md` files. GENJE's "Spatial movement and reflective computing" heading is followed by a substantive linked document, so the earlier empty-heading concern was incorrect.
+**Evidence:** A corrected Markdown section-boundary scan of all eight live indexes on 26 December found three empty H2 sections: WARENA `XR and reflective spatial computing`; IKAI `Ecosystem`; GENJE `Spatial movement and reflective computing`. The WARENA and GENJE headings have dedicated draft cleanup PRs (#114 and #81). IKAI's `Ecosystem` heading is immediately followed by another H2; repository links currently sit under the subsequent consciousness/perception section, which is a misleading hierarchy.
 
-**Action:** Do not delete or rename that GENJE heading. Continue checking heading-to-content relevance, stale dates, repeated sections and the clarity of current-authority pointers during the file-level audit.
+**Action:** Review WARENA #114 and GENJE #81 as valid focused cleanups. In IKAI, move the repository relationship links under `## Ecosystem` and remove the duplicate/misplaced list from the consciousness section. Check other section boundaries and dates during recursive review.
 
-**Acceptance:** No empty-heading defect is reported without a verified heading/content mismatch.
+**Acceptance:** Every H2 has relevant content before the next H2; repository relationship links sit under the Ecosystem heading; no substantive research material is deleted.
 
 ## 4. Domain-specific documentation gaps to verify
 
@@ -235,7 +235,7 @@ Only after that pass should file-creation PRs be proposed. Prefer correcting nav
 | Date | Change |
 |---|---|
 | 2026-12-26 | Initial evidence-based gap register from live `docs/README.md` indexes across all eight owned repositories. Domain-specific gaps are explicitly marked for verification. |
-| 2026-12-26 | Verification correction: PR #353 confirmed merged; all eight indexes point to the canonical blueprint filename and contain no PR #353 links. No empty index headings found; GENJE heading concern withdrawn. |
+| 2026-12-26 | Verification correction: PR #353 confirmed merged; all eight indexes point to the canonical blueprint filename and contain no PR #353 links. Corrected section-boundary scan identified empty H2 sections in WARENA, IKAI and GENJE; WARENA #114 and GENJE #81 are valid focused cleanups. |
 
 **Closing rule:** Audit the evidence, not the impression. Improve existing authority before creating another document. Preserve provenance.
 
