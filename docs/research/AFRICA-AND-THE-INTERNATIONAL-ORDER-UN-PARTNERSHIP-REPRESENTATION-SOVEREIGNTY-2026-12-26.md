@@ -240,3 +240,8 @@ A stronger UN–Africa relationship should therefore be judged by measurable inc
 
 The canonical source and claim records are maintained in [source-register.md](../source-register.md) and [claim-register.md](../claim-register.md). Source records describe the level of review actually completed. Official announcements are not treated as independent outcome evaluations. The CNBC Africa article is treated as attributed commentary; its statistics are not independently verified merely by being repeated in the article.
 
+
+
+## Author and institutional context
+
+The UN's official selection page records that the United Arab Emirates nominated Lana Zaki Nusseibeh for Secretary-General on 21 October 2026 [SRC-UNAFR-20261226-008]. The CNBC Africa article should therefore be read as a candidate's public policy positioning in the Secretary-General selection process—not as an official UN statement, an adopted UN programme or an AU-approved position. This context does not invalidate the argument; it makes attribution, comparison with the candidate's official vision statement and scrutiny of implementation authority essential.
