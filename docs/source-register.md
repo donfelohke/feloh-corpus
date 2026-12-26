@@ -806,3 +806,14 @@ These records support the integrated research update [Kenya & Africa — Power, 
 | SRC-POPSOV-20261223-013 | Associated Press, Burkina Faso's first gold refinery, 29 Sep 2026. https://apnews.com/article/f39f714232e1784bb5051cdf44f0b992 | Independent reporting on refinery inauguration and context | Not an operational, financial or environmental audit |
 | SRC-POPSOV-20261223-014 | Capital FM, Linda Mwananchi nomination-rules certification, 22 Dec 2026. https://capitalfm.africa/iebc-certifies-linda-mwananchi-movements-nomination-rules-ahead-of-2027-elections/ | Secondary reporting on compliance certificate | Obtain certificate and direct IEBC/Registrar records |
 
+
+
+## AU Studies Symposium / Johannesburg research · 24 December 2026
+
+| Source ID | Title / URL | Source type and use | Limitations / next action |
+|---|---|---|---|
+| SRC-AUSYM-20261224-001 | APRM, “4th African Union Studies Symposium Advances Dialogue on Peace Financing, Governance and Conflict Prevention in Africa,” 12 Nov 2026. https://aprm.au.int/en/news/press-releases/2026-11-12/4th-african-union-studies-symposium-advances-dialogue-peace | Official post-event report; event details, conveners, reported deliberations and proposed communiqué wording | Official event-report level only; does not supply the Johannesburg Declaration or prove adoption of a communiqué |
+| SRC-AUSYM-20261224-002 | APRM, “Concept Note and Call for Papers - 4th African Union Studies Annual Symposium - 2026,” 3 Sep 2026. https://aprm.au.int/en/news/press-releases/2026-09-03/concept-note-and-call-papers-4th-african-union-studies-annual | Official concept note; planned scope, theme and event window | Pre-event document; planned dates differ from post-event report's 5–6 Nov event dates |
+| SRC-AUSYM-20261224-003 | AU Peace and Security Council, communiqué of the 1349th meeting, 21 May 2026. https://www.peaceau.org/en/article/communique-of-the-1349th-meeting-of-the-au-psc-held-on-21-may-2026-on-consideration-of-the-conclusions-of-the-fifth-joint-retreat-of-the-au-psc-and-the-african-peer-review-mechanism-aprm-held-from-29-to-30-april-2026-under-the-theme-governance-early-war | Official AU PSC communiqué; pre-symposium institutional baseline connecting APRM, APSA, AGA and Continental Early Warning System | Establishes the earlier normative/institutional baseline, not symposium outcomes; consult full official text for clause-level use |
+
+**Acquisition gap:** The Johannesburg Declaration announced in a 24 December 2026 notice supplied for this research was not acquired as a primary document. The issuing body's original URL, text, adoption metadata and relationship to the proposed Johannesburg Consensus Communiqué remain UNKNOWN. Do not cite the announcement as evidence of the declaration's contents.

@@ -122,3 +122,8 @@ The [public page](https://donfelohke.github.io/) leads with NAKEBUSEN loc-care c
 ## African Landmass Knowledge Atlas · 24 December 2026
 
 - [African Landmass Knowledge Atlas](docs/research/AFRICAN-LANDMASS-KNOWLEDGE-ATLAS-2026-12-24.md) — umbrella research architecture for the African landmass and associated islands across natural, human, historical, intellectual, scientific, technological, cultural, political, economic and contemporary domains. The African diaspora and global networks are connected but analytically distinct. **RESEARCH / INITIAL SOURCE MAP; not exhaustive or completed research.**
+
+
+## AU governance and peace-security research · 24 December 2026
+
+- [Johannesburg Declaration and AU–REC Governance Research](docs/JOHANNESBURG-DECLARATION-AND-AU-RECS-GOVERNANCE-RESEARCH-2026-12-24.md) — source-bounded record of the 4th African Union Studies Annual Symposium, its institutional context, peace financing, African philanthropy and early-warning themes. **The announced Declaration's primary text has not yet been acquired; no clauses are attributed to it.**

@@ -592,3 +592,38 @@ These claims are bounded to the source passages and records listed. They do not 
 - **Editorial status:** VERIFIED AS A DESCRIPTION OF THE UN HUMANITARIAN BRIEFING; underlying incident-level attribution remains subject to verification.
 - **Scope/limits:** This records what OCHA reported, not an independent adjudication of every incident or responsibility for individual attacks.
 - **Next check:** Acquire linked OHCHR incident reporting, humanitarian situation reports and corroborating field documentation.
+
+
+## AU Studies Symposium / Johannesburg claims · 24 December 2026
+
+### CLM-AUSYM-20261224-001 — Symposium event details
+
+- **Claim:** APRM reports that the 4th African Union Studies Annual Symposium took place in Rosebank, Johannesburg, on 5–6 November 2026, convened by APRM with the University of Johannesburg, TrustAfrica and GIZ.
+- **Sources:** SRC-AUSYM-20261224-001; SRC-AUSYM-20261224-002.
+- **Editorial status:** VERIFIED AT OFFICIAL EVENT-REPORT LEVEL.
+- **Scope/limits:** The concept note gives a planned 4–6 November event window; the post-event report identifies the symposium dates as 5–6 November. This does not verify the separate declaration text.
+- **Next check:** Obtain event programme and final attendance/organiser record if detailed participant claims are required.
+
+### CLM-AUSYM-20261224-002 — Symposium discussion themes
+
+- **Claim:** APRM's post-event report identifies sustainable peace financing, African philanthropy, conflict prevention and continental/regional early-warning mechanisms as central discussion areas.
+- **Sources:** SRC-AUSYM-20261224-001.
+- **Editorial status:** VERIFIED AS OFFICIAL EVENT-REPORT CONTENT.
+- **Scope/limits:** A topic being discussed does not establish an adopted recommendation, funding commitment or implemented mechanism.
+- **Next check:** Acquire the original symposium outcome document and relevant session papers.
+
+### CLM-AUSYM-20261224-003 — Proposed Johannesburg Consensus Communiqué
+
+- **Claim:** APRM's post-event report says a Johannesburg Consensus Communiqué was proposed as an outcome.
+- **Sources:** SRC-AUSYM-20261224-001.
+- **Editorial status:** VERIFIED AS REPORT WORDING.
+- **Scope/limits:** The report does not provide the text or prove adoption. It does not establish that this proposed communiqué is identical to the Johannesburg Declaration announced separately.
+- **Next check:** Obtain the final text and formal adoption/publication record from the issuing institution.
+
+### CLM-AUSYM-20261224-004 — Existing AU early-warning institutional baseline
+
+- **Claim:** The AU PSC communiqué of its 1349th meeting (21 May 2026) situates the APRM's early-warning contribution in synergy with APSA and AGA and refers to the Continental Early Warning System under Article 12 of the PSC Protocol.
+- **Sources:** SRC-AUSYM-20261224-003.
+- **Editorial status:** VERIFIED AT OFFICIAL COMMUNIQUÉ LEVEL.
+- **Scope/limits:** This is a pre-symposium institutional baseline. It is not evidence that the symposium created or implemented a new mechanism.
+- **Next check:** Compare any acquired declaration clauses with the PSC Protocol, APRM Statute, APSA and AGA instruments; distinguish reaffirmation from new commitments.
