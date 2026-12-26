@@ -261,3 +261,19 @@ Following the index recheck, two focused cleanup PRs were opened: WARENA #114 re
 ## 12. Current open-PR inventory correction
 
 Corpus #220 is now merged; Gallery #53 is an open draft covering the asset lifecycle, rights/consent and channel-specific publication model. Current open PRs total **10**: Corpus #222/#224/#225/#226/#227/#228, IKAI #79, WARENA #114, GENJE #81 and Gallery #53. Any earlier count list including #220 is superseded.
+
+
+## 13. Live correction — index cleanup PRs and current inventory · 26 December 2026
+
+This section supersedes earlier live-status statements above where they conflict.
+
+- **WARENA #114:** removes the genuinely empty `XR and reflective spatial computing` heading. Its exact-head repository validation passed (run 447). The change remains a draft and is not merged.
+- **GENJE #81:** the first cleanup was incomplete because the spatial-movement research link remained orphaned below the portfolio-ownership section. A follow-up commit now places that link under a dedicated `Spatial movement and reflective computing` heading immediately before `Movement and interoperability`. The new head's repository validation passed (run 263). The PR remains a draft pending current diff/base review.
+- **IKAI #81:** moves ecosystem relationship links under the `Ecosystem` heading; its exact-head portal validation passed (run 245). The PR remains a draft. IKAI #79 separately removes the empty heading on its Compute Mirror branch, but that branch still needs a conflict-aware refresh against current `main`.
+- **GAP-004 therefore remains open on `main` until the relevant PRs are reviewed and integrated.** Do not describe a proposed branch change as a completed main-branch correction.
+
+The current open-PR inventory is **11**: Corpus #222/#224/#225/#226/#227/#228; IKAI #79/#81; WARENA #114; GENJE #81; Gallery #53. Corpus #222 and #224 have been returned to draft pending branch refresh/reconstruction. Corpus #225/#226 remain drafts. The exact-head documentation and ecosystem-link workflows passed for Corpus #222/#224/#225/#226; Corpus #227's documentation validation passed while ecosystem-link integrity was still in progress at the latest check; Corpus #228's two workflows passed.
+
+Gallery #53's governance validation passed (run 105), but its proposed lifecycle/rights/consent/publication schema remains subject to migration review against existing records. IKAI #79's portal validation passed (run 244), but passing CI does not resolve branch drift. Branch protection remains unverified through the available integration (403). Website issue #187 remains open for live deployment and real-browser acceptance.
+
+**Next acceptance step:** re-fetch exact PR heads and current workflows, review each changed-file diff, then integrate only after base/history conflicts and domain-specific review are resolved. No PR is considered complete because its workflow passes.
