@@ -217,7 +217,7 @@ A merged PR is not proof of successful deployment, usability or experimental val
 ### Immediate next actions
 
 1. Re-fetch all 19 PRs, changed-file lists, exact head/base SHAs and workflow runs before integration.
-2. Inspect and correct supply-chain pins in each of the four CI-hardening drafts; verify upstream tags, comments, permissions and Dependabot configuration.
+2. Review five workflow-pin PRs and three Dependabot-only configuration PRs; verify upstream tags, comments, permissions, nested action dependencies and Dependabot configuration.
 3. Reconcile #227 and #228 into distinct, non-overlapping roles and correct stale inventory text in both.
 4. Refresh Corpus research branches serially and resolve shared-register overlap before reviewing claims.
 5. Review IKAI #79 against the canonical foundations and optical research records.
@@ -242,7 +242,7 @@ The current repository-wide inventory is **19 open PRs**. This supersedes all ea
 - Gallery: [#54](https://github.com/donfelohke/Gallery/pull/54), [#53](https://github.com/donfelohke/Gallery/pull/53)
 - Founder profile: [#61](https://github.com/donfelohke/donfelohke/pull/61)
 
-Eight new supply-chain PRs (#360, #230, #115, GENJE #82, IKAI #82, NAKEBUSEN #79, Gallery #54 and profile #61) add SHA-pinned Actions where changes were needed and weekly Dependabot configuration where absent. Exact-head checks were successful for Website, Corpus, WARENA, GENJE, NAKEBUSEN, Gallery and profile; IKAI validation and Dependabot configuration passed while the Pages build was still running at the last check. Website Pages build/deploy jobs are intentionally skipped for pull requests.
+Eight new supply-chain PRs (#360, #230, #115, GENJE #82, IKAI #82, NAKEBUSEN #79, Gallery #54 and profile #61) add SHA-pinned Actions in five repositories and weekly Dependabot configuration where absent in three. Upstream action.yml files were compared at the pinned commits and matching release refs for checkout v7.0.1, setup-python v7.1.0, Jekyll build-pages v1.0.13, lychee-action v2.9.0, configure-pages v6.0.0, upload-pages-artifact v3.0.1/v5.0.1 and deploy-pages v4.0.5/v5.0.1. The upload-pages-artifact v5.0.1 composite also pins its nested upload-artifact dependency to v7.0.1. Exact-head checks: WARENA #115, GENJE #82, NAKEBUSEN #79 and Gallery #54 passed; Website #360 had Static site validation and GitHub Pages checks passed while Site checks remained in progress; Corpus #230 documentation validation passed while ecosystem-link integrity remained in progress; IKAI #82 validation was queued; profile #61 has a Dependabot-only configuration diff and no associated workflow run was returned. Website Pages build/deploy jobs are intentionally skipped for pull requests.
 
 The IKAI #79 master dossier was corrected so its roadmap accurately acknowledges that the companion optical architecture, camera/projector, MK1 and experimental-protocol records are included in the same research batch. The work remains proposed research; no prototype or measured result is claimed.
 
