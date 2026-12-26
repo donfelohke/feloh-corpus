@@ -1,0 +1,113 @@
+# FELOH Open Pull Request Disposition
+
+**Audit date:** 2026-12-26  
+**Audit scope:** Eight owned repositories; all open PRs returned by the connected GitHub account.  
+**Result:** 17 open PRs identified. All 17 inspected PR heads report completed successful workflow runs in the available workflow-run results. All 17 PRs report mergeable at the time of inspection. This is not merge approval, and a successful workflow run does not prove browser acceptance, deployment, research validity or production readiness.
+
+## 1. Executive disposition
+
+The portfolio has 17 open PRs, not 18. The earlier 18-PR estimate is superseded by this complete repository-by-repository recount.
+
+The correct strategy is a dependency-aware, serial integration programme:
+
+1. Update and review the Corpus master execution register (#227), including this disposition.
+2. Review and integrate the shared editorial/technical standards (#221).
+3. Integrate the website's source-linked presentation change (#359), then the six specialist/profile link PRs.
+4. Integrate the Africa 2026 research stack in dependency order, reconciling shared Corpus registers after each merge.
+5. Integrate IKAI foundations (#80) before the Compute Mirror programme (#79).
+6. Preserve the website real-browser acceptance gate (#187) as open until independently tested.
+7. Do not merge merely because a PR is green and mergeable.
+
+## 2. Verified inventory and individual dispositions
+
+| Repository | PR | Subject | Current state | CI observed | Disposition |
+|---|---:|---|---|---|---|
+| donfelohke.github.io | #359 | Source-linked practice records and portfolio journeys | Open, mergeable, non-draft | 3 successful runs | Review final diff and source destinations; integrate after #221; no production QA claim |
+| feloh-corpus | #227 | Master execution/remediation register | Open, mergeable, draft | 2 successful runs | Update profile repo identity and PR count; include this disposition; review before ratification |
+| feloh-corpus | #226 | AU institutional capacity research | Open, mergeable, draft | 2 successful runs | Retain; integrate serially after shared-register reconciliation and rebase |
+| feloh-corpus | #225 | Epistemic sovereignty research | Open, mergeable, draft | 2 successful runs | Retain; integrate serially after shared-register reconciliation and rebase |
+| feloh-corpus | #224 | East Africa country evidence | Open, mergeable, non-draft; base is #223 research branch | 2 successful runs | Stacked dependency; integrate only after #223, then retarget/rebase against main and rerun checks |
+| feloh-corpus | #223 | Africa 2026 continental strategic review | Open, mergeable, non-draft | 2 successful runs | Integrate first in Africa 2026 stack after source/navigation review; prerequisite for #224 |
+| feloh-corpus | #222 | Johannesburg symposium / AU–REC governance | Open, mergeable, non-draft | 2 successful runs | Retain bounded claims; primary Declaration text remains unavailable, so do not infer clauses, signatories or commitments |
+| feloh-corpus | #221 | Designcopy, Techcopy, Webcopy, Adcopy and technical documentation standards | Open, mergeable, non-draft | 2 successful runs | Review and integrate before dependent editorial-link PRs; proposed standards become adopted only through explicit governance decision |
+| feloh-corpus | #220 | Portfolio PR and Guile evidence reconciliation | Open, mergeable, non-draft | 2 successful runs | Retain as dated historical reconciliation; ensure 24 Dec zero-open-PR statement is explicitly time-bounded, not presented as current |
+| Ikai | #80 | Systems foundations | Open, mergeable, draft | 1 successful run | Review terminology and WARENA policy compatibility; integrate before #79 |
+| Ikai | #79 | Passive-first Compute Mirror programme | Open, mergeable, draft | 1 successful run | Review optics, source applicability, provisional thresholds and M1 reconciliation; integrate after #80; research-only |
+| Ikai | #78 | Canonical editorial blueprint links | Open, mergeable, non-draft | 1 successful run | Integrate after #221 and verification of canonical destinations |
+| WARENA | #113 | Canonical editorial and technical standards links | Open, mergeable, non-draft | 1 successful run | Integrate after #221; retain WARENA authority over engineering facts and validation |
+| NAKEBUSEN | #78 | Canonical public-site blueprint link | Open, mergeable, non-draft | 1 successful run | Integrate after #221; verify service, price, location and payment facts remain unchanged |
+| Genje | #80 | Canonical editorial and technical standards links | Open, mergeable, non-draft | 1 successful run | Integrate after #221; preserve creative authorship, provenance and maturity boundaries |
+| Gallery | #52 | Canonical public-site blueprint link | Open, mergeable, non-draft | 1 successful run | Integrate after #221; does not itself approve assets or change rights/consent status |
+| donfelohke | #60 | F3L0H profile and editorial source links | Open, mergeable, non-draft | 1 successful run | Integrate after destinations and metadata are stable; verify featured links and mobile rendering |
+
+## 3. Dependency graph and recommended merge sequence
+
+### Gate A — Programme control
+- Update #227 with the verified repository identity, 17-PR count and this disposition.
+- Keep #227 draft until the programme baseline and dependencies receive review.
+- This register coordinates work; it does not confer authority to merge specialist changes or ratify the Corpus Charter.
+
+### Gate B — Shared standards
+- Review and merge #221 after content review.
+- Treat the playbook and technical documentation standard as proposed until the appropriate governance decision is recorded.
+- Do not let dependent repositories imply that proposed guidance is already ratified.
+
+### Gate C — Public presentation and link federation
+- Review and merge website #359 after #221 and destination checks.
+- Then review #78 (IKAI), #113 (WARENA), #78 (NAKEBUSEN), #80 (GENJE), #52 (Gallery) and #60 (profile).
+- These six are documentation/navigation changes, not implementation or release evidence.
+- The website's real-browser issue #187 remains a separate release gate.
+
+### Gate D — Africa 2026 research stack
+- Merge #223 first, subject to source and navigation review.
+- Rebase or retarget #224 from its current research-branch base to the intended integration base after #223 is integrated; rerun all required checks.
+- Review #222, #225 and #226 serially because they modify overlapping Corpus navigation, source, claim and programme registers. Rebase each against the latest main and rerun checks after each integration.
+- For #222, keep the missing original Johannesburg Declaration as an explicit unresolved source gate.
+- For #225, preserve the distinction between epistemic equality and truth equivalence, and retain community authority/consent safeguards.
+- For #226, keep AESTIF legal status, capitalisation and disbursement, audited financing and country-level implementation as unresolved verification gates.
+- Do not merge all four PRs concurrently based only on their currently green branch checks.
+
+### Gate E — IKAI research
+- Review and merge #80 before #79.
+- Rebase #79 onto the updated main after #80, resolve terminology or document-index overlap and rerun the IKAI workflow.
+- Keep all Compute Mirror content at research/proposal maturity. No hardware procurement, optical qualification or prototype completion is authorised by these PRs.
+
+### Gate F — Historical reconciliation
+- Review #220's exact dated language and source links. Its zero-open-PR snapshot refers to 24 December, not the current state. Keep that distinction explicit.
+
+## 4. Cross-cutting blockers and risks
+
+1. **Overlapping Corpus registers:** #222, #223, #225 and #226 touch common indexes and source/claim registers. Serial integration and post-merge rebasing are mandatory.
+2. **Stacked base:** #224 currently targets the #223 research branch, not main. Its base must be deliberately reconciled after #223.
+3. **Proposed standards:** #221 is not automatically adopted policy merely because it merges. Record the governance decision and scope.
+4. **Website QA:** #359's green workflows do not close issue #187. Test the deployed commit in real desktop/mobile browsers, keyboard and screen-reader paths, EN/SW toggle, and call/WhatsApp hand-offs.
+5. **Research maturity:** IKAI #79/#80 and Corpus research PRs are documentation/research contributions, not proof of working prototypes or adopted institutional policy.
+6. **Gallery lifecycle:** reconcile legacy statuses (including INGESTED, PENDING, APPROVED, RESTRICTED and WITHDRAWN) with the proposed lifecycle. Keep rights clearance, consent scope and publication approval as distinct fields.
+7. **Repository governance:** protection settings and required checks were not verified by this PR audit. Do not claim that all repositories are protected or compliant.
+8. **Metadata:** profile repository identity is confirmed as `donfelohke`; the remaining repository metadata audit still needs direct field-by-field verification.
+
+## 5. Acceptance checklist before each merge
+
+- [ ] Re-fetch PR state, base SHA and head SHA.
+- [ ] Review the complete current diff, not only the PR description.
+- [ ] Confirm dependency PRs are merged or otherwise deliberately resolved.
+- [ ] Rebase/retarget where required and rerun checks on the resulting head.
+- [ ] Confirm internal links, source links, terminology and specialist authority boundaries.
+- [ ] Confirm no unsupported implementation, deployment, commercial, rights or research-maturity claims.
+- [ ] Record the merge commit and post-merge verification.
+- [ ] Keep separate release, browser, experimental and governance gates open until their own evidence exists.
+
+## 6. Audit limitations
+
+This disposition verifies the currently returned open PR inventory, PR metadata, changed-file lists and workflow runs. It does not establish that branch protections are configured, that every diff has been line-by-line reviewed, that a deployment is live, or that real-world acceptance tests have passed. The available workflow results show successful completed runs for all 17 PR heads at the time of inspection; any rebase or new commit requires fresh checks.
+
+## 7. Audit correction log
+
+- Corrected the interim estimate from 18 to 17 open PRs after a complete recount across all eight repositories.
+- Confirmed the profile repository as `donfelohke`.
+- Confirmed all 17 listed PRs currently report mergeable and have successful completed workflow runs in the inspected results.
+- Distinguished CI success from browser acceptance, deployment, research validation and policy ratification.
+
+**Operating rule:** Reconcile before merging. Rebase after shared-register changes. Demonstrate before claiming.
+
+**ROOTED · SOVEREIGN · OPEN**
