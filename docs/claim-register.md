@@ -705,3 +705,10 @@ These bounded claims support the institutional-capacity dossier. They distinguis
 - **Editorial status:** VERIFIED AS AN OFFICIAL GOVERNMENT ANNOUNCEMENT.
 - **Scope/limits:** The announcement does not prove implementation, secured financing, measurable outcomes or adoption by the African Union.
 - **Next check:** Obtain the memorandum text, signatory list, implementation plans, financing commitments and subsequent progress reports.
+
+### CLM-UNAFR-20261226-009 — Nusseibeh's article is a candidate's public policy position, not an official UN statement
+- **Claim:** The UN's official selection page records that the United Arab Emirates nominated Lana Zaki Nusseibeh for Secretary-General on 21 October 2026. Her CNBC Africa article should therefore be read as attributed public policy positioning by a candidate, not as an adopted UN policy or AU position.
+- **Sources:** SRC-UNAFR-20261226-001; SRC-UNAFR-20261226-008.
+- **Editorial status:** VERIFIED AS TO THE OFFICIAL NOMINATION; INTERPRETIVE CONTEXT FOR THE ARTICLE.
+- **Scope/limits:** Nomination does not establish election, appointment, endorsement by African states or adoption of the article's proposals by the UN.
+- **Next check:** Review the candidate's official vision statement, CV and campaign-financing disclosure and compare stated commitments with the article and other public statements.
