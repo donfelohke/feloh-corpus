@@ -294,3 +294,22 @@ Custom `dependencies` and `automation` labels were removed from the seven new De
 Latest exact-head workflow snapshot after the read-only checkout changes: WARENA #115 passed (451); Corpus #230 documentation validation passed (1007) while ecosystem-link integrity remained in progress (527); IKAI #82 passed (251); GENJE #82 passed (266); Website #360 static validation and GitHub Pages checks passed (1700 and 1397) while Site checks remained in progress (583). These are live snapshots, not merge approval. Four of the five workflow-pin PRs are ready for review; Website #360 remains draft. Re-fetch checks before integration.
 
 **Branch reconciliation · 26 December 2026:** The proposed register branch was synchronized with current `main` at `fc868ece562145d95a1e95481f5eea191b5d6051`. The merge preserves both histories and carries four scoped file changes: this register, its PR disposition companion, the root README pointer and the documentation-index pointer. No specialist implementation or research content was replaced.
+
+
+## Exact-head validation update — 26 December 2026
+
+The following workflow results were re-fetched for the current PR heads:
+
+- Website #360: Static site validation, Site checks and GitHub Pages validation all passed (1700, 583, 1397). The Pages workflow does not deploy from a pull request; no live deployment is implied.
+- FELOH Corpus #230: documentation validation and ecosystem-link integrity passed (1007, 527).
+- FELOH Corpus #227: documentation validation and ecosystem-link integrity passed (1013, 533); PR remains draft.
+- FELOH Corpus #228: documentation validation and ecosystem-link integrity passed (1003, 523); PR remains draft.
+- FELOH Corpus #222, #224, #225 and #226: their two documentation workflows passed on the heads checked earlier in this review (runs 949/469, 957/477, 958/478 and 962/482 respectively); all remain non-mergeable and require branch/content reconciliation.
+- WARENA #115 passed (451); WARENA #114 passed (447).
+- IKAI #82 passed (251); IKAI #81 passed (245); IKAI #79 passed (247) but its branch is diverged from current `main` by 12 commits ahead and 2 behind.
+- GENJE #82 passed (266); GENJE #81 passed (263).
+- NAKEBUSEN #79 passed (255).
+- Gallery #54 passed (110); Gallery #53 passed (105).
+- Founder profile #61 is a Dependabot-only configuration change; no workflow run was returned for its head.
+
+All 19 PRs remain open. Seven supply-chain PRs are ready for review and Website #360 remains draft; the remaining documentation/research PRs retain their existing draft states. Workflow success is not a substitute for content review, branch-history reconciliation, browser acceptance, policy ratification, rights clearance or a merge decision. Re-fetch every head and workflow immediately before integration.
