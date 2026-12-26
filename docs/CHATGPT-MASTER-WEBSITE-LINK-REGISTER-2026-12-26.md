@@ -2,69 +2,85 @@
 
 **Register ID:** FELOH-LINK-REGISTER-001  
 **Snapshot date:** 2026-12-26  
-**Status:** INITIAL RECOVERY / INCOMPLETE  
+**Status:** RECOVERY BASELINE / INCOMPLETE  
 **Owner:** FELOH Corpus  
 **Canonical repository:** https://github.com/donfelohke/feloh-corpus
 
 ## Purpose
 
-A durable, provenance-aware register of exact URLs recovered from ChatGPT conversation history, existing FELOH Corpus source registers, and current GitHub repository metadata. It is a recovery baseline, not a claim that every URL from every ChatGPT conversation has been extracted.
+A durable, provenance-aware inventory of exact web URLs and repository references recovered from ChatGPT conversation records, FELOH Corpus bibliographies and registers, and GitHub repository metadata. This is not an account-wide export and must never be represented as exhaustive until the source universe has been enumerated.
 
-## Files
+## Files and source records
 
-- `CHATGPT-MASTER-WEBSITE-LINK-REGISTER-2026-12-26.csv` — machine-readable URL register.
-- Existing historical source register: `FELOH-MANIFEST-001-RESOURCE-REGISTER.csv` (29 URLs extracted from ten earlier source artifacts; external destinations were not independently checked).
+- `CHATGPT-MASTER-WEBSITE-LINK-REGISTER-2026-12-26.csv` — machine-readable record-level register.
+- `research/bibliography/sources.csv` — existing bibliography source IDs incorporated as BIB records.
+- `docs/FELOH-DOCUMENTATION-REGISTER-2026-12-03.md` — authoritative historical ten-source scope: eight owned repositories plus two external engineering references.
+- `FELOH-MANIFEST-001-RESOURCE-REGISTER.csv` — historical resource register extracted from ten source artifacts; 29 URLs were represented in the prior extraction.
+- `FELOH-1REF-Master-Reference-Register-Working.xlsx` — historical workbook name cited in prior ChatGPT context; exact file has not yet been recovered or reconciled.
 
-## Recovery findings
+## Recovery snapshot
 
-1. The historical FELOH Corpus resource register contains 29 deduplicated explicit external URLs (RES-0001–RES-0029).
-2. A prior ChatGPT conversation summary records a separate source register with 127 source IDs and 133 unique URLs. Its original workbook, `FELOH-1REF-Master-Reference-Register-Working.xlsx`, was previously referenced, but its exact Library file has not yet been recovered in the current Library search.
-3. The earlier 29-URL CSV is not equivalent to the 133-URL register. Do not merge their counts or imply that one supersedes the other.
-4. Current GitHub metadata and the current Corpus README confirm the profile, Corpus, public website, and specialist repository destinations included in the CSV.
-5. Exact URLs recovered from conversations are separated from corpus-extracted URLs and current repository metadata.
-6. A historic sandbox file path is recorded only as an artifact reference, not as a website URL. Its current availability is unverified.
+The CSV now contains **23 URL-bearing records** and **23 distinct exact URL strings** at this snapshot. The count is reproducible from the CSV by counting non-empty URL fields and then distinct exact URL strings. These are record and string counts, not a count of independently verified live websites.
+
+Record groups:
+- RES — 29 URLs previously extracted from the FELOH resource register.
+- CHAT — historical conversation and current GitHub destination records; repeated destinations remain separate when their provenance differs.
+- BIB — 21 external bibliography references transcribed from the current Corpus `research/bibliography/sources.csv`.
+- REPO — two external engineering repositories identified by the ten-source documentation register.
+
+The previous initial version incorrectly included a sandbox artifact path in the URL table and used a misleading aggregate description. That artifact path has been removed from the URL inventory. Historical Codex connector installation URLs remain classified as unverified prior-assistant output, not authoritative or current GitHub destinations.
+
+## Repository scope: ten-source baseline
+
+The Corpus documentation register establishes eight owned repositories plus two external engineering references. The eight owned repositories are:
+
+1. https://github.com/donfelohke/feloh-corpus
+2. https://github.com/donfelohke/NAKEBUSEN
+3. https://github.com/donfelohke/WARENA
+4. https://github.com/donfelohke/Ikai
+5. https://github.com/donfelohke/Genje
+6. https://github.com/donfelohke/Gallery
+7. https://github.com/donfelohke/donfelohke
+8. https://github.com/donfelohke/donfelohke.github.io
+
+The two external engineering references are recorded as REPO-0001 and REPO-0002. They are not FELOH-owned repositories. This scope corrects the earlier shorthand that described eight repositories without explicitly accounting for the two external sources.
 
 ## Provenance and verification rules
 
-- Preserve the exact URL string, including meaningful query parameters and fragments.
-- Never fabricate a URL from a domain name, product name, repository name, or remembered page title.
-- Distinguish `EXACT_URL_RECOVERED`, `VERIFIED_CURRENT`, `EXTRACTED_NOT_LIVE_CHECKED`, `DOMAIN_ONLY`, `PATH_UNVERIFIED`, `BROKEN`, and `REDIRECTED`.
-- A link appearing in a prior document does not prove that its destination is live, authoritative, safe, or still relevant.
-- Record the originating conversation, source document, repository, commit or file path wherever recoverable.
-- Deduplicate canonical URL variants only after preserving the original observed URL and recording the normalization decision.
-- Keep external research sources, owned websites, GitHub repository links, social links, internal artifacts and sandbox paths distinguishable.
+- Preserve the exact observed URL string, including query parameters and fragments.
+- A record is not the same as a unique destination. Preserve multiple provenance records where the same URL appears in different conversations or source documents.
+- Never infer a page URL from a domain, title, product name, repository name or memory.
+- Distinguish user-supplied URLs, assistant-authored links, corpus-extracted URLs, bibliography references, repository metadata and external artifact paths.
+- A source document's review status is inherited as a historical statement, not upgraded to a current HTTP check by inclusion here.
+- `VERIFIED_CURRENT` is reserved for a current repository or destination that was actually checked in the stated retrieval pass. It does not imply every linked page is authoritative or content-reviewed.
+- Keep sandbox paths and attachment references in a separate artifact register; they are not web URLs.
+- Deduplicate only by exact URL string in this baseline. Canonicalization, redirect handling, tracking-parameter removal and URL equivalence require explicit decisions recorded separately.
+- A live HTTP response does not establish source quality, authenticity, relevance, or truth.
 
-## Scope limitations
+## Known limitations and unresolved recovery
 
-This snapshot is not a complete account-wide export. ChatGPT does not expose a single exhaustive URL index of every historical conversation through the current retrieval surface. The remaining work is to recover the original 133-URL workbook/register, inspect the full current GitHub ecosystem, search prior conversation records by research domain, and validate URLs in bounded batches.
+1. A prior conversation summary refers to a separate 127-source-ID / 133-URL register. Its original workbook is not present in the current recovered file set. Do not combine that historical count with the counts above.
+2. The previous 29-URL extraction came from ten earlier source artifacts. The source package and manifest have not yet been re-extracted end-to-end in this pass.
+3. ChatGPT history available in this workflow is not an exhaustive export of every conversation. Exact URLs in unindexed or unavailable conversations remain outside this snapshot.
+4. The ten-source repository inventory is a dated baseline. Repository additions, renames, forks and archived repositories require a fresh metadata audit before claiming current completeness.
+5. No comprehensive live link-health run has been performed. Records marked with prior corpus review statuses are not fresh HTTP verification results.
 
-## Next recovery sequence
+## Next controlled work
 
-1. Recover the original FELOH-1REF workbook and reconcile its 133 URLs against the 29-URL extracted Corpus register.
-2. Inspect all current owned repositories and their source/reference registers, README files, documentation trees and PR descriptions.
-3. Recover exact URLs from prior conversations across the research areas: Africa and international relations; history and heritage; IKAI optics and computing; GNU/Linux, Guix and Nix; NAKEBUSEN; WARENA; FELOH identity, governance and creative practice.
-4. Verify status using HTTP-aware checks and authoritative source review; retain redirect chains and failures.
-5. Publish a dated delta on each update; never overwrite historical provenance.
-6. Only after reconciliation, issue a defensible total for unique URLs and source records.
-
-## Current repository scope discovered
-
-- https://github.com/donfelohke/donfelohke
-- https://github.com/donfelohke/donfelohke.github.io
-- https://github.com/donfelohke/feloh-corpus
-- https://github.com/donfelohke/Gallery
-- https://github.com/donfelohke/NAKEBUSEN
-- https://github.com/donfelohke/WARENA
-- https://github.com/donfelohke/Ikai
-- https://github.com/donfelohke/Genje
-
-This is the eight-repository result returned by the connected GitHub repository search in this pass. It is not silently substituted for the historical ten-repository audit.
+1. Recover the original 133-URL / 127-source-ID workbook and reconcile by source ID and exact URL.
+2. Extract every URL from the ten-source source package, preserving source artifact and location.
+3. Reconcile all owned repositories' README files, source registers, bibliographies, docs, research records, issues and PR descriptions.
+4. Search historical ChatGPT conversations by domain and topic; preserve speaker attribution (user, assistant, quoted source).
+5. Run a dated link checker with redirects, TLS/network errors, status codes and retry policy; inspect high-value sources manually.
+6. Generate a duplicate report separating exact duplicates, tracking variants, redirects and canonical aliases.
+7. Publish incremental dated updates; do not overwrite provenance or silently normalize URLs.
 
 ## Acceptance criteria
 
-- All exact URLs trace to a source.
-- URL totals are reproducible from the CSV.
-- Duplicates and aliases are explicit.
-- Link health is dated and evidence-backed.
-- Unverified names/domains are not converted into guessed URLs.
-- The register remains a research asset, not an automatic permission to publish every source link on a public-facing website.
+- Every record has a stable ID and a traceable source reference.
+- Record count and exact-URL count are reproducible from the CSV.
+- User-provided, assistant-generated, corpus and bibliography provenance are distinguishable.
+- Owned and external repositories are explicitly separated.
+- No sandbox path is classified as a website.
+- Link health is dated and independently evidenced.
+- Incomplete recovery is clearly labelled; no unsupported claim of account-wide completeness.
