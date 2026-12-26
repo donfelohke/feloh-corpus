@@ -291,7 +291,7 @@ The five workflow-pin PRs now set `persist-credentials: false` on read-only chec
 
 Custom `dependencies` and `automation` labels were removed from the seven new Dependabot configuration files because repository label availability was not verified. Dependabot will use its default labels instead of relying on potentially absent custom labels. Pinned action definitions were compared against their upstream release refs for the versions recorded in workflow comments; the upload-pages-artifact v5.0.1 composite's nested upload-artifact dependency is itself SHA-pinned.
 
-Latest exact-head workflow snapshot after the read-only checkout changes: WARENA #115 passed (451); Corpus #230 documentation validation passed (1007) while ecosystem-link integrity remained in progress (527); IKAI #82 passed (251); GENJE #82 passed (266); Website #360 static validation and GitHub Pages checks passed (1700 and 1397) while Site checks remained in progress (583). These are live snapshots, not merge approval. Four of the five workflow-pin PRs are ready for review; Website #360 remains draft. Re-fetch checks before integration.
+Latest exact-head workflow snapshot after the read-only checkout changes: Website #360 passed all three PR workflows (1700, 583, 1397); Corpus #230 passed both documentation workflows (1007, 527); WARENA #115 passed (451); IKAI #82 passed (251); GENJE #82 passed (266). All five workflow-pin PRs and all three Dependabot-only PRs are now marked ready for review. This is a review-state change, not merge approval; re-fetch checks before integration.
 
 **Branch reconciliation · 26 December 2026:** The proposed register branch was synchronized with current `main` at `fc868ece562145d95a1e95481f5eea191b5d6051`. The merge preserves both histories and carries four scoped file changes: this register, its PR disposition companion, the root README pointer and the documentation-index pointer. No specialist implementation or research content was replaced.
 
@@ -312,7 +312,7 @@ The following workflow results were re-fetched for the current PR heads:
 - Gallery #54 passed (110); Gallery #53 passed (105).
 - Founder profile #61 is a Dependabot-only configuration change; no workflow run was returned for its head.
 
-All 21 PRs remain open at this recount. Seven supply-chain PRs are ready for review and Website #360 remains draft; documentation/research PRs retain their existing review states. Workflow success is not a substitute for content review, branch-history reconciliation, browser acceptance, policy ratification, rights clearance or a merge decision. Re-fetch every head and workflow immediately before integration.
+All 21 PRs remain open at this recount: **11 ready for review and 10 draft**. The eight supply-chain PRs (#360, #230, #115, IKAI #82, GENJE #82, NAKEBUSEN #79, Gallery #54 and profile #61) and three narrow documentation-index PRs (WARENA #114, IKAI #81 and GENJE #81) are ready for review. The ten research/governance PRs remain draft. Workflow success is not a substitute for content review, branch-history reconciliation, browser acceptance, policy ratification, rights clearance or a merge decision. Re-fetch every head and workflow immediately before integration.
 
 
 ## 15. Latest portfolio recount and new research/link workstreams · 26 December 2026
@@ -337,3 +337,10 @@ The latest exact-head workflow recheck supersedes the earlier cancelled/in-progr
 - Corpus #232 current head `6f32e7220ff32339f10bad8aa1f0ca601c9964b6`: documentation validation and ecosystem link integrity passed (1031, 551).
 
 The new 21-PR inventory is now reflected in the execution register and PR descriptions. Workflow success confirms repository checks only; it does not establish research validity, source completeness, branch integration, website deployment, rights clearance or merge approval. Re-fetch after any further content commit.
+
+
+## 16. Review-state update — 26 December 2026
+
+The owner-side review-state pass has marked all eight supply-chain PRs ready for human review after the pinned action definitions, release-tag comments, checkout credential persistence and current workflow results were checked: Website #360, Corpus #230, WARENA #115, IKAI #82, GENJE #82, NAKEBUSEN #79, Gallery #54 and founder profile #61. The three narrow documentation-index corrections are also ready for review: WARENA #114, IKAI #81 and GENJE #81. The latter three have clean comparisons against `main` and successful repository validation.
+
+The remaining ten PRs stay draft: Corpus #232/#231/#228/#227/#226/#225/#224/#222, IKAI #79 and Gallery #53. Reasons include incomplete recovery/source verification, research dependencies or branch divergence, shared-register reconciliation, or unresolved asset/rights policy. All 21 remain open. No PR has been merged or closed in this update; ready-for-review is not a merge decision.
