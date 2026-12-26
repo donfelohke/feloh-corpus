@@ -20,15 +20,15 @@ A durable, provenance-aware inventory of exact web URLs and repository reference
 
 ## Recovery snapshot
 
-The CSV now contains **23 URL-bearing records** and **23 distinct exact URL strings** at this snapshot. The count is reproducible from the CSV by counting non-empty URL fields and then distinct exact URL strings. These are record and string counts, not a count of independently verified live websites.
+The CSV now contains **102 URL-bearing records** and **102 distinct exact URL strings** at this snapshot. The count is reproducible from the CSV by counting non-empty URL fields and then distinct exact URL strings. These are record and string counts, not a count of independently verified live websites.
 
 Record groups:
 - RES — 29 URLs previously extracted from the FELOH resource register.
 - CHAT — historical conversation and current GitHub destination records; repeated destinations remain separate when their provenance differs.
-- BIB — 21 external bibliography references transcribed from the current Corpus `research/bibliography/sources.csv`.
+- BIB — 21 external bibliography references transcribed from `research/bibliography/sources.csv`, plus 31 additional exact URL records extracted from the annotated `research/bibliography/master-bibliography.md`. Nine URLs in the annotated bibliography were exact repeats of the source CSV and were not duplicated as new URL records; differing URL variants are preserved separately.
 - REPO — two external engineering repositories identified by the ten-source documentation register.
 
-The previous initial version incorrectly included a sandbox artifact path in the URL table and used a misleading aggregate description. That artifact path has been removed from the URL inventory. Historical Codex connector installation URLs remain classified as unverified prior-assistant output, not authoritative or current GitHub destinations.
+The previous initial version incorrectly included a sandbox artifact path in the URL table and used a misleading aggregate description. That artifact path has been removed from the URL inventory. A sandbox path is not a web URL and must be tracked only in an artifact inventory. Historical Codex connector installation URLs remain classified as unverified prior-assistant output, not authoritative or current GitHub destinations.
 
 ## Repository scope: ten-source baseline
 
