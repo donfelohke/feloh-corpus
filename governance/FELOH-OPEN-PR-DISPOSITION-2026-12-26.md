@@ -2,7 +2,7 @@
 
 **Audit date:** 2026-12-26  
 **Audit scope:** Eight owned repositories; all open PRs returned by the connected GitHub account.  
-**Result:** 17 open PRs identified. All 17 inspected PR heads report completed successful workflow runs in the available workflow-run results. All 17 PRs report mergeable at the time of inspection. This is not merge approval, and a successful workflow run does not prove browser acceptance, deployment, research validity or production readiness.
+**Baseline result:** 17 open PRs identified in the initial 26 December audit snapshot. Subsequent integrations and branch refreshes are recorded in §7. The baseline's green checks and mergeability are historical observations, not current status. This is not blanket merge approval, and successful workflows do not prove browser acceptance, deployment, research validity or production readiness.
 
 ## 1. Executive disposition
 
@@ -97,11 +97,53 @@ The correct strategy is a dependency-aware, serial integration programme:
 - [ ] Record the merge commit and post-merge verification.
 - [ ] Keep separate release, browser, experimental and governance gates open until their own evidence exists.
 
-## 6. Audit limitations
+## 7. Post-audit integration log · 26 December 2026
+
+### Merged after review and current-head validation
+
+| Repository | PR | Result |
+|---|---:|---|
+| feloh-corpus | #221 | Merged as `bce5538cb8e6b58c1e541d2223dc13c39dde5e18`; both current-head workflows passed. The two standards remain proposed and non-binding pending separate governance ratification. |
+| donfelohke.github.io | #359 | Merged as `0866a920bb7c07d545b6632d9aeb7a997cf4a840`; site checks, static validation and Pages workflow passed. Issue #187 remains a separate browser-acceptance gate. |
+| Ikai | #78 | Merged as `3b90d07126e79ed1691a2de167f2ba7a539a6ff3`. |
+| WARENA | #113 | Merged as `0c7b4080036a3cc70fa32927199c8364fedd5d4b`. |
+| NAKEBUSEN | #78 | Merged as `6e53ab491971a7f2b2ce30b14add683b15d20017`. |
+| Genje | #80 | Merged as `0c7feb48294f551f2d17f78d9b61eed20393d09e`. |
+| Gallery | #52 | Merged as `327a84e31059ab638353659dced9271386bd2add`. |
+| donfelohke | #60 | Merged as `e0bebf0df1dd7047964fb43597758374108eb926`. |
+| feloh-corpus | #223 | Merged as `79bdec8659824f88bf9653f76b8a32cb0ccd6a4f`; Africa 2026 continental strategic review integrated. |
+| Ikai | #80 | Merged as `6ead29807450d05ddb066128e9ada89e127d7dd7`; foundations hierarchy integrated before Compute Mirror. |
+
+The downstream repository links were updated from PR #221 URLs to canonical Corpus document URLs before integration. All merged PRs had successful relevant checks on their final heads.
+
+### Current remaining open work
+
+The initial 17-PR snapshot has reduced to **7 open PRs**:
+
+- Corpus #227 — this governance/remediation register; remains draft and mergeable.
+- Corpus #220 — historical portfolio/Guile evidence reconciliation; verify its dated 24 December snapshot language.
+- Corpus #222 — Johannesburg symposium / AU–REC governance; both checks passed, but shared-register conflicts arose after the Africa 2026 integration. Refresh against current `main`; retain the missing primary Declaration text as an explicit evidence gate.
+- Corpus #224 — East Africa country evidence; retargeted from the now-merged #223 branch to `main`, but the resulting diff includes parent-history overlap and is not mergeable. Reconstruct the PR so it contains only the country batch, then rerun checks.
+- Corpus #225 — epistemic sovereignty; remains draft. Refresh shared Corpus indexes/registers against current `main`; preserve community authority/consent and the distinction between epistemic equality and truth equivalence.
+- Corpus #226 — AU institutional capacity; remains draft. Refresh shared Corpus indexes/registers against current `main`; keep AESTIF legal status, capitalisation/disbursement, audited financing and country implementation as unresolved verification gates.
+- IKAI #79 — Compute Mirror; remains draft. Refresh against current `main` after IKAI #80; preserve the foundations hierarchy and rerun the portal validation.
+
+PRs #222, #224, #225, #226 and IKAI #79 now have review comments describing the required conflict-aware refresh. They were not merged. Do not resolve shared-register conflicts by overwriting newer main-branch content.
+
+### Updated sequencing
+
+1. Refresh and validate Corpus #222 and #224 against current `main`; keep #224's diff limited to the East Africa batch.
+2. Refresh and review #225 and #226 serially; do not remove draft status until source and governance review is complete.
+3. Refresh IKAI #79 against the merged foundations and rerun its portal workflow.
+4. Review and update #220 as a dated historical snapshot.
+5. Keep #227 draft until the complete programme baseline is reviewed; its passing checks do not ratify the Charter or the proposed companion standards.
+6. Complete issue #187 browser acceptance independently of CI and Pages workflow success.
+
+## 8. Audit limitations
 
 This disposition verifies the currently returned open PR inventory, PR metadata, changed-file lists and workflow runs. It does not establish that branch protections are configured, that every diff has been line-by-line reviewed, that a deployment is live, or that real-world acceptance tests have passed. The available workflow results show successful completed runs for all 17 PR heads at the time of inspection; any rebase or new commit requires fresh checks.
 
-## 7. Audit correction log
+## 9. Audit correction log
 
 - Corrected the interim estimate from 18 to 17 open PRs after a complete recount across all eight repositories.
 - Confirmed the profile repository as `donfelohke`.
