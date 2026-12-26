@@ -229,5 +229,5 @@ The following current records extend the research map. Their status is stated in
 ## Africa and the international order research · 26 December 2026
 
 - `docs/research/AFRICA-AND-THE-INTERNATIONAL-ORDER-UN-PARTNERSHIP-REPRESENTATION-SOVEREIGNTY-2026-12-26.md` — UN partnership, African representation, Security Council reform, Resolution 2719, development finance and Global South cooperation.
-- Evidence: `docs/source-register.md` (SRC-UNAFR-20261226-001–007); `docs/claim-register.md` (CLM-UNAFR-20261226-001–008).
+- Evidence: `docs/source-register.md` (SRC-UNAFR-20261226-001–008); `docs/claim-register.md` (CLM-UNAFR-20261226-001–009).
 - Existing topic authorities: T-03, T-13, T-14, T-16 and T-17. No new canonical topic or dossier IDs.
