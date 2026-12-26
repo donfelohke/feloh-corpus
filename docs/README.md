@@ -1,5 +1,10 @@
 # FELOH Corpus — Documentation Start
 
+## Consolidated architecture baseline · 26 December 2026
+
+- [FELOH 347-Question Architecture Consolidation](FELOH-347-QUESTION-CONSOLIDATION-2026-12-26.md) — consolidated discovery baseline covering identity and ecosystem boundaries, African-centred research scope, technical foundations, offline-first sovereignty, repair and productive capacity, evidence, ethics, rights, governance and the dependency-ordered GitHub transformation. **WORKING ARCHITECTURE / DISCOVERY CONSOLIDATION; not a ratified Charter, implementation report or deployment claim.**
+
+
 ## Institutional foundation · 23 December 2026
 
 - [FELOH Corpus Charter](../CHARTER.md) — proposed founding purpose, identity, independence, authority and continuity instrument. **PROPOSED; not ratified.**
