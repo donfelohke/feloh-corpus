@@ -326,3 +326,13 @@ This recount does not close the previously identified recursive link/source/code
 ## 16. PR review-state correction — 26 December 2026
 
 The latest inventory still contains 21 open PRs. Eleven are marked ready for review: eight supply-chain updates (Website #360, Corpus #230, WARENA #115, IKAI #82, GENJE #82, NAKEBUSEN #79, Gallery #54, founder profile #61) and three focused index corrections (WARENA #114, IKAI #81, GENJE #81). Ten remain draft: Corpus #232/#231/#228/#227/#226/#225/#224/#222, IKAI #79 and Gallery #53. This is a review-state classification, not evidence of merge approval. The remaining draft items correspond to unresolved research, source-recovery, branch-dependency, shared-register or asset-rights gates.
+
+## 17. Post-integration audit update · 26 December 2026
+
+The live account inventory now returns 16 open PRs and four open issues. Eight PRs were integrated after individual diff and workflow review: NAKEBUSEN #80, Website #361, Profile #61, Corpus #230, WARENA #115, IKAI #82, GENJE #82 and Gallery #54. Current main heads and workflow outcomes are recorded in the portfolio integrity baseline (post-integration addendum).
+
+The no-braiding correction is merged into NAKEBUSEN and the website source; the post-merge Pages deployment workflow succeeded. Clean-browser publication acceptance remains open because a web-extraction snapshot still returned the previous wording. The separate independent-works support/payment panel remains a governance question under **ONLY NAKEBUSEN TRANSACTS**; no payment identifiers were changed.
+
+Six of eight repositories have merged the current Actions/Dependabot hardening PRs. Website #360 and NAKEBUSEN #79 require rebase/fresh-branch reconciliation after their base branches advanced. Corpus research PRs #222, #224, #225 and #226 overlap on shared source/claim registers and documentation indexes and report merge conflicts; #232 is dependent on the research sequence. Branch-protection and ruleset state remain NOT ASSESSED because the connected integration cannot read those endpoints.
+
+This remains an interim update. It does not close the recursive source, external-link, citation, release, asset-rights, operational-runbook or real-browser audit.
