@@ -129,4 +129,4 @@ The [public page](https://donfelohke.github.io/) leads with NAKEBUSEN loc-care c
 ## Africa and the future international order · 26 December 2026
 
 - [Africa and the Future International Order — UN Partnership, Representation and Sovereignty](docs/research/AFRICA-AND-THE-INTERNATIONAL-ORDER-UN-PARTNERSHIP-REPRESENTATION-SOVEREIGNTY-2026-12-26.md) — T-16-centred research on the African Common Position for Security Council reform, UN Charter amendment, Resolution 2719 implementation, development finance, African research partnerships and the Accra Reset. **RESEARCH / INITIAL SOURCE-BOUNDED SYNTHESIS; proposals are not adopted policy and announcements are not implementation evidence.**
-- Canonical evidence: [source register](docs/source-register.md), SRC-UNAFR-20261226-001–007; [claim register](docs/claim-register.md), CLM-UNAFR-20261226-001–008.
+- Canonical evidence: [source register](docs/source-register.md), SRC-UNAFR-20261226-001–008; [claim register](docs/claim-register.md), CLM-UNAFR-20261226-001–009.
