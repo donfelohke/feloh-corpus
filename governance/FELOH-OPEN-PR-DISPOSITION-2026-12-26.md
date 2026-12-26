@@ -294,7 +294,7 @@ No PR is merged, closed or retargeted by this disposition update. `mergeable=tru
 All 21 PRs remain open. **11 are now ready for review and 10 remain draft.** The eight supply-chain PRs (#360, #230, #115, IKAI #82, GENJE #82, NAKEBUSEN #79, Gallery #54 and profile #61) are ready for review. The three focused documentation-index PRs (WARENA #114, IKAI #81 and GENJE #81) are also ready for review; their branches compare cleanly against `main` and their repository validation passed. The remaining ten are intentionally draft: Corpus #232/#231/#228/#227/#226/#225/#224/#222, IKAI #79 and Gallery #53. Their draft status reflects unresolved research/source, branch-dependency, shared-register or asset-rights review gates. Ready-for-review is not merge approval.
 
 
-## 16. Live inventory and disposition — 26 December 2026, 12:52 UTC
+## 16. Live inventory and disposition — 26 December 2026, 13:15 UTC
 
 This section supersedes earlier open-PR counts and dispositions. A fresh per-repository listing returns **11 open PRs** across the eight owned repositories: nine in FELOH Corpus, one in IKAI and one in Gallery. Four non-PR issues remain open: Corpus #229 and #78; Website #187 and #35.
 
@@ -323,7 +323,7 @@ This section supersedes earlier open-PR counts and dispositions. A fresh per-rep
 - NAKEBUSEN #80/#81 — no-braiding service-catalogue correction and workflow hardening.
 - GENJE #81/#82 — documentation-index hierarchy and workflow hardening.
 - Gallery #54/#55 — Dependabot hardening and fixed-price reconciliation; no assets were approved or published.
-- Corpus #227 remains open and competes with #234 on the same register documents. #227 has 50 commits/4 changed files; #234 has 8 commits/3 files. Do not merge both; owner selection is required.
+- Corpus #227 remains open and competes with #234 on the same register documents. #227 has 50 commits/4 changed files; #234 has a four-file diff based directly on current main. Do not merge both; owner selection is required.
 - Old branches Website #360, NAKEBUSEN #79, WARENA #114/#116 and IKAI #81 were closed as superseded. No unique merged change was discarded.
 
 ### 16.2 Cross-PR dependencies and merge controls
@@ -335,4 +335,4 @@ This section supersedes earlier open-PR counts and dispositions. A fresh per-rep
 5. Gallery #53 is two commits behind current main and overlaps the manifest/queue changed by #55. Rebase after #55's merge; rights, consent and channel-specific publication approval remain independent gates.
 6. Website issue #187 remains open until deployed-commit and real-browser/accessibility acceptance is recorded.
 
-All 12 current open PR heads have passing exact-head workflow checks, including #234 (documentation validation run 1055; link-integrity run 575). Green CI and mergeability do not replace source review, domain review, rights review, branch-history reconciliation or human approval. No merge is authorised by this register.
+All 11 other current open PR heads have passing exact-head workflow checks. PR #234's latest-head validation is queued; its prior head passed both jobs (runs 1059 and 579). Green CI and mergeability do not replace source review, domain review, rights review, branch-history reconciliation or human approval. No merge is authorised by this register.
