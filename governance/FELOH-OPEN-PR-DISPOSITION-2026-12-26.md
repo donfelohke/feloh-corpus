@@ -308,6 +308,7 @@ This section supersedes earlier open-PR counts and dispositions. A fresh per-rep
 | FELOH Corpus | #231 | ChatGPT master website/reference link register | Draft | Documentation + link checks passed | 10 ahead / 1 behind | Refresh against main; verify URL inventory scope and live links; do not claim exhaustive coverage. |
 | FELOH Corpus | #228 | Master documentation gap register | Draft | Documentation + link checks passed | 14 ahead / 3 behind | Keep separate from the execution register; refresh the baseline and verify each claimed gap against the linked file. |
 | FELOH Corpus | #233 | Eight-repository integrity baseline | Draft | Documentation + link checks passed | 4 ahead / 1 behind | Retain as a dated audit record; refresh against current main before merge. |
+| FELOH Corpus | #227 | Broad master execution and remediation register | Draft | Documentation + link checks passed (runs 1056 and 576) | 50 ahead / 1 behind | Competes with #234 on the same two register documents. Do not merge both; owner to choose one. |
 | FELOH Corpus | #234 | Focused master execution and PR disposition register | Draft | Documentation validation + link integrity passed (runs 1055 and 575) | 3 ahead / 0 behind | Three-file governance-only PR; review current HEADs, open-PR inventory and acceptance gates. |
 | IKAI | #79 | Passive-first Compute Mirror programme | Draft | Portal validation/build passed | 12 ahead / 6 behind | Rebase after the merged #85 index correction; review optical sources, experiment controls and six research documents. No prototype or participant study is claimed. |
 | Gallery | #53 | Asset lifecycle, rights and publication approval | Draft | Gallery governance validation passed | 10 ahead / 2 behind | Keep draft; proposed state model requires migration review. Rebase against merged #55 manifest/queue changes. No asset approval is implied. |
@@ -322,7 +323,7 @@ This section supersedes earlier open-PR counts and dispositions. A fresh per-rep
 - NAKEBUSEN #80/#81 — no-braiding service-catalogue correction and workflow hardening.
 - GENJE #81/#82 — documentation-index hierarchy and workflow hardening.
 - Gallery #54/#55 — Dependabot hardening and fixed-price reconciliation; no assets were approved or published.
-- Corpus #227 is closed unmerged and superseded by #234; its 53-commit/16-file branch is retained as historical review context.
+- Corpus #227 remains open and competes with #234 on the same register documents. #227 has 50 commits/4 changed files; #234 has 6 commits/3 files. Do not merge both; owner selection is required.
 - Old branches Website #360, NAKEBUSEN #79, WARENA #114/#116 and IKAI #81 were closed as superseded. No unique merged change was discarded.
 
 ### 16.2 Cross-PR dependencies and merge controls
@@ -334,4 +335,4 @@ This section supersedes earlier open-PR counts and dispositions. A fresh per-rep
 5. Gallery #53 is two commits behind current main and overlaps the manifest/queue changed by #55. Rebase after #55's merge; rights, consent and channel-specific publication approval remain independent gates.
 6. Website issue #187 remains open until deployed-commit and real-browser/accessibility acceptance is recorded.
 
-All 11 current open PR heads have passing exact-head workflow checks, including #234 (documentation validation run 1055; link-integrity run 575). Green CI and mergeability do not replace source review, domain review, rights review, branch-history reconciliation or human approval. No merge is authorised by this register.
+All 12 current open PR heads have passing exact-head workflow checks, including #234 (documentation validation run 1055; link-integrity run 575). Green CI and mergeability do not replace source review, domain review, rights review, branch-history reconciliation or human approval. No merge is authorised by this register.
