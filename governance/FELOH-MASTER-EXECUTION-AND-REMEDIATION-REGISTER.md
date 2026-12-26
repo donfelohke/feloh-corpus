@@ -181,67 +181,49 @@ A merged PR is not proof of successful deployment, usability or experimental val
 **ROOTED · SOVEREIGN · OPEN**
 
 
-## 11. Live portfolio reconciliation · 26 December 2026 — live recheck
+## 11. Live portfolio reconciliation · 26 December 2026
 
-This update supersedes the earlier 17-open-PR snapshot for current execution decisions. A repository-by-repository open-PR listing and individual PR metadata now show **8 open PRs** across the eight owned repositories: seven in FELOH Corpus (#220, #222, #224, #225, #226, #227 and #228) and one in IKAI (#79). IKAI #80 (systems foundations) is now merged as `6ead29807450d05ddb066128e9ada89e127d7dd7`. Corpus #223 and #221 are merged; the website #359 and the six specialist/profile link PRs are also merged as recorded in the disposition log.
+**Verified snapshot:** 16 open pull requests across eight repositories, re-fetched from GitHub on 26 December 2026. This inventory supersedes every earlier open-PR count and membership list in this document.
 
-Current constraints:
-- Corpus #227 is draft and currently reports non-mergeable; its branch is two commits behind `main`. Its historic PR count and mergeability statements must not be used as current facts.
-- Corpus #228 is draft, reports mergeable, and is one commit behind `main`. Its GAP-001 claim about PR #353 appearing in all eight indexes is superseded: a fresh scan found zero `/pull/353` references in all eight current `docs/README.md` indexes, and PR #353 is merged.
-- Corpus #222, #224, #225 and #226 are not currently mergeable and their branches are two commits behind `main`; shared-register overlap requires serial reconciliation. #224's base is now `main`, not the already-merged #223 branch, but its diff contains parent-history overlap and must be narrowed before integration.
-- IKAI #79 remains draft and reports mergeable, but is one commit behind `main` after foundations #80 merged. Refresh and rerun its workflow before review.
-- Current workflow-run queries returned successful completed runs for all eight open PR heads. Combined commit-status endpoints returned no status entries; do not confuse the workflow runs with branch-protection or required-check verification.
-- Branch protection could not be inspected through the available GitHub integration (403 permission response). Do not claim branch protection is enabled or absent.
-- Website issue #187 remains open: the recorded live-publication mismatch and real-browser acceptance are unresolved. The merged website PR and successful Pages workflow do not close this gate.
+| Repository | Open pull requests |
+|---|---|
+| `donfelohke.github.io` | #360 |
+| `feloh-corpus` | #222, #224, #225, #226, #227, #228, #230 |
+| `WARENA` | #114, #115 |
+| `Ikai` | #79, #81, #82 |
+| `NAKEBUSEN` | none |
+| `Genje` | #81, #82 |
+| `Gallery` | #53 |
+| `donfelohke` | none |
 
-The eight-open-PR inventory is a point-in-time snapshot. Re-fetch PR state, head SHA, base SHA and workflows immediately before any integration decision.
+### Current integrity and review notes
 
+- **Website #360:** supply-chain hardening draft. Review identified incorrect action-pin comments and two action references that did not match the stated upstream release tags. The branch has been corrected: checkout v7.0.1, setup-python v7, upload-pages-artifact v5, deploy-pages v5 and checkout v4 now use SHAs verified against the corresponding upstream Git tag refs. Re-run and inspect CI before review; this does not establish overall workflow security.
+- **Corpus #227/#228:** both remain draft governance records. Reconcile their scope before either is treated as the single programme authority. #227 is the execution/remediation register; #228 is the evidence-based documentation audit. The latter must remain a finding register, not become a second execution register.
+- **Corpus #230, WARENA #115, IKAI #82 and GENJE #82:** CI supply-chain hardening drafts. Verify every SHA against the exact upstream tag or release and inspect resulting workflow behaviour before merging. A pinned SHA is not inherently correct merely because it is immutable.
+- **Corpus #222/#224/#225/#226:** research drafts. Inspect branch divergence, shared-register overlap, sources and claim-level evidence serially. Green CI does not resolve content conflicts or establish research validity.
+- **IKAI #79:** Compute Mirror research draft. Reconcile with the merged foundations work and existing M1 / reflective-computing records. Keep research-only until optical and systems claims have reproducible evidence.
+- **IKAI #81, WARENA #114 and GENJE #81:** focused documentation-index corrections. Review exact section hierarchy and link placement, then validate.
+- **Gallery #53:** proposed asset governance model. Lifecycle, rights/consent and publication approval are independent dimensions. The proposal grants no rights, creates no consent and approves no asset; migration against actual records remains a human review gate.
+- **Website issue #187:** remains open for deployed-commit and real-browser acceptance. CI, deployment success or text extraction alone does not establish browser/accessibility acceptance.
 
-### Live count correction — after repository index cleanup PRs
+### Assurance boundaries
 
-The live open-PR count is now **10** after opening WARENA #114 and GENJE #81 for two verified empty-index-heading cleanups. The current list is Corpus #220, #222, #224, #225, #226, #227, #228; IKAI #79; WARENA #114; and GENJE #81. This supersedes the immediately preceding eight-open-PR snapshot above. Both new cleanup PRs are documentation-only drafts and remain subject to workflow and diff review.
+- Workflow results must be re-fetched for each exact current PR head before integration; earlier run IDs are historical observations.
+- Repository branch protection and rulesets remain **unverified** where the available integration lacks permission to inspect them.
+- No PR is authorised to merge by this register. No proposed Corpus Charter is ratified.
+- No release, deployment, experimental result, rights clearance or independent verification is implied by a documentation change or successful workflow.
 
+### Immediate next actions
 
-### Live inventory correction — after Corpus #220 and Gallery #53 update
+1. Re-fetch all 16 PRs, changed-file lists, exact head/base SHAs and workflow runs before integration.
+2. Inspect and correct supply-chain pins in each of the four CI-hardening drafts; verify upstream tags, comments, permissions and Dependabot configuration.
+3. Reconcile #227 and #228 into distinct, non-overlapping roles and correct stale inventory text in both.
+4. Refresh Corpus research branches serially and resolve shared-register overlap before reviewing claims.
+5. Review IKAI #79 against the canonical foundations and optical research records.
+6. Complete Gallery #53's migration review against candidate and admitted asset records.
+7. Complete issue #187's real-browser acceptance against the exact deployed commit.
 
-The live open-PR inventory remains **10**, but its membership has changed. Corpus #220 is now merged as `fc868ece562145d95a1e95481f5eea191b5d6051`; Gallery #53 is an open draft for the asset lifecycle / rights / publication state model. Current open PRs: Corpus #222, #224, #225, #226, #227, #228; IKAI #79; WARENA #114; GENJE #81; Gallery #53. The earlier eight/ten-PR lists that include Corpus #220 are superseded.
+**Change log:** This live snapshot replaces the prior append-only status paragraphs, whose counts and membership became stale as new PRs were opened and focused fixes were prepared.
 
-Gallery #53 has one successful completed governance-validation workflow and reports mergeable at the latest metadata check. Its proposed schema keeps lifecycle, rights/consent, and channel-specific publication decision independent; it does not clear rights or approve any asset. Review its migration against existing candidate manifest records before integration.
-
-
-**2026-12-26 live inventory correction:** Corpus #220 was merged as `fc868ece562145d95a1e95481f5eea191b5d6051`. WARENA #114 and GENJE #81 were opened for index cleanup. The current open-PR inventory is **9**: Corpus #222/#224/#225/#226/#227/#228, IKAI #79, WARENA #114 and GENJE #81. WARENA #114 removes a genuinely empty index heading. GENJE #81 must be revised: its spatial-movement link is below the subsequent portfolio-ownership section, so deleting the heading alone leaves the link misplaced. Review comments on #81 and #228 request a structural correction before merge.
-
-
-**2026-12-26 live inventory correction after Gallery #53:** The current open-PR inventory is **10**: Corpus #222/#224/#225/#226/#227/#228, IKAI #79, WARENA #114, GENJE #81 and Gallery #53. Corpus #220 is merged and excluded. At the latest check, all ten open heads had successful relevant workflow runs; #222/#224/#225/#226 report non-mergeable, while the other six report mergeable but remain drafts. GENJE #81 requires a structural correction to relocate the spatial-movement link rather than merely deleting its heading. Gallery #53 proposes independent lifecycle, rights/consent and channel-publication states; it grants no asset permissions or approvals.
-
-
-**2026-12-26 live inventory correction after IKAI #81:** The current open-PR inventory is **11**: Corpus #222/#224/#225/#226/#227/#228; IKAI #79/#81; WARENA #114; GENJE #81; Gallery #53. Corpus #220 is merged and excluded. At the latest exact-head check, all relevant workflows passed except Corpus #227's ecosystem-link integrity workflow, which remained in progress; Gallery #53's previously observed validation passed but should be re-fetched. Corpus #222/#224/#225/#226 report non-mergeable and require conflict-aware refresh. IKAI #81 correctly moves ecosystem links under their heading; GENJE #81 still needs the spatial-movement link moved to its proper section before merge.
-
-
-### Live execution correction — 26 December 2026, 12:00 UTC
-
-This correction supersedes earlier live-status paragraphs above where they conflict. The current open-PR inventory is **11**:
-- FELOH Corpus: #222, #224, #225, #226, #227, #228.
-- IKAI: #79, #81.
-- WARENA: #114.
-- GENJE: #81.
-- Gallery: #53.
-
-Corpus #222 and #224 have been returned to **draft** because their shared-register history requires refresh/reconstruction against current `main`. Specific integration gates have been recorded in their PR discussions. Corpus #225 and #226 remain drafts with source/governance verification and shared-register reconciliation outstanding. No Corpus research PR has been merged as part of this correction.
-
-Exact-head workflow observations from this recheck:
-- Corpus #222: documentation validation and ecosystem-link integrity passed (runs 949 and 469).
-- Corpus #224: documentation validation and ecosystem-link integrity passed (runs 957 and 477); passing CI does not resolve the branch-history overlap.
-- Corpus #225: documentation validation and ecosystem-link integrity passed (runs 958 and 478).
-- Corpus #226: documentation validation and ecosystem-link integrity passed (runs 962 and 482).
-- Corpus #227: documentation validation passed (run 993); ecosystem-link integrity run 513 was still in progress at the check.
-- Corpus #228: documentation validation and ecosystem-link integrity passed (runs 986 and 506).
-- IKAI #79: portal validation passed (run 244); the PR remains draft and requires a conflict-aware refresh against foundations now on `main`.
-- IKAI #81: portal validation passed (run 245).
-- WARENA #114: repository validation passed (run 447).
-- GENJE #81: repository validation passed on the prior head (run 261); a subsequent index correction moves the spatial-movement research link into its proper section, so a new validation run is required.
-- Gallery #53: governance validation passed (run 105); asset vocabulary migration and rights/publication-state review remain human review gates.
-
-The open-PR inventory and workflow outcomes are point-in-time observations. Re-fetch exact head SHAs and workflow runs before integration. Branch protection remains unverified because the available integration returned 403. Website issue #187 remains open for real-browser acceptance; no deployment or browser acceptance is claimed.
-
-**Immediate execution order:** (1) finish the GENJE index correction and rerun its workflow; (2) finish the Corpus #227 link-integrity run and refresh the execution register; (3) reconstruct/rebase Corpus #224 and refresh #222/#225/#226 serially; (4) refresh IKAI #79 without reverting foundations; (5) review Gallery #53 migration against existing asset records; (6) complete website #187 browser acceptance. Keep governance, commercial, rights and publication decisions under explicit human review.
+**ROOTED · SOVEREIGN · OPEN**
