@@ -455,3 +455,43 @@ This finding is not a judgement on the founder's practical capability or on the 
 - GENJE should present movement notation, livecoding and performance as research/practice records unless executable tools or recorded works are actually published and rights-cleared.
 - NAKEBUSEN remains the only commercial transaction practice; its public site is the current customer-facing implementation.
 - Gallery remains an asset-rights and publication-governance repository, not an image delivery product.
+
+## 20. Latest integration and open-work state · 26 December 2026
+
+**Snapshot:** 2026-12-26 12:45 UTC (15:45 EAT).
+
+### Further merges
+
+- Website #362 — rebased Actions hardening; merged as d307884a4b533c0594d6fb5bcb75f24dee5fd25b. Static site validation and Site checks passed; post-merge Pages deployment was queued at the latest check.
+- NAKEBUSEN #81 — rebased Dependabot and checkout credential-minimisation changes; merged as a28240e56f62859225a43fed83409698d6a78b19. Repository baseline validation passed post-merge.
+- WARENA #117 — added standard-library regression tests for the read-only MAVERIK archive metadata audit and documented their scope/limitations; merged as 13b9dd03efc36175f55afd234fa95d31554d53a0. Its PR validation passed. A post-merge workflow result was not returned at the latest check.
+
+The stale Website #360 and NAKEBUSEN #79 PRs were closed as superseded by the rebased #362 and #81 integrations. Their original history remains available; no unique patch was discarded.
+
+### Current open work inventory
+
+Live GitHub search now returns **13 open PRs**:
+
+- Corpus: #227, #228, #233, #231, #232, #226, #225, #224, #222.
+- WARENA: #114.
+- IKAI: #79, #81.
+- Gallery: #53.
+
+Four issues remain open: Corpus #229 and #78; Website #187 and #35.
+
+### Remaining disposition
+
+- Corpus #222, #224, #225 and #226 continue to overlap on shared registers and indexes and report conflicts; #232 remains dependent on the research sequence.
+- WARENA #114 and IKAI #81 require branch reconciliation after their bases advanced.
+- IKAI #79 remains research/prototype planning, not an implemented mirror.
+- Gallery #53 remains draft governance work; no assets are published or rights-cleared by repository presence.
+- Corpus #227, #228, #231 and #233 remain draft audit/governance records; the master register itself is still proposed, not ratified.
+
+### Latest validation state
+
+- Website #362 PR checks passed; post-merge Static site validation and Site checks passed; Pages deployment was queued at the last query.
+- NAKEBUSEN #81 post-merge repository validation passed.
+- WARENA #117 PR validation passed; post-merge run not yet returned.
+- Existing post-merge checks remain as recorded in sections 17–19. Re-fetch exact heads before any release or audit closure.
+
+This section supersedes earlier 16-, 17- and 15-PR counts for current-state reporting.
