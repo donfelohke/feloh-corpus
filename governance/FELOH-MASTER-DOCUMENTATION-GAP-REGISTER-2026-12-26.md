@@ -256,3 +256,8 @@ The current open PR inventory is eight: Corpus #220, #222, #224, #225, #226, #22
 ## 11. Current PR follow-up
 
 Following the index recheck, two focused cleanup PRs were opened: WARENA #114 removes the empty XR/reflective-spatial heading; GENJE #81 removes the empty spatial-movement heading. The current open-PR inventory is therefore 10: Corpus #220/#222/#224/#225/#226/#227/#228, IKAI #79, WARENA #114 and GENJE #81. These PRs do not alter substantive research or implementation. Keep them draft until checks and diffs are reviewed.
+
+
+## 12. Current open-PR inventory correction
+
+Corpus #220 is now merged; Gallery #53 is an open draft covering the asset lifecycle, rights/consent and channel-specific publication model. Current open PRs total **10**: Corpus #222/#224/#225/#226/#227/#228, IKAI #79, WARENA #114, GENJE #81 and Gallery #53. Any earlier count list including #220 is superseded.
