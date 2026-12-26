@@ -592,3 +592,60 @@ These claims are bounded to the source passages and records listed. They do not 
 - **Editorial status:** VERIFIED AS A DESCRIPTION OF THE UN HUMANITARIAN BRIEFING; underlying incident-level attribution remains subject to verification.
 - **Scope/limits:** This records what OCHA reported, not an independent adjudication of every incident or responsibility for individual attacks.
 - **Next check:** Acquire linked OHCHR incident reporting, humanitarian situation reports and corroborating field documentation.
+
+
+## African Union institutional capacity claims · 26 December 2026
+
+These bounded claims support the institutional-capacity dossier. They distinguish legal mandates, official programme descriptions, announced financing and actual implementation.
+
+### CLM-AUIC-20261226-001 — The AU has an established continental STI strategy for 2025–2034
+- **Claim:** The African Union published STISA-2034 in July 2025 as its continental science, technology and innovation strategy.
+- **Sources:** SRC-AUIC-20261226-001; SRC-AUIC-20261226-002.
+- **Editorial status:** VERIFIED AT OFFICIAL DOCUMENT / SOURCE-PAGE LEVEL.
+- **Scope/limits:** Publication of a strategy does not establish that its programmes are financed or implemented.
+
+### CLM-AUIC-20261226-002 — The STISA implementation platform identifies AESTIF operationalisation and an estimated US$6.8bn investment requirement
+- **Claim:** The STISA implementation overview identifies an estimated US$6.8bn investment requirement and describes operationalising AESTIF as a priority in the initial implementation phase.
+- **Sources:** SRC-AUIC-20261226-002.
+- **Editorial status:** VERIFIED AS A PROGRAMME-PLATFORM STATEMENT.
+- **Scope/limits:** The figure is an estimated requirement, not capital raised, appropriated or disbursed. AESTIF's legal status, capitalisation and grant operations remain unverified.
+- **Next check:** Obtain the underlying implementation plan and AESTIF constitutive, governance and financial records.
+
+### CLM-AUIC-20261226-003 — The AU's 0.2% import levy is an adopted financing decision, with country implementation requiring verification
+- **Claim:** The AU's public financing explanation traces the 0.2% levy on eligible imports from outside the continent to the July 2016 Kigali financing decision and describes its intended contribution to operational, programme and peace-support budgets.
+- **Sources:** SRC-AUIC-20261226-003; SRC-AUIC-20261226-004.
+- **Editorial status:** VERIFIED AS AN AU-REPORTED DECISION AND POLICY DESIGN.
+- **Scope/limits:** The existence of the decision does not establish implementation, collection or remittance in each member state.
+- **Next check:** Acquire current country-by-country legal instruments, collection data and remittance records.
+
+### CLM-AUIC-20261226-004 — AU financing figures refer to different periods and budget measures
+- **Claim:** The AU financing page reports a historical average of 67% of assessed contributions collected annually and approximately 30 member states partially or completely defaulting on average; a 13 November 2026 AU readout separately reports projected 2027 member-state financing shares of approximately 99% of the operational budget, 4% of the programme budget and 12% of the peace-and-security budget, and levy implementation in 18 of 55 member states.
+- **Sources:** SRC-AUIC-20261226-003; SRC-AUIC-20261226-004.
+- **Editorial status:** VERIFIED AS ATTRIBUTED AU COMMUNICATIONS; FINANCIAL RECONCILIATION PENDING.
+- **Scope/limits:** Historical averages, projected 2027 budget shares and a member-state implementation count are not interchangeable. The event readout is not an audited financial statement.
+- **Next check:** Reconcile against approved budgets, audited statements and country remittance data.
+
+### CLM-AUIC-20261226-005 — Article 11 of the African Youth Charter expressly addresses institutional support for youth organisations
+- **Claim:** Article 11 calls for youth participation platforms and technical and financial support to build the institutional capacity of youth organisations.
+- **Sources:** SRC-AUIC-20261226-005.
+- **Editorial status:** VERIFIED IN THE CHARTER TEXT.
+- **Scope/limits:** The provision is directed to States Parties. Country ratification and domestic implementation must be assessed separately; it does not establish that a proposed AU grant facility exists.
+
+### CLM-AUIC-20261226-006 — The PAU Statute provides for research policy and multiple financing sources
+- **Claim:** Articles 26–27 of the revised PAU Statute provide for PAU research policy aligned with AU priorities and identify Assembly appropriations, member-state and host-country contributions, grants, subventions, non-governmental contributions and tuition-related charges as financing sources.
+- **Sources:** SRC-AUIC-20261226-006.
+- **Editorial status:** VERIFIED IN THE STATUTE TEXT.
+- **Scope/limits:** A statutory financing provision does not establish current funding sufficiency, institute-level budgets or research performance.
+
+### CLM-AUIC-20261226-007 — AfCFTA's stated objectives include industrial development and regional value-chain development
+- **Claim:** The AU's AfCFTA overview identifies industrial development through diversification and regional value chains among the agreement's objectives.
+- **Sources:** SRC-AUIC-20261226-007.
+- **Editorial status:** VERIFIED AS AN OFFICIAL STATEMENT OF OBJECTIVES.
+- **Scope/limits:** Objectives are not evidence that regional value chains are already functioning at scale or that manufacturing outcomes have been achieved.
+
+### CLM-AUIC-20261226-008 — AfDB's 2026 industrialisation review identifies continuing structural constraints
+- **Claim:** The AfDB's 2026 Annual Development Effectiveness Review describes constraints including limited value addition, shallow capital markets, infrastructure gaps and skills shortages, while discussing support for industrial zones, SME finance, manufacturing competitiveness and digital transformation.
+- **Sources:** SRC-AUIC-20261226-008.
+- **Editorial status:** VERIFIED AS AN INSTITUTIONAL REPORT SUMMARY.
+- **Scope/limits:** The chapter landing page is not a complete project-level evaluation or a substitute for national and sector-specific data.
+- **Next check:** Review the full chapter, project tables and country-level outcome evidence.
