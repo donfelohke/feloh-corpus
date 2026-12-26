@@ -184,3 +184,19 @@ The open-PR inventory is now **10** after opening two additional focused documen
 Corpus #220 has now merged as `fc868ece562145d95a1e95481f5eea191b5d6051`. Gallery #53 is open and adds a proposed multidimensional asset-state model. The current ten open PRs are: Corpus #222, #224, #225, #226, #227, #228; IKAI #79; WARENA #114; GENJE #81; Gallery #53. All earlier current-inventory lists in this document that include #220 are superseded.
 
 Gallery #53's current head returned one completed successful workflow and reports mergeable. Its seven-file diff separates asset class, lifecycle, rights/consent and publication decision, clarifies that the manifest is a candidate intake register, and corrects campaign pricing copy to the fixed approved NAKEBUSEN prices (KES 700 / 1,500 / 3,500 without plus signs). It does not publish or approve assets. Review transition semantics and legacy status migration before merging.
+
+
+## 12. Live inventory correction after historical reconciliation · 26 December 2026
+
+Corpus PR #220 was merged as `fc868ece562145d95a1e95481f5eea191b5d6051`. Two additional focused index-cleanup PRs were opened in WARENA and GENJE. The current open-PR inventory is therefore **9**:
+
+- FELOH Corpus: #222, #224, #225, #226, #227, #228.
+- IKAI: #79.
+- WARENA: #114.
+- GENJE: #81.
+
+Current metadata snapshot: #222, #224, #225 and #226 are open but non-mergeable; #225 and #226 remain drafts. #227 and #228 are drafts and currently report mergeable, though their current workflow states must be re-fetched before any decision. IKAI #79 is draft and mergeable; WARENA #114 and GENJE #81 are drafts and mergeable. PR #220 is merged and must not be counted as open.
+
+Review correction: WARENA #114 removes a genuinely empty “XR and reflective spatial computing” index heading. GENJE #81 removes a heading whose spatial-movement link is actually misplaced below the subsequent portfolio-ownership section; deleting the heading alone leaves the link under the wrong section. The review requested moving the link under its proper heading or another accurate section, and the documentation-gap register #228 was asked to correct its finding. Do not merge GENJE #81 until this is resolved.
+
+The #227 live inventory and #228 audit summary should be refreshed from the above state after any further PRs are opened, closed or merged. The historical 17-, 8- and 10-PR snapshots above remain dated records, not current instructions.
