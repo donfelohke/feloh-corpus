@@ -325,3 +325,15 @@ A fresh repository-by-repository query identifies **21 open PRs across eight own
 The current 21-PR inventory is: Website #360; Corpus #232, #231, #230, #228, #227, #226, #225, #224, #222; WARENA #115/#114; IKAI #82/#81/#79; NAKEBUSEN #79; GENJE #82/#81; Gallery #54/#53; founder profile #61.
 
 Additional current branch facts: WARENA #114 (one commit ahead), IKAI #81 (one commit ahead) and GENJE #81 (two commits ahead) have successful validation and clean comparisons against `main`. Corpus #231 has a clean comparison; #228 is two commits behind/diverged; IKAI #79 is twelve ahead and two behind; Corpus #232 depends on #226. Do not merge dependent research branches until parent/main reconciliation is complete. The latest 21-PR recount supersedes the earlier 19-PR count in this document and in the gap/disposition registers.
+
+
+## Validation refresh after inventory correction — 26 December 2026
+
+The latest exact-head workflow recheck supersedes the earlier cancelled/in-progress snapshots:
+
+- Corpus #227 current head `537abc7644e1bddc6241d522e5cdc12b79dbc03c`: documentation validation and ecosystem link integrity passed (1034, 554).
+- Corpus #228 current head `a5973ceb9e4cf2d751403a8954092cf05521af73`: documentation validation and ecosystem link integrity passed (1033, 553).
+- Corpus #231 current head `a590a592de18058094709e1733b688bf946f4e3f`: documentation validation and ecosystem link integrity passed (1029, 549).
+- Corpus #232 current head `6f32e7220ff32339f10bad8aa1f0ca601c9964b6`: documentation validation and ecosystem link integrity passed (1031, 551).
+
+The new 21-PR inventory is now reflected in the execution register and PR descriptions. Workflow success confirms repository checks only; it does not establish research validity, source completeness, branch integration, website deployment, rights clearance or merge approval. Re-fetch after any further content commit.
