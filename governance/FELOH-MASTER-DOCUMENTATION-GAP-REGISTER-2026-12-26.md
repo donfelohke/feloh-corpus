@@ -297,3 +297,27 @@ Eight new supply-chain PRs were opened: five workflow-pin updates (Website #360,
 At the latest exact-head check, WARENA #115, GENJE #82, NAKEBUSEN #79 and Gallery #54 passed their repository validation; Website #360 had two checks passed and Site checks in progress; Corpus #230 documentation validation passed while ecosystem-link integrity was in progress; IKAI #82 validation was queued; profile #61 returned no workflow run for its Dependabot-only change. Website Pages deployment is not run from pull requests. These statuses are point-in-time observations, not merge approval.
 
 GAP-004 remains open on `main`: WARENA #114, GENJE #81 and IKAI #81 are draft fixes and have not been integrated. The recursive link/source/code/workflow/operations audit and website issue #187 browser acceptance remain outstanding.
+
+
+## 15. Latest portfolio recount — 26 December 2026
+
+The previous 19-PR snapshot is superseded. A fresh repository-by-repository recount finds **21 open PRs across eight owned repositories**:
+
+- Website: #360.
+- FELOH Corpus: #232, #231, #230, #228, #227, #226, #225, #224, #222.
+- WARENA: #115, #114.
+- IKAI: #82, #81, #79.
+- NAKEBUSEN: #79.
+- GENJE: #82, #81.
+- Gallery: #54, #53.
+- Founder profile: #61.
+
+### Newly identified documentation and research gaps
+
+**Corpus #231 — ChatGPT master website/reference link register:** the branch adds a 103-record CSV and a provenance-aware guide. A direct CSV parse confirms 103 non-empty URL records and 103 distinct exact URL strings. This is a recovery baseline, not a comprehensive link register: the 127-source-ID / 133-URL workbook remains unrecovered; the ten-source archive has not been fully re-extracted in this pass; account-wide ChatGPT history is not exhaustively available; and no comprehensive live HTTP/link-health check is claimed. Its documentation validation passed (run 1024), but ecosystem link integrity was cancelled (run 544) and must be rerun.
+
+**Corpus #232 — Africa and the future international order:** this is a dependent research branch based on #226, with eight files and 377 additions. Documentation validation passed (run 1019), but ecosystem link integrity was cancelled (run 539). It remains draft and non-mergeable while the parent research branch is unresolved. Article-derived claims must remain attributed analysis unless corroborated by primary institutional sources; numerical claims require independent source/date verification.
+
+**Branch integration:** WARENA #114, IKAI #81 and GENJE #81 compare cleanly against their respective `main` branches and their validation workflows passed. Corpus #228 is two commits behind/diverged; IKAI #79 is twelve commits ahead and two behind; Corpus #232 depends on #226. These are integration blockers, not documentation omissions to be hidden by changing PR descriptions.
+
+This recount does not close the previously identified recursive link/source/code/operations audit or Website issue #187 browser acceptance gate. Workflow success is not merge approval.
