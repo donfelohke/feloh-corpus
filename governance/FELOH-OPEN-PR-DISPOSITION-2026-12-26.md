@@ -296,41 +296,42 @@ All 21 PRs remain open. **11 are now ready for review and 10 remain draft.** The
 
 ## 16. Live inventory and disposition — 26 December 2026, 12:52 UTC
 
-This section supersedes earlier open-PR counts and disposition snapshots in this file. The live inventory is 13 open PRs, individually rechecked across all eight owned repositories.
+This section supersedes earlier open-PR counts and dispositions. A fresh per-repository listing returns **11 open PRs** across the eight owned repositories: nine in FELOH Corpus, one in IKAI and one in Gallery. Four non-PR issues remain open: Corpus #229 and #78; Website #187 and #35.
 
 | Repository | PR | Subject | Current state | Exact-head CI | Base relation | Disposition |
 |---|---:|---|---|---|---|---|
 | FELOH Corpus | #222 | Johannesburg symposium and AU–REC governance | Draft | Documentation + link checks passed | 9 ahead / 4 behind | Rebase; review primary sources and shared-register overlap before integration. |
 | FELOH Corpus | #224 | East Africa 2026 country evidence | Draft | Documentation + link checks passed | 24 ahead / 4 behind | Rebase; serially reconcile claim/source registers with #222/#225/#226. |
 | FELOH Corpus | #225 | D-60 epistemic sovereignty | Draft | Documentation + link checks passed | 1 ahead / 4 behind | Rebase; review source provenance and the one-line master-topic YAML change explicitly. |
-| FELOH Corpus | #226 | AU institutional capacity and productive transformation | Draft | Documentation + link checks passed | 10 ahead / 4 behind | Rebase; review the 332-line dossier and shared claim/source/topic-register edits. |
+| FELOH Corpus | #226 | AU institutional capacity and productive transformation | Draft | Documentation + link checks passed | 10 ahead / 4 behind | Rebase; review the dossier and shared claim/source/topic-register edits. |
 | FELOH Corpus | #232 | Africa and the future international order | Draft | Documentation + link checks passed | 26 ahead / 0 behind its #226 base | Stacked on #226; hold until #226 is reconciled and integrated. |
 | FELOH Corpus | #231 | ChatGPT master website/reference link register | Draft | Documentation + link checks passed | 10 ahead / 1 behind | Refresh against main; verify URL inventory scope and live links; do not claim exhaustive coverage. |
 | FELOH Corpus | #228 | Master documentation gap register | Draft | Documentation + link checks passed | 14 ahead / 3 behind | Keep separate from the execution register; refresh the baseline and verify each claimed gap against the linked file. |
-| FELOH Corpus | #233 | Eight-repository integrity baseline | Draft | Documentation + link checks passed | Point-in-time baseline | Retain as a dated audit record; do not present it as the current live execution register. |
-| FELOH Corpus | #234 | Focused master execution and PR disposition register | Draft | Pending exact-head validation | Based on current main | Replaces the 51-commit/16-file #227 branch; review as a three-file governance-only PR. |
-| IKAI | #79 | Passive-first Compute Mirror programme | Draft | Portal validation/build passed | 12 ahead / 5 behind | Rebase after #85; review optical sources, experiment controls and six research documents. No prototype or participant study is claimed. |
-| IKAI | #85 | Ecosystem documentation-index hierarchy | Ready for review | Portal validation/build passed (run 258) | Current-main one-file correction | Review and integrate; old #81 is closed as superseded. |
-| Gallery | #53 | Asset lifecycle, rights and publication approval | Draft | Gallery governance validation passed | 10 ahead / 1 behind | Keep draft; proposed state model is sound in principle but requires migration review. Rebase after #55 because manifest and queue files overlap. No asset approval is implied. |
-| Gallery | #55 | Reconcile campaign prices with NAKEBUSEN | Ready for review | Gallery governance validation passed (run 114) | 3 ahead / 0 behind | Verify fixed KES 700 / 1,500 / 3,500 scopes and preserve all asset states; no image or poster is published. |
+| FELOH Corpus | #233 | Eight-repository integrity baseline | Draft | Documentation + link checks passed | 4 ahead / 1 behind | Retain as a dated audit record; refresh against current main before merge. |
+| FELOH Corpus | #234 | Focused master execution and PR disposition register | Draft | Documentation validation + link integrity passed (runs 1055 and 575) | 3 ahead / 0 behind | Three-file governance-only PR; review current HEADs, open-PR inventory and acceptance gates. |
+| IKAI | #79 | Passive-first Compute Mirror programme | Draft | Portal validation/build passed | 12 ahead / 6 behind | Rebase after the merged #85 index correction; review optical sources, experiment controls and six research documents. No prototype or participant study is claimed. |
+| Gallery | #53 | Asset lifecycle, rights and publication approval | Draft | Gallery governance validation passed | 10 ahead / 2 behind | Keep draft; proposed state model requires migration review. Rebase against merged #55 manifest/queue changes. No asset approval is implied. |
 
-### 16.1 Superseded branches and merged corrections
+### 16.1 Recent integrations and superseded branches
 
-- Corpus #227 is closed unmerged and superseded by #234; its broad branch is retained as historical context.
-- Website #361/#362/#363 merged the no-braiding public correction, workflow hardening and Dependabot-label correction.
-- NAKEBUSEN #80/#81 merged the no-braiding source-of-truth correction and workflow hardening.
-- WARENA #115/#117/#119 merged workflow hardening, archive-audit regression tests and index cleanup.
-- IKAI #82/#84 merged workflow hardening and the Dependabot Pages-artifact update; old index PR #81 is superseded by #85.
-- Profile #61, Corpus #230, GENJE #81/#82 and Gallery #54 merged their respective workflow/documentation corrections.
-- Stale-base branches #360, NAKEBUSEN #79, WARENA #114 and WARENA #116 were closed as superseded; no unique merged change was discarded.
+- Profile #61/#62 — Dependabot configuration and the verified WARENA implementation case study.
+- Website #361/#362/#363/#364 — no-braiding public correction, immutable action pins, invalid Dependabot-label removal and Checkout v7.0.1 update.
+- FELOH Corpus #230 — immutable action pins, weekly Dependabot and read-only checkout hardening.
+- WARENA #115/#117/#118/#119 — workflow hardening, archive-audit regression tests, evidence-bounded case study and empty-index cleanup.
+- IKAI #82/#84/#85 — workflow hardening, Upload Pages Artifact v5.0.1 and ecosystem-index correction.
+- NAKEBUSEN #80/#81 — no-braiding service-catalogue correction and workflow hardening.
+- GENJE #81/#82 — documentation-index hierarchy and workflow hardening.
+- Gallery #54/#55 — Dependabot hardening and fixed-price reconciliation; no assets were approved or published.
+- Corpus #227 is closed unmerged and superseded by #234; its 53-commit/16-file branch is retained as historical review context.
+- Old branches Website #360, NAKEBUSEN #79, WARENA #114/#116 and IKAI #81 were closed as superseded. No unique merged change was discarded.
 
 ### 16.2 Cross-PR dependencies and merge controls
 
 1. Corpus #226 is the parent of #232; integrate neither until shared registers are reconciled. Then rebase #232 onto the integrated parent.
 2. Corpus #222/#224/#225/#226 all edit shared research registers; review and integrate serially, revalidating the shared source/claim/topic data after each merge.
 3. Corpus #231/#228/#233 must be refreshed against current main before merge. Keep #228's gap register distinct from this execution register.
-4. IKAI #85 should be integrated before rebasing #79, because both edit `docs/README.md`.
-5. Gallery #55 should be integrated before rebasing #53, because both edit `ASSET-MANIFEST.md` and `CURATION-QUEUE.md`. Rights, consent and channel-specific publication approval remain independent gates.
+4. IKAI #79 is six commits behind current main. Rebase and review after #85's merged documentation-index correction; preserve its research-only maturity.
+5. Gallery #53 is two commits behind current main and overlaps the manifest/queue changed by #55. Rebase after #55's merge; rights, consent and channel-specific publication approval remain independent gates.
 6. Website issue #187 remains open until deployed-commit and real-browser/accessibility acceptance is recorded.
 
-All current PR-head workflows listed above passed except the new #234 validation, which is pending at the time of this capture. Green CI and mergeability do not replace source review, domain review, rights review, branch-history reconciliation or human approval. No merge is authorised by this register.
+All 11 current open PR heads have passing exact-head workflow checks, including #234 (documentation validation run 1055; link-integrity run 575). Green CI and mergeability do not replace source review, domain review, rights review, branch-history reconciliation or human approval. No merge is authorised by this register.
