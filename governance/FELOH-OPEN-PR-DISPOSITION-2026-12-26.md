@@ -216,7 +216,7 @@ Corpus #220 is merged and excluded from this count. At the latest metadata/workf
 
 Gallery #53 proposes independent lifecycle, rights/consent and channel-specific publication dimensions. It preserves the text-only public website restriction and does not grant rights or approve any asset. Review the existing manifest/queue migration carefully before ratification.
 
-GENJE #81 remains unresolved: the spatial-movement link is placed below the portfolio-ownership section, so deleting the earlier heading alone leaves the link misclassified. The review comments on #81 and #228 request moving the link to its proper section and correcting the audit record. WARENA #114 removes a genuinely empty heading.
+GENJE #81 relocates the spatial-movement link beneath its own dated section in the documentation index, preserving the link and removing the empty heading at its former location. The resulting hierarchy appears coherent on the current diff; verify the full rendered index and link target before merge. WARENA #114 removes a genuinely empty heading.
 
 This is a point-in-time snapshot. Re-fetch the live inventory before any further integration decision.
 
