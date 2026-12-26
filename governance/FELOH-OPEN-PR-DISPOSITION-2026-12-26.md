@@ -238,3 +238,23 @@ Mergeability snapshot: Corpus #222/#224/#225/#226 report non-mergeable. Corpus #
 IKAI #81 moves the Ecosystem relationship links above the consciousness/perception section, giving that section a proper hierarchy. GENJE #81 still needs correction: its spatial-movement link is below the portfolio-ownership section; deleting the heading alone is insufficient. Gallery #53 proposes separate lifecycle, rights/consent and channel-specific publication states; it does not approve assets or grant rights.
 
 The PR inventory changes as new drafts are opened. This is a point-in-time record, not a substitute for a fresh repository-wide query.
+
+
+## 15. Live inventory correction · eight additional supply-chain PRs · 26 December 2026
+
+The current portfolio inventory is **19 open PRs**:
+
+- Website: #360.
+- FELOH Corpus: #230, #228, #227, #226, #225, #224, #222.
+- WARENA: #115, #114.
+- GENJE: #82, #81.
+- IKAI: #82, #81, #79.
+- NAKEBUSEN: #79.
+- Gallery: #54, #53.
+- Founder profile: #61.
+
+Eight new CI supply-chain drafts are open: Website #360, Corpus #230, WARENA #115, GENJE #82, IKAI #82, NAKEBUSEN #79, Gallery #54 and founder profile #61. They pin actions to immutable SHAs where applicable and add weekly Dependabot updates where missing. The latest exact-head checks were green for all except IKAI's Pages build, which was still in progress; Website Pages build/deploy are expectedly skipped on PR events.
+
+IKAI #79 received a documentation correction to its master roadmap so it no longer describes companion dossiers in the same PR as forthcoming. Its content remains research, not validated product evidence.
+
+This live snapshot supersedes earlier counts for current execution. It does not authorise merging. Re-fetch each PR's exact head, base, review and checks before integration.
