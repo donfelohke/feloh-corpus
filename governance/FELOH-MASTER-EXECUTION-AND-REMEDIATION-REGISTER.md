@@ -274,7 +274,7 @@ Recommended order: public website → NAKEBUSEN → WARENA → FELOH Corpus → 
 
 ### Branch protection and rulesets
 
-Previously observed state: website and FELOH Corpus main branches reported protected; WARENA, GENJE, IKAI, NAKEBUSEN, Gallery and founder profile main branches reported unprotected. The protection detail endpoint was not readable with the current integration permissions. Owner actions:
+**Current status: UNVERIFIED.** The available GitHub integration could not inspect branch-protection details (403), so prior repository-level status snapshots are not treated as authoritative. No branch-protection or ruleset settings were changed. Owner actions:
 
 1. Inspect existing protection/ruleset settings on every default branch.
 2. Require pull requests for main; prohibit force-push and branch deletion.
