@@ -194,3 +194,26 @@ The workflow source files still require a separate file-level review of least-pr
 - **In progress:** full branch pagination and ancestry; all-PR file and dependency review; workflow source/security review; complete documentation tree and link audit.
 - **Not assessed:** comprehensive source/test quality, release/tag inventory, repository rulesets, secret/dependency scanning, full licence compatibility, research claim-level verification, Gallery per-asset rights and publication approvals, accessibility/performance measurements, and real-browser deployment QA.
 - **Next execution authority:** continue Corpus issue #229 and reconcile evidence into the existing proposed register PR #227. This audit snapshot supplements those records; it does not supersede them.
+
+
+## 15. Workflow source — first-pass security review
+
+The 11 workflow files listed in Section 6 were read from the captured default branches. All declare workflow-level `contents: read`. Website deployment permissions are scoped to the deployment job (`pages: write`, `id-token: write`); this is narrower than granting deployment permissions to the entire workflow.
+
+The source review found floating action references on the captured default branches:
+
+- Website `.github/workflows/html-check.yml`, `pages.yml` and `site-checks.yml`: unpinned `actions/setup-python@v7` and, in `site-checks.yml`, `actions/checkout@v4`.
+- FELOH Corpus `.github/workflows/ecosystem-link-integrity.yml`: unpinned `actions/jekyll-build-pages@v1`.
+- IKAI `.github/workflows/validate.yml`: unpinned `actions/jekyll-build-pages@v1`, `actions/upload-pages-artifact@v3` and `actions/deploy-pages@v4`.
+
+The existing open supply-chain PRs contain corresponding SHA-pinning changes for Website #360, Corpus #230 and IKAI #82. The PR diffs were inspected; they remain unmerged and their changes must not be described as protections already active on `main`.
+
+A further least-privilege improvement was added to the existing supply-chain PRs:
+- NAKEBUSEN #79 now sets `persist-credentials: false` for its checkout step (commit `6e3f480a1650fba277b5fdeaf7f072b45f5859cc`).
+- Gallery #54 now sets `persist-credentials: false` for its checkout step (commit `91a7b4d1c271a34ec3e96feab54a6d96c53aad7a`).
+
+The other existing supply-chain PRs already add or preserve checkout credential minimisation in their reviewed diffs: Profile #61 (existing main workflow already uses it), Website #360, Corpus #230, WARENA #115, IKAI #82 and GENJE #82.
+
+**Current-state boundary:** these improvements are proposed on open PR branches, not active default-branch controls until reviewed and merged. The PRs still require checks and final review. The NAKEBUSEN commit had no check run returned at the time of inspection; the Gallery validation job was queued. No security setting or repository ruleset was changed.
+
+This is a first-pass source review, not a complete workflow threat model. Remaining checks include action maintainer/commit provenance, untrusted PR input flows, artifact integrity and retention, Pages environment protection, deployment approvals, secret scanning and repository ruleset/bypass configuration.
