@@ -512,3 +512,34 @@ The rulesets API returned an empty list for Profile, WARENA, IKAI, NAKEBUSEN, GE
 **Finding:** Website and Corpus have active guardrails against deletion and non-fast-forward updates, but these rulesets alone do not enforce tested, reviewed integration. This is a governance/security improvement opportunity, not proof that no other protection exists.
 
 **Disposition:** propose a separate, explicit owner decision on required PR reviews, required status checks, conversation resolution and administrator bypass policy. No security setting, ruleset or branch-protection configuration was changed during this execution.
+
+## 22. Documentation completeness matrix — presence scan · 26 December 2026
+
+This matrix records file presence from current recursive Git trees and selected documentation indexes. It is not a content-quality judgement, and a missing conventional filename does not prove that the subject is undocumented elsewhere.
+
+| Requirement | Profile | Website | Corpus | WARENA | IKAI | NAKEBUSEN | GENJE | Gallery |
+|---|---|---|---|---|---|---|---|---|
+| README.md | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
+| docs/README.md | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
+| CONTRIBUTING.md | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
+| SECURITY.md | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
+| Root GOVERNANCE.md | No | Yes | Yes | Yes | Yes | Yes | Yes | No |
+| Root LICENSE | No | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
+| Dedicated architecture record | No | Yes | Yes | Yes | Yes | Not located | Yes (foundations) | Not applicable / not located |
+| Named setup/install guide | Not located | Yes | Not located | Yes | Not located | Not located | Not located | Not located |
+| Operational/runbook record | Not located | Yes | Not located | Yes | Yes (research protocol / system operation needs further review) | Yes | Not located | Not located |
+| Dedicated tests/ directory | No | Yes | No | Yes | No | No | No | No |
+| Changelog/release record | No | Yes | Partial | Not located | Release criteria | Not located | Not located | Not located |
+
+### Interpretation and remediation
+
+- All eight repositories provide README, documentation index, contribution guidance and security policy. This is a strong navigation/governance baseline.
+- Seven repositories contain a root GPL-3.0 licence; the profile repository does not. Do not add or change a licence without an explicit decision about the scope of personal prose, code and other content.
+- Profile and Gallery lack a root GOVERNANCE.md, although their governance material exists in other documents. Decide whether a root pointer is useful rather than duplicating policy.
+- Website and WARENA have the clearest setup/runbook and test surfaces. WARENA now has a real standard-library regression suite for its archive metadata tool.
+- Corpus has strong institutional architecture, research registers and workflow validation, but the repository currently has no dedicated tests directory. Extend schema/register validators with fixture-based tests rather than treating prose checks as complete research validation.
+- IKAI has architecture and system-model records plus a static portal, but no dedicated tests directory or runnable mirror implementation. Keep research and implementation states distinct.
+- NAKEBUSEN has operations and privacy records but no software installation guide or application source. Its primary implementation is the separate static public website and human-operated service process.
+- GENJE and Gallery are principally creative-research and asset-governance documentation repositories. A software installation guide is not automatically appropriate; document the actual contribution, validation and rights-review workflows instead.
+
+The next audit pass must read the full contents of each canonical architecture, setup, operations, governance and release document. This presence scan does not close that work.
