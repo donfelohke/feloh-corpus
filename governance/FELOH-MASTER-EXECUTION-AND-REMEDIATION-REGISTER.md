@@ -495,3 +495,20 @@ Four issues remain open: Corpus #229 and #78; Website #187 and #35.
 - Existing post-merge checks remain as recorded in sections 17–19. Re-fetch exact heads before any release or audit closure.
 
 This section supersedes earlier 16-, 17- and 15-PR counts for current-state reporting.
+
+## 21. GitHub ruleset assurance · 26 December 2026
+
+A direct GET of repository rulesets reveals two active main-branch rulesets:
+
+| Repository | Ruleset | Enforcement | Rules | Bypass |
+|---|---|---|---|---|
+| Website | protect-main (25816590) | active | deletion; non-fast-forward | repository admin, always |
+| FELOH Corpus | protect-main (25816591) | active | deletion; non-fast-forward | repository admin, always |
+
+The rulesets target refs/heads/main. They do not currently specify required pull-request reviews, required status checks, or conversation resolution. The repository-role admin bypass is unconditional.
+
+The rulesets API returned an empty list for Profile, WARENA, IKAI, NAKEBUSEN, GENJE and Gallery. Classic branch-protection reads returned HTTP 403 for all eight repositories, so those six repositories' classic branch-protection settings and the complete review/check configuration remain **NOT ASSESSED**.
+
+**Finding:** Website and Corpus have active guardrails against deletion and non-fast-forward updates, but these rulesets alone do not enforce tested, reviewed integration. This is a governance/security improvement opportunity, not proof that no other protection exists.
+
+**Disposition:** propose a separate, explicit owner decision on required PR reviews, required status checks, conversation resolution and administrator bypass policy. No security setting, ruleset or branch-protection configuration was changed during this execution.
