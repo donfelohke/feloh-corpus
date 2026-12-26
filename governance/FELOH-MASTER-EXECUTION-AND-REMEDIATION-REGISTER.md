@@ -344,3 +344,52 @@ The new 21-PR inventory is now reflected in the execution register and PR descri
 The owner-side review-state pass has marked all eight supply-chain PRs ready for human review after the pinned action definitions, release-tag comments, checkout credential persistence and current workflow results were checked: Website #360, Corpus #230, WARENA #115, IKAI #82, GENJE #82, NAKEBUSEN #79, Gallery #54 and founder profile #61. The three narrow documentation-index corrections are also ready for review: WARENA #114, IKAI #81 and GENJE #81. The latter three have clean comparisons against `main` and successful repository validation.
 
 The remaining ten PRs stay draft: Corpus #232/#231/#228/#227/#226/#225/#224/#222, IKAI #79 and Gallery #53. Reasons include incomplete recovery/source verification, research dependencies or branch divergence, shared-register reconciliation, or unresolved asset/rights policy. All 21 remain open. No PR has been merged or closed in this update; ready-for-review is not a merge decision.
+
+## 17. Post-integration execution state · 26 December 2026
+
+**Snapshot:** 2026-12-26 12:40 UTC (15:40 EAT).  
+**Authority:** Interim operational snapshot; this register remains proposed and does not ratify the FELOH Corpus Charter or any proposed cross-project standard.
+
+### Verified integrations
+
+Eight PRs were merged after checking their current diffs, expected head SHAs and available workflow results:
+
+| Repository | PR | Scope | Merge commit |
+|---|---:|---|---|
+| NAKEBUSEN | #80 | Correct no-braiding commercial boundary | ae217336c529387743240593fcd84a199435698e |
+| Website | #361 | Mirror no-braiding copy and regression tests | 4bb56df637b8085dabc95f99e732014cd2cb7480 |
+| Profile | #61 | Dependabot GitHub Actions updates | 6963615099cc6659adffcf5ae025e1301f773085 |
+| Corpus | #230 | Pin Jekyll action; minimise checkout credentials | a8ec02bf74c2e84ebead2d2a96bc0f669762688c |
+| WARENA | #115 | Dependabot and checkout credential minimisation | 4c3d853254cb4ba6162421de448bf5a155c4ad91 |
+| IKAI | #82 | Pin Pages actions and minimise checkout credentials | ee8cc80c2191cd5e2dee126aac7be0c54ecc84a8 |
+| GENJE | #82 | Dependabot and checkout credential minimisation | 9a3a8d994387c73da6ad36ae70be085772ac2948 |
+| Gallery | #54 | Dependabot and checkout credential minimisation | 89fc5de4dcf50e291cec78282cd0dda2f1c53113 |
+
+### Current live PR and issue inventory
+
+A new GitHub search after these merges returns **16 open PRs**:
+
+- Corpus: #233, #228, #227, #231, #232, #226, #225, #224, #222.
+- Website: #360.
+- NAKEBUSEN: #79.
+- WARENA: #114.
+- IKAI: #81, #79.
+- GENJE: #81.
+- Gallery: #53.
+
+Four open issues remain: Corpus #229 and #78; Website #187 and #35.
+
+### Integration blockers
+
+- Website #360 and NAKEBUSEN #79 are one commit behind their current main branches and have diverged comparisons. Rebase or recreate their narrow workflow changes before merge.
+- Corpus #222, #224, #225 and #226 overlap on shared source/claim registers, research programme registers and documentation indexes; GitHub reports merge conflicts. Reconcile the dependency order and source IDs before any merge.
+- Corpus #232 depends on the unresolved research sequence.
+- Corpus #227, #228, #231 and #233 remain draft review artefacts. Their checks passing does not establish that every finding is complete or that proposed policy is ratified.
+
+### Assurance and publication state
+
+- The captured default-branch push workflows passed for all eight original baseline heads. Post-merge checks also passed for Website, WARENA, IKAI, NAKEBUSEN, GENJE and Gallery. Corpus knowledge-base validation passed; its ecosystem-link run was still in progress at this snapshot. Profile #61 changed only Dependabot configuration and did not trigger a path-filtered workflow.
+- Branch-protection and ruleset state remain **NOT ASSESSED**: the connected GitHub integration received HTTP 403 on branch-protection reads for all eight repositories.
+- Website source now states that NAKEBUSEN does not offer braiding. Post-merge GitHub Pages validate, build and deploy all succeeded. Clean-browser publication acceptance remains open because an extraction snapshot still returned old wording.
+- The website's independent-works support panel still accepts a separate M-PESA payment. Its interpretation under **ONLY NAKEBUSEN TRANSACTS** requires an explicit governance decision; no payment identifier or financial instruction was modified.
+- This register remains an interim programme control. Recursive source, external-link, research claim, release, rights, operational and real-browser audits remain open.
