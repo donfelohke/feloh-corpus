@@ -41,6 +41,7 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 
 ## Current portfolio execution and remediation · 26 December 2026
 
+- [FELOH Execution Authorisation and Implementation Plan · 27 December 2026](../governance/FELOH-EXECUTION-AUTHORIZATION-AND-IMPLEMENTATION-PLAN-2026-12-27.md) — records explicit owner approval, the refreshed eight-repository baseline, implementation boundaries, dependency-ordered work and evidence-based acceptance. **IMPLEMENTATION AUTHORISED / IN PROGRESS; not a completion claim.**
 - [FELOH Master Execution and Remediation Register](../governance/FELOH-MASTER-EXECUTION-AND-REMEDIATION-REGISTER.md) — proposed live eight-repository execution register, current baseline, dependency gates and evidence-backed acceptance criteria.
 - [FELOH Open Pull Request Disposition](../governance/FELOH-OPEN-PR-DISPOSITION-2026-12-26.md) — current per-PR state, exact-head checks, branch divergence, supersession and integration dependencies. **No blanket merge approval.**
 
