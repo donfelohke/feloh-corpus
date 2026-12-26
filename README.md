@@ -22,6 +22,8 @@ The FELOH Corpus is the shared source of record for identity, terminology, gover
 
 ## Start here
 
+- [FELOH 347-Question Architecture Consolidation](docs/FELOH-347-QUESTION-CONSOLIDATION-2026-12-26.md) — dated synthesis of the completed discovery interview and the shared ecosystem, research, technical, governance and transformation baseline. **Working discovery record; not a ratified institutional Charter or implementation claim.**
+
 - [Portfolio operating guide](docs/PORTFOLIO-OPERATING-GUIDE.md) — scope, evidence and review boundaries.
 
 - [FELOH Master Execution Register](docs/FELOH-MASTER-EXECUTION-REGISTER-2026-12-16.md) — current ten-source execution queue (eight owned repositories plus two external references), live PR dispositions, release gates and acceptance evidence. Status is updated from the 16 December 2026 GitHub review.
