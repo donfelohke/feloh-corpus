@@ -642,3 +642,34 @@ This addendum supersedes earlier in-document snapshots for the specific integrat
 ### Governance and safety boundary
 
 The owner's approval authorises coordinated repository documentation and implementation work within the established project boundaries. It does not make unverified research claims true, grant rights to publish assets, ratify the proposed Corpus Charter, authorise a new payment rail, or establish that a prototype is released. No repository security settings, branch protections, secrets, payment identifiers, licences, releases, tags or deployments were changed in this tranche.
+
+
+## Execution addendum — 27 December 2026, owner-authorised implementation
+
+The owner explicitly authorised the necessary focused changes and updates across the eight owned FELOH repositories. The authorisation and dependency-ordered plan are recorded in [FELOH Execution Authorisation and Implementation Plan](FELOH-EXECUTION-AUTHORIZATION-AND-IMPLEMENTATION-PLAN-2026-12-27.md) through [PR #238](https://github.com/donfelohke/feloh-corpus/pull/238).
+
+### Refreshed live inventory
+
+A direct per-repository open-pulls query returned ten open PRs:
+- FELOH Corpus: #237, #232, #231, #228, #226, #225, #224 and #222.
+- IKAI: #79.
+- Gallery: #53.
+
+The direct issue search returned four open programme/release issues: Corpus #78 and #229; website #35 and #187. These are dated observations, not a complete historical issue/PR inventory.
+
+### Current disposition
+
+- PR #237 remains the active non-draft execution-register update; its checks must be re-run after this addendum.
+- PR #238 records implementation authorisation and the current execution plan; it remains a separate draft pending its own checks and review.
+- Corpus #228/#231 remain documentation and source-link reconciliation drafts.
+- Corpus #222/#224/#225/#226 are interdependent research drafts; #232 is stacked on #226. Review and integrate serially after claim/source reconciliation.
+- IKAI #79 and Gallery #53 remain specialist review items with their respective research, privacy, rights and consent gates.
+- Website #187 remains open for deployed-commit, clean-browser, keyboard and accessibility acceptance.
+
+### Correction to earlier snapshot
+
+Profile PR #64 is merged, as recorded in the 26 December issue #229 execution update. The older statement that profile PR #64 remains proposed is superseded. Profile account bio, pin order and account-level settings still require separate verification where the connector cannot write them.
+
+### Acceptance boundary
+
+This authorisation permits focused implementation through reviewable branches and PRs. It does not mark the recursive audit complete, approve every open PR for merge, ratify the proposed Charter, clear Gallery assets, change payment arrangements, or establish live deployment or technical qualification. No history was rewritten, no repository was deleted, and no secrets, permissions, branch protections or deployment settings were changed.
