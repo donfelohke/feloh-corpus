@@ -6,7 +6,7 @@
 
 ## 1. Executive disposition
 
-The portfolio has 17 open PRs, not 18. The earlier 18-PR estimate is superseded by this complete repository-by-repository recount.
+The 17-PR table and sequencing below are the historical initial audit snapshot, not the current inventory. They are superseded by the live 21-PR recount in §8. Historical merge recommendations must be re-evaluated against current branch heads, current diffs and workflow results.
 
 The correct strategy is a dependency-aware, serial integration programme:
 
@@ -258,3 +258,32 @@ Eight new CI supply-chain drafts are open: Website #360, Corpus #230, WARENA #11
 IKAI #79 received a documentation correction to its master roadmap so it no longer describes companion dossiers in the same PR as forthcoming. Its content remains research, not validated product evidence.
 
 This live snapshot supersedes earlier counts for current execution. It does not authorise merging. Re-fetch each PR's exact head, base, review and checks before integration.
+
+
+## 8. Current inventory and revised disposition — 26 December 2026
+
+A fresh repository-by-repository recount finds **21 open PRs across eight owned repositories**. This section supersedes the historical 17-PR inventory and all earlier merge sequencing in §§1–7 where branch identities or dependencies have changed.
+
+| Repository | Open PRs | Current disposition |
+|---|---|---|
+| Website | [#360](https://github.com/donfelohke/donfelohke.github.io/pull/360) | Three PR workflows passed on the current recorded head. Draft CI supply-chain hardening; no deployment or live-browser acceptance. |
+| FELOH Corpus | [#232](https://github.com/donfelohke/feloh-corpus/pull/232), [#231](https://github.com/donfelohke/feloh-corpus/pull/231), [#230](https://github.com/donfelohke/feloh-corpus/pull/230), [#228](https://github.com/donfelohke/feloh-corpus/pull/228), [#227](https://github.com/donfelohke/feloh-corpus/pull/227), [#226](https://github.com/donfelohke/feloh-corpus/pull/226), [#225](https://github.com/donfelohke/feloh-corpus/pull/225), [#224](https://github.com/donfelohke/feloh-corpus/pull/224), [#222](https://github.com/donfelohke/feloh-corpus/pull/222) | #231 is a link-register recovery baseline (103 exact URLs, not live-checked); documentation check passed, link-integrity run cancelled. #232 is stacked on #226 and non-mergeable; its link-integrity run cancelled. #230 checks passed. #227 checks need a fresh completion check after latest register update. #228 is two commits behind/diverged. #222/#224/#225/#226 need content and branch reconciliation. |
+| WARENA | [#115](https://github.com/donfelohke/WARENA/pull/115), [#114](https://github.com/donfelohke/WARENA/pull/114) | Both branches compare cleanly against `main`; validation passed. #114 is a narrow documentation-index cleanup. #115 is CI hardening. |
+| IKAI | [#82](https://github.com/donfelohke/Ikai/pull/82), [#81](https://github.com/donfelohke/Ikai/pull/81), [#79](https://github.com/donfelohke/Ikai/pull/79) | #81 is a narrow index correction, one commit ahead and validation passed. #82 is CI hardening. #79 remains research-only and diverged (12 ahead, 2 behind); refresh after foundations and current index changes. |
+| NAKEBUSEN | [#79](https://github.com/donfelohke/NAKEBUSEN/pull/79) | Dependabot-only configuration; validation passed. |
+| GENJE | [#82](https://github.com/donfelohke/Genje/pull/82), [#81](https://github.com/donfelohke/Genje/pull/81) | #81 is a narrow index hierarchy correction, two commits ahead and validation passed. #82 is CI hardening. |
+| Gallery | [#54](https://github.com/donfelohke/Gallery/pull/54), [#53](https://github.com/donfelohke/Gallery/pull/53) | #54 Dependabot configuration; validation passed. #53 needs asset lifecycle, rights, consent and publication policy review; no automatic rights clearance. |
+| Founder profile | [#61](https://github.com/donfelohke/donfelohke/pull/61) | Dependabot-only configuration; no workflow run returned for its head. |
+
+### Updated dependency order
+
+1. Complete review of the narrow index changes WARENA #114, IKAI #81 and GENJE #81. Their current branches compare cleanly with `main` and validation passed; merge only after final diff and destination checks.
+2. Review the seven Dependabot/action hardening PRs against actual repository configuration, exact pinned upstream release refs, token permissions, triggers and current workflow runs. Website #360 remains draft.
+3. Complete Corpus #227's current-head workflows and reconcile its register; retain #228 as the separate gap register and refresh its two-commit divergence before integration.
+4. Review Corpus #231's 103-record URL baseline; rerun the cancelled link-integrity workflow and keep the missing 127-ID/133-URL workbook, incomplete history recovery and no-live-check limitations explicit.
+5. Reconcile Corpus #226 and its dependent #232 research branch first. Do not integrate #232 independently or imply that article-derived claims are primary evidence.
+6. Reconcile Corpus #222, #224 and #225 serially against the latest shared registers; preserve source-level verification gates and stacked-base relationships.
+7. Refresh IKAI #79 against current `main` after the merged foundations and index changes; preserve research maturity and all six research documents.
+8. Keep Website issue #187 open until deployed-commit identity, real-browser accessibility and conversion-path acceptance are evidenced.
+
+No PR is merged, closed or retargeted by this disposition update. `mergeable=true` and green CI are not substitutes for review. Branch protection/ruleset status remains unverified.
