@@ -29,6 +29,7 @@ GENJE is a distinct EXPRESSION practice. “GENJE ZA WARENA” denotes creative/
 - **Decision history:** `docs/decision-provenance.md` and dated decision records.
 - **Specialist implementation and research:** each domain's own repository.
 - **Asset rights and publication approvals:** Gallery.
+- **Shared communication and design doctrine:** `docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md`; active public editorial baseline and specialist standards retain their explicitly stated status. The doctrine does not replace specialist facts or implementation records.
 - **Public copy, browser behaviour, accessibility and deployment:** website repository.
 
 ## 3. Repository register
