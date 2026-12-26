@@ -181,7 +181,7 @@ A merged PR is not proof of successful deployment, usability or experimental val
 **ROOTED · SOVEREIGN · OPEN**
 
 
-## 11. Live portfolio reconciliation · 26 December 2026, 14:xx UTC
+## 11. Live portfolio reconciliation · 26 December 2026 — live recheck
 
 This update supersedes the earlier 17-open-PR snapshot for current execution decisions. A repository-by-repository open-PR listing and individual PR metadata now show **8 open PRs** across the eight owned repositories: seven in FELOH Corpus (#220, #222, #224, #225, #226, #227 and #228) and one in IKAI (#79). IKAI #80 (systems foundations) is now merged as `6ead29807450d05ddb066128e9ada89e127d7dd7`. Corpus #223 and #221 are merged; the website #359 and the six specialist/profile link PRs are also merged as recorded in the disposition log.
 
