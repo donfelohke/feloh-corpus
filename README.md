@@ -12,7 +12,9 @@ The FELOH Corpus is the shared source of record for identity, terminology, gover
 
 ## Public copy and editorial governance
 
-- [FELOH Public Copy & Editorial Standard](docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — active cross-repository standard for Beauty × Tech × Creative, Show Don't Tell, practice-specific voice, evidence-led project summaries, accessibility and publication review. The website's [page-by-page editorial blueprint](https://github.com/donfelohke/donfelohke.github.io/pull/353) governs the actual public-site hierarchy.
+- [FELOH Public Copy & Editorial Standard](docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — active cross-repository standard for Beauty × Tech × Creative, Show Don't Tell, practice-specific voice, evidence-led project summaries, accessibility and publication review. The website's [page-by-page editorial blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) governs the actual public-site hierarchy.
+- [Proposed FELOH Technical Documentation & Evidence-Led Case Study Standard](docs/FELOH-TECHNICAL-DOCUMENTATION-AND-CASE-STUDY-STANDARD-2026-12-24.md) — reader-intent documentation, reproducible examples, claim provenance, implementation records and evidence-led case studies; proposed for review, not yet adopted.
+- [Proposed FELOH Designcopy, Techcopy, Webcopy & Adcopy Playbook](docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — practical rules for functional eyecandy, technical proof, audience-led web journeys and evidence-based campaigns; proposed companion guidance for review.
 
 ## Public platform
 

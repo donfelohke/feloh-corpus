@@ -15,7 +15,9 @@
 - [Global Monetary Order, African Sovereignty and the Politics of Digital Infrastructure](GLOBAL-MONETARY-ORDER-AFRICAN-SOVEREIGNTY-AND-TECHNOFEUDALISM-2026-12-24.md) — claim-led analysis of dollar functions, petrodollar history, BRICS payment proposals, sanctions, multilateralism and contested technofeudalism.
 
 - [FELOH Public Copy & Editorial Standard](FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — shared editorial voice, Show Don't Tell, maturity labels, practice-specific copy rules, accessibility, search and publication checks.
-- [Public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/pull/353) — implementation hierarchy and acceptance criteria for the website.
+- [Proposed FELOH Technical Documentation & Evidence-Led Case Study Standard](FELOH-TECHNICAL-DOCUMENTATION-AND-CASE-STUDY-STANDARD-2026-12-24.md) — Diátaxis-informed reader journeys, reproducible examples, claim/evidence traceability, implementation records and portfolio case studies; proposed for review.
+- [Proposed FELOH Designcopy, Techcopy, Webcopy & Adcopy Playbook](FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — functional eyecandy, evidence-led engineering communication, audience routing, search copy and campaign production; proposed companion guidance for review.
+- [Public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) — implementation hierarchy and acceptance criteria for the website.
 
 ## Portfolio ownership and authority · 21 December 2026
 
