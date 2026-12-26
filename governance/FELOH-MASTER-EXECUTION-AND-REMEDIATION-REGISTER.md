@@ -200,3 +200,10 @@ The eight-open-PR inventory is a point-in-time snapshot. Re-fetch PR state, head
 ### Live count correction — after repository index cleanup PRs
 
 The live open-PR count is now **10** after opening WARENA #114 and GENJE #81 for two verified empty-index-heading cleanups. The current list is Corpus #220, #222, #224, #225, #226, #227, #228; IKAI #79; WARENA #114; and GENJE #81. This supersedes the immediately preceding eight-open-PR snapshot above. Both new cleanup PRs are documentation-only drafts and remain subject to workflow and diff review.
+
+
+### Live inventory correction — after Corpus #220 and Gallery #53 update
+
+The live open-PR inventory remains **10**, but its membership has changed. Corpus #220 is now merged as `fc868ece562145d95a1e95481f5eea191b5d6051`; Gallery #53 is an open draft for the asset lifecycle / rights / publication state model. Current open PRs: Corpus #222, #224, #225, #226, #227, #228; IKAI #79; WARENA #114; GENJE #81; Gallery #53. The earlier eight/ten-PR lists that include Corpus #220 are superseded.
+
+Gallery #53 has one successful completed governance-validation workflow and reports mergeable at the latest metadata check. Its proposed schema keeps lifecycle, rights/consent, and channel-specific publication decision independent; it does not clear rights or approve any asset. Review its migration against existing candidate manifest records before integration.
