@@ -216,3 +216,32 @@ Gallery #53 has one successful completed governance-validation workflow and repo
 
 
 **2026-12-26 live inventory correction after IKAI #81:** The current open-PR inventory is **11**: Corpus #222/#224/#225/#226/#227/#228; IKAI #79/#81; WARENA #114; GENJE #81; Gallery #53. Corpus #220 is merged and excluded. At the latest exact-head check, all relevant workflows passed except Corpus #227's ecosystem-link integrity workflow, which remained in progress; Gallery #53's previously observed validation passed but should be re-fetched. Corpus #222/#224/#225/#226 report non-mergeable and require conflict-aware refresh. IKAI #81 correctly moves ecosystem links under their heading; GENJE #81 still needs the spatial-movement link moved to its proper section before merge.
+
+
+### Live execution correction — 26 December 2026, 12:00 UTC
+
+This correction supersedes earlier live-status paragraphs above where they conflict. The current open-PR inventory is **11**:
+- FELOH Corpus: #222, #224, #225, #226, #227, #228.
+- IKAI: #79, #81.
+- WARENA: #114.
+- GENJE: #81.
+- Gallery: #53.
+
+Corpus #222 and #224 have been returned to **draft** because their shared-register history requires refresh/reconstruction against current `main`. Specific integration gates have been recorded in their PR discussions. Corpus #225 and #226 remain drafts with source/governance verification and shared-register reconciliation outstanding. No Corpus research PR has been merged as part of this correction.
+
+Exact-head workflow observations from this recheck:
+- Corpus #222: documentation validation and ecosystem-link integrity passed (runs 949 and 469).
+- Corpus #224: documentation validation and ecosystem-link integrity passed (runs 957 and 477); passing CI does not resolve the branch-history overlap.
+- Corpus #225: documentation validation and ecosystem-link integrity passed (runs 958 and 478).
+- Corpus #226: documentation validation and ecosystem-link integrity passed (runs 962 and 482).
+- Corpus #227: documentation validation passed (run 993); ecosystem-link integrity run 513 was still in progress at the check.
+- Corpus #228: documentation validation and ecosystem-link integrity passed (runs 986 and 506).
+- IKAI #79: portal validation passed (run 244); the PR remains draft and requires a conflict-aware refresh against foundations now on `main`.
+- IKAI #81: portal validation passed (run 245).
+- WARENA #114: repository validation passed (run 447).
+- GENJE #81: repository validation passed on the prior head (run 261); a subsequent index correction moves the spatial-movement research link into its proper section, so a new validation run is required.
+- Gallery #53: governance validation passed (run 105); asset vocabulary migration and rights/publication-state review remain human review gates.
+
+The open-PR inventory and workflow outcomes are point-in-time observations. Re-fetch exact head SHAs and workflow runs before integration. Branch protection remains unverified because the available integration returned 403. Website issue #187 remains open for real-browser acceptance; no deployment or browser acceptance is claimed.
+
+**Immediate execution order:** (1) finish the GENJE index correction and rerun its workflow; (2) finish the Corpus #227 link-integrity run and refresh the execution register; (3) reconstruct/rebase Corpus #224 and refresh #222/#225/#226 serially; (4) refresh IKAI #79 without reverting foundations; (5) review Gallery #53 migration against existing asset records; (6) complete website #187 browser acceptance. Keep governance, commercial, rights and publication decisions under explicit human review.
