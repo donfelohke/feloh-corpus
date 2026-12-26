@@ -11,7 +11,7 @@ The initial README/index inspection shows that FELOH is **not broadly undocument
 
 The primary observed weaknesses are more specific:
 
-1. **Navigation points to pull requests as if they were durable documentation destinations.** Multiple indexes link to website PR #353 for the public website blueprint rather than a canonical merged file URL. A PR is a review record, not a stable documentation authority.
+1. **A suspected stale pull-request destination was disproved by verification.** All eight current indexes point to the canonical merged website blueprint; none links to PR #353. Retain this as a regression check, not an active defect. A PR is a review record, not a stable documentation authority.
 2. **Cross-repository boilerplate is repeated.** Portfolio ownership and public-copy sections recur in specialist indexes. The repeated material risks drift and increases maintenance burden.
 3. **Index completeness and freshness are uneven.** Some indexes provide detailed current programmes; others contain sparse headings, legacy references or older records without an obvious current-authority pointer.
 4. **Operational evidence is not established by the index alone.** The indexes describe research, specifications and maturity boundaries, but do not by themselves prove reproducible builds, deployed systems, tested operations, browser acceptance or validated experiments.
@@ -89,7 +89,7 @@ Verify:
 - Call/WhatsApp hand-off tests.
 - Deployment, rollback and recovery runbook.
 - SEO/indexing verification with dated evidence.
-- Canonical links replacing PR #353 where appropriate.
+- Retain a regression check that the canonical merged blueprint remains linked and no index reverts to a PR-only destination.
 
 **Acceptance:** issue #187 has a reproducible acceptance report; the report names tested browsers/devices, commit/deployment, outcomes and defects.
 
@@ -203,7 +203,7 @@ Verify:
 
 ## 6. Recommended remediation order
 
-1. **P0 — Authority and status:** confirm current canonical docs, proposed/adopted distinctions and the status of PR #353; reconcile master registers.
+1. **P0 — Authority and status:** preserve the verified canonical-document destinations and proposed/adopted distinctions; reconcile master registers.
 2. **P1 — Link integrity:** replace PR-as-authority references where merged destinations exist; label proposals accurately.
 3. **P1 — Evidence and release:** website acceptance (#187), IKAI experiment protocol, WARENA reproducibility, and Gallery rights lifecycle.
 4. **P1 — Research traceability:** claim/source/method/evidence review for Corpus and specialist research.
