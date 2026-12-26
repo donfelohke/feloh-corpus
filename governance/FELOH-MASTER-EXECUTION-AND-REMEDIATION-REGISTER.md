@@ -179,3 +179,19 @@ A merged PR is not proof of successful deployment, usability or experimental val
 **2026-12-26 integration update:** Shared editorial/technical standards and seven downstream editorial-link/portfolio PRs were merged after current-head checks. Africa 2026 (#223) and IKAI foundations (#80) were then merged. The dependent East Africa batch (#224), Johannesburg research (#222), epistemic sovereignty (#225), AU institutional capacity (#226) and Compute Mirror (#79) require conflict-aware refreshes; #225, #226 and #79 remain drafts. Website issue #187 remains open for real-browser acceptance.
 
 **ROOTED · SOVEREIGN · OPEN**
+
+
+## 11. Live portfolio reconciliation · 26 December 2026, 14:xx UTC
+
+This update supersedes the earlier 17-open-PR snapshot for current execution decisions. A repository-by-repository open-PR listing and individual PR metadata now show **8 open PRs** across the eight owned repositories: seven in FELOH Corpus (#220, #222, #224, #225, #226, #227 and #228) and one in IKAI (#79). IKAI #80 (systems foundations) is now merged as `6ead29807450d05ddb066128e9ada89e127d7dd7`. Corpus #223 and #221 are merged; the website #359 and the six specialist/profile link PRs are also merged as recorded in the disposition log.
+
+Current constraints:
+- Corpus #227 is draft and currently reports non-mergeable; its branch is two commits behind `main`. Its historic PR count and mergeability statements must not be used as current facts.
+- Corpus #228 is draft, reports mergeable, and is one commit behind `main`. Its GAP-001 claim about PR #353 appearing in all eight indexes is superseded: a fresh scan found zero `/pull/353` references in all eight current `docs/README.md` indexes, and PR #353 is merged.
+- Corpus #222, #224, #225 and #226 are not currently mergeable and their branches are two commits behind `main`; shared-register overlap requires serial reconciliation. #224's base is now `main`, not the already-merged #223 branch, but its diff contains parent-history overlap and must be narrowed before integration.
+- IKAI #79 remains draft and reports mergeable, but is one commit behind `main` after foundations #80 merged. Refresh and rerun its workflow before review.
+- Current workflow-run queries returned successful completed runs for all eight open PR heads. Combined commit-status endpoints returned no status entries; do not confuse the workflow runs with branch-protection or required-check verification.
+- Branch protection could not be inspected through the available GitHub integration (403 permission response). Do not claim branch protection is enabled or absent.
+- Website issue #187 remains open: the recorded live-publication mismatch and real-browser acceptance are unresolved. The merged website PR and successful Pages workflow do not close this gate.
+
+The eight-open-PR inventory is a point-in-time snapshot. Re-fetch PR state, head SHA, base SHA and workflows immediately before any integration decision.
